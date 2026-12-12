@@ -4789,11 +4789,14 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   /* --- bildirim: izin varsa aboneliği tazele; rpc sonrası sunucu bildirimini tetikle --- */
   notifCard();var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='profil'||id=='dashboard')notifCard();return x};
   if('Notification' in window&&Notification.permission=='granted')subscribe(false).catch(function(){});
-  var orpc=sb.rpc.bind(sb),FL={poke:1,assign_homework:1,friend_request:1,friend_respond:1,send_class_message3:1,add_class_member:1};
+  var orpc=sb.rpc.bind(sb),FL={poke:1,assign_homework:1,friend_request:1,friend_respond:1,send_class_message3:1,add_class_member:1,follow_request:1,follow_respond:1,game_invite:1};
   sb.rpc=function(n,a,o){var q=orpc(n,a,o);if(!FL[n])return q;return Promise.resolve(q).then(function(r){if(!r.error)setTimeout(function(){flush(n)},400);return r})};
   sb.channel('nt-'+ME.id).on('postgres_changes',{event:'INSERT',schema:'public',table:'notifs',filter:'to_id=eq.'+ME.id},function(ev){var n=ev.new;
    if(n.kind=='friend_req'){T('@'+n.from_username+' sana arkadaşlık isteği gönderdi');ding();loadFr()}
    else if(n.kind=='friend_ok'){T('@'+n.from_username+' arkadaşlık isteğini kabul etti');ding();loadFr()}
+    else if(n.kind=='follow_req'){T('@'+n.from_username+' seni takip etmek istiyor');ding();loadFr();if(document.hidden)window.eaNotify('Takip isteği',{body:'@'+n.from_username+' seni takip etmek istiyor.',tag:'n'+n.id})}
+    else if(n.kind=='follow_ok'){T('@'+n.from_username+' takip isteğini onayladı');ding();loadFr()}
+    else if(n.kind=='game_inv'){if(window.eaDuel)window.eaDuel.invited(n.extra,n.from_username,n.from_name);if(document.hidden)window.eaNotify('Kelime Düellosu',{body:'@'+n.from_username+' seni düelloya davet ediyor!',tag:'n'+n.id})}
     else if(n.kind=='mention'){T('@'+n.from_username+' seni sınıf sohbetinde etiketledi');ding();if(document.hidden)window.eaNotify('Sınıf sohbeti',{body:'@'+n.from_username+' seni etiketledi: '+(n.extra||''),tag:'n'+n.id})}
     else if(n.kind=='class_add'){T('@'+n.from_username+' seni '+(n.extra||'bir')+' sınıfına ekledi');ding();Promise.resolve(sb.from('profiles').select('teacher_id').eq('id',ME.id).maybeSingle()).then(function(r){if(r&&r.data&&r.data.teacher_id){ME.teacher_id=r.data.teacher_id;window.eaChatSetClass&&window.eaChatSetClass(r.data.teacher_id)}})}
    if(document.hidden&&(n.kind=='friend_req'||n.kind=='friend_ok'))window.eaNotify('Enesler Akademi',{body:'@'+n.from_username+(n.kind=='friend_req'?' sana arkadaşlık isteği gönderdi.':' arkadaşlık isteğini kabul etti.'),tag:'n'+n.id})}).subscribe();
@@ -4832,7 +4835,89 @@ input[aria-invalid=true]{border-color:#ef4444!important}
 
  /* ================= 2. Arkadaşlık sistemi ================= */
  var loadFr=function(){};
- function friends(ME,sb){var F=[];
+ function friends(ME,sb){var L=[],TAB='follower',OLD=false;
+  function card(){var pg=$('page-sosyal');if(!pg)return null;var c=$('v3Fr');if(c)return c;c=document.createElement('div');c.className='card';c.id='v3Fr';c.style.marginBottom='16px';
+   var bar=$('socBar');(bar?bar.before(c):pg.appendChild(c));return c}
+  function of(k){return L.filter(function(f){return f.kind==k})}
+  function stats(){var p=$('page-profil');if(!p)return;var c=$('v3Fs');if(!c){c=document.createElement('div');c.className='card v3-fs';c.id='v3Fs';var h=p.querySelector('.page-head');(h?h.after(c):p.prepend(c))}
+   var inc=of('incoming').length;c.innerHTML='<div class="v3-fsr"><button type="button" data-ft="follower"><b>'+of('follower').length+'</b><span>Takipçi</span></button><button type="button" data-ft="following"><b>'+of('following').length+'</b><span>Takip</span></button><button type="button" data-ft="incoming"'+(inc?' class="hot"':'')+'><b>'+inc+'</b><span>İstek</span></button></div>';
+   c.onclick=function(e){var b=e.target.closest('[data-ft]');if(!b)return;TAB=b.dataset.ft;showPage('sosyal');setTimeout(function(){var x=$('v3Fr');if(x)x.scrollIntoView({block:'start',behavior:'smooth'})},200)}}
+  function row(f,btns){return '<div class="v3-fr"><span class="eo-av">'+E((f.name||f.username||'?').charAt(0).toUpperCase())+'</span><span class="nm"><b>'+E(f.name)+(f.producer?'<span class="v3-badge">Yapımcı</span>':'')+(f.mutual?'<span class="v3-badge alt">Arkadaş</span>':'')+'</b><small>@'+E(f.username)+(f.cls?' · '+E(f.cls):'')+' · '+(f.producer?'∞':(f.points||0)+' puan')+'</small></span><span class="v3-frb">'+btns+'</span></div>'}
+  function play(f){return '<button class="btn small" data-gi="'+E(f.username)+'" data-gn="'+E(f.name)+'">Düello</button><button class="btn light small" data-fp="'+E(f.username)+'">Dürt</button>'}
+  function draw(){stats();var c=card();if(!c)return;
+   var fw=of('follower'),fg=of('following'),inc=of('incoming'),out=of('outgoing'),fgIds={};fg.concat(out).forEach(function(f){fgIds[f.user_id]=1});
+   var tabs=[['follower','Takipçiler',fw.length],['following','Takip edilenler',fg.length],['incoming','İstekler',inc.length]];
+   var body='';
+   if(TAB=='follower')body=fw.length?fw.map(function(f){return row(f,play(f)+(fgIds[f.user_id]?'':'<button class="btn light small" data-fb="'+E(f.username)+'">Geri takip et</button>')+'<button class="btn light small" data-fr="'+f.id+'" data-fq="Takipçilerinden çıkarılsın mı?">Çıkar</button>')}).join(''):'<p class="muted" style="font-size:13px">Henüz takipçin yok. Kullanıcı adını arkadaşlarınla paylaş.</p>';
+   else if(TAB=='following')body=(fg.length?fg.map(function(f){return row(f,play(f)+'<button class="btn light small" data-fr="'+f.id+'" data-fq="Takibi bırakmak istiyor musun?">Takibi bırak</button>')}).join(''):'<p class="muted" style="font-size:13px">Henüz kimseyi takip etmiyorsun. Yukarıya kullanıcı adı yazıp takip isteği gönder.</p>')+
+     (out.length?'<h4 style="margin:14px 0 8px;opacity:.8">Gönderilen istekler</h4>'+out.map(function(f){return row(f,'<span class="muted" style="font-size:12px">Onay bekliyor</span><button class="btn light small" data-fr="'+f.id+'">İptal</button>')}).join(''):'');
+   else body=inc.length?inc.map(function(f){return row(f,'<button class="btn small" data-fa="'+f.id+'">Onayla</button><button class="btn light small" data-fd="'+f.id+'">Sil</button>')}).join(''):'<p class="muted" style="font-size:13px">Bekleyen takip isteği yok.</p>';
+   c.innerHTML='<h3>Takip ve arkadaşlar</h3><p class="muted" style="font-size:12.5px;margin:2px 0 10px">Takip isteği gönder; karşı taraf onaylayınca takip etmeye başlarsın. Takipleştiğin kişileri dürtebilir ve <b>Kelime Düellosu</b>na davet edebilirsin.</p>'+
+    '<div class="v3-row" style="margin:0 0 12px"><input id="v3FrIn" maxlength="21" placeholder="@kullanıcıadı" autocapitalize="none" autocomplete="off" spellcheck="false"><button class="btn" type="button" id="v3FrGo">Takip et</button></div>'+
+    '<div class="v3-ftabs" role="tablist">'+tabs.map(function(t){return '<button type="button" role="tab" aria-selected="'+(TAB==t[0])+'" data-tab="'+t[0]+'"'+(TAB==t[0]?' class="on"':'')+'>'+t[1]+' <b>'+t[2]+'</b></button>'}).join('')+'</div><div class="eo-l" style="margin-top:10px">'+body+'</div>';
+   var go=$('v3FrGo'),inp=$('v3FrIn');
+   go.onclick=function(){follow((inp.value||'').trim(),go,function(){inp.value=''})};inp.onkeydown=function(e){if(e.key=='Enter')go.click()};
+   c.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){TAB=b.dataset.tab;draw()}});
+   c.querySelectorAll('[data-fb]').forEach(function(b){b.onclick=function(){follow(b.dataset.fb,b)}});
+   c.querySelectorAll('[data-fa],[data-fd]').forEach(function(b){b.onclick=function(){b.disabled=true;sb.rpc('follow_respond',{fid:+(b.dataset.fa||b.dataset.fd),accept:!!b.dataset.fa}).then(function(r){if(!r.error&&b.dataset.fa)T('Takip isteği onaylandı');load()})}});
+   c.querySelectorAll('[data-fr]').forEach(function(b){b.onclick=function(){if(b.dataset.fq&&!confirm(b.dataset.fq))return;sb.rpc('follow_remove',{fid:+b.dataset.fr}).then(load)}});
+   c.querySelectorAll('[data-gi]').forEach(function(b){b.onclick=function(){window.eaDuel&&window.eaDuel.invite(b.dataset.gi,b.dataset.gn)}});
+   c.querySelectorAll('[data-fp]').forEach(function(b){b.onclick=function(){b.disabled=true;sb.rpc('poke',{target:b.dataset.fp}).then(function(r){b.disabled=false;var m=r.error&&r.error.message||'';T(r.error?(/TOO_SOON/.test(m)?'Bu kişiyi az önce dürttün, biraz bekle.':'Dürtülemedi.'):'@'+b.dataset.fp+' dürtüldü!')})}})}
+  function follow(u,btn,ok){u=(u||'').replace(/^@/,'').toLowerCase();if(!/^[a-z0-9._]{3,20}$/.test(u)){T('Geçerli bir kullanıcı adı yaz');return}btn.disabled=true;
+   sb.rpc('follow_request',{target:u}).then(function(r){btn.disabled=false;if(r.error){var m=r.error.message||'';T(/EA_NO_USER/.test(m)?'Bu kullanıcı adıyla kimse bulunamadı.':/EA_SELF/.test(m)?'Kendini takip edemezsin.':/EA_LIMIT/.test(m)?'Çok fazla istek gönderdin, biraz bekle.':'İstek gönderilemedi.');return}
+    T(r.data=='accepted'?'@'+u+' kullanıcısını zaten takip ediyorsun':'@'+u+' kullanıcısına takip isteği gönderildi');ok&&ok();load()})}
+  function load(){return Promise.resolve(sb.rpc('follow_lists')).then(function(r){if(r&&r.error&&(r.error.code=='PGRST202'||/Could not find/i.test(r.error.message||''))){if(!OLD){OLD=true;friendsOld(ME,sb)}return}if(r&&!r.error){L=r.data||[];window.EA_FL=L;draw()}})}
+  loadFr=load;
+  var sp=window.showPage;if(typeof sp=='function')window.showPage=function(id){var x=sp.apply(this,arguments);if(id=='sosyal'||id=='profil')load();return x};
+  sb.channel('fl-'+ME.id).on('postgres_changes',{event:'*',schema:'public',table:'follows'},function(){if(!OLD)load()}).subscribe();
+  duel(ME,sb);load()}
+
+ /* ================= Kelime Düellosu (farklı cihazlardan aynı anda) ================= */
+ function duel(ME,sb){var W=[["كِتَابٌ","kitap"],["قَلَمٌ","kalem"],["بَابٌ","kapı"],["نَافِذَةٌ","pencere"],["بَيْتٌ","ev"],["مَدْرَسَةٌ","okul"],["مُعَلِّمٌ","öğretmen"],["طَالِبٌ","öğrenci"],["مَاءٌ","su"],["خُبْزٌ","ekmek"],["شَمْسٌ","güneş"],["قَمَرٌ","ay"],["سَمَاءٌ","gök"],["أَرْضٌ","yer"],["بَحْرٌ","deniz"],["جَبَلٌ","dağ"],["شَجَرَةٌ","ağaç"],["وَرْدَةٌ","gül"],["صَدِيقٌ","arkadaş"],["أَبٌ","baba"],["أُمٌّ","anne"],["أَخٌ","erkek kardeş"],["أُخْتٌ","kız kardeş"],["وَلَدٌ","çocuk"],["رَجُلٌ","adam"],["اِمْرَأَةٌ","kadın"],["قَلْبٌ","kalp"],["يَدٌ","el"],["عَيْنٌ","göz"],["رَأْسٌ","baş"],["سَيَّارَةٌ","araba"],["طَرِيقٌ","yol"],["مَدِينَةٌ","şehir"],["مَسْجِدٌ","mescit"],["سُوقٌ","çarşı"],["طَعَامٌ","yemek"],["حَلِيبٌ","süt"],["تُفَّاحَةٌ","elma"],["قِطٌّ","kedi"],["كَلْبٌ","köpek"],["طَائِرٌ","kuş"],["حِصَانٌ","at"],["يَوْمٌ","gün"],["لَيْلٌ","gece"],["صَبَاحٌ","sabah"],["سَنَةٌ","yıl"],["كَبِيرٌ","büyük"],["صَغِيرٌ","küçük"],["جَمِيلٌ","güzel"],["جَدِيدٌ","yeni"],["قَدِيمٌ","eski"],["حَارٌّ","sıcak"],["بَارِدٌ","soğuk"],["أَبْيَضُ","beyaz"],["أَسْوَدُ","siyah"],["أَحْمَرُ","kırmızı"],["عِلْمٌ","ilim"],["نُورٌ","ışık"],["سَلَامٌ","barış"],["صَبْرٌ","sabır"],["كُرْسِيٌّ","sandalye"],["مَكْتَبٌ","masa"],["غُرْفَةٌ","oda"],["مِفْتَاحٌ","anahtar"]],ov=null,R=null,ch=null,st=null;
+  function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  function qs(seed){var r=rng(seed),idx=W.map(function(_,i){return i});for(var i=idx.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),t=idx[i];idx[i]=idx[j];idx[j]=t}
+   return idx.slice(0,10).map(function(k){var o=[k];while(o.length<4){var x=Math.floor(r()*W.length);if(o.indexOf(x)<0&&W[x][1]!==W[k][1])o.push(x)}for(var i=3;i>0;i--){var j=Math.floor(r()*(i+1)),t=o[i];o[i]=o[j];o[j]=t}return {ar:W[k][0],ok:W[k][1],op:o.map(function(x){return W[x][1]})}})}
+  function nameOf(id){var f=(window.EA_FL||[]).filter(function(x){return x.user_id===id})[0];return f?f.name:'Rakip'}
+  function open(h){close();ov=document.createElement('div');ov.className='dl-ov';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.innerHTML='<div class="dl-box">'+h+'</div>';document.body.appendChild(ov);return ov}
+  function close(){if(st&&st.tm)clearInterval(st.tm);if(st&&st.rd)clearInterval(st.rd);try{if(ch)sb.removeChannel(ch)}catch(e){}ch=null;if(ov)ov.remove();ov=null;st=null}
+  function sub(rid,cb){return sb.channel('gr-'+rid+'-'+Date.now()).on('postgres_changes',{event:'UPDATE',schema:'public',table:'game_rooms',filter:'id=eq.'+rid},function(ev){cb(ev.new)}).subscribe()}
+  function invite(u,nm){Promise.resolve(sb.rpc('game_invite',{target:u,game:'duel'})).then(function(r){var m=(r&&r.error&&r.error.message)||'';
+    if(m){T(/NOT_FRIENDS/.test(m)?'Düello için birbirinizden en az birinin diğerini takip ediyor olması gerekir.':/TOO_SOON/.test(m)?'Biraz bekleyip tekrar dene.':/Could not find|PGRST202/.test(m)?'Bu özellik için yöneticinin v7.sql kurulumunu yapması gerekiyor.':'Davet gönderilemedi.');return}
+    var rid=r.data;open('<h2>Kelime Düellosu</h2><p>@'+E(u)+' kullanıcısına davet gönderildi.</p><div class="dl-spin" aria-hidden="true"></div><p class="muted">Kabul etmesi bekleniyor…</p><button type="button" class="btn light" data-dx>Daveti iptal et</button>');
+    ov.querySelector('[data-dx]').onclick=function(){sb.rpc('game_cancel',{rid:rid});close()};
+    var w=sub(rid,function(room){if(room.status=='accepted'){try{sb.removeChannel(w)}catch(e){}start(room,nm||nameOf(room.guest))}else if(room.status=='declined'){try{sb.removeChannel(w)}catch(e){}if(ov){open('<h2>Kelime Düellosu</h2><p>@'+E(u)+' daveti kabul etmedi.</p><button type="button" class="btn" data-dx>Tamam</button>');ov.querySelector('[data-dx]').onclick=close}}})})}
+  function invited(rid,from,fname){ding();open('<h2>Kelime Düellosu</h2><p><b>'+E(fname||('@'+from))+'</b> seni Arapça kelime düellosuna davet ediyor.</p><p class="muted">10 soru · Hızlı ve doğru cevap daha çok puan kazandırır.</p><div class="dl-row"><button type="button" class="btn" data-da>Kabul et</button><button type="button" class="btn light" data-dd>Reddet</button></div>');
+   ov.querySelector('[data-dd]').onclick=function(){sb.rpc('game_respond',{rid:rid,accept:false});close()};
+   ov.querySelector('[data-da]').onclick=function(){this.disabled=true;Promise.resolve(sb.rpc('game_respond',{rid:rid,accept:true})).then(function(r){if(r&&r.error){open('<h2>Kelime Düellosu</h2><p>Bu davetin süresi dolmuş ya da iptal edilmiş.</p><button type="button" class="btn" data-dx>Tamam</button>');ov.querySelector('[data-dx]').onclick=close;return}
+    Promise.resolve(sb.from('game_rooms').select('*').eq('id',rid).maybeSingle()).then(function(x){if(x&&x.data)start(x.data,fname||from);else close()})})}}
+  function start(room,opp){R=room;var me=room.host===ME.id?'h':'g';opp=opp||'Rakip';
+   open('<div class="dl-head"><div><small>Sen</small><b id="dlMe">0</b></div><div class="dl-vs">VS</div><div><small>'+E(opp)+'</small><b id="dlOp">0</b></div></div><div class="dl-bars"><i id="dlMeB"></i><i id="dlOpB" class="op"></i></div><div id="dlMain"><div class="dl-spin" aria-hidden="true"></div><p class="muted">Rakip bağlanıyor…</p></div><button type="button" class="btn light small dl-quit" data-dq>Oyundan çık</button>');
+   st={q:qs(room.seed),i:0,sc:0,os:0,oi:0,odone:false,done:false,ready:false,oppReady:false,opp:opp};
+   ov.querySelector('[data-dq]').onclick=function(){if(st&&!st.done&&!confirm('Oyundan çıkmak istiyor musun?'))return;if(ch)ch.send({type:'broadcast',event:'quit',payload:{}});close()};
+   ch=sb.channel('duel-'+room.id,{config:{broadcast:{self:false}}});
+   ch.on('broadcast',{event:'ready'},function(){if(!st)return;st.oppReady=true;if(!st.ready)return;ch.send({type:'broadcast',event:'ready',payload:{}});go()})
+    .on('broadcast',{event:'prog'},function(m){if(!st)return;st.os=m.payload.score;st.oi=m.payload.i;hud()})
+    .on('broadcast',{event:'done'},function(m){if(!st)return;st.os=m.payload.score;st.oi=10;st.odone=true;hud();if(st.done)result()})
+    .on('broadcast',{event:'quit'},function(){if(!st)return;st.odone=true;st.quit=true;if(st.done)result();else T(st.opp+' oyundan çıktı')})
+    .subscribe(function(s){if(s!=='SUBSCRIBED'||!st)return;st.ready=true;var n=0;st.rd=setInterval(function(){if(!st||st.started){clearInterval(st&&st.rd);return}ch.send({type:'broadcast',event:'ready',payload:{}});if(++n>60){clearInterval(st.rd);$('dlMain').innerHTML='<p>Rakip bağlanamadı.</p>'}},1000);ch.send({type:'broadcast',event:'ready',payload:{}})})}
+  function hud(){if(!st||!ov)return;$('dlMe').textContent=st.sc;$('dlOp').textContent=st.os;$('dlMeB').style.width=(st.i*10)+'%';$('dlOpB').style.width=(st.oi*10)+'%'}
+  function go(){if(!st||st.started)return;st.started=true;if(st.rd)clearInterval(st.rd);var n=3,m=$('dlMain');m.innerHTML='<div class="dl-cd">3</div>';var t=setInterval(function(){n--;if(!st){clearInterval(t);return}if(n>0)m.querySelector('.dl-cd').textContent=n;else{clearInterval(t);ask()}},1000)}
+  function ask(){if(!st)return;if(st.i>=st.q.length){finish();return}var q=st.q[st.i],left=10,m=$('dlMain');
+   m.innerHTML='<div class="dl-qn">Soru '+(st.i+1)+' / '+st.q.length+'</div><div class="dl-ar" dir="rtl" lang="ar">'+q.ar+'</div><div class="dl-time"><i id="dlT"></i></div><div class="dl-ops">'+q.op.map(function(o){return '<button type="button" data-o="'+E(o)+'">'+E(o)+'</button>'}).join('')+'</div>';
+   var t0=Date.now();st.tm=setInterval(function(){var el=(Date.now()-t0)/1000,b=$('dlT');if(b)b.style.width=Math.max(0,100-el*10)+'%';if(el>=10){clearInterval(st.tm);answer(null,q,0)}},100);
+   m.querySelectorAll('[data-o]').forEach(function(b){b.onclick=function(){clearInterval(st.tm);answer(b,q,Math.max(0,10-(Date.now()-t0)/1000))}})}
+  function answer(b,q,rem){if(!st)return;var ok=b&&b.dataset.o===q.ok,m=$('dlMain');m.querySelectorAll('[data-o]').forEach(function(x){x.disabled=true;if(x.dataset.o===q.ok)x.classList.add('ok');else if(x===b)x.classList.add('no')});
+   if(ok){st.sc+=100+Math.round(rem*10);try{ding()}catch(e){}}st.i++;hud();ch&&ch.send({type:'broadcast',event:'prog',payload:{i:st.i,score:st.sc}});setTimeout(ask,ok?600:1100)}
+  function finish(){st.done=true;ch&&ch.send({type:'broadcast',event:'done',payload:{score:st.sc}});sb.rpc('game_finish',{rid:R.id,score:st.sc});
+   if(st.odone)result();else $('dlMain').innerHTML='<p><b>'+st.sc+'</b> puanla bitirdin.</p><div class="dl-spin" aria-hidden="true"></div><p class="muted">'+E(st.opp)+' bitirmesi bekleniyor…</p>';
+   var w=sub(R.id,function(room){if(!st)return;var os=R.host===ME.id?room.guest_score:room.host_score;if(os!=null){st.os=os;st.odone=true;hud();try{sb.removeChannel(w)}catch(e){}result()}})}
+  function result(){if(!st||st.shown)return;st.shown=true;var w=st.sc>st.os||st.quit,d=st.sc===st.os&&!st.quit,oppU=null,f=(window.EA_FL||[]).filter(function(x){return x.user_id===(R.host===ME.id?R.guest:R.host)})[0];oppU=f&&f.username;
+   $('dlMain').innerHTML='<div class="dl-res '+(d?'':w?'win':'lose')+'">'+(d?'Berabere!':w?'Kazandın!':'Kaybettin')+'</div><p>Sen <b>'+st.sc+'</b> · '+E(st.opp)+' <b>'+st.os+'</b>'+(st.quit?' (oyundan çıktı)':'')+'</p><div class="dl-row">'+(oppU?'<button type="button" class="btn" data-dr>Rövanş iste</button>':'')+'<button type="button" class="btn light" data-dx>Kapat</button></div>';
+   ov.querySelector('[data-dx]').onclick=close;var rv=ov.querySelector('[data-dr]');if(rv)rv.onclick=function(){var o=st.opp;close();invite(oppU,o)}}
+  function pending(){Promise.resolve(sb.from('game_rooms').select('*').eq('guest',ME.id).eq('status','invited').gte('created_at',new Date(Date.now()-15*60000).toISOString()).order('created_at',{ascending:false}).limit(1)).then(function(r){var x=r&&r.data&&r.data[0];if(x&&!ov)invited(x.id,'',nameOf(x.host))}).catch(function(){})}
+  window.eaDuel={invite:invite,invited:invited};setTimeout(pending,2500);document.addEventListener('visibilitychange',function(){if(!document.hidden&&!ov)pending()})}
+
+ function friendsOld(ME,sb){var F=[];
   function card(){var pg=$('page-sosyal');if(!pg)return null;var c=$('v3Fr');if(c)return c;c=document.createElement('div');c.className='card';c.id='v3Fr';c.style.marginBottom='16px';
    var bar=$('socBar');(bar?bar.before(c):pg.appendChild(c));return c}
   function draw(){var c=card();if(!c)return;var inc=F.filter(function(f){return f.incoming}),acc=F.filter(function(f){return f.status=='accepted'}),out=F.filter(function(f){return f.status=='pending'&&!f.incoming});
@@ -5192,5 +5277,23 @@ html[data-tema=seker] .thbtn::after{background:#ff5fae!important}
 .v3-lg img{width:100%;height:100%;object-fit:cover}.v3-lg.big{width:64px;height:64px;font-size:20px}
 .v3-mode{display:inline-block;margin:0 0 8px}
 .v3-gi{display:flex;gap:12px;align-items:center}.v3-gif{flex:1;display:flex;flex-direction:column;gap:6px}.v3-gif .v3-row{flex-wrap:wrap;gap:6px}
+</style>
+<style id="followCss">
+.v3-fs{margin-bottom:16px}.v3-fsr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.v3-fsr button{background:none;border:1px solid var(--line,#ffffff22);border-radius:14px;padding:10px 4px;color:var(--ink,inherit);display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.v3-fsr b{font-size:20px}.v3-fsr span{font-size:12.5px;opacity:.75}.v3-fsr .hot{border-color:var(--gold,#e8b84a)}.v3-fsr .hot b{color:var(--gold,#e8b84a)}
+.v3-ftabs{display:flex;gap:6px;border-bottom:1px solid var(--line,#ffffff22);overflow-x:auto}.v3-ftabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--ink,inherit);padding:8px 10px;font-size:13.5px;opacity:.7;cursor:pointer;white-space:nowrap}
+.v3-ftabs button.on{opacity:1;border-bottom-color:var(--gold,#e8b84a);font-weight:700}.v3-frb{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.v3-badge.alt{background:color-mix(in srgb,var(--green,#2f8f6b) 30%,transparent)}
+.dl-ov{position:fixed;inset:0;z-index:10050;background:#000c;display:flex;align-items:center;justify-content:center;padding:14px}
+.dl-box{width:100%;max-width:440px;background:var(--panel,#16201f);color:var(--ink,#fff);border:1px solid var(--line,#ffffff22);border-radius:22px;padding:20px;text-align:center;box-shadow:0 20px 60px #000a;position:relative}
+.tema-acik .dl-box{background:#fff;color:#1b2a24}
+.dl-box h2{margin:0 0 8px}.dl-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.dl-spin{width:38px;height:38px;border-radius:50%;border:4px solid #ffffff33;border-top-color:var(--gold,#e8b84a);margin:14px auto;animation:dlsp 1s linear infinite}@keyframes dlsp{to{transform:rotate(360deg)}}
+.dl-head{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}.dl-head small{display:block;font-size:12px;opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dl-head b{font-size:26px}.dl-vs{font-weight:900;color:var(--gold,#e8b84a)}
+.dl-bars{display:grid;gap:4px;margin:10px 0 14px}.dl-bars i{display:block;height:6px;border-radius:6px;width:0;background:#22c55e;transition:width .3s}.dl-bars i.op{background:#f97316}
+.dl-qn{font-size:12.5px;opacity:.75}.dl-ar{font-size:52px;font-weight:700;margin:8px 0 10px;line-height:1.35;font-family:'Amiri','Noto Naskh Arabic',serif}
+.dl-time{height:5px;border-radius:5px;background:#ffffff22;overflow:hidden;margin-bottom:14px}.dl-time i{display:block;height:100%;width:100%;background:var(--gold,#e8b84a)}
+.dl-ops{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dl-ops button{min-height:54px;border-radius:14px;border:1px solid var(--line,#ffffff33);background:#ffffff0d;color:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.dl-ops button.ok{background:#16a34a;border-color:#16a34a;color:#fff}.dl-ops button.no{background:#dc2626;border-color:#dc2626;color:#fff}
+.dl-cd{font-size:72px;font-weight:900;color:var(--gold,#e8b84a);margin:20px 0}.dl-res{font-size:32px;font-weight:900;margin:10px 0}.dl-res.win{color:#22c55e}.dl-res.lose{color:#f87171}.dl-quit{margin-top:14px}
 </style>
 </body></html>

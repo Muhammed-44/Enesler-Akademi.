@@ -16,6 +16,9 @@ function text(n: any) {
   if (n.kind === "friend_ok") return { title: "Yeni arkada\u015f", body: u + " arkada\u015fl\u0131k iste\u011fini kabul etti." };
   if (n.kind === "mention") return { title: "S\u0131n\u0131f sohbeti", body: u + " seni etiketledi: " + (n.extra || "") };
   if (n.kind === "class_add") return { title: "Yeni s\u0131n\u0131f", body: u + " seni " + (n.extra || "bir") + " s\u0131n\u0131f\u0131na ekledi." };
+  if (n.kind === "follow_req") return { title: "Takip iste\u011fi", body: u + " seni takip etmek istiyor." };
+  if (n.kind === "follow_ok") return { title: "Takip onayland\u0131", body: u + " takip iste\u011fini onaylad\u0131." };
+  if (n.kind === "game_inv") return { title: "Kelime D\u00fcellosu", body: u + " seni d\u00fcelloya davet ediyor!" };
   if (n.kind === "test") return { title: "Enesler Akademi", body: "Bildirimler bu cihazda \u00e7al\u0131\u015f\u0131yor." };
   return { title: "Enesler Akademi", body: "Yeni bildirimin var." };
 }
