@@ -1,20 +1,16 @@
 # Enesler Akademi
 
-Enesler Akademi'nin tanıtım web sitesi. Saf HTML, CSS ve JavaScript ile yazılmıştır; derleme adımı gerekmez.
+ENESLER Fen ve Teknoloji AİHL için Arapça ve Kur'an öğrenme platformu.
 
-## Dosyalar
+- 92 seviyeli diyalog (A0–C1): Türkiye ve Türk cumhuriyetleri/özerk bölgeleri temalı, tam harekeli metinler ve Türkçe tercümeleri
+- Her metin için kitapla uyumlu alıştırmalar: Eşleştirme, Soru–Cevap, Doğru/Yanlış, Boşluk Doldurma ve 9 soruluk Dinleme Çalışması
+- Kelime Bankası, kelime testi, dinleme alıştırması, Kur'an okuma alanı, ilerleme takibi
 
-- `index.html` — sayfa içeriği (Hakkımızda, Kurslar, Neden Biz, İletişim)
-- `style.css` — tasarım
-- `script.js` — mobil menü ve form davranışı
+## Çalıştırma
 
-## Yerelde çalıştırma
-
-`index.html` dosyasını tarayıcıda açmanız yeterli.
+Tek dosyalık bir sitedir: `index.html` dosyasını tarayıcıda açmanız yeterlidir.
 
 ## GitHub Pages ile yayınlama
 
-1. Bu dalı `main` dalına birleştirin.
-2. GitHub'da **Settings → Pages** bölümüne gidin.
-3. **Source** olarak `Deploy from a branch`, dal olarak `main` ve klasör olarak `/ (root)` seçin.
-4. Site birkaç dakika içinde `https://muhammed-44.github.io/Enesler-Akademi./` adresinde yayında olur.
+Settings → Pages → Source: **Deploy from a branch** → Branch: **main** / **(root)** → Save.
+Birkaç dakika sonra site `https://muhammed-44.github.io/Enesler-Akademi./` adresinde açılır.
