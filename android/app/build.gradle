@@ -3,6 +3,8 @@ plugins {
 }
 
 // Uygulamanın açtığı adres: GitHub Pages'teki site.
+// Adres çubuğunun gizlenmesi için https://muhammed-44.github.io/.well-known/assetlinks.json
+// dosyası, kalıcı imzalama anahtarının SHA-256 parmak izini içermelidir.
 def siteHost = 'muhammed-44.github.io'
 def siteUrl = 'https://muhammed-44.github.io/Enesler-Akademi./'
 
