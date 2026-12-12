@@ -4760,14 +4760,14 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   swReady().then(function(r){if(r&&r.showNotification)return r.showNotification(title,Object.assign({icon:'icon-192.png',badge:'icon-192.png',vibrate:[140,70,140],renotify:!!opt.tag},opt));try{new Notification(title,opt)}catch(e){}}).catch(function(){})};
  function b64u(s){var p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/')),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a}
  function subscribe(test){if(!window.EA_SB||!window.EA_ME)return Promise.resolve(false);
-  return swReady().then(function(r){if(!r||!r.pushManager)throw new Error('nopush');return r.pushManager.getSubscription().then(function(s){return s||r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID)})})})
+  return swReady().then(function(r){if(!r||!r.pushManager)throw new Error('nopush');return r.pushManager.getSubscription().then(function(s){var want=b64u(VAPID),mk=function(){return r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:want}).then(function(n){try{localStorage.setItem('ea_vapid_sub',VAPID)}catch(e){}return n})};if(!s)return mk();var k=s.options&&s.options.applicationServerKey,same;if(k){k=new Uint8Array(k);same=k.length==want.length&&k.every(function(v,i){return v===want[i]})}else{try{same=localStorage.getItem('ea_vapid_sub')===VAPID}catch(e){same=false}}if(same)return s;var old=s.endpoint;return s.unsubscribe().catch(function(){}).then(function(){try{Promise.resolve(EA_SB.rpc('drop_push',{p_endpoint:old})).catch(function(){})}catch(e){}return mk()})})})
    .then(function(s){var j=s.toJSON();return EA_SB.rpc('save_push',{p_endpoint:j.endpoint,p_p256dh:j.keys.p256dh,p_auth:j.keys.auth}).then(function(r){if(r.error)throw r.error;if(test)return EA_SB.functions.invoke('push',{body:{action:'test'}}).then(function(x){return !x.error});return true})})}
  window.eaEnableNotif=function(){if(!('Notification' in window)){T('Bu tarayıcı bildirimleri desteklemiyor.');return Promise.resolve(false)}
   return Notification.requestPermission().then(function(p){if(p!='granted'){T('Bildirim izni verilmedi. Telefon ayarlarından Enesler Akademi için bildirimleri aç.');notifCard();return false}
    return subscribe(true).then(function(ok){T(ok?'Cihaz bildirimleri açıldı. Bir test bildirimi gönderdik.':'Bildirim izni verildi. Uygulama açıkken bildirim alırsın.');notifCard();return true},function(){T('Bildirim izni verildi. Uygulama açıkken bildirim alırsın.');notifCard();return true})})};
  /* eski "bildirimleri aç" düğmelerini yeni akışa bağla */
  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ea-pk-nt,#stBtn');if(!b)return;e.preventDefault();e.stopImmediatePropagation();window.eaEnableNotif().then(function(){document.querySelectorAll('.ea-pk-nt').forEach(function(x){x.hidden=true})})},true);
- function flush(){try{if(window.EA_SB)EA_SB.functions.invoke('push',{body:{}}).catch(function(){})}catch(e){}}
+ function flush(kind){try{if(!window.EA_SB)return;Promise.resolve(EA_SB.functions.invoke('push',{body:{}})).then(function(x){var d=x&&x.data;if(kind=='poke'&&d&&d.nosub&&d.nosub.length)T('@'+d.nosub.join(', @')+' telefonunda bildirimleri açmamış; dürtmeni uygulamayı açınca görecek.')}).catch(function(){})}catch(e){}}
  function notifCard(){var pg=$('page-profil')||$('page-dashboard');if(!pg)return;var c=$('v3Nt');
   if(!c){c=document.createElement('div');c.className='card';c.id='v3Nt';c.style.margin='0 0 16px';var h=pg.querySelector('.page-head');(h?h.after(c):pg.prepend(c))}
   var sup='Notification' in window,p=sup?Notification.permission:'none';
@@ -4789,7 +4789,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   notifCard();var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='profil'||id=='dashboard')notifCard();return x};
   if('Notification' in window&&Notification.permission=='granted')subscribe(false).catch(function(){});
   var orpc=sb.rpc.bind(sb),FL={poke:1,assign_homework:1,friend_request:1,friend_respond:1};
-  sb.rpc=function(n,a,o){var q=orpc(n,a,o);if(!FL[n])return q;return Promise.resolve(q).then(function(r){if(!r.error)setTimeout(flush,400);return r})};
+  sb.rpc=function(n,a,o){var q=orpc(n,a,o);if(!FL[n])return q;return Promise.resolve(q).then(function(r){if(!r.error)setTimeout(function(){flush(n)},400);return r})};
   sb.channel('nt-'+ME.id).on('postgres_changes',{event:'INSERT',schema:'public',table:'notifs',filter:'to_id=eq.'+ME.id},function(ev){var n=ev.new;
    if(n.kind=='friend_req'){T('@'+n.from_username+' sana arkadaşlık isteği gönderdi');ding();loadFr()}
    else if(n.kind=='friend_ok'){T('@'+n.from_username+' arkadaşlık isteğini kabul etti');ding();loadFr()}

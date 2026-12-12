@@ -41,21 +41,28 @@ Deno.serve(async (req) => {
       list = data || [];
     }
     let sent = 0;
+    const nosub: string[] = [];
     for (const n of list) {
+      let ok = 0;
       const { data: subs } = await admin.from("push_subs").select("*").eq("user_id", n.to_id);
       const t = text(n);
       const payload = JSON.stringify({ ...t, tag: n.kind === "poke" ? "poke-" + n.from_username : n.kind + "-" + (n.id ?? Date.now()), url: "./#" + (n.kind === "homework" ? "sosyal" : n.kind === "poke" ? "dashboard" : "sosyal") });
       for (const s of subs || []) {
         try {
           await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, payload, { TTL: 3600, urgency: "high" });
-          sent++;
+          sent++; ok++;
         } catch (e: any) {
-          if (e?.statusCode === 404 || e?.statusCode === 410) await admin.from("push_subs").delete().eq("id", s.id);
+          const c = e?.statusCode;
+          if (c === 400 || c === 403 || c === 404 || c === 410) await admin.from("push_subs").delete().eq("id", s.id);
         }
+      }
+      if (!ok && n.kind !== "test" && n.to_id) {
+        const { data: pr } = await admin.from("profiles").select("username").eq("id", n.to_id).maybeSingle();
+        if (pr?.username && !nosub.includes(pr.username)) nosub.push(pr.username);
       }
       if (n.id) await admin.from("notifs").update({ pushed: true }).eq("id", n.id);
     }
-    return json({ ok: true, sent });
+    return json({ ok: true, sent, nosub });
   } catch (e) {
     return json({ error: String(e) }, 500);
   }
