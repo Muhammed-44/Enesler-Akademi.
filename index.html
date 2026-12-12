@@ -1352,10 +1352,7 @@ rec.salt=rs(16);rec.ph=hp(pw,rec.salt);r[k]=rec;
    if(sb){var jb=document.createElement('button');jb.className='btn light small';jb.type='button';
     var tn=ME.teacher&&reg()[ME.teacher]?reg()[ME.teacher].n:'';
     jb.textContent=tn?'Öğretmenim: '+tn:'Sınıf koduna katıl';
-    jb.onclick=function(){var c=(prompt('Öğretmeninin verdiği sınıf kodunu yaz:')||'').trim().toUpperCase();if(!c)return;
-     var r=reg(),t=Object.keys(r).filter(function(x){return r[x].code===c})[0];
-     if(!t)return toast('Sınıf kodu bulunamadı.');
-     r[CUR].teacher=t;wr(r);jb.textContent='Öğretmenim: '+r[t].n;toast('Sınıfa katıldın: '+r[t].n)};
+    jb.id='eaJoinSide';jb.onclick=function(){if(window.eaJoinClass)window.eaJoinClass();else try{showPage('sosyal')}catch(e){}};
     sb.appendChild(jb)}
   }
  }catch(e){}
@@ -4357,6 +4354,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
  /* ================= GİRİŞ / KAYIT EKRANI ================= */
  function authUI(){
   var old=document.querySelector('.login .login-card');if(!old||$('eaAuth'))return;
+  setTimeout(function(){var w=ls('ea_logout_why');if(w){ls('ea_logout_why',null);var e=$('eaInErr');if(e)e.textContent=w}},0);
   old.style.display='none';
   var c=document.createElement('div');c.className='login-card';c.id='eaAuth';
   c.innerHTML='<div class="lgtabs"><button type="button" id="eaTabIn" class="on">Giriş yap</button><button type="button" id="eaTabUp">Hesap oluştur</button></div>'+
@@ -4503,7 +4501,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
  window.logout=function(){if(!confirm('Çıkış yapılsın mı?'))return;var go=function(){ls('enesler_current_user',null);location.reload()};
   (ME?push(CUR,ME.id):Promise.resolve()).then(function(){return sb.auth.signOut()}).then(go,go)};
  sb.auth.getSession().then(async function(r){var s=r.data&&r.data.session;
-  if(!s){ls('enesler_current_user',null);location.reload();return}
+  if(!s){var rf=null;try{rf=await sb.auth.refreshSession()}catch(e){}s=rf&&rf.data&&rf.data.session;if(!s){var net=!navigator.onLine||(rf&&rf.error&&/fetch|network|Failed|timeout/i.test(String(rf.error.message||rf.error.name||'')));if(net){say('İnternet bağlantısı yok; çevrimdışı devam ediliyor.');return}ls('ea_logout_why','Oturumunun süresi doldu, lütfen tekrar giriş yap.');ls('enesler_current_user',null);location.reload();return}}
   var uid=s.user.id;
   try{if(!sessionStorage.getItem('ea_pulled_'+CUR)){sessionStorage.setItem('ea_pulled_'+CUR,'1');if(await pull(CUR,uid,false)){location.reload();return}}}catch(e){}
   if(LASTPUSH===null)LASTPUSH=JSON.stringify(snap(CUR));
@@ -4573,7 +4571,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
    else if(!HW.length)h+='<p class="muted">'+(ME.teacher_id?'Henüz ödevin yok. Öğretmenin ödev verince burada görünecek ve sesli bildirim gelecek.':'Sınıfa katılınca öğretmeninin verdiği ödevler burada görünür.')+'</p>';
    else{h+='<div class="eo-l">'+open.map(card).join('')+'</div>';if(dn.length)h+='<h4 style="margin:18px 0 8px;opacity:.8">Tamamlananlar ('+dn.length+')</h4><div class="eo-l">'+dn.map(card).join('')+'</div>'}
    body.innerHTML=h+'</div>';badge();
-   var j=$('eoJoin');if(j)j.onclick=function(){var c=($('eoCode').value||'').trim().toUpperCase();if(c.length!=6){T('Sınıf kodu 6 karakter olmalı');return}
+   var j=$('eoJoin');if(j&&window.eaJoinClass)j.onclick=function(){window.eaJoinClass();setTimeout(function(){var i=document.getElementById('eaJmIn'),v=($('eoCode').value||'').trim();if(i&&v){i.value=v;document.getElementById('eaJmGo').click()}},60)};else if(j)j.onclick=function(){var c=($('eoCode').value||'').trim().toUpperCase();if(c.length!=6){T('Sınıf kodu 6 karakter olmalı');return}
     j.disabled=true;sb.rpc('join_class',{code:c}).then(function(r){j.disabled=false;if(r.error){T('Sınıf kodu bulunamadı');return}
      sb.from('profiles').select('teacher_id').eq('id',ME.id).single().then(function(p){if(p.data)ME.teacher_id=p.data.teacher_id;T(r.data+' öğretmeninin sınıfına katıldın');render()})})};
    body.querySelectorAll('[data-eo-done],[data-eo-undo]').forEach(function(b){b.onclick=function(){var id=+(b.dataset.eoDone||b.dataset.eoUndo),on=!!b.dataset.eoDone;
@@ -4929,5 +4927,42 @@ input[aria-invalid=true]{border-color:#ef4444!important}
  c.querySelectorAll('[data-fh]').forEach(function(b){b.onclick=function(){tab=b.dataset.fh;c.querySelectorAll('[data-fh]').forEach(function(x){x.classList.toggle('light',x!==b)});draw()}});
  $('fhQ').oninput=draw;$('fhF').onchange=draw;draw();
 }catch(e){console.log('fihrist',e)}})();
+</script>
+<script>
+(function(){
+ function $(i){return document.getElementById(i)}
+ function T(m){try{toast(m)}catch(e){}}
+ function lbl(){var b=$('eaJoinSide'),me=window.EA_ME;if(!b||!me)return;
+  if(me.role==='teacher'){b.hidden=true;return}
+  var n='';try{n=localStorage.getItem('ea_tname_'+me.id)||''}catch(e){}
+  b.textContent=me.teacher_id?('Öğretmenim'+(n?': '+n:'')+' · değiştir'):'Sınıf koduna katıl'}
+ var iv=setInterval(function(){if(window.EA_ME){clearInterval(iv);lbl()}},700);setTimeout(function(){clearInterval(iv)},120000);
+ window.eaJoinClass=function(){var sb=window.EA_SB,me=window.EA_ME;
+  if(!sb||!me){T('Hesap bilgileri yükleniyor, birkaç saniye sonra tekrar dene.');return}
+  if(me.role==='teacher'){T('Öğretmen hesapları sınıfa katılmaz; sınıf kodun Öğretmen Paneli\'nde.');return}
+  var old=$('eaJm');if(old)old.remove();
+  var m=document.createElement('div');m.id='eaJm';m.className='eo-m';
+  m.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:18px';
+  m.innerHTML='<div class="card" style="max-width:360px;width:100%"><h3 style="margin-top:0">Sınıfa katıl</h3><p class="muted" style="font-size:13px">Öğretmeninin verdiği 6 haneli sınıf kodunu yaz. Hesabına kaydedilir; her cihazda geçerlidir.</p>'+
+   '<input id="eaJmIn" maxlength="8" placeholder="ÖRN. K7M2QX" autocapitalize="characters" autocomplete="off" style="width:100%;text-transform:uppercase;letter-spacing:4px;font-size:20px;text-align:center">'+
+   '<div id="eaJmErr" class="lgerr" role="alert" style="min-height:18px;margin:8px 0"></div>'+
+   '<div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light" id="eaJmNo">Vazgeç</button><button type="button" class="btn" id="eaJmGo">Katıl</button></div></div>';
+  document.body.appendChild(m);var inp=$('eaJmIn'),err=$('eaJmErr'),go=$('eaJmGo');setTimeout(function(){inp.focus()},50);
+  $('eaJmNo').onclick=function(){m.remove()};m.addEventListener('click',function(e){if(e.target===m)m.remove()});
+  inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go.click()}});
+  go.onclick=function(){var c=(inp.value||'').replace(/\s+/g,'').toUpperCase();
+   if(c.length!==6){err.textContent='Sınıf kodu 6 karakter olmalı.';return}
+   go.disabled=true;go.textContent='Kontrol ediliyor…';err.textContent='';
+   var done=false,to=setTimeout(function(){if(done)return;done=true;go.disabled=false;go.textContent='Katıl';err.textContent='Sunucu yanıt vermedi. İnternetini kontrol edip tekrar dene.'},15000);
+   Promise.resolve(sb.rpc('join_class',{code:c})).then(function(r){if(done)return;done=true;clearTimeout(to);go.disabled=false;go.textContent='Katıl';
+    if(!r||r.error){var msg=String(r&&r.error&&r.error.message||'');
+     err.textContent=/invalid code/i.test(msg)?'Bu sınıf kodu bulunamadı. Öğretmeninden kodu tekrar iste.':/JWT|auth|permission|denied/i.test(msg)?'Oturumun yenilenemedi. Sayfayı yenileyip tekrar dene.':'Katılınamadı. İnternetini kontrol edip tekrar dene.';return}
+    try{localStorage.setItem('ea_tname_'+me.id,r.data||'')}catch(e){}
+    return sb.from('profiles').select('teacher_id').eq('id',me.id).single().then(function(p){
+     if(p&&p.data&&p.data.teacher_id){me.teacher_id=p.data.teacher_id;m.remove();lbl();T((r.data||'Öğretmenin')+' sınıfına katıldın.');
+      try{var pg=$('page-sosyal');if(pg&&pg.classList.contains('active'))showPage('sosyal')}catch(e){}}
+     else err.textContent='Kod doğru ama hesabın öğrenci olarak görünmüyor; yalnızca öğrenci hesapları sınıfa katılabilir.'})
+   }).catch(function(){if(done)return;done=true;clearTimeout(to);go.disabled=false;go.textContent='Katıl';err.textContent='Katılınamadı. İnternetini kontrol edip tekrar dene.'})}};
+})();
 </script>
 </body></html>
