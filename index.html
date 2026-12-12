@@ -444,6 +444,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
   <a href="#portfolio" data-page="portfolio"><span><svg class=ic><use href=#i-brief></use></svg></span>Kişisel Portfolyo</a>
   <a href="#rehberlik" data-page="rehberlik"><span><svg class=ic><use href=#i-clock></use></svg></span>Rehberlik ve Takip</a>
   <a href="#akademi" data-page="akademi" data-akgo="hm"><span><svg class=ic><use href=#i-layers></use></svg></span>Akademi Ana Sayfa</a>
+  <a href="#uygulama" data-page="uygulama"><span><svg class=ic><use href=#i-download></use></svg></span>Mobil Uygulama (APK)<em>Yeni</em></a>
  </nav>
  <div class="navlabel">ARAPÇA AKADEMİSİ</div><nav class="nav">
   <a href="#akademi" data-page="akademi" data-akgo="tr" class="featured"><span><svg class=ic><use href=#i-swap></use></svg></span>Arapça–Türkçe Çeviri<em>Yeni</em></a>
@@ -828,6 +829,33 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
    </div></div></div>
  </section>
  <!-- PROFILE -->
+ <!-- MOBİL UYGULAMA (APK) -->
+ <section class="page" id="page-uygulama">
+  <div class="page-head"><div><div class="eyebrow">ANDROID</div><h1>Mobil Uygulama (APK)</h1><p class="sub">Enesler Akademi'yi Android telefonuna uygulama olarak kur. Uygulama her zaman sitenin en güncel hâlini açar; site güncellenince yeniden indirmen gerekmez.</p></div></div>
+  <div class="grid g2">
+   <div class="card">
+    <h3>Uygulamayı indir</h3>
+    <p id="apkInApp" class="muted" hidden><b>Şu anda Enesler Akademi uygulamasının içindesin.</b> Aşağıdan bağlantıyı arkadaşlarınla paylaşabilirsin.</p>
+    <p id="apkInfo" class="muted">Sürüm bilgisi yükleniyor…</p>
+    <div class="actions">
+     <a class="btn" id="apkDl" href="https://github.com/Muhammed-44/Enesler-Akademi./releases/latest/download/EneslerAkademi.apk" download><svg class=ic><use href=#i-download></use></svg> APK'yı indir</a>
+     <button class="btn light" type="button" onclick="apkShare()"><svg class=ic><use href=#i-send></use></svg> Paylaş</button>
+     <button class="btn light" type="button" onclick="apkCopy()">Bağlantıyı kopyala</button>
+    </div>
+    <p class="muted" style="margin-top:12px;font-size:13px;word-break:break-all">İndirme bağlantısı: https://github.com/Muhammed-44/Enesler-Akademi./releases/latest/download/EneslerAkademi.apk</p>
+   </div>
+   <div class="card">
+    <h3>Nasıl kurulur?</h3>
+    <ol style="margin:0;padding-left:20px;line-height:1.8">
+     <li><b>APK'yı indir</b> düğmesine dokun.</li>
+     <li>İnen <b>EneslerAkademi.apk</b> dosyasını aç.</li>
+     <li>Telefon izin isterse <b>Ayarlar</b>'a dokunup <b>Bu kaynaktan izin ver</b> seçeneğini aç ve geri dön.</li>
+     <li><b>Yükle</b>'ye dokun. Uygulama ana ekranına <b>Enesler Akademi</b> adıyla eklenir.</li>
+    </ol>
+    <p class="muted" style="margin-top:10px;font-size:13px">Uygulama telefondaki Chrome ile çalışır; sesli okuma, mikrofon, Google ile giriş ve bildirimler sitedekiyle aynıdır. Kayıtların da Chrome'daki siteyle ortaktır. Yalnızca Android içindir; iPhone'da siteyi Safari'de açıp <b>Ana Ekrana Ekle</b> diyebilirsin.</p>
+   </div>
+  </div>
+ </section>
  <section class="page" id="page-profil">
   <div class="page-head"><div><div class="eyebrow">HESAP VE TERCİHLER</div><h1>Profil ve Ayarlar</h1><p class="sub">Adını ve öğrenme hedeflerini düzenle. Bilgilerin kullanıcı adına özel olarak bu cihazda saklanır.</p></div></div>
   <div class="grid g2"><div class="card"><h3>Öğrenci profilim</h3><div class="stack"><div class="field"><label>Adın</label><input id="profileName" placeholder="Ad Soyad"></div><div class="field"><label>Sınıfın</label><select id="profileClass"><option>Hazırlık</option><option>9. Sınıf</option><option>10. Sınıf</option><option>11. Sınıf</option><option>12. Sınıf</option></select></div><div class="field"><label>Arapça seviyem</label><select id="profileLevel"><option>A0</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></div><button class="btn" onclick="saveProfile()">Profili kaydet</button></div></div>
@@ -852,7 +880,7 @@ function loadData(){try{return {...initial,...JSON.parse(localStorage.getItem(KE
 function save(){localStorage.setItem(KEY,JSON.stringify(data));refreshAll()}
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2400)}
-const titles={dashboard:'Genel Bakış',portfolio:'Kişisel Portfolyo',rehberlik:'Rehberlik ve Takip',mushaf:'Kur’an Okuma Alanı',kelime:'Kelime Kelime İnceleme',tecvid:'Tecvid Öğreniyorum',ezber:'Ezber ve Tekrar Takibi',dinleme:'Dinleme ve Mahreç',tefsir:'Meal ve Tefsir Notları',arapca:'Arapça Dersleri',hikaye:'Hikâye ve Metinler',gramer:'Sarf ve Nahiv',kelimebankasi:'Kelime Bankam',sinav:'Sınav ve Yarışmalar',projeler:'Projelerim',kudus:'Kudüs’ü Tanı',asistan:'Öğrenme Asistanı',profil:'Profil ve Ayarlar'};
+const titles={dashboard:'Genel Bakış',portfolio:'Kişisel Portfolyo',rehberlik:'Rehberlik ve Takip',mushaf:'Kur’an Okuma Alanı',kelime:'Kelime Kelime İnceleme',tecvid:'Tecvid Öğreniyorum',ezber:'Ezber ve Tekrar Takibi',dinleme:'Dinleme ve Mahreç',tefsir:'Meal ve Tefsir Notları',arapca:'Arapça Dersleri',hikaye:'Hikâye ve Metinler',gramer:'Sarf ve Nahiv',kelimebankasi:'Kelime Bankam',sinav:'Sınav ve Yarışmalar',projeler:'Projelerim',kudus:'Kudüs’ü Tanı',asistan:'Öğrenme Asistanı',profil:'Profil ve Ayarlar',uygulama:'Mobil Uygulama (APK)'};
 function showPage(id){if(['hikaye','gramer','kelimebankasi','dilbilgisi'].indexOf(id)>-1)id='dashboard';document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));let page=document.getElementById('page-'+id);if(!page)return;page.classList.add('active');document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===id));document.getElementById('crumb').textContent=(titles[id]||'')+' / '+(window.ROLE=='teacher'?'Öğretmen paneli':'Öğrenci paneli');document.getElementById('sidebar').classList.remove('open');if(id==='sinav'&&!quizStarted)startQuiz();if(id==='kelimebankasi')renderVocab();if(id==='portfolio')renderPortfolio();if(id==='ogretmen'&&window.renderTeacher)renderTeacher();if(id==='kudus'){}window.location.hash=id}
 function toggleMenu(){document.getElementById('sidebar').classList.toggle('open')}document.addEventListener('keydown',function(e){if(e.key=='Escape')document.getElementById('sidebar').classList.remove('open')});
 document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.page)}));
@@ -1038,6 +1066,32 @@ function clearData(){if(!confirm('Bu tarayıcıdaki tüm öğrenci kayıtları s
 refreshAll();
 bindArabicWordClicks();
 if(location.hash){let id=location.hash.replace('#','');if(titles[id])showPage(id)}
+</script>
+<script>
+(function(){
+ var APK='https://github.com/Muhammed-44/Enesler-Akademi./releases/latest/download/EneslerAkademi.apk';
+ var SITE='https://muhammed-44.github.io/Enesler-Akademi./#uygulama';
+ try{if(document.referrer.indexOf('android-app://io.github.muhammed44.eneslerakademi')===0)sessionStorage.setItem('enesler_in_app','1')}catch(e){}
+ function inApp(){try{return sessionStorage.getItem('enesler_in_app')==='1'}catch(e){return false}}
+ function info(t){var e=document.getElementById('apkInfo');if(e)e.textContent=t}
+ if(inApp()){var w=document.getElementById('apkInApp');if(w)w.hidden=false}
+ fetch('https://api.github.com/repos/Muhammed-44/Enesler-Akademi./releases/latest').then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(r){
+  var a=(r.assets||[]).filter(function(x){return x.name==='EneslerAkademi.apk'})[0];
+  var d=new Date(r.published_at).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
+  info('Sürüm '+String(r.tag_name).replace(/^v/,'')+' · '+d+(a?' · '+(a.size/1048576).toFixed(1).replace('.',',')+' MB':'')+' · Android 5.0 ve üzeri');
+ }).catch(function(){info('Android 5.0 ve üzeri telefonlarda çalışır.')});
+ function copyText(t,okMsg){
+  function ok(){toast(okMsg)}
+  function fb(){var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy');ok()}catch(e){prompt('Bağlantıyı kopyala:',t)}x.remove()}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fb);else fb();
+ }
+ window.apkCopy=function(){copyText(APK,'İndirme bağlantısı kopyalandı')};
+ window.apkShare=function(){
+  var d={title:'Enesler Akademi',text:'Enesler Akademi Android uygulamasını buradan indirebilirsin:',url:SITE};
+  if(navigator.share)navigator.share(d).catch(function(){});
+  else copyText(SITE,'Paylaşım bağlantısı kopyalandı');
+ };
+})();
 </script>
 
 <footer class="site-foot"><span><b>Enesler Akademi</b> · Fen ve Teknoloji AİHL</span><span>Yapımcılar: <b>Taha Karaca</b> · <b>Muhammed Anıl Kaya</b> · <b>Serkan Kurt</b></span><button type="button" onclick="openAbout()">Hakkında, gizlilik ve KVKK</button></footer>

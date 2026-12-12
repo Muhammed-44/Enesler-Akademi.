@@ -1,0 +1,78 @@
+name: Android APK
+
+# Uygulama, siteyi canlı adresinden açar. Bu yüzden site değişince APK'yı
+# yeniden derlemek gerekmez; yalnızca android/ klasörü değişince derlenir.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - '.github/workflows/android-apk.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      # Kalıcı anahtar: Settings → Secrets and variables → Actions bölümüne
+      # ANDROID_KEYSTORE_BASE64 ve ANDROID_KEYSTORE_PASSWORD eklenirse kullanılır.
+      # Eklenmemişse her derlemede yeni bir anahtar üretilir; bu durumda yeni sürüm
+      # eskisinin üzerine kurulamaz, önce eski uygulamanın kaldırılması gerekir.
+      - name: İmzalama anahtarını hazırla
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          KS="$RUNNER_TEMP/release.keystore"
+          if [ -n "$KS_B64" ] && [ -n "$KS_PASS" ]; then
+            echo "$KS_B64" | base64 -d > "$KS"
+            ALIAS=$(keytool -list -keystore "$KS" -storepass "$KS_PASS" | grep -m1 PrivateKeyEntry | cut -d, -f1)
+            echo "Kalıcı imzalama anahtarı kullanılıyor."
+          else
+            KS_PASS=$(openssl rand -hex 16)
+            ALIAS=enesler
+            keytool -genkeypair -keystore "$KS" -alias "$ALIAS" -keyalg RSA -keysize 2048 \
+              -validity 10000 -storepass "$KS_PASS" -keypass "$KS_PASS" \
+              -dname "CN=Enesler Akademi, O=Enesler Akademi, C=TR"
+            echo "::warning::Kalıcı imzalama anahtarı tanımlı değil; geçici anahtar üretildi."
+          fi
+          echo "::add-mask::$KS_PASS"
+          {
+            echo "KEYSTORE_FILE=$KS"
+            echo "KEYSTORE_PASSWORD=$KS_PASS"
+            echo "KEY_PASSWORD=$KS_PASS"
+            echo "KEY_ALIAS=$ALIAS"
+          } >> "$GITHUB_ENV"
+
+      - name: APK'yı derle
+        working-directory: android
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Sürümü yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="v1.0.${{ github.run_number }}"
+          cp android/app/build/outputs/apk/release/app-release.apk EneslerAkademi.apk
+          gh release create "$VERSION" EneslerAkademi.apk \
+            --title "Enesler Akademi $VERSION" \
+            --notes "Enesler Akademi Android uygulaması. EneslerAkademi.apk dosyasını indirip telefonunuza kurun." \
+            --latest

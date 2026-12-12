@@ -1,0 +1,59 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Uygulamanın açtığı adres: GitHub Pages'teki site.
+def siteHost = 'muhammed-44.github.io'
+def siteUrl = 'https://muhammed-44.github.io/Enesler-Akademi./'
+
+// Sürüm numaraları GitHub Actions'ta her derlemede otomatik artar.
+def buildNumber = (System.getenv('VERSION_CODE') ?: '1').toInteger()
+
+android {
+    namespace 'io.github.muhammed44.eneslerakademi'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'io.github.muhammed44.eneslerakademi'
+        minSdk 21
+        targetSdk 34
+        versionCode buildNumber
+        versionName "1.0.${buildNumber}"
+
+        manifestPlaceholders = [
+            hostName: siteHost,
+            launchUrl: siteUrl
+        ]
+        resValue 'string', 'launchUrl', siteUrl
+        resValue 'string', 'assetStatements',
+            '[{ "relation": ["delegate_permission/common.handle_all_urls"], ' +
+            '"target": {"namespace": "web", "site": "https://' + siteHost + '"}}]'
+    }
+
+    // İmzalama bilgileri GitHub Actions'tan ortam değişkenleriyle gelir;
+    // anahtar dosyası ve şifreleri depoda tutulmaz.
+    signingConfigs {
+        release {
+            storeFile file(System.getenv('KEYSTORE_FILE') ?: 'release.keystore')
+            storePassword System.getenv('KEYSTORE_PASSWORD')
+            keyAlias System.getenv('KEY_ALIAS')
+            keyPassword System.getenv('KEY_PASSWORD')
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+}
