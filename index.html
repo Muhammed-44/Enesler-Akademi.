@@ -4441,7 +4441,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   '.ea-pk-tx{flex:1;min-width:180px;line-height:1.4}.ea-pk-tx small{display:block;opacity:.7;font-size:12px}.ea-pk-bt{display:flex;gap:8px;width:100%}.ea-pk-x{position:absolute;top:6px;right:8px;background:none;border:0;color:inherit;font-size:22px;cursor:pointer;opacity:.7}';document.head.appendChild(s)}
  css();
  // Yeni giriş, kurulum bitene kadar yalnızca ?yenigiris adresiyle açılır (deneme için).
- var ON=window.EA_AUTH_FOR_ALL===true;try{if(/[?&]yenigiris\b/.test(location.search))ls('ea_new_auth','1');ON=ON||ls('ea_new_auth')==='1'}catch(e){}
+ var ON=window.EA_AUTH_FOR_ALL!==false;try{if(/[?&]yenigiris\b/.test(location.search))ls('ea_new_auth','1');ON=ON||ls('ea_new_auth')==='1'}catch(e){}
  if(!CUR){if(ON)authUI();return}
  if(!SBU)return; // eski yerel hesapla açık oturum: dokunma (çıkışta yeni giriş ekranı gelir)
  window.logout=function(){if(!confirm('Çıkış yapılsın mı?'))return;var go=function(){ls('enesler_current_user',null);location.reload()};
