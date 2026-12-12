@@ -227,7 +227,7 @@ begin
   if days < 1 or days > 7 then raise exception 'EA_BAD_DAYS'; end if;
   if coalesce(trim(why), '') = '' then raise exception 'EA_NO_REASON'; end if;
   if public.ea_is_admin_id(uid) then raise exception 'EA_ADMIN_TARGET'; end if;
-  t := now() + make_interval(days => days);
+  t := now() + days * interval '1 day';
   insert into public.bans (user_id, until, reason, by_id) values (uid, t, left(trim(why), 500), auth.uid())
   on conflict (user_id) do update set until = excluded.until, reason = excluded.reason, by_id = excluded.by_id, created_at = now();
   begin
