@@ -21,7 +21,8 @@ function text(n: any) {
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   try {
-    const pub = Deno.env.get("VAPID_PUBLIC_KEY"), priv = Deno.env.get("VAPID_PRIVATE_KEY");
+    const clean = (v?: string) => (v || "").replace(/[^A-Za-z0-9_-]/g, "");
+    const pub = clean(Deno.env.get("VAPID_PUBLIC_KEY")), priv = clean(Deno.env.get("VAPID_PRIVATE_KEY"));
     if (!pub || !priv) return json({ error: "VAPID keys missing" }, 500);
     webpush.setVapidDetails("mailto:noreply@enesler-akademi.app", pub, priv);
     const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
