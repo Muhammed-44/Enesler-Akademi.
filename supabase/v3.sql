@@ -1,23 +1,11 @@
 create or replace function public.ea_is_admin() returns boolean
 language sql stable security definer set search_path = public, extensions as $$
-  select exists (
-    select 1 from auth.users u
-     where u.id = auth.uid()
-       and encode(extensions.digest(lower(trim(u.email)), 'sha256'), 'hex') in (
-         'a5582ca7c92ce28b8e0af40944299d0642319a1475ac7e9e1a3caebd96410a76',
-         '43469003ed14baa84e25a0fa6f58cd6021a7d5f51f6dcc37ca08796b9b1e76f5',
-         '97ffab8c13919421efb631cf04731fa1c2d40bdc0a55559f82bc195eea1efb78'));
+  select exists ( select 1 from auth.users u where u.id = auth.uid() and encode(extensions.digest(lower(trim(u.email)), 'sha256'), 'hex') in ( 'a5582ca7c92ce28b8e0af40944299d0642319a1475ac7e9e1a3caebd96410a76', '43469003ed14baa84e25a0fa6f58cd6021a7d5f51f6dcc37ca08796b9b1e76f5', '97ffab8c13919421efb631cf04731fa1c2d40bdc0a55559f82bc195eea1efb78'));
 $$;
 
 create or replace function public.ea_is_admin_id(uid uuid) returns boolean
 language sql stable security definer set search_path = public, extensions as $$
-  select exists (
-    select 1 from auth.users u
-     where u.id = uid
-       and encode(extensions.digest(lower(trim(u.email)), 'sha256'), 'hex') in (
-         'a5582ca7c92ce28b8e0af40944299d0642319a1475ac7e9e1a3caebd96410a76',
-         '43469003ed14baa84e25a0fa6f58cd6021a7d5f51f6dcc37ca08796b9b1e76f5',
-         '97ffab8c13919421efb631cf04731fa1c2d40bdc0a55559f82bc195eea1efb78'));
+  select exists ( select 1 from auth.users u where u.id = uid and encode(extensions.digest(lower(trim(u.email)), 'sha256'), 'hex') in ( 'a5582ca7c92ce28b8e0af40944299d0642319a1475ac7e9e1a3caebd96410a76', '43469003ed14baa84e25a0fa6f58cd6021a7d5f51f6dcc37ca08796b9b1e76f5', '97ffab8c13919421efb631cf04731fa1c2d40bdc0a55559f82bc195eea1efb78'));
 $$;
 
 alter table public.profiles add column if not exists points integer not null default 0;
@@ -39,14 +27,7 @@ language sql stable security definer set search_path = public as $$
    limit 200;
 $$;
 
-create table if not exists public.friendships (
-  id          bigint generated always as identity primary key,
-  a           uuid not null references public.profiles(id) on delete cascade,
-  b           uuid not null references public.profiles(id) on delete cascade,
-  status      text not null default 'pending' check (status in ('pending','accepted')),
-  created_at  timestamptz not null default now(),
-  check (a <> b)
-);
+create table if not exists public.friendships ( id          bigint generated always as identity primary key, a           uuid not null references public.profiles(id) on delete cascade, b           uuid not null references public.profiles(id) on delete cascade, status      text not null default 'pending' check (status in ('pending','accepted')), created_at  timestamptz not null default now(), check (a <> b) );
 create unique index if not exists friendships_pair on public.friendships (least(a, b), greatest(a, b));
 alter table public.friendships enable row level security;
 drop policy if exists "friendships read" on public.friendships;
@@ -54,17 +35,7 @@ create policy "friendships read" on public.friendships for select to authenticat
   using (a = auth.uid() or b = auth.uid());
 grant select on public.friendships to authenticated;
 
-create table if not exists public.notifs (
-  id             bigint generated always as identity primary key,
-  to_id          uuid not null references public.profiles(id) on delete cascade,
-  from_id        uuid references public.profiles(id) on delete cascade,
-  kind           text not null,
-  from_username  text,
-  from_name      text,
-  extra          text,
-  pushed         boolean not null default false,
-  created_at     timestamptz not null default now()
-);
+create table if not exists public.notifs ( id             bigint generated always as identity primary key, to_id          uuid not null references public.profiles(id) on delete cascade, from_id        uuid references public.profiles(id) on delete cascade, kind           text not null, from_username  text, from_name      text, extra          text, pushed         boolean not null default false, created_at     timestamptz not null default now() );
 create index if not exists notifs_from_idx on public.notifs (from_id, pushed, created_at);
 alter table public.notifs enable row level security;
 drop policy if exists "notifs read" on public.notifs;
@@ -152,14 +123,7 @@ language sql stable security definer set search_path = public as $$
    order by f.status desc, p.name;
 $$;
 
-create table if not exists public.push_subs (
-  id          bigint generated always as identity primary key,
-  user_id     uuid not null references public.profiles(id) on delete cascade,
-  endpoint    text not null unique,
-  p256dh      text not null,
-  auth        text not null,
-  created_at  timestamptz not null default now()
-);
+create table if not exists public.push_subs ( id          bigint generated always as identity primary key, user_id     uuid not null references public.profiles(id) on delete cascade, endpoint    text not null unique, p256dh      text not null, auth        text not null, created_at  timestamptz not null default now() );
 alter table public.push_subs enable row level security;
 drop policy if exists "push own" on public.push_subs;
 create policy "push own" on public.push_subs for select to authenticated using (user_id = auth.uid());
@@ -177,13 +141,7 @@ language sql security definer set search_path = public as $$
   delete from public.push_subs where endpoint = p_endpoint and user_id = auth.uid();
 $$;
 
-create table if not exists public.bans (
-  user_id     uuid primary key references public.profiles(id) on delete cascade,
-  until       timestamptz not null,
-  reason      text not null,
-  by_id       uuid references public.profiles(id) on delete set null,
-  created_at  timestamptz not null default now()
-);
+create table if not exists public.bans ( user_id     uuid primary key references public.profiles(id) on delete cascade, until       timestamptz not null, reason      text not null, by_id       uuid references public.profiles(id) on delete set null, created_at  timestamptz not null default now() );
 alter table public.bans enable row level security;
 
 create or replace function public.my_ban() returns table (until timestamptz, reason text)
@@ -204,8 +162,7 @@ language sql stable security definer set search_path = public as $$
 $$;
 
 create or replace function public.admin_users()
-returns table (id uuid, username text, name text, role text, cls text, email text, created_at timestamptz,
-               last_sign_in_at timestamptz, points integer, admin boolean, ban_until timestamptz, ban_reason text)
+returns table (id uuid, username text, name text, role text, cls text, email text, created_at timestamptz, last_sign_in_at timestamptz, points integer, admin boolean, ban_until timestamptz, ban_reason text)
 language plpgsql stable security definer set search_path = public as $$
 begin
   if not public.ea_is_admin() then raise exception 'EA_NOT_ADMIN'; end if;
@@ -250,8 +207,7 @@ end $$;
 
 create or replace function public.class_code_valid(c text) returns boolean
 language sql stable security definer set search_path = public as $$
-  select exists (select 1 from public.profiles
-                  where role = 'teacher' and class_code = upper(regexp_replace(coalesce(c, ''), '\s', '', 'g')));
+  select exists (select 1 from public.profiles where role = 'teacher' and class_code = upper(regexp_replace(coalesce(c, ''), '\s', '', 'g')));
 $$;
 
 create or replace function public.join_class(code text) returns text
@@ -312,22 +268,12 @@ grant execute on function public.admin_users() to authenticated;
 grant execute on function public.admin_ban(uuid, integer, text) to authenticated;
 grant execute on function public.admin_unban(uuid) to authenticated;
 
-create table if not exists public.class_messages (
-  id          bigint generated always as identity primary key,
-  teacher_id  uuid not null references public.profiles(id) on delete cascade,
-  sender_id   uuid not null references public.profiles(id) on delete cascade,
-  sender_name text not null,
-  sender_username text not null,
-  sender_role text not null,
-  body        text not null check (length(body) between 1 and 500),
-  created_at  timestamptz not null default now()
-);
+create table if not exists public.class_messages ( id          bigint generated always as identity primary key, teacher_id  uuid not null references public.profiles(id) on delete cascade, sender_id   uuid not null references public.profiles(id) on delete cascade, sender_name text not null, sender_username text not null, sender_role text not null, body        text not null check (length(body) between 1 and 500), created_at  timestamptz not null default now() );
 create index if not exists class_messages_idx on public.class_messages (teacher_id, created_at desc);
 alter table public.class_messages enable row level security;
 drop policy if exists "class messages read" on public.class_messages;
 create policy "class messages read" on public.class_messages for select to authenticated
-  using (teacher_id = auth.uid()
-         or exists (select 1 from public.profiles p where p.id = auth.uid() and p.teacher_id = class_messages.teacher_id));
+  using (teacher_id = auth.uid() or exists (select 1 from public.profiles p where p.id = auth.uid() and p.teacher_id = class_messages.teacher_id));
 grant select on public.class_messages to authenticated;
 
 create or replace function public.send_class_message(msg text) returns bigint
@@ -361,16 +307,13 @@ grant execute on function public.delete_class_message(bigint) to authenticated;
 
 do $$
 begin
-  if not exists (select 1 from pg_publication_tables
-                  where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'friendships') then
+  if not exists (select 1 from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'friendships') then
     alter publication supabase_realtime add table public.friendships;
   end if;
-  if not exists (select 1 from pg_publication_tables
-                  where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'notifs') then
+  if not exists (select 1 from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'notifs') then
     alter publication supabase_realtime add table public.notifs;
   end if;
-  if not exists (select 1 from pg_publication_tables
-                  where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'class_messages') then
+  if not exists (select 1 from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'class_messages') then
     alter publication supabase_realtime add table public.class_messages;
   end if;
 end $$;

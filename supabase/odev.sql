@@ -1,15 +1,4 @@
-create table if not exists public.homework (
-  id          bigint generated always as identity primary key,
-  teacher_id  uuid not null references public.profiles(id) on delete cascade,
-  student_id  uuid not null references public.profiles(id) on delete cascade,
-  title       text not null check (length(title) between 1 and 120),
-  body        text not null default '' check (length(body) <= 2000),
-  kind        text not null default 'serbest' check (kind in ('serbest','okuma','dinleme','tecvid')),
-  ref         text,
-  due         date,
-  done_at     timestamptz,
-  created_at  timestamptz not null default now()
-);
+create table if not exists public.homework ( id          bigint generated always as identity primary key, teacher_id  uuid not null references public.profiles(id) on delete cascade, student_id  uuid not null references public.profiles(id) on delete cascade, title       text not null check (length(title) between 1 and 120), body        text not null default '' check (length(body) <= 2000), kind        text not null default 'serbest' check (kind in ('serbest','okuma','dinleme','tecvid')), ref         text, due         date, done_at     timestamptz, created_at  timestamptz not null default now() );
 create index if not exists homework_student_idx on public.homework (student_id, created_at desc);
 create index if not exists homework_teacher_idx on public.homework (teacher_id, created_at desc);
 
@@ -82,8 +71,7 @@ grant execute on function public.teacher_student_data(uuid) to authenticated;
 
 do $$
 begin
-  if not exists (select 1 from pg_publication_tables
-                  where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'homework') then
+  if not exists (select 1 from pg_publication_tables where pubname = 'supabase_realtime' and schemaname = 'public' and tablename = 'homework') then
     alter publication supabase_realtime add table public.homework;
   end if;
 end $$;
