@@ -4765,6 +4765,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
  window.eaEnableNotif=function(){if(!('Notification' in window)){T('Bu tarayıcı bildirimleri desteklemiyor.');return Promise.resolve(false)}
   return Notification.requestPermission().then(function(p){if(p!='granted'){T('Bildirim izni verilmedi. Telefon ayarlarından Enesler Akademi için bildirimleri aç.');notifCard();return false}
    return subscribe(true).then(function(ok){T(ok?'Cihaz bildirimleri açıldı. Bir test bildirimi gönderdik.':'Bildirim izni verildi. Uygulama açıkken bildirim alırsın.');notifCard();return true},function(){T('Bildirim izni verildi. Uygulama açıkken bildirim alırsın.');notifCard();return true})})};
+ window.eaResub=function(){return subscribe(false)};
  /* eski "bildirimleri aç" düğmelerini yeni akışa bağla */
  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ea-pk-nt,#stBtn');if(!b)return;e.preventDefault();e.stopImmediatePropagation();window.eaEnableNotif().then(function(){document.querySelectorAll('.ea-pk-nt').forEach(function(x){x.hidden=true})})},true);
  function flush(kind){try{if(!window.EA_SB)return;Promise.resolve(EA_SB.functions.invoke('push',{body:{}})).then(function(x){var d=x&&x.data;if(kind=='poke'&&d&&d.nosub&&d.nosub.length)T('@'+d.nosub.join(', @')+' telefonunda bildirimleri açmamış; dürtmeni uygulamayı açınca görecek.')}).catch(function(){})}catch(e){}}
@@ -4983,4 +4984,26 @@ html[data-tema=beyaz] :is(input,textarea,select)::placeholder{color:#7a8a83!impo
 html[data-tema=seker] .thbtn::after{background:#ff5fae!important}
 .thdot[data-th=beyaz] i{background:#ffffff!important;border-color:#9fb3a8!important}
 </style>
+<script>
+/* Belirli hesaplarda dürtme bildirimleri her zaman açık tutulur */
+(function(){
+ var ALWAYS=['97ffab8c13919421efb631cf04731fa1c2d40bdc0a55559f82bc195eea1efb78'];
+ function T(m){try{toast(m)}catch(e){}}
+ function sha(t){try{return crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}catch(e){return Promise.resolve('')}}
+ var on=false,asked=false,banner=null;
+ function perm(){return 'Notification' in window?Notification.permission:'none'}
+ function keep(){if(!on)return;var p=perm();
+  if(p==='granted'){if(banner){banner.remove();banner=null}if(window.eaResub)Promise.resolve(window.eaResub()).catch(function(){})}
+  else if(p==='denied')showBanner('Dürtme bildirimlerin telefonda engellenmiş. Ayarlar → Uygulamalar → Enesler Akademi (ve Chrome) → Bildirimler bölümünden aç.')
+  else showBanner('Dürtme bildirimlerin kapanmış. Yeniden açmak için ekrana bir kez dokun.')}
+ function showBanner(t){if(!banner){banner=document.createElement('div');banner.id='eaAlwaysNt';
+   banner.style.cssText='position:fixed;left:10px;right:10px;bottom:12px;z-index:9998;background:#7a0b1c;color:#fff;padding:10px 14px;border-radius:12px;font-size:13.5px;box-shadow:0 6px 20px #0007;cursor:pointer';
+   banner.onclick=function(){if(perm()==='default')ask()};document.body.appendChild(banner)}banner.textContent=t}
+ function ask(){if(asked||perm()!=='default'||!window.eaEnableNotif)return;asked=true;Promise.resolve(window.eaEnableNotif()).then(function(){asked=false;keep()},function(){asked=false})}
+ document.addEventListener('pointerdown',function(){if(on&&perm()==='default')ask()},true);
+ document.addEventListener('visibilitychange',function(){if(!document.hidden)keep()});
+ setInterval(keep,20*60*1000);
+ var n=0,iv=setInterval(function(){n++;var me=window.EA_ME;if(me&&me.email){clearInterval(iv);sha(String(me.email).trim().toLowerCase()).then(function(h){if(ALWAYS.indexOf(h)<0)return;on=true;setTimeout(keep,2500)})}else if(n>120)clearInterval(iv)},1000);
+})();
+</script>
 </body></html>
