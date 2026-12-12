@@ -5322,4 +5322,11 @@ html[data-tema=seker] .thbtn::after{background:#ff5fae!important}
 .v3-nb{margin-left:auto;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:#ef4444;color:#fff;font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
 .tema-acik .v3-pc{background:#00000005}
 </style>
+<script id="eaVerChk">
+(function(){var base=Date.parse(document.lastModified)||0,shown=false;
+function chk(){if(shown||!base||document.hidden)return;fetch(location.pathname+'?v='+Date.now(),{method:'HEAD',cache:'no-store'}).then(function(r){var lm=Date.parse(r.headers.get('last-modified')||'');if(lm&&lm-base>60000)show();}).catch(function(){});}
+function show(){shown=true;var d=document.createElement('div');d.id='eaVerBar';d.setAttribute('role','status');d.innerHTML='<span>Yeni s\u00fcr\u00fcm haz\u0131r.</span><button type="button">Yenile</button>';d.querySelector('button').onclick=function(){location.reload();};document.body.appendChild(d);}
+var st=document.createElement('style');st.textContent='#eaVerBar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:2147483000;display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px;border-radius:14px;background:#111;color:#fff;font:600 14px/1.2 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15)}#eaVerBar button{border:0;border-radius:10px;padding:8px 14px;background:#b30000;color:#fff;font:700 14px system-ui,sans-serif;cursor:pointer}';document.head.appendChild(st);
+setTimeout(chk,4000);setInterval(chk,180000);document.addEventListener('visibilitychange',function(){if(!document.hidden)chk();});})();
+</script>
 </body></html>
