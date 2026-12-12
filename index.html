@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enesler Akademi</title>
+  <meta name="description" content="Enesler Akademi — öğrenmenin en keyifli hali.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="logo">Enesler <span>Akademi</span></a>
+      <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#kurslar">Kurslar</a></li>
+          <li><a href="#neden-biz">Neden Biz?</a></li>
+          <li><a href="#iletisim" class="btn btn-small">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Geleceğini <span>Enesler Akademi</span> ile inşa et</h1>
+        <p>Uzman eğitmenler, güncel müfredat ve birebir ilgiyle hedeflerine bir adım daha yaklaş.</p>
+        <div class="hero-actions">
+          <a href="#kurslar" class="btn">Kursları İncele</a>
+          <a href="#iletisim" class="btn btn-outline">Ön Kayıt</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="hakkimizda" class="section">
+      <div class="container narrow">
+        <h2>Hakkımızda</h2>
+        <p>Enesler Akademi, öğrencilerinin potansiyelini en üst seviyeye çıkarmayı amaçlayan bir eğitim kurumudur. Küçük sınıflar, kişiye özel çalışma planları ve düzenli takip ile her öğrenciye özel bir yol çiziyoruz.</p>
+      </div>
+    </section>
+
+    <section id="kurslar" class="section alt">
+      <div class="container">
+        <h2>Kurslarımız</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">📐</div>
+            <h3>Matematik</h3>
+            <p>Temelden ileri seviyeye, sınavlara yönelik problem çözme teknikleri.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔬</div>
+            <h3>Fen Bilimleri</h3>
+            <p>Fizik, kimya ve biyolojide kavramsal öğrenme ve deneylerle pekiştirme.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📖</div>
+            <h3>Türkçe &amp; Edebiyat</h3>
+            <p>Okuduğunu anlama, paragraf ve dil bilgisi üzerine yoğun çalışma.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌍</div>
+            <h3>İngilizce</h3>
+            <p>Konuşma odaklı derslerle günlük ve akademik İngilizce.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">💻</div>
+            <h3>Kodlama</h3>
+            <p>Algoritma mantığı, Python ve web geliştirmeye giriş.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Sınav Hazırlık</h3>
+            <p>LGS ve YKS için deneme sınavları ve birebir koçluk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="neden-biz" class="section">
+      <div class="container">
+        <h2>Neden Enesler Akademi?</h2>
+        <div class="features">
+          <div class="feature"><strong>Küçük Sınıflar</strong><span>Her öğrenciye yeterli ilgi.</span></div>
+          <div class="feature"><strong>Uzman Kadro</strong><span>Alanında deneyimli eğitmenler.</span></div>
+          <div class="feature"><strong>Düzenli Takip</strong><span>Veli bilgilendirme ve gelişim raporları.</span></div>
+          <div class="feature"><strong>Esnek Program</strong><span>Hafta içi ve hafta sonu seçenekleri.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="iletisim" class="section alt">
+      <div class="container narrow">
+        <h2>İletişim &amp; Ön Kayıt</h2>
+        <form class="contact-form" id="contact-form">
+          <label>Ad Soyad<input type="text" name="ad" required></label>
+          <label>Telefon<input type="tel" name="telefon" required></label>
+          <label>İlgilendiğiniz Kurs
+            <select name="kurs">
+              <option>Matematik</option>
+              <option>Fen Bilimleri</option>
+              <option>Türkçe &amp; Edebiyat</option>
+              <option>İngilizce</option>
+              <option>Kodlama</option>
+              <option>Sınav Hazırlık</option>
+            </select>
+          </label>
+          <label>Mesajınız<textarea name="mesaj" rows="4"></textarea></label>
+          <button type="submit" class="btn">Gönder</button>
+          <p class="form-note" id="form-note" hidden>Teşekkürler! En kısa sürede sizinle iletişime geçeceğiz.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Enesler Akademi. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
