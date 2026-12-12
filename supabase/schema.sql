@@ -1,12 +1,6 @@
--- =====================================================================
--- Enesler Akademi — Supabase veritabanı kurulumu
--- Supabase panelinde SQL Editor'e bu dosyanın tamamını yapıştırıp Run'a basın.
--- Tekrar çalıştırmak güvenlidir (var olanları bozmadan günceller).
--- =====================================================================
-
+-- Enesler Akademi: Supabase SQL Editor > Run
 create extension if not exists pgcrypto with schema extensions;
 
--- ---------- Tablolar ----------
 create table if not exists public.profiles (
   id          uuid primary key references auth.users(id) on delete cascade,
   username    text not null,
@@ -38,13 +32,10 @@ create table if not exists public.pokes (
 create index if not exists pokes_to_idx   on public.pokes (to_id, created_at desc);
 create index if not exists pokes_from_idx on public.pokes (from_id, created_at desc);
 
--- ---------- Güvenlik kuralları (RLS) ----------
 alter table public.profiles  enable row level security;
 alter table public.user_data enable row level security;
 alter table public.pokes     enable row level security;
 
--- Profiller: giriş yapmış herkes kullanıcı adı/isim görebilir (dürtme ve liderlik için);
--- herkes yalnızca kendi adını ve sınıfını değiştirebilir. E-posta burada tutulmaz.
 drop policy if exists "profiles read" on public.profiles;
 create policy "profiles read" on public.profiles for select to authenticated using (true);
 drop policy if exists "profiles update own" on public.profiles;
@@ -54,15 +45,12 @@ revoke all on public.profiles from anon, authenticated;
 grant select on public.profiles to authenticated;
 grant update (name, cls) on public.profiles to authenticated;
 
--- İlerleme verisi: herkes yalnızca kendi verisini okur/yazar.
 drop policy if exists "data own" on public.user_data;
 create policy "data own" on public.user_data for all to authenticated
   using (id = auth.uid()) with check (id = auth.uid());
 revoke all on public.user_data from anon, authenticated;
 grant select, insert, update on public.user_data to authenticated;
 
--- Dürtmeler: yalnızca gönderen ve alan görebilir; yalnızca alan "görüldü" yapabilir.
--- Yeni dürtme sadece aşağıdaki poke() fonksiyonuyla eklenir (sınırlamalar orada).
 drop policy if exists "pokes read" on public.pokes;
 create policy "pokes read" on public.pokes for select to authenticated
   using (to_id = auth.uid() or from_id = auth.uid());
@@ -73,9 +61,6 @@ revoke all on public.pokes from anon, authenticated;
 grant select on public.pokes to authenticated;
 grant update (seen) on public.pokes to authenticated;
 
--- ---------- Yeni kullanıcı: kullanıcı adı, rol, sınıf kodu ----------
--- Kayıttan önce: kullanıcı adını doğrula ve benzersizliğini kontrol et,
--- öğretmen anahtarını sunucuda doğrula ve anahtarın kendisini saklama.
 create or replace function public.ea_before_user() returns trigger
 language plpgsql security definer set search_path = public, extensions as $$
 declare
@@ -102,8 +87,6 @@ begin
   return new;
 end $$;
 
--- Kayıttan sonra: profil ve boş ilerleme kaydı oluştur; öğretmene sınıf kodu ver,
--- öğrenciyi sınıf koduyla öğretmenine bağla.
 create or replace function public.ea_after_user() returns trigger
 language plpgsql security definer set search_path = public, extensions as $$
 declare
@@ -126,7 +109,7 @@ begin
     m->>'username',
     coalesce(nullif(trim(left(m->>'name', 30)), ''), m->>'username'),
     m->>'role',
-    case when m->>'role' = 'teacher' then 'Öğretmen' else left(m->>'cls', 20) end,
+    case when m->>'role' = 'teacher' then U&'\00D6\011Fretmen' else left(m->>'cls', 20) end,
     c,
     t
   );
@@ -141,22 +124,18 @@ drop trigger if exists ea_after_user on auth.users;
 create trigger ea_after_user after insert on auth.users
   for each row execute function public.ea_after_user();
 
--- ---------- Siteden çağrılan fonksiyonlar ----------
--- Kayıt ekranı: kullanıcı adı boşta mı?
 create or replace function public.username_available(u text) returns boolean
 language sql stable security definer set search_path = public as $$
   select lower(trim(u)) ~ '^[a-z0-9._]{3,20}$'
      and not exists (select 1 from public.profiles where username = lower(trim(u)));
 $$;
 
--- Kayıt ekranı: öğretmenin verdiği sınıf kodu geçerli mi?
 create or replace function public.class_code_valid(c text) returns boolean
 language sql stable security definer set search_path = public as $$
   select exists (select 1 from public.profiles
                   where role = 'teacher' and class_code = upper(trim(c)));
 $$;
 
--- Arkadaşını dürt: aynı kişiyi 2 dakikada bir, toplam saatte 30 dürtme sınırı.
 create or replace function public.poke(target text) returns text
 language plpgsql security definer set search_path = public as $$
 declare
@@ -191,7 +170,6 @@ grant execute on function public.poke(text)               to authenticated;
 grant execute on function public.username_available(text) to anon, authenticated;
 grant execute on function public.class_code_valid(text)    to anon, authenticated;
 
--- ---------- Anlık dürtme bildirimi (Realtime) ----------
 do $$
 begin
   if not exists (select 1 from pg_publication_tables
@@ -200,5 +178,4 @@ begin
   end if;
 end $$;
 
--- Kurulum tamam. Kontrol: aşağıdaki sorgu "true" döndürmelidir.
 select public.username_available('deneme_kullanici') as kurulum_tamam;
