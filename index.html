@@ -4835,7 +4835,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
 
  /* ================= 2. Arkadaşlık sistemi ================= */
  var loadFr=function(){};
- function friends(ME,sb){var L=[],TAB='follower',OLD=false;
+ function friends(ME,sb){var L=[],TAB='follower',OLD=false,RES=[],QV='',NOTE=null,stq=0;
   function card(){var pg=$('page-sosyal');if(!pg)return null;var c=$('v3Fr');if(c)return c;c=document.createElement('div');c.className='card';c.id='v3Fr';c.style.marginBottom='16px';
    var bar=$('socBar');(bar?bar.before(c):pg.appendChild(c));return c}
   function of(k){return L.filter(function(f){return f.kind==k})}
@@ -4846,27 +4846,40 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   function play(f){return '<button class="btn small" data-gi="'+E(f.username)+'" data-gn="'+E(f.name)+'">Düello</button><button class="btn light small" data-fp="'+E(f.username)+'">Dürt</button>'}
   function draw(){stats();var c=card();if(!c)return;
    var fw=of('follower'),fg=of('following'),inc=of('incoming'),out=of('outgoing'),fgIds={};fg.concat(out).forEach(function(f){fgIds[f.user_id]=1});
-   var tabs=[['follower','Takipçiler',fw.length],['following','Takip edilenler',fg.length],['incoming','İstekler',inc.length]];
+   var tabs=[['follower','Takipçiler',fw.length],['following','Takip',fg.length],['incoming','İstekler',inc.length],['outgoing','Gönderilen',out.length]];
    var body='';
    if(TAB=='follower')body=fw.length?fw.map(function(f){return row(f,play(f)+(fgIds[f.user_id]?'':'<button class="btn light small" data-fb="'+E(f.username)+'">Geri takip et</button>')+'<button class="btn light small" data-fr="'+f.id+'" data-fq="Takipçilerinden çıkarılsın mı?">Çıkar</button>')}).join(''):'<p class="muted" style="font-size:13px">Henüz takipçin yok. Kullanıcı adını arkadaşlarınla paylaş.</p>';
-   else if(TAB=='following')body=(fg.length?fg.map(function(f){return row(f,play(f)+'<button class="btn light small" data-fr="'+f.id+'" data-fq="Takibi bırakmak istiyor musun?">Takibi bırak</button>')}).join(''):'<p class="muted" style="font-size:13px">Henüz kimseyi takip etmiyorsun. Yukarıya kullanıcı adı yazıp takip isteği gönder.</p>')+
-     (out.length?'<h4 style="margin:14px 0 8px;opacity:.8">Gönderilen istekler</h4>'+out.map(function(f){return row(f,'<span class="muted" style="font-size:12px">Onay bekliyor</span><button class="btn light small" data-fr="'+f.id+'">İptal</button>')}).join(''):'');
-   else body=inc.length?inc.map(function(f){return row(f,'<button class="btn small" data-fa="'+f.id+'">Onayla</button><button class="btn light small" data-fd="'+f.id+'">Sil</button>')}).join(''):'<p class="muted" style="font-size:13px">Bekleyen takip isteği yok.</p>';
+   else if(TAB=='following')body=fg.length?fg.map(function(f){return row(f,play(f)+'<button class="btn light small" data-fr="'+f.id+'" data-fq="Takibi bırakmak istiyor musun?">Takibi bırak</button>')}).join(''):'<p class="muted" style="font-size:13px">Henüz kimseyi takip etmiyorsun. Yukarıya kullanıcı adı yazıp takip isteği gönder.</p>';
+   else if(TAB=='outgoing')body=out.length?'<p class="muted" style="font-size:12.5px;margin:0 0 8px">Bu kişiler isteğini henüz onaylamadı. Onaylayınca "Takip" sekmesine geçer ve sana bildirim gelir.</p>'+out.map(function(f){return row(f,'<span class="v3-wait">Onay bekliyor</span><button class="btn light small" data-fr="'+f.id+'" data-fq="İstek geri çekilsin mi?">İptal</button>')}).join(''):'<p class="muted" style="font-size:13px">Bekleyen isteğin yok.</p>';
+   else body=inc.length?'<p class="muted" style="font-size:12.5px;margin:0 0 8px">Bu kişiler seni takip etmek istiyor. Onaylarsan takipçin olurlar; istersen sonra geri takip edebilirsin.</p>'+inc.map(function(f){return row(f,'<button class="btn small" data-fa="'+f.id+'" data-fu="'+E(f.username)+'" data-fn="'+E(f.name)+'">Onayla</button><button class="btn light small" data-fd="'+f.id+'">Sil</button>')}).join(''):'<p class="muted" style="font-size:13px">Bekleyen takip isteği yok.</p>';
+   var note=NOTE&&!fg.concat(out).some(function(f){return f.username==NOTE.u})?'<div class="v3-note"><span><b>'+E(NOTE.n)+'</b> artık seni takip ediyor. Sen de onu takip etmek ister misin?</span><button class="btn small" data-fb="'+E(NOTE.u)+'">Geri takip et</button><button class="btn light small" data-nx>Kapat</button></div>':'';
    c.innerHTML='<h3>Takip ve arkadaşlar</h3><p class="muted" style="font-size:12.5px;margin:2px 0 10px">Takip isteği gönder; karşı taraf onaylayınca takip etmeye başlarsın. Takipleştiğin kişileri dürtebilir ve <b>Kelime Düellosu</b>na davet edebilirsin.</p>'+
-    '<div class="v3-row" style="margin:0 0 12px"><input id="v3FrIn" maxlength="21" placeholder="@kullanıcıadı" autocapitalize="none" autocomplete="off" spellcheck="false"><button class="btn" type="button" id="v3FrGo">Takip et</button></div>'+
+    '<div class="v3-srch"><input id="v3FrIn" maxlength="21" placeholder="Kullanıcı adı ya da isimle ara" autocapitalize="none" autocomplete="off" spellcheck="false" value="'+E(QV)+'" aria-label="Kişi ara"></div><div id="v3FrRes" class="v3-res"></div>'+note+
     '<div class="v3-ftabs" role="tablist">'+tabs.map(function(t){return '<button type="button" role="tab" aria-selected="'+(TAB==t[0])+'" data-tab="'+t[0]+'"'+(TAB==t[0]?' class="on"':'')+'>'+t[1]+' <b>'+t[2]+'</b></button>'}).join('')+'</div><div class="eo-l" style="margin-top:10px">'+body+'</div>';
-   var go=$('v3FrGo'),inp=$('v3FrIn');
-   go.onclick=function(){follow((inp.value||'').trim(),go,function(){inp.value=''})};inp.onkeydown=function(e){if(e.key=='Enter')go.click()};
+   var inp=$('v3FrIn');
+   inp.oninput=function(){QV=inp.value;clearTimeout(stq);stq=setTimeout(search,280)};inp.onkeydown=function(e){if(e.key=='Enter'){clearTimeout(stq);search()}};drawRes();
+   var nx=c.querySelector('[data-nx]');if(nx)nx.onclick=function(){NOTE=null;draw()};
    c.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){TAB=b.dataset.tab;draw()}});
    c.querySelectorAll('[data-fb]').forEach(function(b){b.onclick=function(){follow(b.dataset.fb,b)}});
-   c.querySelectorAll('[data-fa],[data-fd]').forEach(function(b){b.onclick=function(){b.disabled=true;sb.rpc('follow_respond',{fid:+(b.dataset.fa||b.dataset.fd),accept:!!b.dataset.fa}).then(function(r){if(!r.error&&b.dataset.fa)T('Takip isteği onaylandı');load()})}});
+   c.querySelectorAll('[data-fa],[data-fd]').forEach(function(b){b.onclick=function(){b.disabled=true;sb.rpc('follow_respond',{fid:+(b.dataset.fa||b.dataset.fd),accept:!!b.dataset.fa}).then(function(r){if(!r.error&&b.dataset.fa){T('Takip isteği onaylandı');NOTE={u:b.dataset.fu,n:b.dataset.fn}}load()})}});
    c.querySelectorAll('[data-fr]').forEach(function(b){b.onclick=function(){if(b.dataset.fq&&!confirm(b.dataset.fq))return;sb.rpc('follow_remove',{fid:+b.dataset.fr}).then(load)}});
    c.querySelectorAll('[data-gi]').forEach(function(b){b.onclick=function(){window.eaDuel&&window.eaDuel.invite(b.dataset.gi,b.dataset.gn)}});
    c.querySelectorAll('[data-fp]').forEach(function(b){b.onclick=function(){b.disabled=true;sb.rpc('poke',{target:b.dataset.fp}).then(function(r){b.disabled=false;var m=r.error&&r.error.message||'';T(r.error?(/TOO_SOON/.test(m)?'Bu kişiyi az önce dürttün, biraz bekle.':'Dürtülemedi.'):'@'+b.dataset.fp+' dürtüldü!')})}})}
   function follow(u,btn,ok){u=(u||'').replace(/^@/,'').toLowerCase();if(!/^[a-z0-9._]{3,20}$/.test(u)){T('Geçerli bir kullanıcı adı yaz');return}btn.disabled=true;
    sb.rpc('follow_request',{target:u}).then(function(r){btn.disabled=false;if(r.error){var m=r.error.message||'';T(/EA_NO_USER/.test(m)?'Bu kullanıcı adıyla kimse bulunamadı.':/EA_SELF/.test(m)?'Kendini takip edemezsin.':/EA_LIMIT/.test(m)?'Çok fazla istek gönderdin, biraz bekle.':'İstek gönderilemedi.');return}
-    T(r.data=='accepted'?'@'+u+' kullanıcısını zaten takip ediyorsun':'@'+u+' kullanıcısına takip isteği gönderildi');ok&&ok();load()})}
-  function load(){return Promise.resolve(sb.rpc('follow_lists')).then(function(r){if(r&&r.error&&(r.error.code=='PGRST202'||/Could not find/i.test(r.error.message||''))){if(!OLD){OLD=true;friendsOld(ME,sb)}return}if(r&&!r.error){L=r.data||[];window.EA_FL=L;draw()}})}
+    T(r.data=='accepted'?'@'+u+' kullanıcısını zaten takip ediyorsun':'İstek gönderildi. @'+u+' onaylayınca takip etmeye başlayacaksın.');if(NOTE&&NOTE.u==u)NOTE=null;ok&&ok();load()})}
+  function stOf(id){var x=L.filter(function(f){return f.user_id===id});return {fg:x.some(function(f){return f.kind=='following'}),out:x.filter(function(f){return f.kind=='outgoing'})[0],fw:x.some(function(f){return f.kind=='follower'}),inc:x.filter(function(f){return f.kind=='incoming'})[0]}}
+  function search(){var q=(QV||'').trim().replace(/^@/,'').toLowerCase();if(q.length<2){RES=[];drawRes();return}var my=q;
+   var safe=q.replace(/[%_,()]/g,'');Promise.resolve(sb.from('profiles').select('id,username,name,cls,points,role').or('username.ilike.'+safe+'%,name.ilike.%'+safe+'%').neq('id',ME.id).limit(8)).then(function(r){if(my!==(QV||'').trim().replace(/^@/,'').toLowerCase())return;RES=(r&&!r.error&&r.data)||[];RES.sort(function(a,b){return (a.username==q?-1:0)-(b.username==q?-1:0)});drawRes(true)}).catch(function(){RES=[];drawRes(true)})}
+  function drawRes(done){var w=$('v3FrRes');if(!w)return;var q=(QV||'').trim();if(q.replace(/^@/,'').length<2){w.innerHTML='';return}
+   if(!RES.length){w.innerHTML=done?'<p class="muted" style="font-size:13px;margin:8px 2px">Bu isimle kimse bulunamadı.</p>':'';return}
+   w.innerHTML=RES.map(function(u){var x=stOf(u.id),btn=x.fg?'<span class="v3-ok">Takip ediliyor</span>':x.out?'<span class="v3-wait">Onay bekliyor</span><button class="btn light small" data-fr="'+x.out.id+'">İptal</button>':x.inc?'<button class="btn small" data-fa2="'+x.inc.id+'" data-fu="'+E(u.username)+'" data-fn="'+E(u.name)+'">İsteğini onayla</button>':'<button class="btn small" data-ff="'+E(u.username)+'">'+(x.fw?'Geri takip et':'Takip et')+'</button>';
+    return '<div class="v3-pc"><span class="v3-pa">'+E((u.name||u.username||'?').charAt(0).toUpperCase())+'</span><div class="v3-pi"><b>'+E(u.name)+(u.role=='teacher'?'<span class="v3-badge">Öğretmen</span>':'')+'</b><small>@'+E(u.username)+'</small><small>'+(u.cls?E(u.cls)+' · ':'')+(u.points||0)+' puan'+(x.fw?' · Seni takip ediyor':'')+'</small></div><div class="v3-frb">'+btn+'</div></div>'}).join('');
+   w.querySelectorAll('[data-ff]').forEach(function(b){b.onclick=function(){follow(b.dataset.ff,b)}});
+   w.querySelectorAll('[data-fr]').forEach(function(b){b.onclick=function(){if(!confirm('İstek geri çekilsin mi?'))return;sb.rpc('follow_remove',{fid:+b.dataset.fr}).then(load)}});
+   w.querySelectorAll('[data-fa2]').forEach(function(b){b.onclick=function(){b.disabled=true;sb.rpc('follow_respond',{fid:+b.dataset.fa2,accept:true}).then(function(r){if(!r.error){T('Takip isteği onaylandı');NOTE={u:b.dataset.fu,n:b.dataset.fn}}load()})}})}
+  function badge(){var a=document.querySelector('.nav a[data-page="sosyal"]');if(!a)return;var n=of('incoming').length,bd=a.querySelector('.v3-nb');if(!n){if(bd)bd.remove();return}if(!bd){bd=document.createElement('span');bd.className='v3-nb';a.appendChild(bd)}bd.textContent=n;bd.setAttribute('aria-label',n+' takip isteği')}
+  function load(){return Promise.resolve(sb.rpc('follow_lists')).then(function(r){if(r&&r.error&&(r.error.code=='PGRST202'||/Could not find/i.test(r.error.message||''))){if(!OLD){OLD=true;friendsOld(ME,sb)}return}if(r&&!r.error){L=r.data||[];window.EA_FL=L;draw();badge()}})}
   loadFr=load;
   var sp=window.showPage;if(typeof sp=='function')window.showPage=function(id){var x=sp.apply(this,arguments);if(id=='sosyal'||id=='profil')load();return x};
   sb.channel('fl-'+ME.id).on('postgres_changes',{event:'*',schema:'public',table:'follows'},function(){if(!OLD)load()}).subscribe();
@@ -5295,5 +5308,18 @@ html[data-tema=seker] .thbtn::after{background:#ff5fae!important}
 .dl-ops{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dl-ops button{min-height:54px;border-radius:14px;border:1px solid var(--line,#ffffff33);background:#ffffff0d;color:inherit;font-size:16px;font-weight:600;cursor:pointer}
 .dl-ops button.ok{background:#16a34a;border-color:#16a34a;color:#fff}.dl-ops button.no{background:#dc2626;border-color:#dc2626;color:#fff}
 .dl-cd{font-size:72px;font-weight:900;color:var(--gold,#e8b84a);margin:20px 0}.dl-res{font-size:32px;font-weight:900;margin:10px 0}.dl-res.win{color:#22c55e}.dl-res.lose{color:#f87171}.dl-quit{margin-top:14px}
+</style>
+<style id="followCss2">
+.v3-srch input{width:100%;padding-left:40px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-4-4'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:12px center!important}
+.v3-srch{position:relative}
+.v3-res{display:flex;flex-direction:column;gap:8px;margin:8px 0 12px}
+.v3-pc{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;border:1px solid var(--line,#ffffff22);background:#ffffff08}
+.v3-pa{width:52px;height:52px;border-radius:50%;flex:none;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:#fff;background:linear-gradient(135deg,var(--green,#2f8f6b),var(--gold,#c9a227))}
+.v3-pi{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;text-align:left}.v3-pi b{font-size:15px}.v3-pi small{font-size:12px;opacity:.75}
+.v3-wait{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--gold,#e8b84a) 20%,transparent);color:var(--gold,#e8b84a);white-space:nowrap}
+.v3-ok{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--green,#2f8f6b) 30%,transparent);white-space:nowrap}
+.v3-note{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;margin:0 0 12px;border-radius:14px;border:1px solid var(--gold,#e8b84a);font-size:13.5px}.v3-note span{flex:1 1 200px}
+.v3-nb{margin-left:auto;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:#ef4444;color:#fff;font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.tema-acik .v3-pc{background:#00000005}
 </style>
 </body></html>
