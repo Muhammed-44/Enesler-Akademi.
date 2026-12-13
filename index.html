@@ -4994,7 +4994,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
    st.hidden=!txt;st.textContent=txt;var off=!cls||!!txt;i.disabled=s.disabled=$('v3Cp').disabled=$('v3Ce').disabled=off}
   function draw(){var w=$('v3Cm');$('v3Gb').hidden=!cls;
    if(!cls&&ADM){w.innerHTML='<p class="muted">Yukarıdan görüntülemek istediğin sınıfı seç.</p>';status();$('v3Pin').hidden=true;return}
-   if(!cls){w.innerHTML='<p class="muted">Sohbet için bir sınıfa katılman gerekiyor. "Ödev ve Arkadaşlar" sayfasından öğretmeninin verdiği sınıf kodunu gir.</p>';status();$('v3Pin').hidden=true;return}
+   var cmp=$('v3Ci')&&$('v3Ci').parentNode;if(cmp){if(cls)cmp.style.removeProperty('display');else cmp.style.setProperty('display','none','important')}w.classList.toggle('v3-nocls',!cls);var pgc=$('page-sohbet');if(pgc)pgc.classList.toggle('v3-nocls-pg',!cls&&!ADM);if(!cls){if(!w.querySelector('.v3-join'))w.innerHTML='<div class="v3-join"><div class="v3-joini"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-11.6 7.1L4 20.5l1.4-5.1A8 8 0 1121 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg></div><h3>Henüz bir sınıfa katılmadın</h3><p class="muted">Sınıf sohbeti, öğretmeninin sınıfındaki öğrencilerle birlikte yazıştığın yerdir. Katılmak için öğretmeninin verdiği 6 haneli <b>sınıf kodunu</b> gir.</p><button class="btn" type="button" id="v3JoinBtn">Sınıf kodu gir</button><p class="muted" style="font-size:12px;margin-top:12px">Kodun yoksa öğretmeninden iste. Katıldıktan sonra sohbet burada açılır.</p></div>';var jb=$('v3JoinBtn');if(jb)jb.onclick=function(){if(window.eaJoinClass)window.eaJoinClass();else showPage('sosyal')};status();$('v3Pin').hidden=true;return}
    status();
    var L=vis(),atEnd=w.scrollHeight-w.scrollTop-w.clientHeight<80;
    var P=L.filter(function(m){return m.pinned_at}).sort(function(x,y){return x.pinned_at<y.pinned_at?1:-1}).slice(0,3),pb=$('v3Pin');pb.hidden=!P.length;
@@ -5698,4 +5698,9 @@ html[data-tema=beyaz] .fri.lk small,.tema-acik .fri.lk small{background:#e9efec;
 document.addEventListener('contextmenu',function(e){if(bad(e.target))e.preventDefault()},true);
 document.addEventListener('dragstart',function(e){if(bad(e.target))e.preventDefault()},true);})();
 </script>
+<script id="eaChatJoin">
+(function(){setInterval(function(){var me=window.EA_ME,pg=document.getElementById('page-sohbet');if(!me||!pg||me.role==='teacher'||!me.teacher_id)return;if(pg.querySelector('.v3-join')){try{sessionStorage.setItem('ea_go_sohbet','1')}catch(e){}location.reload()}},1500);
+try{if(sessionStorage.getItem('ea_go_sohbet')){sessionStorage.removeItem('ea_go_sohbet');var n=0,iv=setInterval(function(){if(++n>40)clearInterval(iv);if(window.EA_ME&&document.getElementById('page-sohbet')&&!document.getElementById('fxSplash')){clearInterval(iv);showPage('sohbet')}},500)}}catch(e){}})();
+</script>
+<style id="eaChatJoinCss">.v3-join{text-align:center;max-width:420px;margin:28px auto;padding:26px 20px;border-radius:20px;background:var(--card,rgba(255,255,255,.06));border:1px solid rgba(127,127,127,.25);box-shadow:0 10px 30px rgba(0,0,0,.18)}.v3-joini{width:72px;height:72px;margin:0 auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(127,127,127,.14);color:var(--accent,#c0392b)}.v3-join h3{margin:0 0 8px}.v3-join p{margin:0 0 16px;line-height:1.5}.v3-join .btn{min-width:180px}.v3-nocls-pg .v3-top,.v3-nocls-pg #v3Mode,.v3-nocls-pg #v3G,.v3-nocls-pg #v3Pin{display:none!important}</style>
 </body></html>
