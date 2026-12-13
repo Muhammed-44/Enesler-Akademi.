@@ -5151,7 +5151,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   function draw(){var f=$('v3F').value,s=q.toLowerCase();
    var L=U.filter(function(u){if(f=='ban'&&!u.ban_until)return false;if((f=='student'||f=='teacher')&&u.role!=f)return false;return !s||((u.name||'')+' '+u.username+' '+(u.email||'')).toLowerCase().indexOf(s)>=0});
    $('v3St').innerHTML='<div><b>'+U.length+'</b><small class="muted">Toplam kullanıcı</small></div><div><b>'+U.filter(function(u){return u.role=='student'}).length+'</b><small class="muted">Öğrenci</small></div><div><b>'+U.filter(function(u){return u.role=='teacher'}).length+'</b><small class="muted">Öğretmen</small></div><div><b>'+U.filter(function(u){return u.ban_until}).length+'</b><small class="muted">Banlı</small></div>';
-   $('v3U').innerHTML=L.length?L.map(function(u){return '<div class="v3-u'+(u.ban_until?' ban':'')+'"><span class="eo-av">'+E((u.name||u.username||'?').charAt(0).toUpperCase())+'</span><div class="nm"><b>'+E(u.name)+(u.admin?'<span class="v3-badge">Admin</span>':'')+'</b><small>@'+E(u.username)+' · '+E(u.email||'')+'</small><small>'+(u.role=='teacher'?'Öğretmen':'Öğrenci')+(u.cls?' · '+E(u.cls):'')+' · Kayıt: '+E(fdt(u.created_at))+' · Son giriş: '+E(fdt(u.last_sign_in_at))+' · '+u.points+' puan</small>'+
+   $('v3U').innerHTML=L.length?L.map(function(u){return '<div class="v3-u'+(u.ban_until?' ban':'')+'"><span class="eo-av">'+E((u.name||u.username||'?').charAt(0).toUpperCase())+'</span><div class="nm"><b>'+E(u.name)+(u.admin?'<span class="v3-badge">'+(u.is_super?'Admin':'Yönetici')+'</span>':'')+'</b><small>@'+E(u.username)+' · '+E(u.email||'')+'</small><small>'+(u.is_super?'Admin':(u.role=='teacher'?'Öğretmen':'Öğrenci')+(u.cls?' · '+E(u.cls):''))+' · Kayıt: '+E(fdt(u.created_at))+' · Son giriş: '+E(fdt(u.last_sign_in_at))+' · '+u.points+' puan</small>'+
     (u.ban_until?'<small style="color:#fca5a5">Banlı: '+E(fdt(u.ban_until))+' tarihine kadar · '+E(u.ban_reason)+'</small>':'')+'</div>'+
     (window.EA_SUPER&&window.EA_SUPBTN?window.EA_SUPBTN(u):u.admin?'':u.ban_until?'<button class="btn light small" data-ub="'+u.id+'">Banı kaldır</button>':'<button class="btn small" data-bn="'+u.id+'">Banla</button>')+'</div>'}).join(''):'<p class="muted">Sonuç yok.</p>';
    $('v3U').querySelectorAll('[data-bn]').forEach(function(b){b.onclick=function(){ban(b.dataset.bn)}});
@@ -5911,7 +5911,7 @@ function $(i){return document.getElementById(i)}
 function E(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function T(m){try{toast(m)}catch(e){alert(m)}}
 function fdt(d){try{return new Date(d).toLocaleString('tr-TR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return ''}}
-var ACT={ban:'banladı',unban:'banını kaldırdı',admin_add:'yönetici yaptı',admin_remove:'yöneticilikten çıkardı',rename:'kullanıcı adını değiştirdi',follow_remove:'takibini kaldırdı',msg_delete:'mesajını herkesten sildi'};
+var ACT={ban:'banladı',unban:'banını kaldırdı',admin_add:'yönetici yaptı',admin_remove:'yöneticilikten çıkardı',rename:'kullanıcı adını değiştirdi',follow_remove:'takibini kaldırdı',msg_delete:'mesajını herkesten sildi',site_edit:'sitede bir yazıyı değiştirdi',site_reset:'sitede bir yazıyı orijinaline döndürdü'};
 var ERR={EA_USERNAME_TAKEN:'Bu kullanıcı adı alınmış.',EA_USERNAME_FORMAT:'Kullanıcı adı 3–20 karakter olmalı (harf, rakam, nokta, alt çizgi).',EA_ADMIN_TARGET:'Bu hesaba bu işlem yapılamaz.',EA_NOT_SUPER:'Bu işlem için yetkin yok.'};
 function em(r){var m=(r&&r.error&&r.error.message)||'';for(var k in ERR)if(m.indexOf(k)>-1)return ERR[k];if(/Could not find|PGRST202/.test(m))return 'Önce v15a, v15b ve v15c kurulmalı.';return 'İşlem yapılamadı.'}
 function sb(){return window.EA_SB}
@@ -5939,13 +5939,60 @@ function logCard(){var pg=$('page-yonetim');if(!pg||$('admLog'))return;var c=doc
 function logLoad(){var w=$('admLogL');if(!w||!sb())return;sb().rpc('admin_log_list').then(function(r){if(r.error){w.innerHTML='<p class="muted">'+(/Could not find|PGRST202/.test(r.error.message||'')?'İşlem kaydı için v15a, v15b ve v15c kurulmalı.':'Yüklenemedi.')+'</p>';return}var L=r.data||[];
  w.innerHTML=L.length?L.map(function(x){return '<div class="sp-lg"><div><b>@'+E(x.actor_name||'?')+'</b>'+(x.actor_super?' <span class="v3-badge">Admin</span>':'')+' · @'+E(x.target_name||'?')+' '+E(ACT[x.action]||x.action)+(x.detail?'<br><small class="muted">'+E(x.detail)+'</small>':'')+'</div><small class="muted">'+E(fdt(x.created_at))+'</small></div>'}).join(''):'<p class="muted">Henüz işlem yok.</p>'})}
 var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='yonetim'){logCard();logLoad()}return x};
+var NM='ENESLER AKADEMİ';function prof(me){try{var r=JSON.parse(localStorage.getItem('enesler_users')||'{}');if(me&&r[me]&&(r[me].n!==NM||r[me].cls!=='Admin')){r[me].n=NM;r[me].cls='Admin';localStorage.setItem('enesler_users',JSON.stringify(r))}}catch(e){}
+ try{if(typeof data!='undefined'&&data.profile&&data.profile.name!==NM){data.profile.name=NM;data.profile.class='Admin';if(typeof save=='function')save()}}catch(e){}
+ try{if(typeof refreshAll=='function')refreshAll()}catch(e){}
+ var tn=document.getElementById('topName');if(tn)tn.textContent=NM;var sn=document.getElementById('sbName');if(sn)sn.textContent=NM;var wn=document.getElementById('welcomeName');if(wn)wn.textContent=NM;
+ var pc=document.getElementById('profileClass');if(pc){var f=pc.closest('.field');if(f)f.hidden=true;var c=pc.closest('.card'),h=c&&c.querySelector('h3');if(h&&!c.querySelector('.sp-role')){h.textContent='Admin profilim';var d=document.createElement('p');d.className='muted sp-role';d.style.margin='0 0 8px';d.textContent='Rol: Admin';h.after(d)}}
+ var pn=document.getElementById('profileName');if(pn){pn.value=NM;pn.readOnly=true}}
 var tries=0;(function init(){var S=sb(),M=window.EA_ME;if(!S||!M||!M.id){if(++tries<90)setTimeout(init,1000);return}
  Promise.resolve(S.rpc('super_init')).then(function(r){var me='';try{me=localStorage.getItem('enesler_current_user')||''}catch(e){}
   if(!r||r.error||r.data!==true){try{if(localStorage.getItem('ea_allfr'))localStorage.removeItem('ea_allfr')}catch(e){}window.__ALLFR=false;return}
-  window.EA_SUPER=true;window.__ALLFR=true;try{if(me)localStorage.setItem('ea_allfr',me)}catch(e){}
+  window.EA_SUPER=true;window.__ALLFR=true;try{if(me)localStorage.setItem('ea_allfr',me)}catch(e){}prof(me);
   var sub=document.querySelector('#page-yonetim .sub');if(sub)sub.textContent='Bütün kullanıcıları gör; banla, yönetici yap veya yöneticilikten çıkar, kullanıcı adını değiştir ve takipleri düzenle. Yaptığın işlemler aşağıdaki işlem kaydında bütün yöneticilere görünür.';
   if(window.EA_ADM_LOAD&&document.querySelector('#page-yonetim.active'))window.EA_ADM_LOAD()}).catch(function(){})})();
 var st=document.createElement('style');st.textContent='.sp-b{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:260px}.sp-fl h4{margin:12px 0 6px;font-size:14px}.sp-fr{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid rgba(127,127,127,.18)}.sp-lg{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid rgba(127,127,127,.18);font-size:14px;line-height:1.45}.sp-lg small{white-space:nowrap}@media(max-width:600px){.sp-b{max-width:none;justify-content:flex-start}.sp-lg{flex-direction:column;gap:2px}}';document.head.appendChild(st);
+})();
+</script>
+<script id="eaEdit">
+(function(){
+var TAGS={H1:1,H2:1,H3:1,H4:1,H5:1,P:1,SPAN:1,SMALL:1,LABEL:1,B:1,STRONG:1,EM:1,A:1,BUTTON:1,LI:1,DIV:1,TD:1,TH:1,FIGCAPTION:1};
+var SKIP=['page-sohbet','page-yonetim'];
+var ED={},ON=false,busy=false,ob=null,tm=0;
+function T(m){try{toast(m)}catch(e){alert(m)}}
+function sb(){return window.EA_SB}
+function txt(el){return (el.textContent||'').replace(/\s+/g,' ').trim()}
+function leaf(el){if(!TAGS[el.tagName])return false;for(var c=el.firstElementChild;c;c=c.nextElementSibling){if(c.tagName!='BR')return false}if(el.closest('.avatar,.eo-av,.v3-avw,.ea-av,.ea-pfa,#statPoints'))return false;var t=txt(el);return t.length>1&&t.length<=600&&!/^[\d\s.,:%/+\-∞]+$/.test(t)}
+function pageOf(el){var p=el.closest('section.page[id]');return p&&SKIP.indexOf(p.id)<0?p:null}
+function ok(el){if(!el||!el.closest||el.closest('#eaEdBar,#eaEdBtn,.eo-m,input,textarea,select,[contenteditable="true"],svg'))return false;return !!pageOf(el)&&leaf(el)}
+function key(el){var p=pageOf(el),parts=[];for(var e=el;e&&e!==p;e=e.parentElement){var i=1,s=e;while((s=s.previousElementSibling))if(s.tagName===e.tagName)i++;parts.unshift(e.tagName.toLowerCase()+':'+i)}return (p.id+'>'+parts.join('>')).slice(0,400)}
+function find(k){var i=k.indexOf('>');if(i<0)return null;var p=document.getElementById(k.slice(0,i));if(!p)return null;var e=p,parts=k.slice(i+1).split('>');
+ for(var j=0;j<parts.length&&e;j++){var m=parts[j].split(':'),tg=m[0].toUpperCase(),n=+m[1],c=e.firstElementChild,x=null;for(;c;c=c.nextElementSibling)if(c.tagName===tg&&--n===0){x=c;break}e=x}return e}
+function apply(){if(busy)return;busy=true;try{for(var k in ED){var d=ED[k],el=find(k);if(!el||!leaf(el))continue;var t=txt(el);
+ if(t===d.orig){el.__eaOrig=d.orig;el.textContent=d.txt;el.setAttribute('data-ea-ed','1')}}}catch(e){}if(ob)ob.takeRecords();busy=false}
+function sched(){clearTimeout(tm);tm=setTimeout(apply,250)}
+function load(){var S=sb();if(!S)return setTimeout(load,800);Promise.resolve(S.rpc('site_edits_get')).then(function(r){if(!r||r.error)return;var n={};(r.data||[]).forEach(function(x){n[x.k]={orig:x.orig,txt:x.txt}});ED=n;apply();
+ if(!ob){ob=new MutationObserver(function(){if(!busy)sched()});ob.observe(document.body,{childList:true,subtree:true,characterData:true})}}).catch(function(){})}
+load();setInterval(load,120000);
+var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(){var x=sp0.apply(this,arguments);sched();if(ON)mark();return x};
+function mark(){document.querySelectorAll('.ea-edc').forEach(function(e){e.classList.remove('ea-edc')});var p=document.querySelector('section.page.active');if(!p||SKIP.indexOf(p.id)>-1)return;
+ p.querySelectorAll('*').forEach(function(e){if(ok(e))e.classList.add('ea-edc')})}
+function setOn(v){ON=v;document.body.classList.toggle('ea-edit',v);var bar=document.getElementById('eaEdBar');if(bar)bar.hidden=!v;var b=document.getElementById('eaEdBtn');if(b)b.classList.toggle('on',v);if(v)mark();else document.querySelectorAll('.ea-edc').forEach(function(e){e.classList.remove('ea-edc')})}
+function E(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function open(el){var k=key(el),orig=el.__eaOrig||txt(el),cur=txt(el),has=!!ED[k];
+ var m=document.createElement('div');m.className='eo-m';m.innerHTML='<div class="eo-mc"><button class="eo-x" type="button" aria-label="Kapat">×</button><h3 style="margin:0 0 6px">Yazıyı düzenle</h3><p class="muted" style="margin:0 0 10px;font-size:13px">Kaydedince herkeste görünür.'+(has?' Orijinal: “'+E(orig)+'”':'')+'</p><textarea id="eaEdT" maxlength="1000" rows="4" style="width:100%;box-sizing:border-box">'+E(cur)+'</textarea><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" id="eaEdS" type="button">Kaydet</button>'+(has?'<button class="btn light" id="eaEdR" type="button">Orijinale döndür</button>':'')+'<button class="btn light" id="eaEdC" type="button">İptal</button></div></div>';
+ document.body.appendChild(m);var ta=m.querySelector('#eaEdT');ta.focus();function close(){m.remove()}
+ m.querySelector('.eo-x').onclick=close;m.querySelector('#eaEdC').onclick=close;m.onclick=function(e){if(e.target===m)close()};
+ function save(nt,btn){btn.disabled=true;sb().rpc('site_edit_set',{key:k,original:orig,newtext:nt}).then(function(r){btn.disabled=false;if(r.error){var msg=r.error.message||'';return T(/Could not find|PGRST202/.test(msg)?'Önce v16.sql kurulmalı.':/NOT_SUPER/.test(msg)?'Bu işlem için yetkin yok.':'Kaydedilemedi.')}
+  busy=true;if(nt){ED[k]={orig:orig,txt:nt.trim()};el.__eaOrig=orig;el.textContent=nt.trim();el.setAttribute('data-ea-ed','1')}else{delete ED[k];el.textContent=orig;el.removeAttribute('data-ea-ed')}if(ob)ob.takeRecords();busy=false;
+  T(nt?'Kaydedildi, herkeste görünecek':'Orijinal yazıya döndürüldü');close()})}
+ m.querySelector('#eaEdS').onclick=function(){var v=ta.value.replace(/\s+/g,' ').trim();if(!v)return T('Boş bırakılamaz');if(v===orig&&has)return save('',this);save(v,this)};
+ var r=m.querySelector('#eaEdR');if(r)r.onclick=function(){save('',r)}}
+document.addEventListener('click',function(e){if(!ON)return;if(e.target.closest('#eaEdBar,#eaEdBtn,.eo-m'))return;var el=e.target.closest('.ea-edc');e.preventDefault();e.stopPropagation();if(el)open(el);else T('Bu alan düzenlenemiyor')},true);
+function ui(){if(document.getElementById('eaEdBtn'))return;var b=document.createElement('button');b.id='eaEdBtn';b.type='button';b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span>Düzenle</span>';b.onclick=function(){setOn(!ON)};document.body.appendChild(b);
+ var bar=document.createElement('div');bar.id='eaEdBar';bar.hidden=true;bar.innerHTML='<span>Düzenleme modu: değiştirmek istediğin yazıya dokun.</span><button type="button" class="btn small">Bitti</button>';bar.querySelector('button').onclick=function(){setOn(false)};document.body.appendChild(bar)}
+var tries=0;(function wait(){if(window.EA_SUPER){ui();return}if(++tries<120)setTimeout(wait,1000)})();
+var st=document.createElement('style');st.textContent='#eaEdBtn{position:fixed;left:14px;bottom:18px;z-index:9990;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;border:0;background:#1f2937;color:#fff;font:600 14px system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer}#eaEdBtn.on{background:#d97706}body:has(.eo-m) #eaEdBtn,body:has(.eo-m) #eaEdBar{display:none!important}#eaEdBar{position:fixed;left:0;right:0;top:0;z-index:9991;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:#d97706;color:#fff;font:600 14px system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.3)}#eaEdBar[hidden]{display:none}body.ea-edit .ea-edc{outline:2px dashed #f59e0b!important;outline-offset:2px;cursor:text!important}body.ea-edit .ea-edc[data-ea-ed]{outline-color:#22c55e!important}';document.head.appendChild(st);
 })();
 </script>
 </body></html>
