@@ -4506,7 +4506,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
  window.EA_FINISH=finish;
  if(!CUR){authUI();Promise.resolve(sb.auth.getSession()).then(function(r){var se=r&&r.data&&r.data.session;if(se&&se.user&&!sessionStorage.getItem('ea_auto_fin')){sessionStorage.setItem('ea_auto_fin','1');finish(se).catch(function(){})}},function(){});return}
  if(!SBU)return;
- window.logout=function(){if(!confirm('Çıkış yapılsın mı?'))return;var go=function(){ls('enesler_current_user',null);location.reload()};
+ window.logout=function(){if(!confirm('Çıkış yapılsın mı?'))return;var go=function(){try{sessionStorage.setItem('ea_auto_fin','1')}catch(e){}ls('enesler_current_user',null);location.reload()};
   (ME?push(CUR,ME.id):Promise.resolve()).then(function(){return sb.auth.signOut()}).then(go,go)};
  sb.auth.getSession().then(async function(r){var s=r.data&&r.data.session;
   if(!s){var rf=null;try{rf=await sb.auth.refreshSession()}catch(e){}s=rf&&rf.data&&rf.data.session;if(!s){var net=!navigator.onLine||(rf&&rf.error&&/fetch|network|Failed|timeout/i.test(String(rf.error.message||rf.error.name||'')));if(net){say('İnternet bağlantısı yok; çevrimdışı devam ediliyor.');return}ls('ea_logout_why','Oturumunun süresi doldu, lütfen tekrar giriş yap.');ls('enesler_current_user',null);location.reload();return}}
