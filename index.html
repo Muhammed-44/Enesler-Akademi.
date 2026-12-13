@@ -5397,7 +5397,10 @@ var C={},Q={},busy=false,noCol=false,noPh=false,last=null,lookOK=true,phOK=true,
 var PHRX=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/;
 function okPh(v){return typeof v=='string'&&v.length<=60000&&PHRX.test(v)}
 function regAll(){try{return JSON.parse(localStorage.getItem('enesler_users')||'{}')}catch(e){return {}}}
-function myLocalPh(){var c=localStorage.getItem('enesler_current_user'),u=regAll()[c]||{};return okPh(u.photo)?u.photo:''}
+function rawLocal(){var c=localStorage.getItem('enesler_current_user'),u=regAll()[c]||{};if(typeof u.photo=='string'&&/^data:image\//.test(u.photo))return u.photo;var a=document.getElementById('avatar'),m=a&&a.classList.contains('ph')&&(a.style.backgroundImage||'').match(/^url\("?(data:image\/[^"]+)"?\)$/);return m?m[1]:''}
+function myLocalPh(){var r=rawLocal();return okPh(r)?r:''}
+var PHST='',shrinking=false;function phStat(m){PHST=m;var e=document.getElementById('phStat');if(e)e.textContent=m}
+function shrink(raw){shrinking=true;var im=new Image();im.onload=function(){try{var c=document.createElement('canvas'),d=Math.min(im.width,im.height);c.width=c.height=160;c.getContext('2d').drawImage(im,(im.width-d)/2,(im.height-d)/2,d,d,0,0,160,160);var q=.85,v=c.toDataURL('image/jpeg',q);while(v.length>60000&&q>.3){q-=.15;v=c.toDataURL('image/jpeg',q)}var k=localStorage.getItem('enesler_current_user'),r=regAll();if(r[k]&&okPh(v)){r[k].photo=v;localStorage.setItem('enesler_users',JSON.stringify(r))}}catch(e){phStat('Fotoğraf hazırlanamadı.')}shrinking=false;phLast=null};im.onerror=function(){shrinking=false;phStat('Fotoğraf okunamadı; yeniden yükle.')};im.src=raw}
 function E(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function dn(u){var n=String(u&&u.name||'');return (!n||n.indexOf('@')>-1)?(u&&u.username||'Öğrenci'):n}
 function sb(){return window.EA_SB}
@@ -5420,12 +5423,13 @@ window.eaLook={pop:pop,get:function(id){return C[id]},paint:paint,dn:dn};
 function sync(){var S=sb(),ME=window.EA_ME;if(!S||!ME||!lookOK)return;var a=document.getElementById('avatar'),n=document.getElementById('sbName');
  var f=(a&&(a.className.match(/\bfr-(\w+)/)||[])[1])||'',nf=(n&&(n.className.match(/\bnf-(\w+)/)||[])[1])||'',k=f+'|'+nf;if(k===last||!f)return;last=k;
  S.rpc('set_my_look',{f:f,nf:nf}).then(function(r){if(r.error){if(r.error.code=='PGRST202'||/set_my_look/.test(r.error.message||''))lookOK=false;else last=null;return}C[ME.id]=Object.assign(C[ME.id]||{id:ME.id},{frame:f,nframe:nf||null});paint()})}
-function phSync(){var S=sb(),ME=window.EA_ME;if(!S||!ME||!phOK||noPh)return;var loc=myLocalPh(),srv=C[ME.id]&&C[ME.id].username?(C[ME.id].photo||''):null;
+function phSync(){var S=sb(),ME=window.EA_ME;if(!S||!ME)return;if(noPh||!phOK){phStat('Sunucu fotoğraf kaydını henüz desteklemiyor (v11 kurulumu gerekli).');return}if(shrinking)return;var raw=rawLocal();if(raw&&!okPh(raw)){phStat('Fotoğraf küçültülüyor…');shrink(raw);return}var loc=myLocalPh(),srv=C[ME.id]&&C[ME.id].username?(C[ME.id].photo||''):null;
  if(srv===null){Q[ME.id]=1;return}
  if(!loc&&srv&&!phPulled){phPulled=true;try{var c=localStorage.getItem('enesler_current_user'),r=regAll();if(r[c]&&okPh(srv)){r[c].photo=srv;localStorage.setItem('enesler_users',JSON.stringify(r));['avatar','sbAv'].forEach(function(i){var a=document.getElementById(i);if(a){a.classList.add('ph');a.style.backgroundImage='url("'+srv+'")'}})}}catch(e){}phLast=srv;return}
- phPulled=true;var k=loc.length+':'+loc.slice(-40);if(loc===srv){phLast=k;return}if(k===phLast)return;phLast=k;
- S.rpc('set_my_photo',{p:loc}).then(function(r){if(r.error){if(r.error.code=='PGRST202'||/set_my_photo/.test(r.error.message||''))phOK=false;else phLast=null;return}C[ME.id].photo=loc||null;paint()})}
+ phPulled=true;var k=loc.length+':'+loc.slice(-40);if(loc===srv){phLast=k;phStat(loc?'Profil fotoğrafın herkese görünüyor.':'Henüz profil fotoğrafın yok. Sağ üstteki profil resmine dokunup "Fotoğraf yükle" diyebilirsin.');return}if(k===phLast)return;phLast=k;
+ phStat('Fotoğraf gönderiliyor…');S.rpc('set_my_photo',{p:loc}).then(function(r){if(r.error){if(r.error.code=='PGRST202'||/set_my_photo/.test(r.error.message||''))phOK=false;else phLast=null;phStat('Fotoğraf gönderilemedi: '+(r.error.message||'hata'));return}C[ME.id].photo=loc||null;phStat(loc?'Profil fotoğrafın herkese görünüyor.':'Profil fotoğrafın yok.');paint()},function(){phLast=null;phStat('Bağlantı hatası, tekrar denenecek.')})}
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#pmDel')){phPulled=true;setTimeout(function(){phLast=null;phSync()},50)}},true);
+function phCard(){var pg=document.getElementById('page-profil');if(!pg||document.getElementById('phCard')||!window.EA_ME)return;var c=document.createElement('div');c.className='card';c.id='phCard';c.style.marginBottom='16px';c.innerHTML='<h3 style="margin:0">Profil fotoğrafı</h3><p class="muted" id="phStat" style="margin:6px 0 0;font-size:13px">'+E(PHST||'Kontrol ediliyor…')+'</p>';var ref=document.getElementById('trCard')||document.getElementById('qrCard');if(ref&&ref.parentNode===pg)pg.insertBefore(c,ref);else pg.appendChild(c)}
 function T(m){try{(window.toast||alert)(m)}catch(e){}}
 function pop(id,tries){var u=C[id];if(!u||!u.username){if((tries||0)<8){Q[id]=1;fetchQ();setTimeout(function(){pop(id,(tries||0)+1)},250)}return}
  var ME=window.EA_ME||{},mine=id==ME.id,x=document.getElementById('eaPf');if(x)x.remove();x=document.createElement('div');x.id='eaPf';x.className='ea-pf';x.setAttribute('role','dialog');x.setAttribute('aria-modal','true');x.setAttribute('aria-label',dn(u)+' profili');
@@ -5447,7 +5451,7 @@ function pop(id,tries){var u=C[id];if(!u||!u.username){if((tries||0)<8){Q[id]=1;
 document.addEventListener('click',function(e){var b=e.target.closest('[data-pf]');if(b){e.preventDefault();pop(b.getAttribute('data-pf'))}});
 var mo=new MutationObserver(function(){clearTimeout(mo.t);mo.t=setTimeout(function(){paint()},120)});
 function boot(){if(document.body){mo.observe(document.body,{childList:true,subtree:true});paint()}}
-boot();setInterval(function(){sync();phSync();paint()},3000);
+boot();setInterval(function(){sync();phSync();phCard();paint()},3000);setTimeout(function(){phSync();phCard()},1200);setInterval(function(){if(!window.EA_ME||document.visibilityState!='visible')return;Object.keys(C).forEach(function(k){if(k!=window.EA_ME.id&&C[k]&&C[k].username&&!C[k].photo)Q[k]=1});fetchQ()},20000);
 })();
 </script>
 <style id="eaLookCss">
