@@ -1,0 +1,4 @@
+create or replace function public.profile_stats(uids uuid[]) returns table (user_id uuid, followers integer, following integer, i_follow text, follows_me text) language sql stable security definer set search_path = public as $$ select u, (select count(*)::int from public.follows f where f.followee = u and f.status = 'accepted'), (select count(*)::int from public.follows f where f.follower = u and f.status = 'accepted'), (select f.status from public.follows f where f.follower = auth.uid() and f.followee = u), (select f.status from public.follows f where f.follower = u and f.followee = auth.uid()) from unnest(uids[1:50]) as u where auth.uid() is not null $$;
+revoke all on function public.profile_stats(uuid[]) from public, anon;
+grant execute on function public.profile_stats(uuid[]) to authenticated;
+select true as v10_kurulum_tamam;
