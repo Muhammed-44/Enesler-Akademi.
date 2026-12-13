@@ -4469,8 +4469,8 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   d.innerHTML='<div class="ea-pk-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div><div class="ea-pk-tx"><b>@'+esc(p.from_username)+'</b> seni çalışmaya çağırıyor!<small>'+esc(p.from_name)+' · '+new Date(p.created_at).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'})+'</small></div>'+
    '<div class="ea-pk-bt"><button type="button" class="btn small" data-a="go">Hadi çalışalım</button><button type="button" class="btn light small" data-a="back">Geri dürt</button></div><button type="button" class="ea-pk-x" aria-label="Kapat" data-a="x">×</button>';
   d.onclick=function(e){var a=e.target.closest('[data-a]');if(!a)return;a=a.dataset.a;if(a=='back')sendPoke(p.from_username);if(a=='go'){try{showPage('dashboard')}catch(x){}}d.remove()};
-  w.appendChild(d);setTimeout(function(){d.remove()},60000);chime();
-  if(document.hidden&&'Notification' in window&&Notification.permission=='granted'){try{window.eaNotify&&eaNotify('Enesler Akademi',{body:'@'+p.from_username+' seni çalışmaya çağırıyor!',tag:'poke-'+p.from_username})}catch(e){}}
+  w.appendChild(d);setTimeout(function(){d.remove()},60000);var MU=localStorage.getItem('ea_mute_pokes')=='1';if(!MU)chime();
+  if(!MU&&document.hidden&&'Notification' in window&&Notification.permission=='granted'){try{window.eaNotify&&eaNotify('Enesler Akademi',{body:'@'+p.from_username+' seni çalışmaya çağırıyor!',tag:'poke-'+p.from_username})}catch(e){}}
   sb.from('pokes').update({seen:true}).eq('id',p.id).then(function(){})}
  var PE={EA_NO_USER:'Bu kullanıcı adıyla kimse bulunamadı.',EA_SELF:'Kendini dürtemezsin.',EA_TOO_SOON:'Bu arkadaşını az önce dürttün. 2 dakika sonra tekrar deneyebilirsin.',EA_LIMIT:'Bu saat için dürtme hakkın doldu.',EA_NOT_LOGGED_IN:'Önce giriş yapmalısın.'};
  function sendPoke(u,btn,inp){u=String(u||'').trim().replace(/^@/,'').toLowerCase();if(!u)return say('Arkadaşının kullanıcı adını yaz.');if(btn)btn.disabled=true;
@@ -4482,14 +4482,19 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   c.innerHTML='<h3>Arkadaşını çalışmaya çağır</h3><p class="muted" style="margin:4px 0 0">Arkadaşının kullanıcı adını yaz ve <b>Dürt</b>e bas. Ona “@'+esc(ME.username)+' seni çalışmaya çağırıyor!” bildirimi sesli olarak gider.</p>'+
    '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><input class="ea-pk-in" placeholder="@kullanıcıadı" maxlength="21" autocapitalize="none" autocomplete="off" spellcheck="false" style="flex:1;min-width:160px"><button class="btn ea-pk-go" type="button">Dürt</button></div>'+
    '<div class="ea-pk-rc" style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap"></div>'+
-   '<p class="muted" style="font-size:12.5px;margin:10px 0 0">Senin kullanıcı adın: <b>@'+esc(ME.username)+'</b> <button type="button" class="btn light small ea-pk-cp" style="margin-left:6px">Kopyala</button> <button type="button" class="btn light small ea-pk-nt" hidden>Bildirimlere izin ver</button></p>';
+   '<p class="muted" style="font-size:12.5px;margin:10px 0 0">Senin kullanıcı adın: <b>@'+esc(ME.username)+'</b> <button type="button" class="btn light small ea-pk-cp" style="margin-left:6px">Kopyala</button> <button type="button" class="btn light small ea-pk-nt" hidden>Bildirimlere izin ver</button></p>'+
+   '<label class="ea-pk-mu"><input type="checkbox" class="ea-pk-mc"><span class="ea-pk-sw"></span><span>Dürtmeleri sessize al<small>Açıkken dürtmeler sessiz gelir, telefona bildirim düşmez.</small></span></label>';
   var h=pg.querySelector('.page-head');h?h.insertAdjacentElement('afterend',c):pg.prepend(c);
   var inp=c.querySelector('.ea-pk-in'),go=c.querySelector('.ea-pk-go'),rc=c.querySelector('.ea-pk-rc');rc.innerHTML=recHTML();
+  var mc=c.querySelector('.ea-pk-mc');mc.checked=localStorage.getItem('ea_mute_pokes')=='1';mc.onchange=function(){setMute(mc.checked)};
   go.onclick=function(){sendPoke(inp.value,go,inp)};
   inp.addEventListener('keydown',function(e){if(e.key=='Enter')go.click()});
   rc.addEventListener('click',function(e){var b=e.target.closest('.ea-pk-r');if(b)sendPoke(b.dataset.u,b)});
   c.querySelector('.ea-pk-cp').onclick=function(){var t='@'+ME.username;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){say('Kullanıcı adın kopyalandı')},function(){prompt('Kullanıcı adın:',t)})};
   var nb=c.querySelector('.ea-pk-nt');if('Notification' in window&&Notification.permission=='default'){nb.hidden=false;nb.onclick=function(){Notification.requestPermission().then(function(x){document.querySelectorAll('.ea-pk-nt').forEach(function(b){b.hidden=true});say(x=='granted'?'Bildirimler açıldı':'Bildirim izni verilmedi')})}}}
+ function setMute(v){localStorage.setItem('ea_mute_pokes',v?'1':'0');document.querySelectorAll('.ea-pk-mc').forEach(function(x){x.checked=v});
+  Promise.resolve(sb.rpc('set_mute_pokes',{val:v})).then(function(r){if(r&&r.error){say(/PGRST202|Could not find/i.test((r.error.code||'')+(r.error.message||''))?(v?'Bu cihazda sessize alındı. Telefona gelen bildirimler için yöneticinin v12.sql kurulumunu yapması gerekiyor.':'Bu cihazda ses açıldı.'):'Ayar kaydedilemedi.');return}say(v?'Dürtmeler sessize alındı':'Dürtme sesi açıldı')},function(){say('Ayar kaydedilemedi.')})}
+ setTimeout(function(){Promise.resolve(sb.rpc('my_mute_pokes')).then(function(r){if(r&&!r.error&&typeof r.data=='boolean'){localStorage.setItem('ea_mute_pokes',r.data?'1':'0');document.querySelectorAll('.ea-pk-mc').forEach(function(x){x.checked=r.data})}},function(){})},2500);
  function pokeCards(){pokeCard('page-dashboard','D');pokeCard('page-sosyal','S')}
 
  /* ================= BAŞLANGIÇ ================= */
@@ -4976,7 +4981,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
    '<div id="v3Pin" class="v3-pinbar" hidden data-emoji></div><div id="v3Cm" class="v3-cm" data-emoji></div>'+
    '<div id="v3St" class="v3-st" hidden></div><div id="v3Mn" class="v3-mn" hidden></div>'+
    '<div id="v3Prev" class="v3-prev" hidden></div><div id="v3Emo" class="v3-emo" hidden data-emoji></div>'+
-   '<div class="v3-row v3-cin"><button type="button" class="v3-tool" id="v3Ce" aria-label="Emoji">'+IC.emo+'</button><button type="button" class="v3-tool" id="v3Cp" aria-label="Fotoğraf veya dosya gönder">'+IC.att+'</button><input type="file" id="v3Cf" accept="image/*,.pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt,.zip,audio/*" hidden><input id="v3Ci" maxlength="500" placeholder="Mesaj yaz… (@ ile etiketle)" autocomplete="off" data-emoji><button class="btn" type="button" id="v3Cs">Gönder</button></div></div>';
+   '<div class="v3-row v3-cin"><button type="button" class="v3-tool" id="v3Ce" aria-label="Emoji">'+IC.emo+'</button><button type="button" class="v3-tool" id="v3Cp" aria-label="Fotoğraf veya dosya gönder">'+IC.att+'</button><input type="file" id="v3Cf" accept="image/*,.pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt,.zip,audio/*" hidden>'+((window.SpeechRecognition||window.webkitSpeechRecognition)?'<button type="button" class="v3-tool v3-mic" id="v3Mic" aria-label="Sesle yaz" title="Sesle yaz (basılı tut: dil değiştir)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg><em id="v3Ml">TR</em></button>':'')+'<input id="v3Ci" maxlength="500" placeholder="Mesaj yaz… (@ ile etiketle)" autocomplete="off" data-emoji><button class="btn" type="button" id="v3Cs">Gönder</button></div></div>';
   content.appendChild(pg);try{titles.sohbet='Sınıf Sohbeti'}catch(e){}
   var nav=document.querySelector('.nav a[data-page="sosyal"]')||document.querySelector('.nav a'),a=document.createElement('a');a.href='#sohbet';a.dataset.page='sohbet';a.innerHTML='<span><svg class=ic><use href=#i-cards></use></svg></span>Sınıf Sohbeti';nav.after(a);
   a.addEventListener('click',function(e){e.preventDefault();showPage('sohbet')});
@@ -5086,15 +5091,34 @@ input[aria-invalid=true]{border-color:#ef4444!important}
    if(/^image\/(jpeg|png|webp|gif|heic|heif|bmp)/.test(f.type)||(/^image\//.test(f.type))){shrink(f).then(function(d){ATT={img:true,data:d,name:f.name,size:d.length};prev()},function(){T('Fotoğraf çok büyük ya da açılamadı.')});return}
    var ext=(f.name.split('.').pop()||'').toLowerCase(),mt=MIME[ext]||f.type;
    if(!mt||!/^(application\/(pdf|msword|zip|x-zip-compressed|vnd\.ms-excel|vnd\.ms-powerpoint|vnd\.openxmlformats-officedocument\.[a-z.]+)|text\/plain|audio\/)/.test(mt)){T('Bu dosya türü gönderilemez. PDF, Word, PowerPoint, Excel, metin, ZIP veya ses dosyası gönderebilirsin.');return}
-   if(f.size>2100000){T('Dosya en fazla 2 MB olabilir ('+kb(f.size)+').');return}
+   if(f.size>31457280){T('Dosya en fazla 30 MB olabilir ('+kb(f.size)+').');return}
    readFile(f).then(function(d){d=d.replace(/^data:[^;]*;/,'data:'+mt+';');ATT={img:false,data:d,name:f.name,size:f.size};prev()},function(){T('Dosya okunamadı.')})};
+  (function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition,mb=$('v3Mic');if(!SR||!mb)return;var rec=null,lp=0,tm;
+   function lang(){return localStorage.getItem('ea_mic_lang')||'tr-TR'}function lab(){$('v3Ml').textContent=lang()=='ar-SA'?'AR':'TR'}lab();
+   function flip(){localStorage.setItem('ea_mic_lang',lang()=='tr-TR'?'ar-SA':'tr-TR');lab();T(lang()=='ar-SA'?'Sesle yazma dili: Arapça':'Sesle yazma dili: Türkçe')}
+   mb.addEventListener('pointerdown',function(){lp=0;clearTimeout(tm);tm=setTimeout(function(){lp=1;flip()},650)});
+   ['pointerup','pointerleave','pointercancel'].forEach(function(e){mb.addEventListener(e,function(){clearTimeout(tm)})});
+   mb.addEventListener('contextmenu',function(e){e.preventDefault()});
+   mb.onclick=function(){if(lp){lp=0;return}if(rec){try{rec.stop()}catch(x){}return}
+    var inp=$('v3Ci'),base=inp.value?inp.value.replace(/\s*$/,' '):'';rec=new SR();rec.lang=lang();rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=1;
+    rec.onresult=function(e){var x='';for(var k=0;k<e.results.length;k++)x+=e.results[k][0].transcript;inp.value=(base+x).slice(0,500)};
+    rec.onerror=function(e){var c=e&&e.error;T(c=='not-allowed'||c=='service-not-allowed'?'Mikrofon izni verilmedi. Telefon ayarlarından uygulamaya mikrofon izni ver.':c=='no-speech'?'Ses duyulmadı, tekrar dene.':c=='network'?'Sesle yazma için internet gerekiyor.':c=='aborted'?'':'Ses tanınamadı, tekrar dene.')};
+    rec.onend=function(){rec=null;mb.classList.remove('on');inp.focus()};
+    try{rec.start();mb.classList.add('on');T(lang()=='ar-SA'?'Dinliyorum… (Arapça)':'Dinliyorum… konuş')}catch(x){rec=null;T('Mikrofon başlatılamadı.')}}})();
   $('v3Ce').onclick=function(){$('v3Emo').hidden=!$('v3Emo').hidden};
   $('v3Emo').onclick=function(e){var b=e.target.closest('[data-emo]');if(!b)return;var i=$('v3Ci'),s=i.selectionStart==null?i.value.length:i.selectionStart,en=i.selectionEnd==null?s:i.selectionEnd;
    i.value=(i.value.slice(0,s)+b.dataset.emo+i.value.slice(en)).slice(0,500);var p=s+b.dataset.emo.length;try{i.setSelectionRange(p,p)}catch(x){}i.focus()};
-  function err(r){var m=(r&&r.error&&r.error.message)||'';T(/TOO_FAST/.test(m)?'Biraz yavaş: 2 saniyede bir mesaj.':/NO_CLASS/.test(m)?'Önce bir sınıfa katıl.':/BANNED/.test(m)?'Hesabın askıya alındı.':/MUTED/.test(m)?'Susturulduğun için şu an yazamazsın.':/ADMINS_ONLY/.test(m)?'Bu grupta şu an yalnızca öğretmen ve yöneticiler yazabilir.':/BAD_FILE|BAD_IMAGE/.test(m)?'Dosya gönderilemedi (tür veya boyut uygun değil).':'Mesaj gönderilemedi.');if(/MUTED|ADMINS_ONLY/.test(m)){loadMB();loadSet()}}
+  function err(r){var m=(r&&r.error&&r.error.message)||'';T(/TOO_FAST/.test(m)?'Biraz yavaş: 2 saniyede bir mesaj.':/NO_CLASS/.test(m)?'Önce bir sınıfa katıl.':/BANNED/.test(m)?'Hesabın askıya alındı.':/MUTED/.test(m)?'Susturulduğun için şu an yazamazsın.':/ADMINS_ONLY/.test(m)?'Bu grupta şu an yalnızca öğretmen ve yöneticiler yazabilir.':/NEED_V12/.test(m)?'2 MB üstü dosyalar için yöneticinin v12.sql kurulumunu yapması gerekiyor. Şimdilik en fazla 2 MB gönderebilirsin.':/BAD_FILE|BAD_IMAGE/.test(m)?'Dosya gönderilemedi (tür veya boyut uygun değil, en fazla 30 MB).':'Mesaj gönderilemedi.');if(/MUTED|ADMINS_ONLY/.test(m)){loadMB();loadSet()}}
+  function upSt(x){var u=$('v3Up');if(!u){u=document.createElement('div');u.id='v3Up';u.className='v3-up';var pv=$('v3Prev');pv.parentNode.insertBefore(u,pv)}u.hidden=x==null;if(x!=null)u.innerHTML='<span>Dosya yükleniyor… %'+x+'</span><i style="width:'+x+'%"></i>'}
+  function big(at,t,asAdm){var D=at.data,C=2500000,n=Math.ceil(D.length/C),i=0;upSt(0);
+   function done(r){upSt(null);if(r&&r.error&&(r.error.code=='PGRST202'||/Could not find the function/i.test(r.error.message||''))){return {error:{message:'EA_NEED_V12'}}}return r}
+   return Promise.resolve(sb.rpc('class_upload_begin',{nparts:n})).then(function(r){if(r&&r.error)return done(r);var up=r.data;
+    function nx(){if(i>=n){upSt(99);return Promise.resolve(sb.rpc('send_class_file',{up:up,msg:t,att_name:at.name,cls:asAdm?cls:null})).then(done)}
+     return Promise.resolve(sb.rpc('class_upload_part',{up:up,i:i,d:D.slice(i*C,(i+1)*C)})).then(function(r2){if(r2&&r2.error)return done(r2);i++;upSt(Math.round(i/n*95));return nx()})}
+    return nx()},function(e){upSt(null);throw e})}
   function send(){var i=$('v3Ci'),t=i.value.trim(),at=ATT;if(!t&&!at)return;$('v3Cs').disabled=true;$('v3Mn').hidden=true;
    var asAdm=ADM&&cls&&cls!==own,q;
-   if(V6)q=sb.rpc('send_class_message3',{msg:t,att:at?at.data:null,att_name:at?at.name:null,cls:asAdm?cls:null});else q=asAdm?sb.rpc('admin_send_class_message',{cls:cls,msg:t}):sb.rpc('send_class_message',{msg:t});
+   if(V6&&at&&!at.img&&at.data.length>2800000)q=big(at,t,asAdm);else if(V6)q=sb.rpc('send_class_message3',{msg:t,att:at?at.data:null,att_name:at?at.name:null,cls:asAdm?cls:null});else q=asAdm?sb.rpc('admin_send_class_message',{cls:cls,msg:t}):sb.rpc('send_class_message',{msg:t});
    Promise.resolve(q).then(function(r){
     if(V6&&r&&r.error&&(r.error.code=='PGRST202'||/Could not find the function/i.test(r.error.message||''))){V6=false;$('v3Cs').disabled=false;if(at){T('Fotoğraf ve dosya göndermek için yöneticinin v6.sql kurulumunu yapması gerekiyor.');return}send();return}
     $('v3Cs').disabled=false;if(r&&r.error){err(r);return}
@@ -5239,6 +5263,16 @@ html[data-tema=seker] .thbtn::after{background:#ff5fae!important}
 <style id="chat5">
 .v3-cin{gap:6px;align-items:center}.v3-tool{background:none;border:1px solid var(--line,#ffffff33);color:var(--ink,inherit);border-radius:12px;width:44px;height:46px;display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer}
 .v3-tool:hover{border-color:var(--green2,#86b9a8)}
+.v3-mic{position:relative}.v3-mic em{position:absolute;right:2px;bottom:1px;font-size:9px;font-style:normal;font-weight:800;opacity:.7;letter-spacing:.3px}
+.v3-mic.on{color:#fff;background:#e11d48;border-color:#e11d48;animation:v3mic 1.2s ease-in-out infinite}
+@keyframes v3mic{0%,100%{box-shadow:0 0 0 0 #e11d4866}50%{box-shadow:0 0 0 7px #e11d4800}}
+.v3-up{position:relative;margin:6px 0;padding:8px 12px;border-radius:12px;background:var(--card,#ffffff10);border:1px solid var(--line,#ffffff22);font-size:13px;overflow:hidden}
+.v3-up span{position:relative;z-index:1}.v3-up i{position:absolute;left:0;top:0;bottom:0;background:#22c55e33;transition:width .3s}
+.ea-pk-mu{display:flex;align-items:center;gap:10px;margin-top:12px;cursor:pointer;font-size:14px;font-weight:600}
+.ea-pk-mu small{display:block;font-weight:400;opacity:.7;font-size:12px}.ea-pk-mu input{position:absolute;opacity:0;width:1px;height:1px}
+.ea-pk-sw{flex:none;width:42px;height:24px;border-radius:24px;background:#94a3b866;position:relative;transition:background .2s}
+.ea-pk-sw:after{content:'';position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0004;transition:transform .2s}
+.ea-pk-mu input:checked+.ea-pk-sw{background:#e11d48}.ea-pk-mu input:checked+.ea-pk-sw:after{transform:translateX(18px)}
 .v3-mh .v3-mm{margin-left:4px;background:none;border:0;color:inherit;opacity:.65;cursor:pointer;padding:2px;display:inline-flex}
 .v3-mh .v3-mm:hover{opacity:1}
 .v3-pinm{display:inline-flex;color:var(--gold,#e8b84a);margin-left:2px}
