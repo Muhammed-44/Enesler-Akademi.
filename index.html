@@ -5913,7 +5913,7 @@ function T(m){try{toast(m)}catch(e){alert(m)}}
 function fdt(d){try{return new Date(d).toLocaleString('tr-TR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return ''}}
 var ACT={ban:'banladı',unban:'banını kaldırdı',admin_add:'yönetici yaptı',admin_remove:'yöneticilikten çıkardı',rename:'kullanıcı adını değiştirdi',follow_remove:'takibini kaldırdı',msg_delete:'mesajını herkesten sildi'};
 var ERR={EA_USERNAME_TAKEN:'Bu kullanıcı adı alınmış.',EA_USERNAME_FORMAT:'Kullanıcı adı 3–20 karakter olmalı (harf, rakam, nokta, alt çizgi).',EA_ADMIN_TARGET:'Bu hesaba bu işlem yapılamaz.',EA_NOT_SUPER:'Bu işlem için yetkin yok.'};
-function em(r){var m=(r&&r.error&&r.error.message)||'';for(var k in ERR)if(m.indexOf(k)>-1)return ERR[k];if(/Could not find|PGRST202/.test(m))return 'Önce v15.sql kurulmalı.';return 'İşlem yapılamadı.'}
+function em(r){var m=(r&&r.error&&r.error.message)||'';for(var k in ERR)if(m.indexOf(k)>-1)return ERR[k];if(/Could not find|PGRST202/.test(m))return 'Önce v15a, v15b ve v15c kurulmalı.';return 'İşlem yapılamadı.'}
 function sb(){return window.EA_SB}
 function reload(){if(window.EA_ADM_LOAD)window.EA_ADM_LOAD();logLoad()}
 window.EA_SUPBTN=function(u){if(u.is_super)return '<small class="muted" style="align-self:center">Bu hesap</small>';
@@ -5936,7 +5936,7 @@ document.addEventListener('click',function(e){if(!window.EA_SUPER)return;var b=e
 function logCard(){var pg=$('page-yonetim');if(!pg||$('admLog'))return;var c=document.createElement('div');c.className='card';c.id='admLog';c.style.marginTop='16px';
  c.innerHTML='<h2 style="margin:0 0 4px;font-size:18px">İşlem kaydı</h2><p class="muted" style="margin:0 0 12px">Yöneticilerin yaptığı ban, yönetici atama, kullanıcı adı değiştirme, takip ve mesaj silme işlemleri. Bütün yöneticiler görür.</p><div id="admLogL"><p class="muted">Yükleniyor…</p></div>';
  var fb=$('fbAdm');if(fb&&fb.parentNode===pg)pg.insertBefore(c,fb);else pg.appendChild(c)}
-function logLoad(){var w=$('admLogL');if(!w||!sb())return;sb().rpc('admin_log_list').then(function(r){if(r.error){w.innerHTML='<p class="muted">'+(/Could not find|PGRST202/.test(r.error.message||'')?'İşlem kaydı için v15.sql kurulmalı.':'Yüklenemedi.')+'</p>';return}var L=r.data||[];
+function logLoad(){var w=$('admLogL');if(!w||!sb())return;sb().rpc('admin_log_list').then(function(r){if(r.error){w.innerHTML='<p class="muted">'+(/Could not find|PGRST202/.test(r.error.message||'')?'İşlem kaydı için v15a, v15b ve v15c kurulmalı.':'Yüklenemedi.')+'</p>';return}var L=r.data||[];
  w.innerHTML=L.length?L.map(function(x){return '<div class="sp-lg"><div><b>@'+E(x.actor_name||'?')+'</b>'+(x.actor_super?' <span class="v3-badge">Admin</span>':'')+' · @'+E(x.target_name||'?')+' '+E(ACT[x.action]||x.action)+(x.detail?'<br><small class="muted">'+E(x.detail)+'</small>':'')+'</div><small class="muted">'+E(fdt(x.created_at))+'</small></div>'}).join(''):'<p class="muted">Henüz işlem yok.</p>'})}
 var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='yonetim'){logCard();logLoad()}return x};
 var tries=0;(function init(){var S=sb(),M=window.EA_ME;if(!S||!M||!M.id){if(++tries<90)setTimeout(init,1000);return}
