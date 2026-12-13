@@ -5463,8 +5463,9 @@ var IC='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="curr
 function $(i){return document.getElementById(i)}
 function E(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function dev(){var u=navigator.userAgent,os=/Android/i.test(u)?'Android':/iPhone|iPad/i.test(u)?'iPhone/iPad':/Windows/i.test(u)?'Windows':/Mac OS/i.test(u)?'Mac':/Linux/i.test(u)?'Linux':'Cihaz',br=/SamsungBrowser/i.test(u)?'Samsung Internet':/Edg\//i.test(u)?'Edge':/OPR\//i.test(u)?'Opera':/Firefox/i.test(u)?'Firefox':/Chrome/i.test(u)?'Chrome':/Safari/i.test(u)?'Safari':'Tarayıcı';return os+' · '+br}
+var FN=['Qr','qr'],FI=0;
 function call(body,auth){var S=window.EA_SB;if(!S)return Promise.reject(new Error('nosb'));
- return S.functions.invoke('qr',{body:body}).then(function(r){if(r.error){var c=r.error.context;if(c&&c.json)return c.json().then(function(j){var e=new Error(j&&j.error||'http');e.code=j&&j.error;throw e},function(){throw r.error});throw r.error}return r.data})}
+ return S.functions.invoke(FN[FI],{body:body}).then(function(r){if(r.error){var c=r.error.context;if(c&&c.json)return c.json().then(function(j){if(j&&j.code=='NOT_FOUND'&&FI<FN.length-1){FI++;return call(body,auth)}var e=new Error(j&&j.error||'http');e.code=j&&j.error;throw e},function(){throw r.error});throw r.error}return r.data})}
 function errTxt(e){var c=e&&e.code;return c=='expired'?'Kodun süresi doldu. İkinci cihazda yeni kod çıkmasını bekleyip tekrar tara.':c=='notfound'?'Bu kod geçersiz ya da kullanılmış.':c=='used'?'Bu kod zaten kullanılmış.':c=='banned'?'Hesabın geçici olarak engelli olduğu için cihaz bağlanamaz.':c=='unauthorized'?'Oturumun kapanmış görünüyor. Çıkış yapıp tekrar gir.':'Bağlantı kurulamadı. Biraz sonra tekrar dene. (QR giriş fonksiyonu kurulmamış olabilir.)'}
 
 /* ===== İkincil cihaz: giriş ekranında QR göster ===== */
