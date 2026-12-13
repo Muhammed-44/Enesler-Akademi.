@@ -16,6 +16,9 @@ async function sha(s: string) {
 }
 const esc = (t: string) => t.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
 
+const mask = (e: string) => { const [a, d] = e.split("@"); return (a || "").slice(0, 2) + "***@" + (d || "?"); };
+let SMTP_USER = "";
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   if (req.method !== "POST") return json({ error: "method" }, 405);
@@ -26,9 +29,11 @@ Deno.serve(async (req) => {
     const user = u?.user;
     if (!user || !user.email || (await sha(user.email.trim().toLowerCase())) !== SUPER) return json({ error: "not_super" }, 403);
 
-    const SMTP_USER = (Deno.env.get("SMTP_USER") || "").trim();
+    SMTP_USER = (Deno.env.get("SMTP_USER") || "").trim();
     const SMTP_PASS = (Deno.env.get("SMTP_PASS") || "").replace(/\s+/g, "");
     if (!SMTP_USER || !SMTP_PASS) return json({ error: "no_smtp" }, 500);
+    if (!/^[^@\s]+@(gmail|googlemail)\.com$/i.test(SMTP_USER)) return json({ error: "smtp_user_bad", user: mask(SMTP_USER) }, 400);
+    if (SMTP_PASS.length !== 16) return json({ error: "smtp_pass_len", user: mask(SMTP_USER), len: SMTP_PASS.length }, 400);
     if ((await sha(SMTP_USER.toLowerCase())) === SUPER) return json({ error: "sender_private" }, 400);
 
     let b: any = {};
@@ -66,7 +71,7 @@ Deno.serve(async (req) => {
     return json({ ok: true, sent });
   } catch (e) {
     const m = String((e as Error)?.message || e);
-    if (/Invalid login|Username and Password not accepted|535/.test(m)) return json({ error: "smtp_auth" }, 500);
+    if (/Invalid login|Username and Password not accepted|535/.test(m)) return json({ error: "smtp_auth", user: mask(SMTP_USER) }, 500);
     return json({ error: "send_failed", detail: m.slice(0, 200) }, 500);
   }
 });
