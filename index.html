@@ -5569,10 +5569,18 @@ var S=[
  {c:1,sb:0,pg:'dashboard',t:'Hazırsın!',b:'Hepsi bu kadar. İyi çalışmalar! Bu tanıtımı istediğin zaman Profil ve Ayarlar sayfasından tekrar izleyebilirsin.',go:'Bitir'}
 ];
 var T={i:0,o:null,on:false};
+var AU=null,PRE=null;function voice(){var v='fahrettin';try{v=localStorage.getItem('ea_tour_voice')||v}catch(e){}return v=='fettah'?'fettah':'fahrettin'}
+function sndOn(){try{return localStorage.getItem('ea_tour_snd')!=='0'}catch(e){return true}}
+function src(i){return 'tour/'+voice()+'/'+i+'.mp3'}
+function say(i){if(!AU){AU=new Audio();AU.preload='auto';AU.addEventListener('play',talk);AU.addEventListener('pause',talk);AU.addEventListener('ended',talk)}AU.pause();if(!sndOn()||!T.on){talk();return}AU.src=src(i);var pr=AU.play();if(pr&&pr.catch)pr.catch(function(){talk()});if(i+1<S.length){PRE=new Audio();PRE.preload='auto';PRE.src=src(i+1)}}
+function hush(){if(AU)AU.pause()}
+function talk(){var b=T.o&&T.o.querySelector('.tr-bot');if(b)b.classList.toggle('talk',!!(AU&&!AU.paused&&!AU.ended))}
+var SPK='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4z"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/><path class="x" d="M16 9l6 6M22 9l-6 6"/></svg>';
+function sndUi(){var b=T.o&&T.o.querySelector('.tr-snd');if(!b)return;var on=sndOn();b.classList.toggle('off',!on);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Sesi kapat':'Sesi aç');b.title=on?'Sesi kapat':'Sesi aç'}
 function bot(){var s=document.querySelector('#nuriGo svg');return s?s.outerHTML:''}
 function build(){var o=document.createElement('div');o.id='eaTourO';o.className='tr-o';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Site tanıtımı');
- o.innerHTML='<div class="tr-hole" aria-hidden="true"></div><div class="tr-b" tabindex="-1"><div class="tr-hd"><span class="tr-bot" aria-hidden="true">'+bot()+'</span><div class="tr-tt"></div></div><div class="tr-tx"></div><div class="tr-ft"><span class="tr-dots" aria-hidden="true"></span><span class="tr-n"></span><button type="button" class="tr-sk">Atla</button><button type="button" class="btn small light tr-pv">Geri</button><button type="button" class="btn small tr-nx">İleri</button></div></div>';
- document.body.appendChild(o);o.querySelector('.tr-nx').onclick=function(){step(T.i+1,1)};o.querySelector('.tr-pv').onclick=function(){step(T.i-1,-1)};o.querySelector('.tr-sk').onclick=end;
+ o.innerHTML='<div class="tr-hole" aria-hidden="true"></div><div class="tr-b" tabindex="-1"><div class="tr-hd"><span class="tr-bot" aria-hidden="true">'+bot()+'</span><div class="tr-tt"></div><button type="button" class="tr-snd">'+SPK+'</button></div><div class="tr-tx"></div><div class="tr-ft"><span class="tr-dots" aria-hidden="true"></span><span class="tr-n"></span><button type="button" class="tr-sk">Atla</button><button type="button" class="btn small light tr-pv">Geri</button><button type="button" class="btn small tr-nx">İleri</button></div></div>';
+ document.body.appendChild(o);o.querySelector('.tr-nx').onclick=function(){step(T.i+1,1)};o.querySelector('.tr-pv').onclick=function(){step(T.i-1,-1)};o.querySelector('.tr-sk').onclick=end;o.querySelector('.tr-snd').onclick=function(){var on=!sndOn();try{localStorage.setItem('ea_tour_snd',on?'1':'0')}catch(e){}sndUi();if(on)say(T.i);else{hush();talk()}};
  o.addEventListener('keydown',function(e){if(e.key=='Escape')end();else if(e.key=='ArrowRight')step(T.i+1,1);else if(e.key=='ArrowLeft'&&T.i>0)step(T.i-1,-1)});return o}
 function place(){if(!T.on)return;var o=T.o,st=S[T.i],h=o.querySelector('.tr-hole'),b=o.querySelector('.tr-b'),el=st.c?null:st._el;
  var W=innerWidth,H=innerHeight,bw=Math.min(360,W-24);b.style.width=bw+'px';
@@ -5590,9 +5598,9 @@ function step(i,dir){if(i<0)return;if(i>=S.length)return end(true);T.i=i;var st=
   setTimeout(function(){if(!T.on||T.i!==i)return;var o=T.o;o.querySelector('.tr-tt').innerHTML=typeof st.t=='function'?st.t():E(st.t);o.querySelector('.tr-tx').textContent=st.b;
    o.querySelector('.tr-n').innerHTML=st.c?'':'<i style="width:'+Math.round(i/(S.length-1)*100)+'%"></i>';
    o.querySelector('.tr-nx').textContent=st.go||'İleri';o.querySelector('.tr-pv').hidden=i===0||!!st.go;o.querySelector('.tr-sk').hidden=i===S.length-1;
-   var b=o.querySelector('.tr-b');b.classList.remove('in');void b.offsetWidth;b.classList.add('in');place();o.querySelector('.tr-nx').focus()},el?260:0)})}
+   var b=o.querySelector('.tr-b');b.classList.remove('in');void b.offsetWidth;b.classList.add('in');place();sndUi();say(i);o.querySelector('.tr-nx').focus()},el?260:0)})}
 function key(){var me=window.EA_ME;return me?'ea_tour_done_'+me.id:null}
-function end(done){if(!T.on)return;T.on=false;try{localStorage.setItem(key(),'1')}catch(e){}removeEventListener('resize',place);removeEventListener('scroll',place,true);if(T.o)T.o.remove();T.o=null;setSb(false);try{showPage('dashboard')}catch(e){}}
+function end(done){if(!T.on)return;T.on=false;hush();try{localStorage.setItem(key(),'1')}catch(e){}removeEventListener('resize',place);removeEventListener('scroll',place,true);if(T.o)T.o.remove();T.o=null;setSb(false);try{showPage('dashboard')}catch(e){}}
 function start(){if(T.on||!window.EA_ME)return;T.on=true;T.o=build();addEventListener('resize',place);addEventListener('scroll',place,true);step(0,1)}
 window.eaTour=start;
 function ready(){var a=$('eaAuth');return window.EA_ME&&(!a||!vis(a))&&document.visibilityState=='visible'&&!document.querySelector('.qr-so,.ea-pf,.dl-o')}
@@ -5602,8 +5610,8 @@ function check(){if(checked||!ready())return;var k=key();if(!k)return;var done=n
   if(c&&Date.now()-c<7*864e5){setTimeout(function(){if(ready())start();else checked=false},1800)}else{try{localStorage.setItem(k,'1')}catch(e){}}},function(){checked=false})}
 setInterval(check,1500);
 function inject(){var pg=$('page-profil');if(!pg||$('trCard')||!window.EA_ME)return;var c=document.createElement('div');c.className='card';c.id='trCard';c.style.marginBottom='16px';
- c.innerHTML='<h3 style="margin:0">Site tanıtımı</h3><p class="muted" style="margin:6px 0 10px;font-size:13px">Bilge sitenin bölümlerini adım adım tekrar göstersin.</p><button type="button" class="btn light small" id="trAgain">Tanıtımı tekrar izle</button>';
- var a=$('qrCard')||$('v3Fs')||pg.querySelector('.page-head');a?a.after(c):pg.prepend(c);$('trAgain').onclick=start}
+ c.innerHTML='<h3 style="margin:0">Site tanıtımı</h3><p class="muted" style="margin:6px 0 10px;font-size:13px">Bilge sitenin bölümlerini adım adım tekrar göstersin.</p><div class="tr-row"><button type="button" class="btn light small" id="trAgain">Tanıtımı tekrar izle</button><label class="tr-vl">Bilge’nin sesi <select id="trVoice"><option value="fahrettin">Ses 1</option><option value="fettah">Ses 2</option></select></label><button type="button" class="btn light small" id="trTry">Dinle</button></div>';
+ var a=$('qrCard')||$('v3Fs')||pg.querySelector('.page-head');a?a.after(c):pg.prepend(c);$('trAgain').onclick=start;$('trVoice').value=voice();$('trVoice').onchange=function(){try{localStorage.setItem('ea_tour_voice',this.value)}catch(e){}};$('trTry').onclick=function(){var a=new Audio('tour/'+voice()+'/0.mp3');a.play().catch(function(){})}}
 setInterval(inject,1000);
 })();
 </script>
@@ -5623,6 +5631,11 @@ setInterval(inject,1000);
 .tr-n{margin-right:auto;flex:0 1 70px;height:5px;border-radius:3px;background:#ffffff22;overflow:hidden}.tr-n:empty{background:none}.tr-n i{display:block;height:100%;background:#ffd166;border-radius:3px;transition:width .3s}
 .tr-sk{background:none;border:0;color:inherit;opacity:.7;font:600 13px inherit;cursor:pointer;padding:6px 4px;text-decoration:underline}
 .tr-dots{display:none}
+.tr-snd{margin-left:auto;flex:0 0 38px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line,#ffffff30);background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer}
+.tr-snd .x{display:none}.tr-snd.off .x{display:inline}.tr-snd.off .w{display:none}.tr-snd.off{opacity:.6}
+.tr-bot.talk svg{animation:trtalk .5s ease-in-out infinite alternate;transform-origin:50% 90%}
+@keyframes trtalk{to{transform:translateY(-2px) rotate(-3deg) scale(1.04)}}
+.tr-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.tr-vl{display:inline-flex;align-items:center;gap:6px;font-size:13px}.tr-vl select{padding:6px 8px;border-radius:10px}
 @media (prefers-reduced-motion:reduce){.tr-hole,.tr-b{transition:none;animation:none}.tr-b.in{animation:none}}
 </style>
 </body></html>
