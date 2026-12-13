@@ -5603,7 +5603,8 @@ function key(){var me=window.EA_ME;return me?'ea_tour_done_'+me.id:null}
 function end(done){if(!T.on)return;T.on=false;hush();try{localStorage.setItem(key(),'1')}catch(e){}removeEventListener('resize',place);removeEventListener('scroll',place,true);if(T.o)T.o.remove();T.o=null;setSb(false);try{showPage('dashboard')}catch(e){}}
 function start(){if(T.on||!window.EA_ME)return;T.on=true;T.o=build();addEventListener('resize',place);addEventListener('scroll',place,true);step(0,1)}
 window.eaTour=start;
-function ready(){var a=$('eaAuth');return window.EA_ME&&(!a||!vis(a))&&document.visibilityState=='visible'&&!document.querySelector('.qr-so,.ea-pf,.dl-o')}
+var GONE=0;function opened(){if(document.getElementById('fxSplash')||document.getElementById('preBlack')||document.querySelector('.login.show,.lg-o')){GONE=0;return false}if(!GONE)GONE=Date.now();return Date.now()-GONE>=4000}
+function ready(){var a=$('eaAuth');return window.EA_ME&&opened()&&(!a||!vis(a))&&document.visibilityState=='visible'&&!document.querySelector('.qr-so,.ea-pf,.dl-o')}
 var checked=false;
 function check(){if(checked||!ready())return;var k=key();if(!k)return;var done=null;try{done=localStorage.getItem(k)}catch(e){}if(done){checked=true;return}
  var S2=window.EA_SB;if(!S2)return;checked=true;S2.from('profiles').select('created_at').eq('id',window.EA_ME.id).maybeSingle().then(function(r){var c=r&&r.data&&Date.parse(r.data.created_at);
