@@ -5542,4 +5542,87 @@ setInterval(function(){injectLogin();injectProfile()},800);injectLogin();
 .qr-cf{text-align:center;padding:6px 4px}.qr-cf p{margin:6px 0}
 .qr-cb{display:flex;gap:8px;margin-top:14px}.qr-cb .btn{flex:1;justify-content:center}
 </style>
+<script id="eaTour">
+(function(){
+function $(i){return document.getElementById(i)}
+function E(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function navA(pg,txt){var L=[].slice.call(document.querySelectorAll('.nav a[data-page="'+pg+'"]'));if(txt)L=L.filter(function(a){return a.textContent.indexOf(txt)>-1});return L[0]||null}
+function vis(e){if(!e)return false;var c=getComputedStyle(e);if(c.display=='none'||c.visibility=='hidden')return false;var r=e.getBoundingClientRect();return r.width>0&&r.height>0}
+function sbOpen(){var sb=document.querySelector('.sidebar');if(!sb)return true;var r=sb.getBoundingClientRect();return r.right>40&&r.left>-20}
+function mt(){var m=document.querySelector('.menu-toggle');return m&&vis(m)?m:null}
+function setSb(open){var m=mt();if(!m)return Promise.resolve();if(sbOpen()===open)return Promise.resolve();m.click();return new Promise(function(r){setTimeout(r,380)})}
+function nm(){var me=window.EA_ME||{};var n=String(me.name||'');if(!n||n.indexOf('@')>-1)n=me.username||'';return n.split(' ')[0]}
+var S=[
+ {c:1,t:function(){return 'Merhaba'+(nm()?' '+E(nm()):'')+'! Ben <b>Bilge</b>.'},b:'Enesler Akademi’ye hoş geldin. Sana siteyi bir dakikada gezdireyim; neyin nerede olduğunu göstereceğim.',go:'Başlayalım'},
+ {pg:'dashboard',el:function(){return $('ptDash')},t:'Genel Bakış',b:'Burası ana sayfan. Puanını ve profil çerçeveni burada görürsün. Okudukça, oynadıkça ve test çözdükçe puan toplar, yeni çerçeveler açarsın.'},
+ {sb:0,el:function(){return mt()},t:'Menü',b:'Bütün bölümler bu menüde. Dokununca yan panel açılır; şimdi birlikte bakalım.'},
+ {sb:1,el:function(){return navA('akademi','Okuma')},t:'Buradan başla: Okuma Kütüphanesi',b:'A0’dan C1’e kadar harekeli diyaloglar, Türkçe çevirileri, sesli okuma ve alıştırmalar. Yeni başlıyorsan ilk durağın burası.'},
+ {sb:1,el:function(){return navA('akademi','Çeviri')},t:'Arapça–Türkçe Çeviri',b:'İstediğin cümleyi Arapça ile Türkçe arasında harekeli olarak çevirir.'},
+ {sb:1,el:function(){return navA('mushaf')},t:'Kur’an Okuma Alanı',b:'Sureleri fihristten bul, oku ve dinle. Elif Ba ile harflerden başlayabilirsin.'},
+ {sb:1,el:function(){return navA('oyunlar')},t:'Oyunlar',b:'Kaydır, Tabu ve diğer oyunlarla oynarken kelime öğren, puan kazan.'},
+ {sb:1,el:function(){return navA('sosyal')},t:'Ödevler ve Arkadaşlar',b:'Öğretmeninin verdiği ödevler, takip istekleri, arkadaşını dürtme ve Kelime Düellosu burada.'},
+ {sb:1,el:function(){return navA('sohbet')},t:'Sınıf Sohbeti',b:'Sınıf koduyla katıldığın grupta öğretmeninle ve sınıf arkadaşlarınla yazışırsın.'},
+ {sb:1,el:function(){return navA('portfolio')},t:'Portfolyo ve Liderlik',b:'Çalışmaların, sınavların ve Liderlik Tablosu’ndaki sıran burada.'},
+ {sb:0,el:function(){var n=$('nuri');return n&&!n.hidden&&vis(n)?n:null},t:'Bana her zaman sorabilirsin',b:'Takıldığın her yerde bu düğmeye dokun; Arapça, Kur’an ya da site hakkında ne sorarsan yardım ederim.'},
+ {sb:0,el:function(){return $('thBtn')},t:'Renk teması',b:'Sitenin renklerini buradan değiştirebilirsin.'},
+ {sb:0,el:function(){return $('avatar')},t:'Profilin',b:'Profil ve Ayarlar’da çerçeveni seçer, bildirimleri açar, başka bir cihazı QR kodla hesabına bağlarsın.'},
+ {c:1,sb:0,pg:'dashboard',t:'Hazırsın!',b:'Hepsi bu kadar. İyi çalışmalar! Bu tanıtımı istediğin zaman Profil ve Ayarlar sayfasından tekrar izleyebilirsin.',go:'Bitir'}
+];
+var T={i:0,o:null,on:false};
+function bot(){var s=document.querySelector('#nuriGo svg');return s?s.outerHTML:''}
+function build(){var o=document.createElement('div');o.id='eaTourO';o.className='tr-o';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Site tanıtımı');
+ o.innerHTML='<div class="tr-hole" aria-hidden="true"></div><div class="tr-b" tabindex="-1"><div class="tr-hd"><span class="tr-bot" aria-hidden="true">'+bot()+'</span><div class="tr-tt"></div></div><div class="tr-tx"></div><div class="tr-ft"><span class="tr-dots" aria-hidden="true"></span><span class="tr-n"></span><button type="button" class="tr-sk">Atla</button><button type="button" class="btn small light tr-pv">Geri</button><button type="button" class="btn small tr-nx">İleri</button></div></div>';
+ document.body.appendChild(o);o.querySelector('.tr-nx').onclick=function(){step(T.i+1,1)};o.querySelector('.tr-pv').onclick=function(){step(T.i-1,-1)};o.querySelector('.tr-sk').onclick=end;
+ o.addEventListener('keydown',function(e){if(e.key=='Escape')end();else if(e.key=='ArrowRight')step(T.i+1,1);else if(e.key=='ArrowLeft'&&T.i>0)step(T.i-1,-1)});return o}
+function place(){if(!T.on)return;var o=T.o,st=S[T.i],h=o.querySelector('.tr-hole'),b=o.querySelector('.tr-b'),el=st.c?null:st._el;
+ var W=innerWidth,H=innerHeight,bw=Math.min(360,W-24);b.style.width=bw+'px';
+ if(!el){h.style.cssText='left:50%;top:50%;width:0;height:0;opacity:0';b.style.left=(W-bw)/2+'px';b.style.top=Math.max(12,(H-b.offsetHeight)/2)+'px';o.classList.add('dim');return}
+ o.classList.remove('dim');var r=el.getBoundingClientRect(),pd=6,x=Math.max(4,r.left-pd),y=Math.max(4,r.top-pd),w=Math.min(W-8,r.width+pd*2),hh=Math.min(H-8,r.height+pd*2);
+ h.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+hh+'px;opacity:1';
+ var bh=b.offsetHeight,below=y+hh+12,top;top=(below+bh<H-8)?below:(y-12-bh>8?y-12-bh:Math.max(8,H-bh-8));
+ var left=Math.min(Math.max(12,x+w/2-bw/2),W-bw-12);b.style.left=left+'px';b.style.top=top+'px'}
+function step(i,dir){if(i<0)return;if(i>=S.length)return end(true);T.i=i;var st=S[i];
+ var pr=Promise.resolve();if(st.pg&&window.showPage){try{showPage(st.pg)}catch(e){}pr=new Promise(function(r){setTimeout(r,250)})}
+ if(st.sb!=null)pr=pr.then(function(){return setSb(!!st.sb)});
+ pr.then(function(){if(!T.on)return;var el=st.el?st.el():null;
+  if(!st.c&&(!el||!vis(el))){return step(i+(dir||1),dir||1)}
+  st._el=el;if(el)try{el.scrollIntoView({block:'center',inline:'nearest'})}catch(e){}
+  setTimeout(function(){if(!T.on||T.i!==i)return;var o=T.o;o.querySelector('.tr-tt').innerHTML=typeof st.t=='function'?st.t():E(st.t);o.querySelector('.tr-tx').textContent=st.b;
+   o.querySelector('.tr-n').innerHTML=st.c?'':'<i style="width:'+Math.round(i/(S.length-1)*100)+'%"></i>';
+   o.querySelector('.tr-nx').textContent=st.go||'İleri';o.querySelector('.tr-pv').hidden=i===0||!!st.go;o.querySelector('.tr-sk').hidden=i===S.length-1;
+   var b=o.querySelector('.tr-b');b.classList.remove('in');void b.offsetWidth;b.classList.add('in');place();o.querySelector('.tr-nx').focus()},el?260:0)})}
+function key(){var me=window.EA_ME;return me?'ea_tour_done_'+me.id:null}
+function end(done){if(!T.on)return;T.on=false;try{localStorage.setItem(key(),'1')}catch(e){}removeEventListener('resize',place);removeEventListener('scroll',place,true);if(T.o)T.o.remove();T.o=null;setSb(false);try{showPage('dashboard')}catch(e){}}
+function start(){if(T.on||!window.EA_ME)return;T.on=true;T.o=build();addEventListener('resize',place);addEventListener('scroll',place,true);step(0,1)}
+window.eaTour=start;
+function ready(){var a=$('eaAuth');return window.EA_ME&&(!a||!vis(a))&&document.visibilityState=='visible'&&!document.querySelector('.qr-so,.ea-pf,.dl-o')}
+var checked=false;
+function check(){if(checked||!ready())return;var k=key();if(!k)return;var done=null;try{done=localStorage.getItem(k)}catch(e){}if(done){checked=true;return}
+ var S2=window.EA_SB;if(!S2)return;checked=true;S2.from('profiles').select('created_at').eq('id',window.EA_ME.id).maybeSingle().then(function(r){var c=r&&r.data&&Date.parse(r.data.created_at);
+  if(c&&Date.now()-c<7*864e5){setTimeout(function(){if(ready())start();else checked=false},1800)}else{try{localStorage.setItem(k,'1')}catch(e){}}},function(){checked=false})}
+setInterval(check,1500);
+function inject(){var pg=$('page-profil');if(!pg||$('trCard')||!window.EA_ME)return;var c=document.createElement('div');c.className='card';c.id='trCard';c.style.marginBottom='16px';
+ c.innerHTML='<h3 style="margin:0">Site tanıtımı</h3><p class="muted" style="margin:6px 0 10px;font-size:13px">Bilge sitenin bölümlerini adım adım tekrar göstersin.</p><button type="button" class="btn light small" id="trAgain">Tanıtımı tekrar izle</button>';
+ var a=$('qrCard')||$('v3Fs')||pg.querySelector('.page-head');a?a.after(c):pg.prepend(c);$('trAgain').onclick=start}
+setInterval(inject,1000);
+})();
+</script>
+<style id="eaTourCss">
+.tr-o{position:fixed;inset:0;z-index:2147483100}
+.tr-hole{position:fixed;border-radius:14px;box-shadow:0 0 0 9999px rgba(0,0,0,.66),0 0 0 3px #ffd166,0 0 22px 6px rgba(255,209,102,.55);transition:all .32s ease;pointer-events:none;animation:trp 1.6s ease-in-out infinite}
+.tr-o.dim{background:rgba(0,0,0,.66)}
+@keyframes trp{50%{box-shadow:0 0 0 9999px rgba(0,0,0,.66),0 0 0 3px #ffd166,0 0 32px 10px rgba(255,209,102,.35)}}
+.tr-b{position:fixed;padding:16px;border-radius:20px;background:var(--card,#151515);color:var(--ink,#fff);border:1px solid var(--line,#ffffff30);box-shadow:0 18px 50px rgba(0,0,0,.5);transition:top .3s ease,left .3s ease;outline:none}
+.tr-b.in{animation:trin .28s ease}
+@keyframes trin{from{opacity:0;transform:translateY(8px) scale(.97)}}
+.tr-hd{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.tr-bot{flex:0 0 46px;width:46px;height:46px;display:grid;place-items:center}.tr-bot svg{width:46px;height:46px}
+.tr-tt{font-size:16.5px;font-weight:800;line-height:1.25}
+.tr-tx{font-size:14px;line-height:1.55;opacity:.92}
+.tr-ft{display:flex;align-items:center;gap:8px;margin-top:14px}
+.tr-n{margin-right:auto;flex:0 1 70px;height:5px;border-radius:3px;background:#ffffff22;overflow:hidden}.tr-n:empty{background:none}.tr-n i{display:block;height:100%;background:#ffd166;border-radius:3px;transition:width .3s}
+.tr-sk{background:none;border:0;color:inherit;opacity:.7;font:600 13px inherit;cursor:pointer;padding:6px 4px;text-decoration:underline}
+.tr-dots{display:none}
+@media (prefers-reduced-motion:reduce){.tr-hole,.tr-b{transition:none;animation:none}.tr-b.in{animation:none}}
+</style>
 </body></html>
