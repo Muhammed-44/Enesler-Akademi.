@@ -5393,19 +5393,25 @@ fix();setInterval(fix,800);
 </script>
 <script id="eaLook">
 (function(){
-var C={},Q={},busy=false,noCol=false,last=null,lookOK=true;
+var C={},Q={},busy=false,noCol=false,noPh=false,last=null,lookOK=true,phOK=true,phLast=null,phPulled=false;
+var PHRX=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/;
+function okPh(v){return typeof v=='string'&&v.length<=60000&&PHRX.test(v)}
+function regAll(){try{return JSON.parse(localStorage.getItem('enesler_users')||'{}')}catch(e){return {}}}
+function myLocalPh(){var c=localStorage.getItem('enesler_current_user'),u=regAll()[c]||{};return okPh(u.photo)?u.photo:''}
 function E(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function dn(u){var n=String(u&&u.name||'');return (!n||n.indexOf('@')>-1)?(u&&u.username||'Öğrenci'):n}
 function sb(){return window.EA_SB}
 function fetchQ(){if(busy||!sb()||!window.EA_ME)return;var ids=Object.keys(Q).slice(0,100);if(!ids.length)return;busy=true;ids.forEach(function(k){delete Q[k]});
- var cols='id,username,name,cls,points,role'+(noCol?'':',frame,nframe');
+ var cols='id,username,name,cls,points,role'+(noCol?'':',frame,nframe')+(noPh?'':',photo');
  sb().from('profiles').select(cols).in('id',ids).then(function(r){busy=false;
-  if(r.error){if(!noCol&&/frame/.test(r.error.message||'')){noCol=true;ids.forEach(function(k){Q[k]=1});return}ids.forEach(function(k){C[k]=C[k]||{id:k}});return}
+  if(r.error){if(!noPh&&/photo/.test(r.error.message||'')){noPh=true;ids.forEach(function(k){Q[k]=1});return}if(!noCol&&/frame/.test(r.error.message||'')){noCol=true;ids.forEach(function(k){Q[k]=1});return}ids.forEach(function(k){C[k]=C[k]||{id:k}});return}
   (r.data||[]).forEach(function(u){C[u.id]=u});ids.forEach(function(k){C[k]=C[k]||{id:k}});paint()},function(){busy=false})}
 function frOf(u){var f=u&&u.frame;if(!f)f=(u&&u.role=='teacher')?'tea':'stu';return f}
 function paint(root){(root||document).querySelectorAll('[data-lk]').forEach(function(e){var id=e.getAttribute('data-lk'),u=C[id];if(!u){Q[id]=1;return}
   var me=window.EA_ME&&window.EA_ME.id==id,f=frOf(u);if(me){var a=document.getElementById('avatar'),m=a&&a.className.match(/\bfr-(\w+)/);if(m)f=m[1]}
-  var nc='avatar ea-av fr fr-'+f+(e.classList.contains('lb-av')?' lb-av':'');if(e.className!==nc)e.className=nc;
+  var ph=me?myLocalPh()||(okPh(u.photo)?u.photo:''):(okPh(u.photo)?u.photo:'');
+  var nc='avatar ea-av fr fr-'+f+(e.classList.contains('lb-av')?' lb-av':'')+(ph?' ph':'');if(e.className!==nc)e.className=nc;
+  var bg=ph?'url("'+ph+'")':'';if(e.__bg!==bg){e.__bg=bg;e.style.backgroundImage=bg}
   var ini=E((u.username?dn(u):(e.getAttribute('data-ln')||'?')).charAt(0).toUpperCase());if(e.innerHTML!==ini)e.innerHTML=ini});
  (root||document).querySelectorAll('[data-lkn]').forEach(function(e){var id=e.getAttribute('data-lkn'),u=C[id];if(!u){Q[id]=1;return}if(!u.username)return;
   var nf=e.hasAttribute('data-nf')&&u.nframe,h=nf?'<span class="nf nf-'+E(nf)+' ea-nf">'+E(dn(u))+'</span>':E(dn(u));if(e.innerHTML!==h)e.innerHTML=h});
@@ -5414,6 +5420,12 @@ window.eaLook={pop:pop,get:function(id){return C[id]},paint:paint,dn:dn};
 function sync(){var S=sb(),ME=window.EA_ME;if(!S||!ME||!lookOK)return;var a=document.getElementById('avatar'),n=document.getElementById('sbName');
  var f=(a&&(a.className.match(/\bfr-(\w+)/)||[])[1])||'',nf=(n&&(n.className.match(/\bnf-(\w+)/)||[])[1])||'',k=f+'|'+nf;if(k===last||!f)return;last=k;
  S.rpc('set_my_look',{f:f,nf:nf}).then(function(r){if(r.error){if(r.error.code=='PGRST202'||/set_my_look/.test(r.error.message||''))lookOK=false;else last=null;return}C[ME.id]=Object.assign(C[ME.id]||{id:ME.id},{frame:f,nframe:nf||null});paint()})}
+function phSync(){var S=sb(),ME=window.EA_ME;if(!S||!ME||!phOK||noPh)return;var loc=myLocalPh(),srv=C[ME.id]&&C[ME.id].username?(C[ME.id].photo||''):null;
+ if(srv===null){Q[ME.id]=1;return}
+ if(!loc&&srv&&!phPulled){phPulled=true;try{var c=localStorage.getItem('enesler_current_user'),r=regAll();if(r[c]&&okPh(srv)){r[c].photo=srv;localStorage.setItem('enesler_users',JSON.stringify(r));['avatar','sbAv'].forEach(function(i){var a=document.getElementById(i);if(a){a.classList.add('ph');a.style.backgroundImage='url("'+srv+'")'}})}}catch(e){}phLast=srv;return}
+ phPulled=true;var k=loc.length+':'+loc.slice(-40);if(loc===srv){phLast=k;return}if(k===phLast)return;phLast=k;
+ S.rpc('set_my_photo',{p:loc}).then(function(r){if(r.error){if(r.error.code=='PGRST202'||/set_my_photo/.test(r.error.message||''))phOK=false;else phLast=null;return}C[ME.id].photo=loc||null;paint()})}
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#pmDel')){phPulled=true;setTimeout(function(){phLast=null;phSync()},50)}},true);
 function T(m){try{(window.toast||alert)(m)}catch(e){}}
 function pop(id,tries){var u=C[id];if(!u||!u.username){if((tries||0)<8){Q[id]=1;fetchQ();setTimeout(function(){pop(id,(tries||0)+1)},250)}return}
  var ME=window.EA_ME||{},mine=id==ME.id,x=document.getElementById('eaPf');if(x)x.remove();x=document.createElement('div');x.id='eaPf';x.className='ea-pf';x.setAttribute('role','dialog');x.setAttribute('aria-modal','true');x.setAttribute('aria-label',dn(u)+' profili');
@@ -5435,7 +5447,7 @@ function pop(id,tries){var u=C[id];if(!u||!u.username){if((tries||0)<8){Q[id]=1;
 document.addEventListener('click',function(e){var b=e.target.closest('[data-pf]');if(b){e.preventDefault();pop(b.getAttribute('data-pf'))}});
 var mo=new MutationObserver(function(){clearTimeout(mo.t);mo.t=setTimeout(function(){paint()},120)});
 function boot(){if(document.body){mo.observe(document.body,{childList:true,subtree:true});paint()}}
-boot();setInterval(function(){sync();paint()},3000);
+boot();setInterval(function(){sync();phSync();paint()},3000);
 })();
 </script>
 <style id="eaLookCss">
@@ -5674,4 +5686,12 @@ html[data-tema=beyaz] .fri.lk small,.tema-acik .fri.lk small{background:#e9efec;
 .v3-pfn,[data-pf]{cursor:pointer}
 #v3FrRes .v3-fst{font-weight:600;opacity:.9}
 </style>
+<style id="eaPhGuard">
+.ea-av,.ea-pf .ea-pfa,.avatar.ph{-webkit-touch-callout:none!important;-webkit-user-select:none!important;user-select:none!important;-webkit-user-drag:none!important}
+</style>
+<script id="eaPhGuardJs">
+(function(){function bad(t){return t&&t.closest&&t.closest('.ea-av,.ea-pf .ea-pfc,.v3-avb,.v3-avw')}
+document.addEventListener('contextmenu',function(e){if(bad(e.target))e.preventDefault()},true);
+document.addEventListener('dragstart',function(e){if(bad(e.target))e.preventDefault()},true);})();
+</script>
 </body></html>
