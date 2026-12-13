@@ -5161,7 +5161,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
    m.onclick=function(e){if(e.target===m||e.target.classList.contains('eo-x'))m.remove()};document.body.appendChild(m);
    m.querySelector('#v3Bg').onclick=function(){var r=m.querySelector('#v3Br').value.trim(),d=+m.querySelector('#v3Bd').value;if(r.length<3){T('Gerekçe yaz');return}this.disabled=true;
     sb.rpc('admin_ban',{uid:id,days:d,why:r}).then(function(x){if(x.error){T('Banlanamadı: '+(x.error.message||''));m.querySelector('#v3Bg').disabled=false;return}T('@'+u.username+' '+d+' gün banlandı');m.remove();load()})}}
-  function load(){return sb.rpc('admin_users').then(function(r){if(r.error){$('v3U').innerHTML='<p class="muted">Yüklenemedi: '+E(r.error.message)+'</p>';return}U=r.data||[];draw()})}
+  function load(){return sb.rpc('admin_users').then(function(r){if(r.error){$('v3U').innerHTML='<p class="muted">Yüklenemedi: '+E(r.error.message)+'</p>';return}U=r.data||[];window.EA_ADM_U=U;draw()})}
   window.EA_ADM_LOAD=load;$('v3Q').oninput=function(){q=this.value;draw()};$('v3F').onchange=draw;
   var sp=window.showPage;window.showPage=function(id){var x=sp.apply(this,arguments);if(id=='yonetim')load();return x};
   if(location.hash=='#yonetim')showPage('yonetim')}
@@ -5911,7 +5911,7 @@ function $(i){return document.getElementById(i)}
 function E(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function T(m){try{toast(m)}catch(e){alert(m)}}
 function fdt(d){try{return new Date(d).toLocaleString('tr-TR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return ''}}
-var ACT={ban:'banladı',unban:'banını kaldırdı',admin_add:'yönetici yaptı',admin_remove:'yöneticilikten çıkardı',rename:'kullanıcı adını değiştirdi',follow_remove:'takibini kaldırdı',msg_delete:'mesajını herkesten sildi',site_edit:'sitede bir yazıyı değiştirdi',site_reset:'sitede bir yazıyı orijinaline döndürdü'};
+var ACT={ban:'banladı',unban:'banını kaldırdı',admin_add:'yönetici yaptı',admin_remove:'yöneticilikten çıkardı',rename:'kullanıcı adını değiştirdi',follow_remove:'takibini kaldırdı',msg_delete:'mesajını herkesten sildi',mail:'e-posta gönderdi',site_edit:'sitede bir yazıyı değiştirdi',site_reset:'sitede bir yazıyı orijinaline döndürdü'};
 var ERR={EA_USERNAME_TAKEN:'Bu kullanıcı adı alınmış.',EA_USERNAME_FORMAT:'Kullanıcı adı 3–20 karakter olmalı (harf, rakam, nokta, alt çizgi).',EA_ADMIN_TARGET:'Bu hesaba bu işlem yapılamaz.',EA_NOT_SUPER:'Bu işlem için yetkin yok.'};
 function em(r){var m=(r&&r.error&&r.error.message)||'';for(var k in ERR)if(m.indexOf(k)>-1)return ERR[k];if(/Could not find|PGRST202/.test(m))return 'Önce v15a, v15b ve v15c kurulmalı.';return 'İşlem yapılamadı.'}
 function sb(){return window.EA_SB}
@@ -5919,7 +5919,7 @@ function reload(){if(window.EA_ADM_LOAD)window.EA_ADM_LOAD();logLoad()}
 window.EA_SUPBTN=function(u){if(u.is_super)return '<small class="muted" style="align-self:center">Bu hesap</small>';
  return '<div class="sp-b">'+(u.ban_until?'<button class="btn light small" data-ub="'+u.id+'">Banı kaldır</button>':'<button class="btn small" data-bn="'+u.id+'">Banla</button>')+
  (u.admin?'<button class="btn light small" data-sa="'+u.id+'" data-v="0">Yöneticilikten çıkar</button>':'<button class="btn light small" data-sa="'+u.id+'" data-v="1">Yönetici yap</button>')+
- '<button class="btn light small" data-rn="'+u.id+'" data-un="'+E(u.username)+'">Adı değiştir</button><button class="btn light small" data-fl="'+u.id+'" data-un="'+E(u.username)+'">Takipler</button></div>'};
+ '<button class="btn light small" data-ml="'+E(u.username)+'">E-posta</button><button class="btn light small" data-rn="'+u.id+'" data-un="'+E(u.username)+'">Adı değiştir</button><button class="btn light small" data-fl="'+u.id+'" data-un="'+E(u.username)+'">Takipler</button></div>'};
 function modal(h){var m=document.createElement('div');m.className='eo-m';m.innerHTML='<div class="eo-mc"><button class="eo-x" type="button" aria-label="Kapat">×</button>'+h+'</div>';document.body.appendChild(m);m.querySelector('.eo-x').onclick=function(){m.remove()};m.onclick=function(e){if(e.target===m)m.remove()};return m}
 document.addEventListener('click',function(e){if(!window.EA_SUPER)return;var b=e.target.closest('#page-yonetim [data-sa],#page-yonetim [data-rn],#page-yonetim [data-fl]');if(!b)return;e.preventDefault();var id=b.dataset.sa||b.dataset.rn||b.dataset.fl;
  if(b.dataset.sa){var on=b.dataset.v=='1';if(!confirm(on?'Bu kullanıcı yönetici yapılsın mı?':'Bu kullanıcı yöneticilikten çıkarılsın mı?'))return;b.disabled=true;
@@ -5937,8 +5937,26 @@ function logCard(){var pg=$('page-yonetim');if(!pg||$('admLog'))return;var c=doc
  c.innerHTML='<h2 style="margin:0 0 4px;font-size:18px">İşlem kaydı</h2><p class="muted" style="margin:0 0 12px">Yöneticilerin yaptığı ban, yönetici atama, kullanıcı adı değiştirme, takip ve mesaj silme işlemleri. Bütün yöneticiler görür.</p><div id="admLogL"><p class="muted">Yükleniyor…</p></div>';
  var fb=$('fbAdm');if(fb&&fb.parentNode===pg)pg.insertBefore(c,fb);else pg.appendChild(c)}
 function logLoad(){var w=$('admLogL');if(!w||!sb())return;sb().rpc('admin_log_list').then(function(r){if(r.error){w.innerHTML='<p class="muted">'+(/Could not find|PGRST202/.test(r.error.message||'')?'İşlem kaydı için v15a, v15b ve v15c kurulmalı.':'Yüklenemedi.')+'</p>';return}var L=r.data||[];
- w.innerHTML=L.length?L.map(function(x){return '<div class="sp-lg"><div><b>@'+E(x.actor_name||'?')+'</b>'+(x.actor_super?' <span class="v3-badge">Admin</span>':'')+' · @'+E(x.target_name||'?')+' '+E(ACT[x.action]||x.action)+(x.detail?'<br><small class="muted">'+E(x.detail)+'</small>':'')+'</div><small class="muted">'+E(fdt(x.created_at))+'</small></div>'}).join(''):'<p class="muted">Henüz işlem yok.</p>'})}
-var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='yonetim'){logCard();logLoad()}return x};
+ w.innerHTML=L.length?L.map(function(x){return '<div class="sp-lg"><div><b>@'+E(x.actor_name||'?')+'</b>'+(x.actor_super?' <span class="v3-badge">Admin</span>':'')+(x.target_name?' · @'+E(x.target_name):'')+' '+E(ACT[x.action]||x.action)+(x.detail?'<br><small class="muted">'+E(x.detail)+'</small>':'')+'</div><small class="muted">'+E(fdt(x.created_at))+'</small></div>'}).join(''):'<p class="muted">Henüz işlem yok.</p>'})}
+var MERR={not_super:'Bu işlem için yetkin yok.',no_smtp:'Gönderici e-posta ayarlanmamış (SMTP_USER ve SMTP_PASS).',sender_private:'Gönderici olarak kişisel adres kullanılamaz; ayrı bir Gmail hesabı ayarla.',too_fast:'Az önce e-posta gönderdin, 1 dakika bekle.',no_recipients:'Alıcı bulunamadı.',too_many:'Bir seferde en fazla 450 kişiye gönderilebilir.',smtp_auth:'Gmail girişi reddedildi; uygulama şifresini kontrol et.',empty:'Konu ve mesajı yaz.',no_users:'Kullanıcı adı yaz.'};
+function mailCard(){var pg=$('page-yonetim');if(!pg||!window.EA_SUPER||$('spMail'))return;var c=document.createElement('div');c.className='card';c.id='spMail';c.style.marginTop='16px';
+ c.innerHTML='<h2 style="margin:0 0 4px;font-size:18px">E-posta gönder</h2><p class="muted" style="margin:0 0 12px">E-postalar <b>Enesler Akademi</b> adıyla gider; alıcılar birbirinin adresini görmez. Kişisel e-posta adresin görünmez.</p>'+
+ '<div class="field"><label for="spMs">Kime</label><select id="spMs"><option value="all">Herkes</option><option value="students">Öğrenciler</option><option value="teachers">Öğretmenler</option><option value="admins">Yöneticiler</option><option value="users">Seçtiğim kullanıcılar</option></select></div>'+
+ '<div class="field" id="spMuW" hidden><label for="spMu">Kullanıcı adları (virgülle ayır)</label><input id="spMu" placeholder="ali, TahaK"></div>'+
+ '<div class="field"><label for="spMj">Konu</label><input id="spMj" maxlength="120"></div><div class="field"><label for="spMb">Mesaj</label><textarea id="spMb" rows="6" maxlength="5000"></textarea></div><button class="btn" id="spMg" type="button">Gönder</button>';
+ var lg=$('admLog');if(lg&&lg.parentNode===pg)pg.insertBefore(c,lg);else pg.appendChild(c);
+ $('spMs').onchange=function(){$('spMuW').hidden=this.value!='users'};
+ $('spMg').onclick=function(){var g=this,sc=$('spMs').value,sj=$('spMj').value.trim(),bd=$('spMb').value.trim(),ids=[],U=window.EA_ADM_U||[];
+  if(sj.length<2||bd.length<2)return T('Konu ve mesajı yaz.');
+  if(sc=='users'){var miss=[];$('spMu').value.split(/[,\s]+/).map(function(x){return x.replace(/^@/,'').toLowerCase()}).filter(Boolean).forEach(function(n){var u=U.filter(function(x){return (x.username||'').toLowerCase()==n})[0];if(u)ids.push(u.id);else miss.push(n)});
+   if(miss.length)return T('Bulunamadı: @'+miss.join(', @'));if(!ids.length)return T('Kullanıcı adı yaz.')}
+  var lbl={all:'herkese',students:'bütün öğrencilere',teachers:'bütün öğretmenlere',admins:'bütün yöneticilere',users:ids.length+' kullanıcıya'}[sc];
+  if(!confirm('E-posta '+lbl+' gönderilsin mi?'))return;g.disabled=true;g.textContent='Gönderiliyor…';
+  sb().functions.invoke('mail',{body:{scope:sc,uids:ids,subject:sj,body:bd}}).then(function(r){g.disabled=false;g.textContent='Gönder';var d=r&&r.data;
+   if(d&&d.ok){T(d.sent+' kişiye gönderildi');$('spMj').value='';$('spMb').value='';logLoad();return}
+   var p=r&&r.error&&r.error.context&&r.error.context.json?r.error.context.json():Promise.resolve(d||{});Promise.resolve(p).then(function(j){j=j||{};T(MERR[j.error]||(r&&r.error&&/404|Failed to send|not found/i.test(String(r.error.message||r.error))?'Önce mail fonksiyonu kurulmalı.':'Gönderilemedi.'))}).catch(function(){T('Gönderilemedi.')})},function(){g.disabled=false;g.textContent='Gönder';T('Gönderilemedi.')})}}
+document.addEventListener('click',function(e){var b=e.target.closest('#page-yonetim [data-ml]');if(!b||!window.EA_SUPER)return;e.preventDefault();mailCard();$('spMs').value='users';$('spMuW').hidden=false;$('spMu').value=b.dataset.ml;$('spMail').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){$('spMj').focus()},400)},true);
+var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='yonetim'){logCard();logLoad();mailCard()}return x};
 var NM='ENESLER AKADEMİ';function prof(me){try{var r=JSON.parse(localStorage.getItem('enesler_users')||'{}');if(me&&r[me]&&(r[me].n!==NM||r[me].cls!=='Admin')){r[me].n=NM;r[me].cls='Admin';localStorage.setItem('enesler_users',JSON.stringify(r))}}catch(e){}
  try{if(typeof data!='undefined'&&data.profile&&data.profile.name!==NM){data.profile.name=NM;data.profile.class='Admin';if(typeof save=='function')save()}}catch(e){}
  try{if(typeof refreshAll=='function')refreshAll()}catch(e){}
@@ -5948,7 +5966,7 @@ var NM='ENESLER AKADEMİ';function prof(me){try{var r=JSON.parse(localStorage.ge
 var tries=0;(function init(){var S=sb(),M=window.EA_ME;if(!S||!M||!M.id){if(++tries<90)setTimeout(init,1000);return}
  Promise.resolve(S.rpc('super_init')).then(function(r){var me='';try{me=localStorage.getItem('enesler_current_user')||''}catch(e){}
   if(!r||r.error||r.data!==true){try{if(localStorage.getItem('ea_allfr'))localStorage.removeItem('ea_allfr')}catch(e){}window.__ALLFR=false;return}
-  window.EA_SUPER=true;window.__ALLFR=true;try{if(me)localStorage.setItem('ea_allfr',me)}catch(e){}prof(me);
+  window.EA_SUPER=true;window.__ALLFR=true;try{if(me)localStorage.setItem('ea_allfr',me)}catch(e){}prof(me);if(document.getElementById('page-yonetim'))mailCard();
   var sub=document.querySelector('#page-yonetim .sub');if(sub)sub.textContent='Bütün kullanıcıları gör; banla, yönetici yap veya yöneticilikten çıkar, kullanıcı adını değiştir ve takipleri düzenle. Yaptığın işlemler aşağıdaki işlem kaydında bütün yöneticilere görünür.';
   if(window.EA_ADM_LOAD&&document.querySelector('#page-yonetim.active'))window.EA_ADM_LOAD()}).catch(function(){})})();
 var st=document.createElement('style');st.textContent='.sp-b{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:260px}.sp-fl h4{margin:12px 0 6px;font-size:14px}.sp-fr{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid rgba(127,127,127,.18)}.sp-lg{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid rgba(127,127,127,.18);font-size:14px;line-height:1.45}.sp-lg small{white-space:nowrap}@media(max-width:600px){.sp-b{max-width:none;justify-content:flex-start}.sp-lg{flex-direction:column;gap:2px}}';document.head.appendChild(st);
