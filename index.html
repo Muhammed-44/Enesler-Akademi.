@@ -2508,17 +2508,19 @@ function gen(x1,y1,x2,y2,d,w,o){
  gen(x1,y1,mx,my,d/2,w,o);gen(mx,my,x2,y2,d/2,w,o);
  if(w>1&&R()<.16){var a=Math.atan2(dy,dx)+(R()-.5)*1.5,bl=l*(.6+R()*.7);gen(mx,my,mx+Math.cos(a)*bl,my+Math.sin(a)*bl,d/2,w*.5,o)}
 }
+function zap(big){try{if(!snd||!anim||!unlocked||!AC||document.hidden)return;var t=AC.currentTime+.02;PN.pan.cancelScheduledValues(0);PN.pan.value=(R()-.5)*.8;for(var i=0;i<(big?14:7);i++)nz(t+R()*.25,.015+R()*.03,'highpass',3000+R()*5000,.6,.22+R()*.3,.001);tn(t,150,.3,.14,'sawtooth',40);nz(t+.1,big?3:1.6,'lowpass',200,.6,big?1:.5,.05,45)}catch(e){}}
+function shake(){try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var m=document.querySelector('.main')||document.body;m.animate([{transform:'translate(0,0)'},{transform:'translate(-4px,2px)'},{transform:'translate(4px,-2px)'},{transform:'translate(-2px,1px)'},{transform:'translate(0,0)'}],{duration:260})}catch(e){}}
 function elec(dt,el,s){
  var B=s.B=s.B||[],K=s.K=s.K||[];
  if(s.nx==null){s.nx=.1;s.n=0}
  if(el>=s.nx){var big=s.n<4&&el<2.6,sx=W*(.1+R()*.8),ex=sx+(R()-.5)*W*.3,ey=big?H*(.7+R()*.3):H*(.3+R()*.3),o=[];
   gen(sx,-10,ex,ey,(ey+10)*.3,big?3:1.7,o);B.push({o:o,t:0,L:big?.7:.45,big:big});
   for(var i=0;i<(big?22:9);i++){var an=-PI*R(),sp=120+R()*380;K.push({x:ex,y:ey,vx:Math.cos(an)*sp,vy:Math.sin(an)*sp,a:0,L:.3+R()*.5})}
-  s.n++;s.nx=el+(el<2.6?.35+R()*.35:3+R()*4.5)}
+  s.n++;s.nx=el+(el<2.6?.35+R()*.35:1.6+R()*2.8);if(el>=2.6&&R()<.45)big=true;if(el>=2.6){B[B.length-1].big=big;if(big)B[B.length-1].L=.7}zap(big||s.n<2);if(big)shake()}
  var fl=0;x.globalCompositeOperation='lighter';x.lineCap='round';x.lineJoin='round';
  each(B,function(b){b.t+=dt;var u=b.t/b.L;if(u>=1)return false;
   var on=u<.1||(u>.18&&u<.28),al=u<.1?1:u<.18?.25:u<.28?.95:Math.max(0,1-(u-.28)/.72)*.9;
-  fl=Math.max(fl,(on?1:.2*(1-u))*(b.big?.38:.1));
+  fl=Math.max(fl,(on?1:.2*(1-u))*(b.big?.55:.2));
   [[7,'rgba(0,140,255,.2)'],[3,'rgba(120,215,255,.55)'],[1,'rgba(255,255,255,1)']].forEach(function(p){x.strokeStyle=p[1];x.globalAlpha=al;b.o.forEach(function(g){x.lineWidth=g[4]*p[0];x.beginPath();x.moveTo(g[0],g[1]);x.lineTo(g[2],g[3]);x.stroke()})})});
  each(K,function(k){k.a+=dt;if(k.a>k.L)return false;k.vy+=700*dt;var px=k.x,py=k.y;k.x+=k.vx*dt;k.y+=k.vy*dt;x.globalAlpha=1-k.a/k.L;x.strokeStyle='#bff0ff';x.lineWidth=1.4;x.beginPath();x.moveTo(px,py);x.lineTo(k.x,k.y);x.stroke()});
  if(fl>.005){x.globalAlpha=1;x.fillStyle='rgba(170,225,255,'+fl+')';x.fillRect(0,0,W,H)}
@@ -2607,7 +2609,7 @@ function vdef(dt,el,s){
 var ENG={varsayilan:vdef,ates:fire,elektrik:elec,mavi:stars,gunbatimi:leaves,zumrut:flies,mor:motes,turkuaz:bubbles,seker:sprinkles};
 var th,el=0,last=0,ST={},unlocked=false,anim=true;try{anim=localStorage.getItem('enesler_fxanim2')==='1'}catch(e){}
 function loop(ts){requestAnimationFrame(loop);if(ts-last<32)return;var dt=Math.min(.05,(ts-last)/1000||0);last=ts;x.clearRect(0,0,W,H);if(!anim){cv.style.display='none';return}cv.style.display='';el+=dt;x.globalAlpha=1;x.globalCompositeOperation='source-over';var E=ENG[th];if(E)E(dt,el,ST)}
-function setTheme(n,play){th=n;FD=R()<.5?1:-1;ST={d:FD};el=0;if(play&&anim&&snd&&S[n]&&ac()){unlocked=true;PN.pan.cancelScheduledValues(0);PN.pan.value=0;S[n](AC.currentTime+.05)}}
+function setTheme(n,play){th=n;var aS=null,sS=null;try{aS=localStorage.getItem('enesler_fxanim2');sS=localStorage.getItem('enesler_fxsnd2')}catch(e){}if(aS===null)anim=(n==='elektrik');if(sS===null)snd=(n==='elektrik');FD=R()<.5?1:-1;ST={d:FD};el=0;if(play&&anim&&snd&&S[n]&&ac()){unlocked=true;PN.pan.cancelScheduledValues(0);PN.pan.value=0;S[n](AC.currentTime+.05)}}
 var o=ENT.apply;ENT.apply=function(){var p=ENT.cur();o.apply(this,arguments);if(ENT.cur()!==p)setTheme(ENT.cur(),true)};
 setTheme(ENT.cur(),false);requestAnimationFrame(loop);
 /* tarayıcı ilk dokunuşa kadar sesi engeller: ilk dokunuşta açılış efekti sesiyle tekrar oynar */
@@ -2649,12 +2651,12 @@ function paint(){['avatar','sbAv'].forEach(function(i){var e=document.getElement
 /* ---- profil sayfasındaki kart ---- */
 function card(){var pg=document.getElementById('page-profil');if(!pg)return;var c=document.getElementById('frCard');
  if(!c){c=document.createElement('div');c.className='card';c.id='frCard';c.style.marginBottom='16px';var h=pg.querySelector('.page-head');h?h.insertAdjacentElement('afterend',c):pg.prepend(c);
-  c.addEventListener('click',function(e){var b=e.target.closest('.fri');if(!b)return;var f=FR.filter(function(x){return x[0]==b.dataset.f})[0],P=total();if(!window.__PRODUCER&&f[0]=='tea'&&ROLE!='teacher')return toast('Öğretmen çerçevesini sadece öğretmenler kullanabilir');if(!window.__PRODUCER&&P<f[2])return toast(f[1]+' çerçevesi için '+(f[2]-P)+' puan daha gerekiyor');try{localStorage.setItem('enesler_frame_'+CUR,f[0])}catch(x){}paint();card();toast(f[1]+' çerçevesi seçildi')})}
+  c.addEventListener('click',function(e){var b=e.target.closest('.fri');if(!b)return;var f=FR.filter(function(x){return x[0]==b.dataset.f})[0],P=total();if(!window.__PRODUCER&&f[0]=='tea'&&ROLE!='teacher')return toast('Öğretmen çerçevesini sadece öğretmenler kullanabilir');if(!window.__PRODUCER&&P<f[2])return toast('Kilitli: '+f[1]+' çerçevesini açmak için '+(f[2]-P)+' puan daha gerekiyor (şu an '+P+' puanın var).');try{localStorage.setItem('enesler_frame_'+CUR,f[0])}catch(x){}paint();card();toast(f[1]+' çerçevesi seçildi')})}
  var P=total(),nx=window.__PRODUCER?undefined:FR.filter(function(x){return x[2]>P})[0],prev=0;FR.forEach(function(x){if(x[2]<=P)prev=Math.max(prev,x[2])});
  var cs=sel(),ini=(NAME||'Ö').charAt(0).toUpperCase();
  c.innerHTML='<h3>Puanım ve çerçevelerim</h3><p style="margin:4px 0 0"><b style="font-size:26px">'+P+'</b> puan'+(nx?' · sıradaki çerçeve: <b>'+nx[1]+'</b> ('+nx[2]+' puan)':' · tüm çerçeveler açıldı')+'</p>'+(nx?'<div class="frbar"><i style="width:'+Math.min(100,(P-prev)/(nx[2]-prev)*100)+'%"></i></div>':'')+
   '<p class="muted" style="font-size:12.5px;margin:10px 0 0">Ders, diyalog, kelime, dinleme/okuma süresi, Tabu ve sınavlar puan kazandırır. Öğrenci çerçevesi herkese açıktır, öğretmen çerçevesi yalnızca öğretmenlere özeldir; diğerleri puanla açılır.</p>'+
-  '<div class="frg">'+FR.map(function(x){var to=!window.__PRODUCER&&x[0]=='tea'&&ROLE!='teacher',lk=to||(!window.__PRODUCER&&P<x[2]);return '<button type="button" class="fri'+(lk?' lk':'')+(cs==x[0]?' on':'')+'" data-f="'+x[0]+'"><span class="avatar fr fr-'+x[0]+'">'+ini+'</span><b>'+x[1]+'</b><small>'+(to?'Sadece öğretmenler':lk?x[2]+' puan':(x[2]?'Açık':x[0]=='tea'?'Öğretmenlere özel':'Herkese açık'))+'</small></button>'}).join('')+'</div>'}
+  '<div class="frg">'+FR.map(function(x){var to=!window.__PRODUCER&&x[0]=='tea'&&ROLE!='teacher',lk=to||(!window.__PRODUCER&&P<x[2]);return '<button type="button" class="fri'+(lk?' lk':'')+(cs==x[0]?' on':'')+'" data-f="'+x[0]+'"><span class="avatar fr fr-'+x[0]+'">'+ini+'</span><b>'+x[1]+'</b><small>'+(to?'Sadece öğretmenler':lk?'Kilitli · '+x[2]+' puan':(x[2]?'Açık':x[0]=='tea'?'Öğretmenlere özel':'Herkese açık'))+'</small></button>'}).join('')+'</div>'}
 /* ---- yeni çerçeve açılınca haber ver ---- */
 function tick(){who();paint();var P=total(),k='enesler_frseen_'+CUR,seen=null;try{seen=localStorage.getItem(k)}catch(e){}
  if(seen===null){try{localStorage.setItem(k,P)}catch(e){}}else if(P>+seen){FR.filter(function(x){return x[2]>+seen&&x[2]<=P}).forEach(function(x,i){setTimeout(function(){toast('Yeni çerçeve açıldı: '+x[1]+'!')},i*2600)});try{localStorage.setItem(k,P)}catch(e){}}
@@ -2672,7 +2674,7 @@ function nfPaint(){var e=document.getElementById('sbName');if(!e)return;var nc=e
 function nfCard(){var pg=document.getElementById('page-profil');if(!pg)return;var c=document.getElementById('nfCard');
  if(!c){c=document.createElement('div');c.className='card';c.id='nfCard';c.style.marginBottom='16px';var f=document.getElementById('frCard');f?f.insertAdjacentElement('afterend',c):pg.prepend(c);
   c.addEventListener('click',function(e){var b=e.target.closest('.nfi');if(!b)return;if(b.dataset.n==='none'){try{localStorage.removeItem('enesler_nframe_'+CUR)}catch(x){}nfPaint();nfCard();return toast('İsim çerçevesi kaldırıldı')}
-   var f=NF.filter(function(x){return x[0]==b.dataset.n})[0],P=total();if(!nfOpen()&&P<f[2])return toast(f[1]+' isim çerçevesi için '+(f[2]-P)+' puan daha gerekiyor');try{localStorage.setItem('enesler_nframe_'+CUR,f[0])}catch(x){}nfPaint();nfCard();toast(f[1]+' isim çerçevesi seçildi')})}
+   var f=NF.filter(function(x){return x[0]==b.dataset.n})[0],P=total();if(!nfOpen()&&P<f[2])return toast('Kilitli: '+f[1]+' isim çerçevesini açmak için '+(f[2]-P)+' puan daha gerekiyor (şu an '+P+' puanın var).');try{localStorage.setItem('enesler_nframe_'+CUR,f[0])}catch(x){}nfPaint();nfCard();toast(f[1]+' isim çerçevesi seçildi')})}
  var P=total(),cs=nfSel(),nm=nfEsc(NAME||'Öğrenci');
  c.innerHTML='<h3>İsim çerçevelerim</h3><p class="muted" style="font-size:12.5px;margin:4px 0 0">Adının etrafında görünen özel levhalar. Çok yüksek puan ister; yönetici ve yapımcı hesaplarında hepsi açıktır.</p><div class="nfg">'+
   '<button type="button" class="nfi'+(cs?'':' on')+'" data-n="none"><span style="font-weight:800">'+nm+'</span><b>Çerçevesiz</b><small>Varsayılan</small></button>'+
@@ -5638,5 +5640,13 @@ setInterval(inject,1000);
 @keyframes trtalk{to{transform:translateY(-2px) rotate(-3deg) scale(1.04)}}
 .tr-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.tr-vl{display:inline-flex;align-items:center;gap:6px;font-size:13px}.tr-vl select{padding:6px 8px;border-radius:10px}
 @media (prefers-reduced-motion:reduce){.tr-hole,.tr-b{transition:none;animation:none}.tr-b.in{animation:none}}
+</style>
+<style id="eaToastFix">
+html[data-tema=beyaz] #toast,.tema-acik #toast{background:#16241e!important;color:#fff!important;border:1px solid #2f5244!important;box-shadow:0 8px 24px rgba(0,0,0,.25)!important}
+#toast{font-weight:600;line-height:1.45}
+</style>
+<style id="eaLockCss">
+.fri.lk small{display:inline-block;margin-top:4px;padding:2px 9px;border-radius:999px;background:rgba(0,0,0,.35);color:#fff!important;font-weight:600}
+html[data-tema=beyaz] .fri.lk small,.tema-acik .fri.lk small{background:#e9efec;color:#2b3a34!important;border:1px solid #c9d6cf}
 </style>
 </body></html>
