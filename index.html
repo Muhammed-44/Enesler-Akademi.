@@ -4503,7 +4503,8 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   '@keyframes eaPkIn{from{opacity:0;transform:translateY(-30px) scale(.9)}}.ea-pk-ic{font-size:34px;animation:eaWave 1s ease-in-out 3;transform-origin:70% 80%}@keyframes eaWave{25%{transform:rotate(-18deg)}75%{transform:rotate(14deg)}}'+
   '#page-sosyal [data-st="arkadas"]{display:none!important}.ea-pk-tx{flex:1;min-width:180px;line-height:1.4}.ea-pk-tx small{display:block;opacity:.7;font-size:12px}.ea-pk-bt{display:flex;gap:8px;width:100%}.ea-pk-x{position:absolute;top:6px;right:8px;background:none;border:0;color:inherit;font-size:22px;cursor:pointer;opacity:.7}';document.head.appendChild(s)}
  css();
- if(!CUR){authUI();return}
+ window.EA_FINISH=finish;
+ if(!CUR){authUI();Promise.resolve(sb.auth.getSession()).then(function(r){var se=r&&r.data&&r.data.session;if(se&&se.user&&!sessionStorage.getItem('ea_auto_fin')){sessionStorage.setItem('ea_auto_fin','1');finish(se).catch(function(){})}},function(){});return}
  if(!SBU)return;
  window.logout=function(){if(!confirm('Çıkış yapılsın mı?'))return;var go=function(){ls('enesler_current_user',null);location.reload()};
   (ME?push(CUR,ME.id):Promise.resolve()).then(function(){return sb.auth.signOut()}).then(go,go)};
@@ -5552,7 +5553,7 @@ function newCode(){clearInterval(Q.pt);clearInterval(Q.ct);$('qrErr').textConten
 function tick(){var r=Math.max(0,Math.round((Q.exp-Date.now())/1000));if(r<=0){newCode();return}$('qrSt').textContent='Taranmayı bekliyor… Kod '+Math.floor(r/60)+':'+String(r%60).padStart(2,'0')+' sonra yenilenir.'}
 var polling=false;
 function poll(){if(!Q.open||!Q.id||polling)return;polling=true;var id=Q.id,sec=Q.secret;call({action:'poll',id:id,secret:sec}).then(function(d){polling=false;if(!Q.open||Q.id!==id)return;if(d&&d.status=='approved'&&d.token_hash){clearInterval(Q.pt);clearInterval(Q.ct);$('qrSt').textContent='Onaylandı'+(d.username?' (@'+d.username+')':'')+'. Giriş yapılıyor…';login(d.token_hash)}},function(e){polling=false;if(e&&(e.code=='expired'||e.code=='notfound')&&Q.open)newCode()})}
-function login(th){var S=window.EA_SB;S.auth.verifyOtp({token_hash:th,type:'magiclink'}).then(function(r){if(r.error)return S.auth.verifyOtp({token_hash:th,type:'email'});return r}).then(function(r){if(r.error){$('qrErr').textContent='Giriş tamamlanamadı. Yeni kodla tekrar dene.';setTimeout(newCode,2500);return}$('qrSt').textContent='Giriş başarılı, hesabın açılıyor…';setTimeout(function(){location.reload()},600)})}
+function login(th){var S=window.EA_SB;S.auth.verifyOtp({token_hash:th,type:'magiclink'}).then(function(r){if(r.error)return S.auth.verifyOtp({token_hash:th,type:'email'});return r}).then(function(r){if(r.error){$('qrErr').textContent='Giriş tamamlanamadı. Yeni kodla tekrar dene.';setTimeout(newCode,2500);return}$('qrSt').textContent='Giriş başarılı, hesabın açılıyor…';var se=r.data&&r.data.session;if(se&&window.EA_FINISH){EA_FINISH(se).catch(function(){$('qrErr').textContent='Hesap bilgileri alınamadı. Sayfayı yenileyip tekrar dene.'})}else setTimeout(function(){location.reload()},600)})}
 
 /* ===== Birincil cihaz: profilde QR tara ===== */
 function injectProfile(){var pg=$('page-profil');if(!pg||$('qrCard')||!window.EA_ME)return;var c=document.createElement('div');c.className='card';c.id='qrCard';c.style.marginBottom='16px';
