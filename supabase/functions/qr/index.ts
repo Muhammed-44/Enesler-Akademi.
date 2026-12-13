@@ -1,0 +1,80 @@
+import { createClient } from "npm:@supabase/supabase-js@2";
+
+const cors = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+};
+const json = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { ...cors, "Content-Type": "application/json" } });
+
+async function sha(s: string) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+function rnd(n = 32) {
+  const a = new Uint8Array(n);
+  crypto.getRandomValues(a);
+  return btoa(String.fromCharCode(...a)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+
+Deno.serve(async (req) => {
+  if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
+  if (req.method !== "POST") return json({ error: "method" }, 405);
+  try {
+    const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false, autoRefreshToken: false } });
+    let b: any = {};
+    try { b = await req.json(); } catch (_) { b = {}; }
+    const act = String(b.action || "");
+
+    if (act === "create") {
+      await admin.from("qr_logins").delete().lt("expires_at", new Date().toISOString());
+      const { count } = await admin.from("qr_logins").select("id", { count: "exact", head: true });
+      if ((count || 0) > 500) return json({ error: "busy" }, 429);
+      const secret = rnd(32);
+      const device = String(b.device || "").replace(/[<>"'&]/g, "").slice(0, 80);
+      const { data, error } = await admin.from("qr_logins").insert({ secret_hash: await sha(secret), device }).select("id,expires_at").single();
+      if (error || !data) return json({ error: "db" }, 500);
+      return json({ id: data.id, secret, expires_at: data.expires_at });
+    }
+
+    const id = String(b.id || ""), secret = String(b.secret || "");
+    if (!/^[0-9a-f-]{36}$/.test(id) || !/^[A-Za-z0-9_-]{40,60}$/.test(secret)) return json({ error: "bad" }, 400);
+    const { data: row } = await admin.from("qr_logins").select("*").eq("id", id).maybeSingle();
+    if (!row || row.secret_hash !== await sha(secret)) return json({ error: "notfound" }, 404);
+    if (new Date(row.expires_at).getTime() < Date.now()) {
+      await admin.from("qr_logins").delete().eq("id", row.id);
+      return json({ error: "expired" }, 410);
+    }
+
+    if (act === "info") return json({ device: row.device || "", status: row.status });
+
+    if (act === "poll") {
+      if (row.status !== "approved") return json({ status: "pending" });
+      await admin.from("qr_logins").delete().eq("id", row.id);
+      return json({ status: "approved", token_hash: row.token_hash, username: row.approver || "" });
+    }
+
+    if (act === "approve") {
+      const jwt = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
+      const { data: u, error: ue } = await admin.auth.getUser(jwt);
+      const user = u?.user;
+      if (ue || !user || !user.email) return json({ error: "unauthorized" }, 401);
+      if (row.status !== "pending") return json({ error: "used" }, 409);
+      const bu = (user as any).banned_until;
+      if (bu && new Date(bu).getTime() > Date.now()) return json({ error: "banned" }, 403);
+      const { data: ban } = await admin.from("bans").select("until").eq("user_id", user.id).gt("until", new Date().toISOString()).maybeSingle();
+      if (ban) return json({ error: "banned" }, 403);
+      const { data: lk, error: le } = await admin.auth.admin.generateLink({ type: "magiclink", email: user.email });
+      const th = (lk as any)?.properties?.hashed_token;
+      if (le || !th) return json({ error: "link" }, 500);
+      const { data: p } = await admin.from("profiles").select("username").eq("id", user.id).maybeSingle();
+      const { data: up, error: ce } = await admin.from("qr_logins").update({ status: "approved", user_id: user.id, token_hash: th, approver: p?.username || "" }).eq("id", row.id).eq("status", "pending").select("id");
+      if (ce || !up || !up.length) return json({ error: "used" }, 409);
+      return json({ ok: true, device: row.device || "" });
+    }
+
+    return json({ error: "bad" }, 400);
+  } catch (e) {
+    return json({ error: "server", detail: String((e as Error)?.message || e).slice(0, 200) }, 500);
+  }
+});
