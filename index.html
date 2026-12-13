@@ -5553,7 +5553,7 @@ function mt(){var m=document.querySelector('.menu-toggle');return m&&vis(m)?m:nu
 function setSb(open){var m=mt();if(!m)return Promise.resolve();if(sbOpen()===open)return Promise.resolve();m.click();return new Promise(function(r){setTimeout(r,380)})}
 function nm(){var me=window.EA_ME||{};var n=String(me.name||'');if(!n||n.indexOf('@')>-1)n=me.username||'';return n.split(' ')[0]}
 var S=[
- {c:1,t:function(){return 'Merhaba'+(nm()?' '+E(nm()):'')+'! Ben <b>Bilge</b>.'},b:'Enesler Akademi’ye hoş geldin. Sana siteyi bir dakikada gezdireyim; neyin nerede olduğunu göstereceğim.',go:'Başlayalım'},
+ {c:1,t:function(){return 'Merhaba'+(nm()?' '+E(nm()):'')+'! Benim adım <b>Bilge</b>.'},b:'Enesler Akademi’ye hoş geldin. Sana siteyi bir dakikada gezdireyim; neyin nerede olduğunu göstereceğim.',go:'Başlayalım'},
  {pg:'dashboard',el:function(){return $('ptDash')},t:'Genel Bakış',b:'Burası ana sayfan. Puanını ve profil çerçeveni burada görürsün. Okudukça, oynadıkça ve test çözdükçe puan toplar, yeni çerçeveler açarsın.'},
  {sb:0,el:function(){return mt()},t:'Menü',b:'Bütün bölümler bu menüde. Dokununca yan panel açılır; şimdi birlikte bakalım.'},
  {sb:1,el:function(){return navA('akademi','Okuma')},t:'Buradan başla: Okuma Kütüphanesi',b:'A0’dan C1’e kadar harekeli diyaloglar, Türkçe çevirileri, sesli okuma ve alıştırmalar. Yeni başlıyorsan ilk durağın burası.'},
