@@ -4976,7 +4976,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
    grp:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0"/><path d="M16 4.5a3.5 3.5 0 010 7M18 14a6 6 0 013.5 6"/></svg>'};
   var pg=document.createElement('section');pg.className='page';pg.id='page-sohbet';
   pg.innerHTML='<div class="page-head"><div><div class="eyebrow">SINIF</div><h1>Sınıf Sohbeti</h1><p class="sub">Yalnızca sınıf kodunla bağlı olduğun grupta, öğretmeninle birlikte yazışabilirsin. Özel mesaj yoktur; öğretmen tüm mesajları görür.</p></div></div>'+
-   '<div class="card v3-chat"><div id="v3Cadm" hidden style="margin-bottom:10px"><label for="v3Csel" style="font-size:12.5px;font-weight:700">Yönetici: görüntülenen sınıf</label><select id="v3Csel" style="width:100%;margin-top:4px"></select></div>'+
+   '<div class="card v3-chat"><div id="v3Cadm" class="v3-cadm" hidden><label for="v3Csel">Görüntülenen sınıf</label><select id="v3Csel"></select></div>'+
    '<div class="v3-top"><span id="v3Lg" class="v3-lg" aria-hidden="true"></span><div class="v3-gt"><b id="v3Gn">Sınıf grubu</b><small id="v3Gs"></small></div><button type="button" class="btn ghost small" id="v3Gb">'+IC.grp+'<span>Üyeler</span></button></div><span id="v3Mode" class="v3-mode" hidden>Yalnızca öğretmen ve yöneticiler yazabilir</span>'+
    '<div id="v3G" class="v3-grp" hidden></div>'+
    '<div id="v3Pin" class="v3-pinbar" hidden data-emoji></div><div id="v3Cm" class="v3-cm" data-emoji></div>'+
@@ -5010,7 +5010,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
      var fl=m.file_name?'<button type="button" class="v3-file" data-dl="'+m.id+'"><span class="v3-fi">'+IC.file+'</span><span class="v3-fn">'+E(m.file_name)+'<small>'+E((/\.([a-z0-9]{1,6})$/i.exec(m.file_name||'')||[0,(m.file_mime||'').split('/').pop()])[1].toUpperCase().slice(0,8))+' · dokun ve indir</small></span><span class="v3-fd">'+IC.dl+'</span></button>':'';
      var men=m.body&&ME.username&&new RegExp('@'+ME.username.replace(/\./g,'\\.')+'\\b','i').test(m.body);
      var prev=L[L.indexOf(m)-1],grp=prev&&prev.sender_id===m.sender_id&&(new Date(m.created_at)-new Date(prev.created_at))<300000,sn=String(m.sender_name||'');if(sn.indexOf('@')>-1)sn='Öğrenci';
-     return '<div class="v3-r'+(mine?' me':'')+(grp?' grp':'')+'">'+(mine?'':'<button type="button" class="v3-avb" data-pf="'+m.sender_id+'" aria-label="'+E(sn)+' profili"'+(grp?' tabindex="-1"':'')+'><span class="avatar ea-av" data-lk="'+m.sender_id+'" data-ln="'+E(sn)+'">'+E(sn.charAt(0).toUpperCase())+'</span></button>')+'<div class="v3-msg'+(mine?' me':'')+(m.sender_role!='student'?' t':'')+(m.pinned_at?' pinned':'')+(men&&!mine?' ment':'')+'" id="v3m'+m.id+'"><div class="v3-mh"><b data-lkn="'+m.sender_id+'" data-pf="'+m.sender_id+'" class="v3-pfn">'+E(sn)+'</b>'+b+(m.pinned_at?'<span class="v3-pinm" title="Sabitlendi">'+IC.pin+'</span>':'')+'<small>'+tm(m.created_at)+'</small><button type="button" class="v3-mm" data-mm="'+m.id+'" aria-label="Mesaj seçenekleri">'+IC.more+'</button></div>'+im+fl+(m.body?'<div class="v3-mb">'+fmtBody(m.body)+'</div>':'')+'</div></div>'}).join(''):'<p class="muted" style="text-align:center">Henüz mesaj yok. İlk mesajı sen yaz.</p>';
+     return '<div class="v3-r'+(mine?' me':'')+(grp?' grp':'')+'">'+(mine?'':'<button type="button" class="v3-avb" data-pf="'+m.sender_id+'" aria-label="'+E(sn)+' profili"'+(grp?' tabindex="-1"':'')+'><span class="avatar ea-av" data-lk="'+m.sender_id+'" data-ln="'+E(sn)+'">'+E(sn.charAt(0).toUpperCase())+'</span></button>')+'<div class="v3-msg'+(mine?' me':'')+(m.sender_role!='student'?' t':'')+(m.pinned_at?' pinned':'')+(men&&!mine?' ment':'')+'" id="v3m'+m.id+'"><div class="v3-mh"><b data-lkn="'+m.sender_id+'" data-pf="'+m.sender_id+'" class="v3-pfn">'+E(sn)+'</b>'+b+(m.pinned_at?'<span class="v3-pinm" title="Sabitlendi">'+IC.pin+'</span>':'')+'<span class="v3-mt"><small>'+tm(m.created_at)+'</small><button type="button" class="v3-mm" data-mm="'+m.id+'" aria-label="Mesaj seçenekleri">'+IC.more+'</button></span></div>'+im+fl+(m.body?'<div class="v3-mb">'+fmtBody(m.body)+'</div>':'')+'</div></div>'}).join(''):'<p class="muted" style="text-align:center">Henüz mesaj yok. İlk mesajı sen yaz.</p>';
    if(atEnd||draw.first!==1){w.scrollTop=w.scrollHeight;draw.first=1}
    w.querySelectorAll('img.v3-img').forEach(function(i){i.onload=function(){if(atEnd)w.scrollTop=w.scrollHeight}})}
   function getData(id){if(IMG[id])return Promise.resolve(IMG[id]);return Promise.resolve(sb.from('class_images').select('data').eq('msg_id',id).maybeSingle()).then(function(r){if(!r||r.error||!r.data)throw 0;return r.data.data})}
@@ -5938,7 +5938,7 @@ function logCard(){var pg=$('page-yonetim');if(!pg||$('admLog'))return;var c=doc
  c.innerHTML='<h2 style="margin:0 0 4px;font-size:18px">İşlem kaydı</h2><p class="muted" style="margin:0 0 12px">Yöneticilerin yaptığı ban, yönetici atama, kullanıcı adı değiştirme, takip ve mesaj silme işlemleri. Bütün yöneticiler görür.</p><div id="admLogL"><p class="muted">Yükleniyor…</p></div>';
  var fb=$('fbAdm');if(fb&&fb.parentNode===pg)pg.insertBefore(c,fb);else pg.appendChild(c)}
 function logLoad(){var w=$('admLogL');if(!w||!sb())return;sb().rpc('admin_log_list').then(function(r){if(r.error){w.innerHTML='<p class="muted">'+(/Could not find|PGRST202/.test(r.error.message||'')?'İşlem kaydı için v15a, v15b ve v15c kurulmalı.':'Yüklenemedi.')+'</p>';return}var L=r.data||[];
- w.innerHTML=L.length?L.map(function(x){return '<div class="sp-lg"><div><b>@'+E(x.actor_name||'?')+'</b>'+(x.actor_super?' <span class="v3-badge">Admin</span>':'')+(x.target_name?' · @'+E(x.target_name):'')+' '+E(ACT[x.action]||x.action)+(x.detail?'<br><small class="muted">'+E(x.detail)+'</small>':'')+'</div><small class="muted">'+E(fdt(x.created_at))+'</small></div>'}).join(''):'<p class="muted">Henüz işlem yok.</p>'})}
+ w.innerHTML=L.length?L.map(function(x){return '<div class="sp-lg"><div><b>@'+E(x.actor_name||'?')+'</b>'+(x.actor_super?' <span class="v3-badge">Admin</span>':'')+(x.target_name&&!/^site_/.test(x.action)?' · @'+E(x.target_name):'')+' '+E(ACT[x.action]||x.action)+(x.detail?'<br><small class="muted">'+E(x.detail)+'</small>':'')+'</div><small class="muted">'+E(fdt(x.created_at))+'</small></div>'}).join(''):'<p class="muted">Henüz işlem yok.</p>'})}
 var MERR={not_super:'Bu işlem için yetkin yok.',no_smtp:'Gönderici e-posta ayarlanmamış (SMTP_USER ve SMTP_PASS).',sender_private:'Gönderici olarak kişisel adres kullanılamaz; ayrı bir Gmail hesabı ayarla.',too_fast:'Az önce e-posta gönderdin, 1 dakika bekle.',no_recipients:'Alıcı bulunamadı.',too_many:'Bir seferde en fazla 450 kişiye gönderilebilir.',smtp_auth:'Gmail girişi reddedildi; uygulama şifresini kontrol et.',empty:'Konu ve mesajı yaz.',no_users:'Kullanıcı adı yaz.'};
 function mailCard(){var pg=$('page-yonetim');if(!pg||!window.EA_SUPER||$('spMail'))return;var c=document.createElement('div');c.className='card';c.id='spMail';c.style.marginTop='16px';
  c.innerHTML='<h2 style="margin:0 0 4px;font-size:18px">E-posta gönder</h2><p class="muted" style="margin:0 0 12px">E-postalar <b>Enesler Akademi</b> adıyla gider; alıcılar birbirinin adresini görmez. Kişisel e-posta adresin görünmez.</p>'+
@@ -5978,6 +5978,23 @@ var tries=0;(function init(){var S=sb(),M=window.EA_ME;if(!S||!M||!M.id){if(++tr
 var st=document.createElement('style');st.textContent='.sp-undo{position:fixed;left:12px;right:12px;bottom:84px;z-index:9995;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:14px;background:#111827;color:#fff;font:600 14px system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.4)}.sp-undo .btn{background:#f59e0b;color:#111;border:0}.sp-b{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;max-width:260px}.sp-fl h4{margin:12px 0 6px;font-size:14px}.sp-fr{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid rgba(127,127,127,.18)}.sp-lg{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid rgba(127,127,127,.18);font-size:14px;line-height:1.45}.sp-lg small{white-space:nowrap}@media(max-width:600px){.sp-b{max-width:none;justify-content:flex-start}.sp-lg{flex-direction:column;gap:2px}}';document.head.appendChild(st);
 })();
 </script>
+<style id="eaFit">
+.v3-cadm{margin:2px 2px 14px;padding:12px 14px;border-radius:14px;background:rgba(127,127,127,.12);border:1px solid rgba(127,127,127,.22)}
+.v3-cadm label{display:block;font-size:12px;font-weight:700;letter-spacing:.02em;opacity:.85;margin:0 0 6px}
+.v3-cadm select{width:100%;max-width:100%;min-width:0;box-sizing:border-box;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;font-size:15px;padding:10px 36px 10px 12px}
+.v3-mh{flex-wrap:wrap;row-gap:2px;min-width:0}
+.v3-mh b{min-width:0;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v3-mh small{white-space:nowrap;flex:0 0 auto;margin-left:0}.v3-mh .v3-mt{margin-left:auto;display:inline-flex;align-items:center;gap:2px;flex:0 0 auto;white-space:nowrap}.v3-mh .v3-mt .v3-mm{margin-left:0}
+.v3-mh .v3-badge,.v3-mh [class*="badge"]{white-space:nowrap;flex:0 0 auto;font-size:11px;padding:2px 8px}
+.v3-mb{overflow-wrap:anywhere}
+.sp-lg>div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.sp-lg>div small{white-space:normal;display:inline-block;margin-top:2px;line-height:1.4}
+.v3-u .nm small{word-break:normal!important;overflow-wrap:anywhere}
+.v3-u .nm{min-width:0!important}
+body:has(#page-sohbet.active) #eaEdBtn,body:has(#page-yonetim.active) #eaEdBtn{display:none!important}
+body:has(#eaEdBtn) .site-foot{padding-bottom:84px}
+@media(max-width:600px){#eaEdBtn{padding:0;width:48px;height:48px;justify-content:center;left:12px;bottom:14px}#eaEdBtn span{display:none}}
+</style>
 <script id="eaEdit">
 (function(){
 var TAGS={H1:1,H2:1,H3:1,H4:1,H5:1,P:1,SPAN:1,SMALL:1,LABEL:1,B:1,STRONG:1,EM:1,A:1,BUTTON:1,LI:1,DIV:1,TD:1,TH:1,FIGCAPTION:1};
