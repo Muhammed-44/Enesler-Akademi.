@@ -4352,8 +4352,10 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   old.style.display='none';
   var c=document.createElement('div');c.className='login-card';c.id='eaAuth';
   c.innerHTML='<div class="lgtabs"><button type="button" id="eaTabIn" class="on">Giriş yap</button><button type="button" id="eaTabUp">Hesap oluştur</button></div>'+
-  '<div id="eaIn"><h2>Giriş yap</h2><p class="sub">E-posta adresini yaz; Gmail\'ine gelen 6 haneli kodla şifresiz gir. Hesabına her cihazdan girebilirsin.</p>'+
+  '<div id="eaIn"><h2>Giriş yap</h2><p class="sub" id="eaInSub">E-posta adresini yaz; Gmail\'ine gelen 6 haneli kodla şifresiz gir. Hesabına her cihazdan girebilirsin.</p>'+
+   '<div class="ea-mode" role="tablist"><button type="button" data-em="code" class="on">E-posta kodu</button><button type="button" data-em="pw">Şifre</button></div>'+
    '<div class="field"><label for="eaInMail">E-posta adresi</label><input id="eaInMail" type="email" maxlength="80" placeholder="ornek@gmail.com" autocomplete="email" autocapitalize="none"></div>'+
+   '<div class="field" id="eaPwF" hidden><label for="eaInPw">Şifre</label><input id="eaInPw" type="password" maxlength="64" placeholder="Şifren" autocomplete="current-password"><button type="button" class="ea-fg" id="eaFg" hidden>Şifremi unuttum</button></div>'+
    '<div class="lgerr" id="eaInErr" role="alert"></div><button class="btn" type="button" id="eaInGo">Kod gönder</button><div class="ea-g" hidden><div class="ea-gw"></div><div class="ea-gm"></div></div></div>'+
   '<div id="eaUp" hidden><h2>Hesap oluştur</h2><p class="sub">Şifren yalnızca kayıtta istenir; sonraki girişler e-posta koduyla yapılır.</p>'+
    '<div class="field"><label for="eaUser">Kullanıcı adı</label><input id="eaUser" maxlength="20" placeholder="ornek: ahmet.yilmaz" autocapitalize="none" autocomplete="username"><small id="eaUserSt" class="muted" style="display:block;margin-top:4px;font-size:12px">3–20 karakter: harf, rakam, nokta, alt çizgi</small></div>'+
@@ -4366,7 +4368,8 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
    '<div class="field"><label for="eaCode">Sınıf kodu (öğretmenin verdiyse)</label><input id="eaCode" maxlength="8" placeholder="Örn. K7M2QX" autocapitalize="characters" autocomplete="off"></div></div>'+
    '<div id="eaTc" hidden><div class="field"><label for="eaTKey">Öğretmen kayıt anahtarı</label><input id="eaTKey" type="password" placeholder="Okul yönetiminden alınan anahtar" autocomplete="off"></div></div>'+
    '<div class="lgerr" id="eaUpErr" role="alert"></div><button class="btn" type="button" id="eaUpGo">Hesabı oluştur</button><div class="ea-g" hidden><div class="ea-gw"></div><div class="ea-gm"></div></div></div>'+
-  '<div id="eaV" hidden><h2>Doğrulama kodu</h2><p class="sub" id="eaVMsg"></p>'+
+  '<div id="eaNp" hidden><h2>Yeni şifre oluştur</h2><p class="sub">Kod doğrulandı. Hesabın için yeni bir şifre belirle.</p><div class="field"><label for="eaNp1">Yeni şifre</label><input id="eaNp1" type="password" maxlength="64" placeholder="En az 6 karakter" autocomplete="new-password"></div><div class="field"><label for="eaNp2">Yeni şifre (tekrar)</label><input id="eaNp2" type="password" maxlength="64" autocomplete="new-password"></div><div class="lgerr" id="eaNpErr" role="alert"></div><button class="btn" type="button" id="eaNpGo">Şifreyi kaydet ve gir</button></div>'+
+   '<div id="eaV" hidden><h2>Doğrulama kodu</h2><p class="sub" id="eaVMsg"></p>'+
    '<div class="field"><label for="eaVCode">Kod</label><input id="eaVCode" class="vcode" inputmode="numeric" maxlength="10" autocomplete="one-time-code" placeholder="••••••"></div>'+
    '<div class="lgerr" id="eaVErr" role="alert"></div><button class="btn" type="button" id="eaVGo">Doğrula ve gir</button>'+
    '<button class="btn light" type="button" id="eaVRe" style="margin-top:8px">Kodu tekrar gönder</button><button class="btn light" type="button" id="eaVBack" style="margin-top:8px">Geri dön</button>'+
@@ -4375,7 +4378,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   '<p class="lgcred">Yapımcılar: <b>Taha Karaca</b> · <b>Muhammed Anıl Kaya</b> · <b>Serkan Kurt</b></p>';
   old.parentNode.insertBefore(c,old);
   var V={mail:'',type:'email'};
-  function view(v){$('eaIn').hidden=v!='in';$('eaUp').hidden=v!='up';$('eaV').hidden=v!='v';
+  function view(v){var np=$('eaNp');if(np)np.hidden=true;if(v!='v'&&V)V.reset=false;$('eaIn').hidden=v!='in';$('eaUp').hidden=v!='up';$('eaV').hidden=v!='v';
    $('eaTabIn').classList.toggle('on',v=='in'||(v=='v'&&V.type=='email'));$('eaTabUp').classList.toggle('on',v=='up'||(v=='v'&&V.type=='signup'));
    ['eaInErr','eaUpErr','eaVErr'].forEach(function(i){$(i).textContent=''})}
   function busy(b,on,txt){b.disabled=on;if(txt){if(on){b.dataset.t=b.textContent;b.textContent=txt}else if(b.dataset.t)b.textContent=b.dataset.t}}
@@ -4416,12 +4419,28 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   $('eaVGo').onclick=function(){var b=this,t=($('eaVCode').value||'').replace(/\D/g,'');if(t.length<6)return $('eaVErr').textContent='Gelen kodu eksiksiz yaz.';
    busy(b,true,'Doğrulanıyor…');
    sb.auth.verifyOtp({email:V.mail,token:t,type:V.type}).then(function(r){if(r.error){busy(b,false);return $('eaVErr').textContent=emsg(r.error)}
-    finish(r.data.session).catch(function(x){busy(b,false);$('eaVErr').textContent=emsg(x)})})};
+    (V.reset?newPw(r.data.session):finish(r.data.session)).catch(function(x){busy(b,false);$('eaVErr').textContent=emsg(x)})})};
   $('eaVCode').addEventListener('keydown',function(e){if(e.key=='Enter')$('eaVGo').click()});
   $('eaInMail').addEventListener('keydown',function(e){if(e.key=='Enter')$('eaInGo').click()});
   $('eaVRe').onclick=function(){var b=this;busy(b,true,'Gönderiliyor…');
    (V.type=='signup'?sb.auth.resend({type:'signup',email:V.mail}):sb.auth.signInWithOtp({email:V.mail,options:{shouldCreateUser:false}})).then(function(r){busy(b,false);$('eaVErr').textContent=r.error?emsg(r.error):'';if(!r.error)say('Yeni kod gönderildi')})};
   $('eaVBack').onclick=function(){view(V.type=='signup'?'up':'in')};
+  var EM='code',codeGo=$('eaInGo').onclick;
+  function setEM(m){EM=m;c.querySelectorAll('[data-em]').forEach(function(x){x.classList.toggle('on',x.dataset.em==m)});$('eaPwF').hidden=m!='pw';$('eaFg').hidden=m!='pw';$('eaInGo').textContent=m=='pw'?'Giriş yap':'Kod gönder';$('eaInSub').textContent=m=='pw'?'E-posta adresin ve şifrenle gir. Şifreni unuttuysan e-postana gelen kodla yenileyebilirsin.':'E-posta adresini yaz; Gmail\'ine gelen 6 haneli kodla şifresiz gir. Hesabına her cihazdan girebilirsin.';$('eaInErr').textContent='';if(m=='pw')setTimeout(function(){try{($('eaInMail').value?$('eaInPw'):$('eaInMail')).focus()}catch(e){}},50)}
+  c.querySelectorAll('[data-em]').forEach(function(x){x.onclick=function(){setEM(x.dataset.em)}});
+  $('eaInGo').onclick=function(){if(EM!='pw')return codeGo.call(this);var b=this,e=$('eaInErr'),m=($('eaInMail').value||'').trim().toLowerCase(),pw=$('eaInPw').value||'';e.textContent='';
+   if(!okMail(m))return e.textContent='Geçerli bir e-posta adresi yaz.';if(!pw)return e.textContent='Şifreni yaz.';
+   busy(b,true,'Giriş yapılıyor…');sb.auth.signInWithPassword({email:m,password:pw}).then(function(r){if(r.error){busy(b,false);var x=String(r.error.message||'');e.textContent=/invalid login|invalid credentials/i.test(x)?'E-posta ya da şifre yanlış. Google ile açtığın hesapta şifre yoksa "Şifremi unuttum" ile oluşturabilirsin.':/not confirmed/i.test(x)?'E-posta adresin doğrulanmamış. E-posta kodu ile gir.':/rate|too many/i.test(x)?'Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.':emsg(r.error);return}
+    finish(r.data.session).catch(function(x){busy(b,false);e.textContent=emsg(x)})})};
+  $('eaInPw').addEventListener('keydown',function(ev){if(ev.key=='Enter')$('eaInGo').click()});
+  $('eaFg').onclick=function(){var b=this,e=$('eaInErr'),m=($('eaInMail').value||'').trim().toLowerCase();e.textContent='';if(!okMail(m)){e.textContent='Önce e-posta adresini yaz, sonra "Şifremi unuttum"a dokun.';try{$('eaInMail').focus()}catch(x){}return}
+   b.disabled=true;sb.auth.signInWithOtp({email:m,options:{shouldCreateUser:false}}).then(function(r){b.disabled=false;if(r.error)return e.textContent=/signups not allowed|not found|otp_disabled/i.test(String(r.error.message||''))?'Bu e-posta ile kayıtlı bir hesap bulunamadı.':emsg(r.error);
+    V={mail:m,type:'email',reset:true};$('eaVMsg').innerHTML='Şifreni yenilemek için <b>'+esc(m)+'</b> adresine kod gönderdik. Gelen kodu aşağıya yaz.';$('eaVCode').value='';view('v');$('eaVCode').focus()})};
+  function newPw(se){return new Promise(function(res,rej){$('eaV').hidden=true;$('eaNp').hidden=false;$('eaNpErr').textContent='';$('eaNp1').value='';$('eaNp2').value='';setTimeout(function(){try{$('eaNp1').focus()}catch(e){}},50);
+   $('eaNpGo').onclick=function(){var b=this,e=$('eaNpErr'),a=$('eaNp1').value,d=$('eaNp2').value;e.textContent='';if(a.length<6)return e.textContent='Şifre en az 6 karakter olmalı.';if(a!==d)return e.textContent='Şifreler aynı değil.';
+    busy(b,true,'Kaydediliyor…');sb.auth.updateUser({password:a}).then(function(r){if(r.error){busy(b,false);var x=String(r.error.message||'');e.textContent=/different from the old|same/i.test(x)?'Yeni şifre eskisiyle aynı olamaz.':/weak|short|least/i.test(x)?'Şifre çok zayıf, daha uzun bir şifre seç.':emsg(r.error);return}
+     say('Şifren güncellendi');finish(se).then(res,function(x){busy(b,false);e.textContent=emsg(x)})})};
+   $('eaNp2').onkeydown=function(ev){if(ev.key=='Enter')$('eaNpGo').click()}})}
   setTimeout(function(){try{$('eaInMail').focus()}catch(e){}},80)}
 
  /* Doğrulama sonrası: profili al, yerel hesabı kur, ilerlemeyi indir, uygulamayı aç */
@@ -6078,5 +6097,5 @@ var st=document.createElement('style');st.textContent='#eaEdBtn{position:fixed;l
 </script>
 <style id="eaNoOld">.login .login-card:not(#eaAuth):not(#eaNoNet){display:none!important}#eaNoNet{text-align:center}#eaNoNet .btn{margin-top:12px}</style>
 <script id="eaNoOldJs">(function(){setTimeout(function chk(){var L=document.querySelector('.login');if(!L||!document.body.classList.contains('locked')||document.getElementById('eaAuth')||document.getElementById('eaNoNet'))return;var c=document.createElement('div');c.className='login-card';c.id='eaNoNet';c.innerHTML='<h2>Bağlantı kurulamadı</h2><p class="sub">Giriş ekranı yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.</p><button class="btn" type="button">Sayfayı yenile</button>';c.querySelector('button').onclick=function(){location.reload()};var o=L.querySelector('.login-card');if(o&&o.parentNode)o.parentNode.appendChild(c);else L.appendChild(c)},8000)})();</script>
-<style id="eaGcss">.ea-gbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:12px 14px;border-radius:999px;border:1px solid #dadce0;background:#fff;color:#1f1f1f;font:600 15px/1.2 inherit;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.12)}.ea-gbtn:disabled{opacity:.7}.ea-or{display:flex;align-items:center;gap:10px;margin:16px 0 12px;opacity:.75}.ea-or i{flex:1;height:1px;background:currentColor;opacity:.35}.ea-g{margin:12px 0 2px}.ea-gw{display:flex;justify-content:center;min-height:44px;color-scheme:light;background:transparent}.ea-gw>div,.ea-gw iframe{color-scheme:light;background:transparent!important}.ea-gm{text-align:center;font-size:13px;margin-top:8px;opacity:.9}.ea-gm:empty{display:none}</style>
+<style id="eaGcss">.ea-gbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:12px 14px;border-radius:999px;border:1px solid #dadce0;background:#fff;color:#1f1f1f;font:600 15px/1.2 inherit;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.12)}.ea-gbtn:disabled{opacity:.7}.ea-or{display:flex;align-items:center;gap:10px;margin:16px 0 12px;opacity:.75}.ea-or i{flex:1;height:1px;background:currentColor;opacity:.35}.ea-g{margin:12px 0 2px}.ea-mode{display:flex;gap:6px;padding:4px;border-radius:999px;background:rgba(127,127,127,.15);margin:0 0 14px}.ea-mode button{flex:1;border:0;border-radius:999px;padding:9px 10px;background:transparent;color:inherit;font:600 14px/1.2 inherit;cursor:pointer;opacity:.75}.ea-mode button.on{background:var(--c10,#8e0b16);color:#fff;opacity:1;box-shadow:0 2px 8px rgba(0,0,0,.25)}.ea-fg{display:block;margin:8px 0 0 auto;background:none;border:0;color:inherit;font:600 13.5px/1.2 inherit;text-decoration:underline;opacity:.85;cursor:pointer}.ea-gw{display:flex;justify-content:center;min-height:44px;color-scheme:light;background:transparent}.ea-gw>div,.ea-gw iframe{color-scheme:light;background:transparent!important}.ea-gm{text-align:center;font-size:13px;margin-top:8px;opacity:.9}.ea-gm:empty{display:none}</style>
 </body></html>
