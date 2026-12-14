@@ -4507,7 +4507,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
  if(!CUR){authUI();Promise.resolve(sb.auth.getSession()).then(function(r){var se=r&&r.data&&r.data.session;if(se&&se.user&&!sessionStorage.getItem('ea_auto_fin')){sessionStorage.setItem('ea_auto_fin','1');finish(se).catch(function(){})}},function(){});return}
  if(!SBU)return;
  window.logout=function(){if(!confirm('Çıkış yapılsın mı?'))return;var go=function(){try{sessionStorage.setItem('ea_auto_fin','1')}catch(e){}ls('enesler_current_user',null);location.reload()};
-  (ME?push(CUR,ME.id):Promise.resolve()).then(function(){return sb.auth.signOut()}).then(go,go)};
+  (ME?push(CUR,ME.id):Promise.resolve()).then(function(){return sb.auth.signOut({scope:'local'})}).then(go,go)};
  sb.auth.getSession().then(async function(r){var s=r.data&&r.data.session;
   if(!s){var rf=null;try{rf=await sb.auth.refreshSession()}catch(e){}s=rf&&rf.data&&rf.data.session;if(!s){var net=!navigator.onLine||(rf&&rf.error&&/fetch|network|Failed|timeout/i.test(String(rf.error.message||rf.error.name||'')));if(net){say('İnternet bağlantısı yok; çevrimdışı devam ediliyor.');return}ls('ea_logout_why','Oturumunun süresi doldu, lütfen tekrar giriş yap.');ls('enesler_current_user',null);location.reload();return}}
   var uid=s.user.id;
@@ -4792,7 +4792,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   /* --- 7. ban kontrolü --- */
   sb.rpc('my_ban').then(function(r){var x=r.data&&r.data[0];if(!x)return;
    var d=document.createElement('div');d.className='v3-ban';d.innerHTML='<div><svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="#f87171" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M4.9 4.9l14.2 14.2"/></svg><h2>Hesabın askıya alındı</h2><p>Bu hesap <b>'+E(fdt(x.until))+'</b> tarihine kadar siteye ve uygulamaya giriş yapamaz.</p><p><b>Gerekçe:</b> '+E(x.reason)+'</p></div>';
-   document.body.appendChild(d);LS('enesler_current_user',null);sb.auth.signOut().catch(function(){})});
+   document.body.appendChild(d);LS('enesler_current_user',null);sb.auth.signOut({scope:'local'}).catch(function(){})});
   try{var mk=(ME.email||'').toLowerCase();if(mk)LS('ea_otp_'+mk,null)}catch(e){}
   /* --- bildirim: izin varsa aboneliği tazele; rpc sonrası sunucu bildirimini tetikle --- */
   notifCard();var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='profil'||id=='dashboard')notifCard();return x};
