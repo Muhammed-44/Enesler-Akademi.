@@ -1,0 +1,61 @@
+# Enesler Akademi – notes for Claude
+
+The user writes in Turkish; answer in Turkish.
+
+## Bekleyen iş: "1,2,3,4,5" = Pro üyelik sistemi
+
+When the user writes **"1,2,3,4,5"** (or "1 2 3 4 5"), they mean: start the
+**Pro membership system** that was planned on 14.12.2026 and put on hold.
+Do not ask what it means; confirm in one line and start.
+
+What the user asked for:
+
+1. **Plan screen on first login**, shown before the start screen: two cards,
+   "Ücretsiz Plan – 0 TL" with a "Free planda kal" button, and "Pro Plan –
+   29,99 TL / ay" (badge "Yıllık 299,99 TL (%16,6 Tasarruf)", "En Popüler")
+   with a "Pro plana geç" button. The same choice must also be in
+   **Profil ve Ayarlar** (membership card with status and end date).
+2. **Free plan is really locked** (server-checked status, not just hidden):
+   - Dialogs: only the first dialog of each level (A0, A1, A2, B1, B2, C1),
+     6 in total; the other 86 are Pro.
+   - Word games: only "Kaydır: Doğru mu, Yanlış mı?" and "Hafıza Kartları"
+     are free; "Puan Çarkı" and "Tabu" are Pro.
+   - Themes: only "varsayilan" and "beyaz" are free; all others are Pro.
+   - Basic word bank stays free. Elif Ba, Kur'an, Tecvid stay free.
+   - Pro extras from the design: all dialogs, all games, all themes,
+     daily +30 bonus points (once per day, UTC+3, enforced in the database),
+     smart word review (not built yet).
+3. **Admins ("Yönetici") and the super admin ("Admin") are exempt** and get
+   everything. Teachers are not exempt unless the user says otherwise.
+4. **No payment yet**: "Pro plana geç" asks for a code ("Size verilen kodu
+   girin"). A valid code turns the account Pro. Create **10 codes**, give
+   them to the user **only in chat**, store only their SHA-256 hashes in the
+   SQL file (the repo is public). One use per code; limit wrong attempts.
+   Ask or state how long a code gives Pro (proposal: 1 year).
+
+Reference: the user's PDF "Enesler Akademi — Pro Üyelik Sistemi" (13 pages,
+not in the repo) and a mockup of the two plan cards.
+
+Findings from the code (for the implementation):
+- Themes: `ENT.apply(name)` / `ENT.cur()`; picker `#thPop .thdot[data-th]`.
+- Games page `#page-oyunlar`, buttons `[data-g=cark]`, `[data-g=tabu]`;
+  pages `kaydir`, `hafiza`, `cark`, `tabu`; navigation via `showPage(id)`.
+- Dialogs live in the academy app inside `#akFrame` (gzip+base64 srcdoc):
+  `const D=[{id,lv,...}]`, views object `V={hm,lib,rd,...}`, `go(v,a)`,
+  list renderer `ls()` (items `.dc[data-go=rd][data-a=id]`). It can be
+  patched at runtime from the parent with `contentWindow.eval(...)`
+  (wrap `V.rd` and `ls`).
+- Points are saved with `rpc('set_points',{p})` (supabase/v3.sql).
+- Hash helper pattern: `encode(extensions.digest(x,'sha256'),'hex')`.
+
+## Working rules for this project
+
+- Site: single `index.html`, GitHub Pages
+  (https://muhammed-44.github.io/Enesler-Akademi./). The Android app loads
+  the live site. Backend: Supabase project `obmaexhbhkcvcndxbmzt`.
+- Server changes go in a new `supabase/vNN.sql` (last one: v22.sql). The
+  user pastes it into the Supabase SQL editor: keep it ASCII only, no
+  comments, no leading indentation, small files.
+- Never put the super admin's e-mail address, passwords, keys or Pro codes
+  in the repo.
+- Commit on `claude/amazing-galileo-xcccot` and push it to `main` as well.
