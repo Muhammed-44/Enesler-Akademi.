@@ -58,7 +58,7 @@ Deno.serve(async (req) => {
       const jwt = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
       const { data: u, error: ue } = await admin.auth.getUser(jwt);
       const user = u?.user;
-      if (ue || !user || !user.email) return json({ error: "unauthorized" }, 401);
+      if (ue || !user || !user.email) return json({ error: "unauthorized", detail: String(ue?.message || (jwt ? "no_user" : "no_token")).slice(0, 120), tok: jwt ? jwt.length : 0 }, 401);
       if (row.status !== "pending") return json({ error: "used" }, 409);
       const bu = (user as any).banned_until;
       if (bu && new Date(bu).getTime() > Date.now()) return json({ error: "banned" }, 403);
