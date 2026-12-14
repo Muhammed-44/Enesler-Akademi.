@@ -3247,42 +3247,7 @@ var TVH=[
  var ck=$('tAllSt');if(ck)ck.addEventListener('change',function(){if(!box.hidden)render()});
 }catch(e){console.log('classes patch',e)}})();
 </script>
-<script>
-(function(){try{
- var CID='574441513025-halh6is7rvktjifgnd4b69iic5gebdd0.apps.googleusercontent.com',TKH='6dda81d80d724e57af83ad4c70b98eb7603412a8ab99ac9058b533d26b6a8feb';
- function $(i){return document.getElementById(i)}
- var btn=$('lgBtn');if(!btn||!$('lgForm'))return;
- var box=document.createElement('div');box.id='gBox';box.style.cssText='margin-top:14px;text-align:center';
- box.innerHTML='<div style="display:flex;align-items:center;gap:10px;margin:6px 0 12px;opacity:.7"><i style="flex:1;height:1px;background:currentColor;opacity:.3"></i><small>veya</small><i style="flex:1;height:1px;background:currentColor;opacity:.3"></i></div><div id="gBtn" style="display:flex;justify-content:center;min-height:44px"></div><div id="gMsg" style="font-size:12.5px;margin-top:8px;opacity:.85"></div>';
- $('lgForm').appendChild(box);
- function msg(t,bad){var m=$('gMsg');m.textContent=t||'';m.style.color=bad?'#ff8a8a':''}
- function reg(){try{return JSON.parse(localStorage.getItem('enesler_users')||'{}')}catch(e){return {}}}
- function jwt(t){var p=t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');return JSON.parse(decodeURIComponent(escape(atob(p+'==='.slice((p.length+3)%4)))))}
- function gk(e){var p=String(e||'').toLowerCase().split('@');return p[0].split('+')[0].replace(/\./g,'')+'@gmail.com'}
- function rs(n,c){var s='';c=c||'0123456789abcdef';for(var i=0;i<n;i++)s+=c.charAt(Math.floor(Math.random()*c.length));return s}
- function done(k,r){r[k].last=Date.now();localStorage.setItem('enesler_users',JSON.stringify(r));localStorage.setItem('enesler_current_user',k);location.reload()}
- function onCred(resp){try{
-  var p=jwt(resp.credential);
-  if(p.aud!==CID||!p.email||p.email_verified===false||(p.iss!=='accounts.google.com'&&p.iss!=='https://accounts.google.com')||p.exp*1000<Date.now())return msg('Google girişi doğrulanamadı. Tekrar dene.',1);
-  var r=reg(),k=Object.keys(r).filter(function(x){return r[x].gsub===p.sub||gk(r[x].email)===gk(p.email)})[0];
-  if(k){r[k].gsub=p.sub;r[k].email=r[k].email||p.email;r[k].verified=true;return done(k,r)}
-  // yeni hesap: rol ve sınıf, "Hesap oluştur" sekmesindeki seçimlerden alınır
-  if(!$('upBox')||$('upBox').hidden){$('tabUp').click();return msg('İlk girişin: önce sınıfını (öğretmensen rolünü) seçip tekrar “Google ile devam et”e bas.')}
-  var role=$('lgRole').value,name=(p.name||p.email.split('@')[0]).replace(/\s+/g,' ').trim().slice(0,24),key=name.toLocaleLowerCase('tr-TR'),n=2;
-  while(r[key]){key=name.slice(0,20).toLocaleLowerCase('tr-TR')+' '+n++}
-  var rec={n:key==name.toLocaleLowerCase('tr-TR')?name:name.slice(0,20)+' '+(n-1),role:role,email:p.email,gsub:p.sub,verified:true,google:true,last:Date.now(),created:Date.now(),salt:rs(16),ph:'google:'+rs(32)};
-  if(role=='teacher'){if(window.__sha($('lgTKey').value)!==TKH)return msg('Öğretmen kayıt anahtarı yanlış.',1);var cd;do{cd=rs(6,'ABCDEFGHJKLMNPQRSTUVWXYZ23456789')}while(Object.keys(r).some(function(x){return r[x].code===cd}));rec.code=cd}
-  else{rec.cls=$('lgClass').value;var c=($('lgCode').value||'').trim().toUpperCase();if(c){var t=Object.keys(r).filter(function(x){return r[x].code===c})[0];if(!t)return msg('Sınıf kodu bulunamadı.',1);rec.teacher=t}}
-  r[key]=rec;
-  var dk=OLDKEY+'_u_'+key;if(!localStorage.getItem(dk)){var b=structuredClone(initial);b.profile=Object.assign({},b.profile||{},{name:rec.n,class:rec.cls||'Öğretmen'});localStorage.setItem(dk,JSON.stringify(b))}
-  done(key,r)}catch(e){msg('Giriş tamamlanamadı: '+(e&&e.message||e),1)}}
- var s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;s.defer=true;
- s.onload=function(){try{google.accounts.id.initialize({client_id:CID,callback:onCred,ux_mode:'popup'});google.accounts.id.renderButton($('gBtn'),{theme:'outline',size:'large',text:'continue_with',shape:'pill',locale:'tr',width:Math.min(300,($('lgForm').clientWidth||300))})}catch(e){msg('Google girişi başlatılamadı.',1)}};
- s.onerror=function(){msg('Google girişi için internet bağlantısı gerekir.',1)};
- document.head.appendChild(s);
- if(location.protocol==='file:')msg('Not: Google girişi, site https adresinde yayınlandığında çalışır (dosya olarak açıldığında çalışmaz).');
-}catch(e){console.log('google patch',e)}})();
-</script>
+
 <script>
 (function(){try{
  var Y=20,DAY=864e5;
@@ -6083,4 +6048,6 @@ var tries=0;(function wait(){if(window.EA_SUPER){ui();return}if(++tries<120)setT
 var st=document.createElement('style');st.textContent='#eaEdBtn{position:fixed;left:14px;bottom:18px;z-index:9990;display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;border:0;background:#1f2937;color:#fff;font:600 14px system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.35);cursor:pointer}#eaEdBtn.on{background:#d97706}body:has(.eo-m) #eaEdBtn,body:has(.eo-m) #eaEdBar{display:none!important}#eaEdBar{position:fixed;left:0;right:0;top:0;z-index:9991;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:#d97706;color:#fff;font:600 14px system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.3)}#eaEdBar[hidden]{display:none}body.ea-edit .ea-edc{outline:2px dashed #f59e0b!important;outline-offset:2px;cursor:text!important}body.ea-edit .ea-edc[data-ea-ed]{outline-color:#22c55e!important}';document.head.appendChild(st);
 })();
 </script>
+<style id="eaNoOld">.login .login-card:not(#eaAuth):not(#eaNoNet){display:none!important}#eaNoNet{text-align:center}#eaNoNet .btn{margin-top:12px}</style>
+<script id="eaNoOldJs">(function(){setTimeout(function chk(){var L=document.querySelector('.login');if(!L||!document.body.classList.contains('locked')||document.getElementById('eaAuth')||document.getElementById('eaNoNet'))return;var c=document.createElement('div');c.className='login-card';c.id='eaNoNet';c.innerHTML='<h2>Bağlantı kurulamadı</h2><p class="sub">Giriş ekranı yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.</p><button class="btn" type="button">Sayfayı yenile</button>';c.querySelector('button').onclick=function(){location.reload()};var o=L.querySelector('.login-card');if(o&&o.parentNode)o.parentNode.appendChild(c);else L.appendChild(c)},8000)})();</script>
 </body></html>
