@@ -17,6 +17,8 @@ function rnd(n = 32) {
   return btoa(String.fromCharCode(...a)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
+const GCID = "574441513025-halh6is7rvktjifgnd4b69iic5gebdd0.apps.googleusercontent.com";
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   if (req.method !== "POST") return json({ error: "method" }, 405);
@@ -35,6 +37,30 @@ Deno.serve(async (req) => {
       const { data, error } = await admin.from("qr_logins").insert({ secret_hash: await sha(secret), device }).select("id,expires_at").single();
       if (error || !data) return json({ error: "db" }, 500);
       return json({ id: data.id, secret, expires_at: data.expires_at });
+    }
+
+    if (act === "google") {
+      const tok = String(b.credential || "");
+      if (tok.length < 100 || tok.length > 4000) return json({ error: "bad" }, 400);
+      const r = await fetch("https://oauth2.googleapis.com/tokeninfo?id_token=" + encodeURIComponent(tok));
+      const ti: any = await r.json().catch(() => ({}));
+      if (!r.ok || ti.aud !== GCID || !/^(https:\/\/)?accounts\.google\.com$/.test(String(ti.iss || "")) || String(ti.email_verified) !== "true" || !ti.email) return json({ error: "google_token" }, 401);
+      if (Number(ti.exp || 0) * 1000 < Date.now()) return json({ error: "google_token" }, 401);
+      const email = String(ti.email).toLowerCase();
+      const name = String(ti.name || "").replace(/[<>"'&]/g, "").slice(0, 30);
+      const { error: ce } = await admin.auth.admin.createUser({ email, email_confirm: true, user_metadata: name ? { name } : {} });
+      if (ce && !/already|registered|exists/i.test(ce.message || "")) return json({ error: "create", detail: String(ce.message || "").slice(0, 120) }, 500);
+      const { data: lk, error: le } = await admin.auth.admin.generateLink({ type: "magiclink", email });
+      const th = (lk as any)?.properties?.hashed_token;
+      const uid = (lk as any)?.user?.id;
+      if (le || !th) return json({ error: "link" }, 500);
+      const bu = (lk as any)?.user?.banned_until;
+      if (bu && new Date(bu).getTime() > Date.now()) return json({ error: "banned" }, 403);
+      if (uid) {
+        const { data: ban } = await admin.from("bans").select("until").eq("user_id", uid).gt("until", new Date().toISOString()).maybeSingle();
+        if (ban) return json({ error: "banned", until: ban.until }, 403);
+      }
+      return json({ ok: true, token_hash: th });
     }
 
     const id = String(b.id || ""), secret = String(b.secret || "");
