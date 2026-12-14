@@ -5148,19 +5148,21 @@ input[aria-invalid=true]{border-color:#ef4444!important}
 
  
 /* ================= 7. Yönetim paneli ================= */
- function admin(ME,sb){var U=[],q='';
+ function admin(ME,sb){var U=[],q='',SRV=true,ST=null,TOT=0,OFF=0,BUSY=false,QT=null;
   var content=document.querySelector('#page-dashboard')&&document.querySelector('#page-dashboard').parentNode;if(!content||$('page-yonetim'))return;
   var pg=document.createElement('section');pg.className='page';pg.id='page-yonetim';
-  pg.innerHTML='<div class="page-head"><div><div class="eyebrow">YÖNETİCİ</div><h1>Yönetim Paneli</h1><p class="sub">Tüm kullanıcıları gör, gerekirse gerekçe yazarak 1 gün ile 1 hafta arasında geçici olarak banla.</p></div></div><div class="v3-st" id="v3St"></div><div class="card"><div class="v3-row" style="margin-bottom:12px"><input id="v3Q" placeholder="İsim, kullanıcı adı veya e-posta ara"><select id="v3F" style="max-width:180px"><option value="">Herkes</option><option value="student">Öğrenciler</option><option value="teacher">Öğretmenler</option><option value="ban">Banlılar</option></select></div><div class="eo-l" id="v3U"><p class="muted">Yükleniyor…</p></div></div>';
+  pg.innerHTML='<div class="page-head"><div><div class="eyebrow">YÖNETİCİ</div><h1>Yönetim Paneli</h1><p class="sub">Tüm kullanıcıları gör, gerekirse gerekçe yazarak 1 gün ile 1 hafta arasında geçici olarak banla.</p></div></div><div class="v3-st v3-adst" id="v3AdSt"></div><div class="card"><div class="v3-row" style="margin-bottom:12px"><input id="v3Q" placeholder="İsim, kullanıcı adı veya e-posta ara"><select id="v3F" style="max-width:180px"><option value="">Herkes</option><option value="student">Öğrenciler</option><option value="teacher">Öğretmenler</option><option value="ban">Banlılar</option><option value="admin">Yöneticiler</option></select></div><div class="muted" id="v3Cnt" style="font-size:13px;margin:-4px 2px 10px"></div><div class="eo-l" id="v3U"><p class="muted">Yükleniyor…</p></div></div>';
   content.appendChild(pg);try{titles.yonetim='Yönetim Paneli'}catch(e){}
   var nav=document.querySelector('.nav'),a=document.createElement('a');a.href='#yonetim';a.dataset.page='yonetim';a.innerHTML='<span><svg class=ic><use href=#i-gear></use></svg></span>Yönetim Paneli';nav.prepend(a);
   a.addEventListener('click',function(e){e.preventDefault();showPage('yonetim')});
   function draw(){var f=$('v3F').value,s=q.toLowerCase();
-   var L=U.filter(function(u){if(f=='ban'&&!u.ban_until)return false;if((f=='student'||f=='teacher')&&u.role!=f)return false;return !s||((u.name||'')+' '+u.username+' '+(u.email||'')).toLowerCase().indexOf(s)>=0});
-   $('v3St').innerHTML='<div><b>'+U.length+'</b><small class="muted">Toplam kullanıcı</small></div><div><b>'+U.filter(function(u){return u.role=='student'}).length+'</b><small class="muted">Öğrenci</small></div><div><b>'+U.filter(function(u){return u.role=='teacher'}).length+'</b><small class="muted">Öğretmen</small></div><div><b>'+U.filter(function(u){return u.ban_until}).length+'</b><small class="muted">Banlı</small></div>';
+   var L=SRV?U:U.filter(function(u){if(f=='admin'&&!u.admin)return false;if(f=='ban'&&!u.ban_until)return false;if((f=='student'||f=='teacher')&&u.role!=f)return false;return !s||((u.name||'')+' '+u.username+' '+(u.email||'')).toLowerCase().indexOf(s)>=0});
+   if(SRV){var N=function(x){return Number(x||0).toLocaleString('tr-TR')};$('v3AdSt').innerHTML=ST?'<div><b>'+N(ST.total)+'</b><small class="muted">Toplam kullanıcı</small></div><div><b>'+N(ST.students)+'</b><small class="muted">Öğrenci</small></div><div><b>'+N(ST.teachers)+'</b><small class="muted">Öğretmen</small></div><div><b>'+N(ST.banned)+'</b><small class="muted">Banlı</small></div><div><b>'+N(ST.today)+'</b><small class="muted">Son 24 saatte katılan</small></div>':'';$('v3Cnt').textContent=TOT?N(TOT)+' sonuç'+(U.length<TOT?' · ilk '+N(U.length)+' gösteriliyor':''):''}else{$('v3Cnt').textContent=L.length+' sonuç';
+   $('v3AdSt').innerHTML='<div><b>'+U.length+'</b><small class="muted">Toplam kullanıcı</small></div><div><b>'+U.filter(function(u){return u.role=='student'}).length+'</b><small class="muted">Öğrenci</small></div><div><b>'+U.filter(function(u){return u.role=='teacher'}).length+'</b><small class="muted">Öğretmen</small></div><div><b>'+U.filter(function(u){return u.ban_until}).length+'</b><small class="muted">Banlı</small></div>'}
    $('v3U').innerHTML=L.length?L.map(function(u){return '<div class="v3-u'+(u.ban_until?' ban':'')+'"><span class="eo-av">'+E((u.name||u.username||'?').charAt(0).toUpperCase())+'</span><div class="nm"><b>'+E(u.name)+(u.admin?'<span class="v3-badge">'+(u.is_super?'Admin':'Yönetici')+'</span>':'')+'</b><small>@'+E(u.username)+' · '+E(u.email||'')+'</small><small>'+(u.is_super?'Admin':(u.role=='teacher'?'Öğretmen':'Öğrenci')+(u.cls?' · '+E(u.cls):''))+' · Kayıt: '+E(fdt(u.created_at))+' · Son giriş: '+E(fdt(u.last_sign_in_at))+' · '+u.points+' puan</small>'+
     (u.ban_until?'<small style="color:#fca5a5">Banlı: '+E(fdt(u.ban_until))+' tarihine kadar · '+E(u.ban_reason)+'</small>':'')+'</div>'+
-    (window.EA_SUPER&&window.EA_SUPBTN?window.EA_SUPBTN(u):u.admin?'':u.ban_until?'<button class="btn light small" data-ub="'+u.id+'">Banı kaldır</button>':'<button class="btn small" data-bn="'+u.id+'">Banla</button>')+'</div>'}).join(''):'<p class="muted">Sonuç yok.</p>';
+    (window.EA_SUPER&&window.EA_SUPBTN?window.EA_SUPBTN(u):u.admin?'':u.ban_until?'<button class="btn light small" data-ub="'+u.id+'">Banı kaldır</button>':'<button class="btn small" data-bn="'+u.id+'">Banla</button>')+'</div>'}).join('')+(SRV&&U.length<TOT?'<button type="button" class="btn light" id="v3More" style="width:100%;margin-top:10px">Daha fazla göster ('+Math.min(50,TOT-U.length)+')</button>':''):'<p class="muted">Sonuç yok.</p>';
+   if($('v3More'))$('v3More').onclick=function(){this.disabled=true;this.textContent='Yükleniyor…';load(true)};
    $('v3U').querySelectorAll('[data-bn]').forEach(function(b){b.onclick=function(){ban(b.dataset.bn)}});
    $('v3U').querySelectorAll('[data-ub]').forEach(function(b){b.onclick=function(){if(!confirm('Ban kaldırılsın mı?'))return;sb.rpc('admin_unban',{uid:b.dataset.ub}).then(function(r){T(r.error?'Kaldırılamadı':'Ban kaldırıldı');load()})}})}
   function ban(id){var u=U.filter(function(x){return x.id===id})[0];if(!u)return;
@@ -5168,8 +5170,14 @@ input[aria-invalid=true]{border-color:#ef4444!important}
    m.onclick=function(e){if(e.target===m||e.target.classList.contains('eo-x'))m.remove()};document.body.appendChild(m);
    m.querySelector('#v3Bg').onclick=function(){var r=m.querySelector('#v3Br').value.trim(),d=+m.querySelector('#v3Bd').value;if(r.length<3){T('Gerekçe yaz');return}this.disabled=true;
     sb.rpc('admin_ban',{uid:id,days:d,why:r}).then(function(x){if(x.error){T('Banlanamadı: '+(x.error.message||''));m.querySelector('#v3Bg').disabled=false;return}T('@'+u.username+' '+d+' gün banlandı');m.remove();load()})}}
-  function load(){return sb.rpc('admin_users').then(function(r){if(r.error){$('v3U').innerHTML='<p class="muted">Yüklenemedi: '+E(r.error.message)+'</p>';return}U=r.data||[];window.EA_ADM_U=U;draw()})}
-  window.EA_ADM_LOAD=load;$('v3Q').oninput=function(){q=this.value;draw()};$('v3F').onchange=draw;
+  function old(){SRV=false;return sb.rpc('admin_users').then(function(r){if(r.error){$('v3U').innerHTML='<p class="muted">Yüklenemedi: '+E(r.error.message)+'</p>';return}U=r.data||[];window.EA_ADM_U=U;draw()})}
+  function stats(){Promise.resolve(sb.rpc('admin_stats')).then(function(r){if(r&&!r.error&&r.data){ST=r.data;draw()}}).catch(function(){})}
+  function load(more){if(!SRV)return old();if(BUSY&&more)return;BUSY=true;var off=more?U.length:0,my=++load.n;if(!more){stats()}
+   return Promise.resolve(sb.rpc('admin_users_page',{q:q.trim(),flt:$('v3F').value,lim:50,off:off})).then(function(r){BUSY=false;if(my!==load.n&&!more)return;
+    if(r&&r.error){if(/admin_users_page|function|schema cache/i.test(r.error.message||''))return old();$('v3U').innerHTML='<p class="muted">Yüklenemedi: '+E(r.error.message)+'</p>';return}
+    var d=(r&&r.data)||[];U=more?U.concat(d):d;TOT=d.length?Number(d[0].total):(more?TOT:0);window.EA_ADM_U=U;draw()}).catch(function(){BUSY=false})}
+  load.n=0;
+  window.EA_ADM_LOAD=function(){return load()};$('v3Q').oninput=function(){q=this.value;if(!SRV){draw();return}clearTimeout(QT);QT=setTimeout(function(){load()},350)};$('v3F').onchange=function(){if(SRV)load();else draw()};
   var sp=window.showPage;window.showPage=function(id){var x=sp.apply(this,arguments);if(id=='yonetim')load();return x};
   if(location.hash=='#yonetim')showPage('yonetim')}
 })();
@@ -5956,8 +5964,10 @@ function mailCard(){var pg=$('page-yonetim');if(!pg||!window.EA_SUPER||$('spMail
  $('spMs').onchange=function(){$('spMuW').hidden=this.value!='users'};
  $('spMg').onclick=function(){var g=this,sc=$('spMs').value,sj=$('spMj').value.trim(),bd=$('spMb').value.trim(),ids=[],U=window.EA_ADM_U||[];
   if(sj.length<2||bd.length<2)return T('Konu ve mesajı yaz.');
-  if(sc=='users'){var miss=[];$('spMu').value.split(/[,\s]+/).map(function(x){return x.replace(/^@/,'').toLowerCase()}).filter(Boolean).forEach(function(n){var u=U.filter(function(x){return (x.username||'').toLowerCase()==n})[0];if(u)ids.push(u.id);else miss.push(n)});
-   if(miss.length)return T('Bulunamadı: @'+miss.join(', @'));if(!ids.length)return T('Kullanıcı adı yaz.')}
+  if(sc=='users'&&!g.__ids){var NM=$('spMu').value.split(/[,\s]+/).map(function(x){return x.replace(/^@/,'').toLowerCase()}).filter(Boolean);if(!NM.length)return T('Kullanıcı adı yaz.');
+   Promise.resolve(window.EA_SB.rpc('admin_find_users',{names:NM})).then(function(r){var F=(r&&!r.error&&r.data)?r.data:U;var miss=[],X=[];NM.forEach(function(n){var u=F.filter(function(x){return (x.username||'').toLowerCase()==n})[0];if(u)X.push(u.id);else miss.push(n)});
+    if(miss.length)return T('Bulunamadı: @'+miss.join(', @'));g.__ids=X;g.onclick();}).catch(function(){T('Kullanıcılar aranamadı.')});return}
+  if(sc=='users'){ids=g.__ids;g.__ids=null}
   var lbl={all:'herkese',students:'bütün öğrencilere',teachers:'bütün öğretmenlere',admins:'bütün yöneticilere',users:ids.length+' kullanıcıya'}[sc];
   if(!confirm('E-posta '+lbl+' gönderilsin mi?'))return;g.disabled=true;
   var left=15,ub=document.createElement('div');ub.className='sp-undo';ub.innerHTML='<span>E-posta <b>'+left+'</b> saniye sonra gönderilecek.</span><button type="button" class="btn small">Geri al</button>';document.body.appendChild(ub);
@@ -6018,6 +6028,8 @@ body:has(#eaEdBtn) .site-foot{padding-bottom:84px}
 .v3-gc b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.v3-gc small{opacity:.7;font-size:12px}
 .v3-gc.on{border-color:var(--gold,#e8b84a);background:color-mix(in srgb,var(--gold,#e8b84a) 14%,transparent)}
 #v3Gd{width:100%;box-sizing:border-box;resize:vertical;margin-bottom:8px}
+
+.v3-adst{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px;background:none!important;padding:0!important;font-size:inherit!important}.v3-adst small{display:block;font-size:12px}
 </style>
 <script id="eaEdit">
 (function(){
