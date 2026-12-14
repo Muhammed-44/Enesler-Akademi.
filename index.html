@@ -4977,7 +4977,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   var pg=document.createElement('section');pg.className='page';pg.id='page-sohbet';
   pg.innerHTML='<div class="page-head"><div><div class="eyebrow">SINIF</div><h1>Sınıf Sohbeti</h1><p class="sub">Yalnızca sınıf kodunla bağlı olduğun grupta, öğretmeninle birlikte yazışabilirsin. Özel mesaj yoktur; öğretmen tüm mesajları görür.</p></div></div>'+
    '<div class="card v3-chat"><div id="v3Cadm" class="v3-cadm" hidden><label for="v3Csel">Görüntülenen sınıf</label><select id="v3Csel"></select></div>'+
-   '<div class="v3-top"><span id="v3Lg" class="v3-lg" aria-hidden="true"></span><div class="v3-gt"><b id="v3Gn">Sınıf grubu</b><small id="v3Gs"></small></div><button type="button" class="btn ghost small" id="v3Gb">'+IC.grp+'<span>Üyeler</span></button></div><span id="v3Mode" class="v3-mode" hidden>Yalnızca öğretmen ve yöneticiler yazabilir</span>'+
+   '<div class="v3-top" id="v3Top" role="button" tabindex="0" aria-label="Grup bilgisi"><span id="v3Lg" class="v3-lg" aria-hidden="true"></span><div class="v3-gt"><b id="v3Gn">Sınıf grubu</b><small id="v3Gs"></small></div><button type="button" class="btn ghost small" id="v3Gb">'+IC.grp+'<span>Üyeler</span></button></div><span id="v3Mode" class="v3-mode" hidden>Yalnızca öğretmen ve yöneticiler yazabilir</span>'+
    '<div id="v3G" class="v3-grp" hidden></div>'+
    '<div id="v3Pin" class="v3-pinbar" hidden data-emoji></div><div id="v3Cm" class="v3-cm" data-emoji></div>'+
    '<div id="v3St" class="v3-st" hidden></div><div id="v3Mn" class="v3-mn" hidden></div>'+
@@ -5037,17 +5037,23 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   $('v3Pin').addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b)return;var t=$('v3m'+b.dataset.go);if(t){t.scrollIntoView({block:'center',behavior:'smooth'});t.classList.add('flash');setTimeout(function(){t.classList.remove('flash')},1500)}});
   /* --- üyeler / grup ayarları --- */
   function loadMB(){if(!cls)return Promise.resolve();return Promise.resolve(sb.rpc('class_members',{cls:cls})).then(function(r){if(r&&!r.error&&r.data){MB=r.data;status();head();if(!$('v3G').hidden)grp()}}).catch(function(){})}
-  function loadSet(){if(!cls)return;Promise.resolve(sb.from('class_settings').select('admins_only,gname,glogo').eq('teacher_id',cls).maybeSingle()).then(function(r){var d=(r&&r.data)||{};SET={admins_only:!!d.admins_only,gname:d.gname||null,glogo:d.glogo||null};status();head();if(!$('v3G').hidden)grp()}).catch(function(){})}
-  function head(){var t=MB.filter(function(u){return u.role=='teacher'})[0],nm=SET.gname||(t?t.name+' sınıfı':'Sınıf grubu'),lg=$('v3Lg');$('v3Gn').textContent=nm;$('v3Gs').textContent=MB.length?MB.length+' üye'+(t&&SET.gname?' · '+t.name:''):'';
+  function loadSet(){if(!cls)return;Promise.resolve(sb.from('class_settings').select('*').eq('teacher_id',cls).maybeSingle()).then(function(r){var d=(r&&r.data)||{};SET={admins_only:!!d.admins_only,gname:d.gname||null,glogo:d.glogo||null,gdesc:d.gdesc||null};status();head();if(!$('v3G').hidden)grp()}).catch(function(){})}
+  function head(){var t=MB.filter(function(u){return u.role=='teacher'})[0],cc=(CL||[]).filter(function(c){return c.teacher_id===cls})[0],nm=SET.gname||(t?t.name+' sınıfı':cc?(cc.name||cc.username)+' sınıfı':'Sınıf grubu'),lg=$('v3Lg');$('v3Gn').textContent=nm;$('v3Gs').textContent=MB.length?MB.length+' üye'+(t&&SET.gname?' · '+t.name:''):'';
    if(SET.glogo)lg.innerHTML='<img src="'+SET.glogo+'" alt="">';else lg.textContent=(nm.replace(/[^A-Za-zÇĞİÖŞÜçğıöşü0-9 ]/g,'').trim().split(/\s+/).slice(0,2).map(function(w){return w[0]}).join('')||'S').toUpperCase()}
   function grp(){var g=$('v3G'),mod=isMod(),now=new Date();
-   var h=mod?'<div class="v3-gs"><div class="v3-gi"><span class="v3-lg big" id="v3Lp">'+(SET.glogo?'<img src="'+SET.glogo+'" alt="">':'')+'</span><div class="v3-gif"><input id="v3Gname" maxlength="40" placeholder="Grup adı (ör. 10-A Arapça)" value="'+E(SET.gname||'')+'"><div class="v3-row"><button type="button" class="btn ghost small" id="v3Lb">Logo seç</button>'+(SET.glogo?'<button type="button" class="btn ghost small dang" id="v3Lx">Logoyu kaldır</button>':'')+'<button type="button" class="btn small" id="v3Gsave">Kaydet</button></div><input type="file" id="v3Lf" accept="image/*" hidden></div></div><label class="v3-sw"><input type="checkbox" id="v3Ao"'+(SET.admins_only?' checked':'')+'><span></span>Yalnızca öğretmen ve yöneticiler yazabilsin</label>'+
+   var h='<div class="v3-gin"><span class="v3-lg big">'+$('v3Lg').innerHTML+'</span><div class="v3-ginf"><b>'+E($('v3Gn').textContent)+'</b><small>'+E($('v3Gs').textContent)+'</small><p>'+(SET.gdesc?E(SET.gdesc):'<span class="muted">Grup açıklaması eklenmemiş.</span>')+'</p></div><button type="button" class="v3-gx" aria-label="Kapat">&times;</button></div>';
+   if(ADM&&CL.length>1)h+='<div class="v3-gsw"><h4>Grubu değiştir</h4>'+CL.map(function(c){return '<button type="button" class="v3-gc'+(c.teacher_id===cls?' on':'')+'" data-gsw="'+c.teacher_id+'"><b>'+E(c.name||c.username)+' sınıfı</b><small>@'+E(c.username)+' · '+c.students+' öğrenci · '+c.msgs+' mesaj'+(c.teacher_id===own?' · senin sınıfın':'')+'</small></button>'}).join('')+'</div>';
+   if(mod)h+='<div class="v3-gs"><textarea id="v3Gd" maxlength="300" rows="2" placeholder="Grup açıklaması (ör. 9-A Arapça dersi grubu)">'+E(SET.gdesc||'')+'</textarea><div class="v3-row"><button type="button" class="btn small" id="v3Gdsave">Açıklamayı kaydet</button></div></div>';
+   h+=mod?'<div class="v3-gs"><div class="v3-gi"><span class="v3-lg big" id="v3Lp">'+(SET.glogo?'<img src="'+SET.glogo+'" alt="">':'')+'</span><div class="v3-gif"><input id="v3Gname" maxlength="40" placeholder="Grup adı (ör. 10-A Arapça)" value="'+E(SET.gname||'')+'"><div class="v3-row"><button type="button" class="btn ghost small" id="v3Lb">Logo seç</button>'+(SET.glogo?'<button type="button" class="btn ghost small dang" id="v3Lx">Logoyu kaldır</button>':'')+'<button type="button" class="btn small" id="v3Gsave">Kaydet</button></div><input type="file" id="v3Lf" accept="image/*" hidden></div></div><label class="v3-sw"><input type="checkbox" id="v3Ao"'+(SET.admins_only?' checked':'')+'><span></span>Yalnızca öğretmen ve yöneticiler yazabilsin</label>'+
     '<div class="v3-row"><input id="v3Au" placeholder="Kullanıcı adıyla üye ekle (ör. ahmet)" autocomplete="off"><button type="button" class="btn small" id="v3Ab">Ekle</button></div></div>':'';
    h+='<div class="v3-ml">'+MB.map(function(u){var mu=u.muted_until&&new Date(u.muted_until)>now,canAct=mod&&u.role!='teacher'&&u.id!==ME.id;
      return '<div class="v3-mr"><div class="v3-mi"><b>'+E(u.name)+'</b><small>@'+E(u.username)+(u.role=='teacher'?' · Öğretmen':'')+(mu?' · '+tm(u.muted_until)+' saatine kadar susturuldu':'')+'</small></div>'+
       (canAct?(mu?'<button type="button" class="btn ghost small" data-um="'+u.id+'">Susturmayı kaldır</button>':'<select data-mu="'+u.id+'" aria-label="Sustur"><option value="">Sustur…</option><option value="15">15 dakika</option><option value="60">1 saat</option><option value="1440">1 gün</option><option value="10080">1 hafta</option></select>')+'<button type="button" class="btn ghost small dang" data-rm="'+u.id+'" aria-label="Gruptan çıkar">Çıkar</button>':'')+
       (u.id!==ME.id?'<button type="button" class="btn ghost small" data-tg="'+E(u.username)+'">Etiketle</button>':'')+'</div>'}).join('')+'</div>';
    g.innerHTML=h;
+   g.querySelector('.v3-gx').onclick=function(){g.hidden=true};
+   g.querySelectorAll('[data-gsw]').forEach(function(b){b.onclick=function(){var v=b.dataset.gsw;if($('v3Csel'))$('v3Csel').value=v;sw(v)}});
+   if($('v3Gdsave'))$('v3Gdsave').onclick=function(){var v=$('v3Gd').value;Promise.resolve(sb.rpc('set_class_desc',{cls:cls,d:v})).then(function(r){if(r&&r.error){T(/set_class_desc|function/i.test(r.error.message||'')?'Açıklama için v19 kurulmalı.':'Açıklama kaydedilemedi.');return}SET.gdesc=v.trim()||null;T('Açıklama kaydedildi.');grp()}).catch(function(){T('Açıklama kaydedilemedi.')})};
    if(mod){var NL=null;$('v3Lb').onclick=function(){$('v3Lf').click()};
     $('v3Lf').onchange=function(){var f=this.files&&this.files[0];this.value='';if(!f)return;logo(f).then(function(d){NL=d;$('v3Lp').innerHTML='<img src="'+d+'" alt="">'},function(){T('Logo açılamadı.')})};
     if($('v3Lx'))$('v3Lx').onclick=function(){saveInfo('')};
@@ -5060,7 +5066,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   $('v3G').addEventListener('click',function(e){var b=e.target.closest('[data-um]');if(b){Promise.resolve(sb.rpc('mute_class_member',{cls:cls,uid:b.dataset.um,minutes:0})).then(function(){T('Susturma kaldırıldı');loadMB()});return}
    b=e.target.closest('[data-rm]');if(b){if(!confirm('Bu öğrenci gruptan çıkarılsın mı?'))return;Promise.resolve(sb.rpc('remove_class_member',{cls:cls,uid:b.dataset.rm})).then(function(r){if(r&&r.error){T('Çıkarılamadı.');return}T('Gruptan çıkarıldı');loadMB()});return}
    b=e.target.closest('[data-tg]');if(b){insertTag(b.dataset.tg);$('v3G').hidden=true}});
-  $('v3Gb').onclick=function(){var g=$('v3G');g.hidden=!g.hidden;if(!g.hidden){grp();loadMB()}};
+  $('v3Gb').onclick=function(){var g=$('v3G');g.hidden=!g.hidden;if(!g.hidden){grp();loadMB()}};$('v3Top').onclick=function(e){if(e.target.closest('#v3Gb'))return;$('v3Gb').onclick()};$('v3Top').onkeydown=function(e){if(e.key=='Enter'||e.key==' '){e.preventDefault();$('v3Gb').onclick()}};
   /* --- etiketleme --- */
   function insertTag(u){var i=$('v3Ci');if(i.disabled)return;var v=i.value,p=i.selectionStart==null?v.length:i.selectionStart,pre=v.slice(0,p).replace(/@[A-Za-z0-9._]*$/,'');
    i.value=(pre+(pre&&!/\s$/.test(pre)?' ':'')+'@'+u+' '+v.slice(p)).slice(0,500);var q=(pre+'@'+u+' ').length+(pre&&!/\s$/.test(pre)?1:0);try{i.setSelectionRange(q,q)}catch(x){}i.focus();$('v3Mn').hidden=true}
@@ -5130,11 +5136,11 @@ input[aria-invalid=true]{border-color:#ef4444!important}
     draw.first=0;draw();i.focus()},function(){$('v3Cs').disabled=false;T('Mesaj gönderilemedi.')})}
   $('v3Cs').onclick=send;$('v3Ci').onkeydown=function(e){if(e.key=='Enter'){e.preventDefault();send()}};
   var sp=window.showPage;window.showPage=function(id){var x=sp.apply(this,arguments);if(id=='sohbet'){if(!cls&&ME.teacher_id){cls=ME.teacher_id;own=own||cls}load()}return x};
-  function sw(n){if(n===cls)return;cls=n||own;M=[];MB=[];SET={admins_only:false,gname:null,glogo:null};head();draw.first=0;$('v3G').hidden=true;try{if(ch)sb.removeChannel(ch)}catch(e){}ch=null;load()}
+  var CL=[];function sw(n){if(n===cls)return;cls=n||own;M=[];MB=[];SET={admins_only:false,gname:null,glogo:null};head();draw.first=0;$('v3G').hidden=true;try{if(ch)sb.removeChannel(ch)}catch(e){}ch=null;load()}
   window.eaChatSetClass=function(t){if(!t||cls===t)return;own=t;sw(t)};
   Promise.resolve(sb.rpc('am_i_admin')).then(function(r){if(!r||r.data!==true)return;ADM=true;
    pg.querySelector('.sub').textContent='Yönetici olarak bütün sınıf sohbetlerini görebilir, yazabilir, sabitleyebilir, üye ekleyip susturabilir ve mesaj silebilirsin. Aşağıdan sınıf seç.';
-   return Promise.resolve(sb.rpc('admin_class_list')).then(function(x){if(!x||x.error||!x.data)return;var sel=$('v3Csel');$('v3Cadm').hidden=false;
+   return Promise.resolve(sb.rpc('admin_class_list')).then(function(x){if(!x||x.error||!x.data)return;var sel=$('v3Csel');CL=x.data;if(!own&&!cls&&CL.length)setTimeout(function(){sw(CL[0].teacher_id)},0);
     sel.innerHTML=(own?'':'<option value="">Sınıf seç…</option>')+x.data.map(function(c){return '<option value="'+c.teacher_id+'">'+E(c.name||c.username)+' (@'+E(c.username)+') · '+c.students+' öğrenci · '+c.msgs+' mesaj'+(c.teacher_id===own?' · senin sınıfın':'')+'</option>'}).join('');
     if(own)sel.value=own;sel.onchange=function(){sw(sel.value)};draw()})}).catch(function(){});
   load();if(location.hash=='#sohbet')showPage('sohbet')}
@@ -5994,6 +6000,23 @@ var st=document.createElement('style');st.textContent='.sp-undo{position:fixed;l
 body:has(#page-sohbet.active) #eaEdBtn,body:has(#page-yonetim.active) #eaEdBtn{display:none!important}
 body:has(#eaEdBtn) .site-foot{padding-bottom:84px}
 @media(max-width:600px){#eaEdBtn{padding:0;width:48px;height:48px;justify-content:center;left:12px;bottom:14px}#eaEdBtn span{display:none}}
+</style>
+<style id="eaGrpInfo">
+#v3Cadm{display:none!important}
+#v3Gb{display:none!important}
+#v3Top{cursor:pointer;border-radius:14px;padding:4px 6px;margin:-4px -6px;-webkit-tap-highlight-color:transparent}
+#v3Top:active{background:rgba(127,127,127,.12)}
+#v3Top .v3-gt{min-width:0;flex:1}
+#v3Top .v3-gt b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#v3Top:after{content:'';width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);opacity:.5;margin:0 8px 4px auto;flex:0 0 auto}
+.v3-gin{display:flex;gap:12px;align-items:flex-start;padding:4px 0 12px;border-bottom:1px solid rgba(127,127,127,.2);margin-bottom:12px}
+.v3-gin .v3-lg.big{width:56px!important;height:56px!important;flex:0 0 56px;font-size:20px}.v3-ginf{flex:1;min-width:0}.v3-ginf b{display:block;font-size:17px;overflow-wrap:anywhere}.v3-ginf small{opacity:.7;font-size:12.5px}.v3-ginf p{margin:6px 0 0;font-size:14px;line-height:1.45;overflow-wrap:anywhere;white-space:pre-wrap}
+.v3-gx{background:none;border:0;color:inherit;font-size:24px;line-height:1;opacity:.6;cursor:pointer;padding:0 4px}
+.v3-gsw{margin-bottom:12px}.v3-gsw h4{margin:0 0 8px;font-size:13px;opacity:.8;letter-spacing:.02em}
+.v3-gc{display:block;width:100%;text-align:left;background:rgba(127,127,127,.1);border:1px solid rgba(127,127,127,.22);color:inherit;border-radius:12px;padding:10px 12px;margin-bottom:6px;cursor:pointer}
+.v3-gc b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.v3-gc small{opacity:.7;font-size:12px}
+.v3-gc.on{border-color:var(--gold,#e8b84a);background:color-mix(in srgb,var(--gold,#e8b84a) 14%,transparent)}
+#v3Gd{width:100%;box-sizing:border-box;resize:vertical;margin-bottom:8px}
 </style>
 <script id="eaEdit">
 (function(){
