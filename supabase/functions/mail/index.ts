@@ -56,19 +56,24 @@ Deno.serve(async (req) => {
     if (!to.length) return json({ error: "no_recipients" }, 400);
     if (to.length > 450) return json({ error: "too_many", count: to.length }, 400);
 
-    const tr = nodemailer.createTransport({ host: "smtp.gmail.com", port: 465, secure: true, auth: { user: SMTP_USER, pass: SMTP_PASS } });
+    const tr = nodemailer.createTransport({ pool: true, maxConnections: 3, host: "smtp.gmail.com", port: 465, secure: true, auth: { user: SMTP_USER, pass: SMTP_PASS } });
     const html = '<div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;padding:20px;border:1px solid #e5e7eb;border-radius:12px">' +
       '<h2 style="margin:0 0 14px;color:#1f2937">' + NAME + '</h2><div style="font-size:15px;line-height:1.6;color:#111827">' + esc(body).replace(/\n/g, "<br>") +
       '</div><p style="margin:22px 0 0;font-size:12px;color:#6b7280">Bu e-posta ' + NAME + ' tarafından gönderildi.</p></div>';
     const text = body + "\n\n-- \nBu e-posta " + NAME + " tarafından gönderildi.";
-    let sent = 0;
-    for (let i = 0; i < to.length; i += 50) {
-      const part = to.slice(i, i + 50);
-      await tr.sendMail({ from: { name: NAME, address: SMTP_USER }, to: { name: NAME, address: SMTP_USER }, bcc: part, subject, text, html });
-      sent += part.length;
-    }
+    let sent = 0, failed = 0, idx = 0;
+    const worker = async () => {
+      while (idx < to.length) {
+        const addr = to[idx++];
+        try { await tr.sendMail({ from: { name: NAME, address: SMTP_USER }, to: addr, subject, text, html }); sent++; }
+        catch (e) { if (/Invalid login|Username and Password not accepted|535/.test(String((e as Error)?.message || e))) throw e; failed++; }
+      }
+    };
+    await Promise.all([worker(), worker(), worker()]);
+    tr.close();
+    if (!sent) return json({ error: "send_failed", detail: "none sent" }, 500);
     await admin.from("admin_log").insert({ actor: user.id, actor_name: (await admin.from("profiles").select("username").eq("id", user.id).maybeSingle()).data?.username || null, action: "mail", detail: (scope + " (" + sent + "): " + subject).slice(0, 300) });
-    return json({ ok: true, sent });
+    return json({ ok: true, sent, failed });
   } catch (e) {
     const m = String((e as Error)?.message || e);
     if (/Invalid login|Username and Password not accepted|535/.test(m)) return json({ error: "smtp_auth", user: mask(SMTP_USER) }, 500);
