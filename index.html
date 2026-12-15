@@ -1491,12 +1491,12 @@ rec.salt=rs(16);rec.ph=hp(pw,rec.salt);r[k]=rec;
  function afterSpeak(){if(vMode&&!window.__bgWait)setTimeout(listen,400)}
  var EA=null;
  function asRate(){return +localStorage.getItem('enesler_rate_as')||1}
- function eleven(text,key){var own=localStorage.getItem('enesler_as_voice')=='m'?'pNInz6obpgDQGcFmaJgB':'EXAVITQu4vr4xnSDxMaL';
-  return Promise.resolve(own).then(function(id){return fetch('https://api.elevenlabs.io/v1/text-to-speech/'+encodeURIComponent(id),{method:'POST',headers:{'xi-api-key':key,'Content-Type':'application/json'},body:JSON.stringify({text:text,model_id:'eleven_multilingual_v2'})})})
-  .then(function(r){if(!r.ok)throw new Error(r.status);return r.blob()}).then(function(b){if(EA)EA.pause();EA=new Audio(URL.createObjectURL(b));EA.onended=afterSpeak;EA.playbackRate=asRate();return EA.play()})}
+ function elVoiceId(){var m=localStorage.getItem('enesler_as_voice')=='m',v=(localStorage.getItem(m?'enesler_el_vm':'enesler_el_vf')||(m?'':localStorage.getItem('enesler_el_voice'))||'').trim();return v||(m?'pNInz6obpgDQGcFmaJgB':'EXAVITQu4vr4xnSDxMaL')} window.elVoiceId=elVoiceId; function eleven(text,key){var own=elVoiceId();
+  return Promise.resolve(own).then(function(id){return fetch('https://api.elevenlabs.io/v1/text-to-speech/'+encodeURIComponent(id)+'?output_format=mp3_44100_128',{method:'POST',headers:{'xi-api-key':key,'Content-Type':'application/json'},body:JSON.stringify({text:text,model_id:'eleven_multilingual_v2'})})})
+  .then(function(r){if(r.ok)return r.blob();return r.json().catch(function(){return null}).then(function(d){var x=d&&d.detail,st=String((x&&(x.status||x.code))||''),ms=String((x&&x.message)||x||''),q=st+' '+ms;var m=/quota|credit/i.test(q)?'ElevenLabs kredin bitti. Kredi yenilenince ses geri gelir.':/voice_not_found|voice.*not.*found|invalid.*voice/i.test(q)||r.status==404?'Ses kimliği (Voice ID) bulunamadı. Leyla/Emre için girdiğin kimliği kontrol et.':/missing_permissions|permission/i.test(q)?'ElevenLabs anahtarında Metin Okuma (Text to Speech) izni kapalı.':/unusual|abuse|free.*tier|detected/i.test(q)?'ElevenLabs ücretsiz hesabı kısıtladı.':r.status==401?'ElevenLabs anahtarı geçersiz.':'ElevenLabs hatası ('+r.status+').';var e=new Error(m);e.el=1;throw e})}).then(function(b){if(EA)EA.pause();EA=new Audio(URL.createObjectURL(b));EA.onended=afterSpeak;EA.playbackRate=asRate();return EA.play()})}
  function trimSent(s,n){if(s.length<=n)return s;var c=s.slice(0,n),i=Math.max(c.lastIndexOf('. '),c.lastIndexOf('! '),c.lastIndexOf('? '),c.lastIndexOf('\n'));return i>n*.5?c.slice(0,i+1):c}
  function speakReply(t){LAST=String(t);if(EA)EA.pause();var K=localStorage.getItem('enesler_el_key')||localStorage.getItem('enesler_eleven');
-  if(vOut&&K){if('speechSynthesis' in window)speechSynthesis.cancel();return eleven(trimSent(String(t).replace(/<[^>]+>/g,'').replace(/[*_#`]/g,''),1200),K).catch(function(){toast('ElevenLabs sesi çalınamadı. Anahtarı ve kalan hakkını kontrol et.');deviceSpeak(t)})}
+  if(vOut&&K){if('speechSynthesis' in window)speechSynthesis.cancel();return eleven(trimSent(String(t).replace(/<[^>]+>/g,'').replace(/[*_#`]/g,''),1200),K).catch(function(e){var n=Date.now();if(!window.__elT||n-window.__elT>20000){window.__elT=n;toast((e&&e.el&&e.message)||'ElevenLabs sesi çalınamadı; cihaz sesi kullanılıyor.')}deviceSpeak(t)})}
   deviceSpeak(t)}
  function voicesReady(){return new Promise(function(res){var v=speechSynthesis.getVoices();if(v.length)return res(v);var d=0,f=function(){if(d)return;d=1;res(speechSynthesis.getVoices())};speechSynthesis.onvoiceschanged=f;setTimeout(f,900)})}
  function pickVoice(vs,lang){var p=lang.slice(0,2),m=vs.filter(function(v){return v.lang.replace('_','-').toLowerCase().indexOf(p)==0});
@@ -1853,11 +1853,11 @@ html[data-tema=mavi] .topbar{background:#030719ee}
  g('nuriGo').onclick=function(){showPage('asistan')};g('nuriX').onclick=function(){set(true)};b.onclick=function(){set(!g('nuri').hidden)};
 })();
 </script>
-<div class="card" id="elBox" style="margin-top:12px"><h3>Bilge'nin sesi</h3><p class="muted" style="font-size:12px">Boş bırakırsan cihazın sesi kullanılır. İstersen ElevenLabs anahtarı gir (yalnızca bu tarayıcıda saklanır).</p><div class="stack"><input type="password" id="elKey" placeholder="ElevenLabs API anahtarı" autocomplete="off"><input id="elVoice" placeholder="Ses kimliği (Voice ID, isteğe bağlı)"><button type="button" class="btn small" id="elSave">Kaydet ve sesi dene</button></div></div>
+<div class="card" id="elBox" style="margin-top:12px"><h3>Bilge'nin sesi</h3><p class="muted" style="font-size:12px">Boş bırakırsan cihazın sesi kullanılır. İstersen ElevenLabs anahtarı gir (yalnızca bu tarayıcıda saklanır).</p><div class="stack"><input type="password" id="elKey" placeholder="ElevenLabs API anahtarı" autocomplete="off"><label class="el-vl">Leyla ses kimliği (Voice ID)<input id="elVoice" placeholder="Boş bırakırsan hazır kadın sesi" autocomplete="off"></label><label class="el-vl">Emre ses kimliği (Voice ID)<input id="elVoiceM" placeholder="Boş bırakırsan hazır erkek sesi" autocomplete="off"></label><button type="button" class="btn small" id="elSave">Kaydet ve sesi dene</button></div></div>
 <script>
 (function(){var g=function(i){return document.getElementById(i)};g('page-asistan').appendChild(g('elBox'));
- g('elKey').value=localStorage.getItem('enesler_el_key')||'';g('elVoice').value=localStorage.getItem('enesler_el_voice')||'';
- g('elSave').onclick=function(){localStorage.setItem('enesler_el_key',g('elKey').value.trim());localStorage.setItem('enesler_el_voice',g('elVoice').value.trim());window.bilgeSay('Merhaba, ben Bilge! Birlikte çalışmaya hazır mısın?')};
+ g('elKey').value=localStorage.getItem('enesler_el_key')||'';g('elVoice').value=localStorage.getItem('enesler_el_vf')||localStorage.getItem('enesler_el_voice')||'';g('elVoiceM').value=localStorage.getItem('enesler_el_vm')||'';
+ g('elSave').onclick=function(){localStorage.setItem('enesler_el_key',g('elKey').value.trim());var vid=function(x){x=String(x||'').trim();var m=x.match(/[A-Za-z0-9]{20}/);return m?m[0]:x};localStorage.setItem('enesler_el_vf',vid(g('elVoice').value));localStorage.setItem('enesler_el_vm',vid(g('elVoiceM').value));localStorage.removeItem('enesler_el_voice');g('elVoice').value=localStorage.getItem('enesler_el_vf');g('elVoiceM').value=localStorage.getItem('enesler_el_vm');window.bilgeSay('Merhaba, ben Bilge! Birlikte çalışmaya hazır mısın?')};
 })();
 </script>
 <div id="pmenu" hidden><b id="pmName"></b><button class="btn small" type="button" id="pmSet">Profil ve Ayarlar</button><button class="btn light small" type="button" id="pmPic">Fotoğraf ekle / değiştir</button><button class="btn light small" type="button" id="pmDel">Fotoğrafı kaldır</button><button class="btn light small" type="button" id="pmOut">Çıkış yap</button><input type="file" id="pmFile" accept="image/*" hidden></div>
@@ -6605,4 +6605,5 @@ html body #page-sohbet .v3-cin #v3Th svg{width:21px;height:21px}
 #bvO .bv-hd{position:absolute;inset:0;transform-origin:50% 48.6%;will-change:transform;z-index:1}
 #bvO .bv-cover,#bvO .bv-ring{z-index:2}
 </style>
+<style id="eaElV">.el-vl{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;opacity:.92;margin-top:4px}.el-vl input{font-weight:400}</style>
 </body></html>
