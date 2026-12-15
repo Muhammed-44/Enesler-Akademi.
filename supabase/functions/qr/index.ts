@@ -39,6 +39,20 @@ Deno.serve(async (req) => {
       return json({ id: data.id, secret, expires_at: data.expires_at });
     }
 
+    if (act === "tts") {
+      const text = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 190);
+      const tl = b.tl === "ar" ? "ar" : "tr";
+      if (!text) return json({ error: "empty" }, 400);
+      const u = "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=" + tl + "&q=" + encodeURIComponent(text);
+      const r = await fetch(u, { headers: { "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36" } });
+      if (!r.ok) return json({ error: "tts", status: r.status }, 502);
+      const buf = new Uint8Array(await r.arrayBuffer());
+      if (buf.length < 200) return json({ error: "tts_empty" }, 502);
+      let bin = "";
+      for (let i = 0; i < buf.length; i += 32768) bin += String.fromCharCode(...buf.subarray(i, i + 32768));
+      return json({ audio: btoa(bin) });
+    }
+
     if (act === "google") {
       const tok = String(b.credential || "");
       if (tok.length < 100 || tok.length > 4000) return json({ error: "bad" }, 400);
