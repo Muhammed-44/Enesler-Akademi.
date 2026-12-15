@@ -6455,6 +6455,15 @@ html body #page-asistan .msg.bot::before{display:block!important;left:0!importan
 #bvO .bv-b.mute{background:#ef4444}
 .bv-open{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:linear-gradient(135deg,#2f7bff,#7c4dff);color:#fff;box-shadow:0 6px 16px rgba(47,123,255,.35)}
 .bv-open svg{width:20px;height:20px}
+#bvO .bv-face{width:min(104vw,470px)!important;aspect-ratio:900/1254!important;margin:-4vh 0 -34% 6%;filter:drop-shadow(0 0 28px rgba(47,123,255,.35))}
+#bvO .bv-face svg{overflow:visible}
+#bvO .bv-mid{justify-content:flex-start!important;gap:0!important;overflow:hidden}
+#bvO .bv-st,#bvO .bv-tx{position:relative;z-index:2;text-shadow:0 2px 12px #000,0 0 4px #000}
+#bvO .bv-st{margin-bottom:10px}
+#bvO .bv-lid{opacity:0;animation:bvLid 4.6s infinite}
+@keyframes bvLid{0%,91%,100%{opacity:0}93%,96%{opacity:1}}
+#bvO[data-s=think] .bv-lid{animation:bvLid 1.8s infinite}
+#bvO .bv-halo{inset:8% 14% 45% 6%!important}
 </style>
 <script id="eaVoiceJs">
 (function(){var $=function(i){return document.getElementById(i)};
@@ -6462,12 +6471,10 @@ var WAVE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 var MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg>';
 var MICX='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M9 9v2a3 3 0 005 2.2M15 10V6a3 3 0 00-5.7-1.3M5 11a7 7 0 0011.5 5.4M19 11a7 7 0 01-.6 2.8M12 18v3"/></svg>';
 var X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-var FACE='<svg viewBox="0 0 200 200"><defs><radialGradient id="bvV" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#0c1630"/><stop offset="1" stop-color="#02040a"/></radialGradient><linearGradient id="bvH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2240"/><stop offset="1" stop-color="#05070f"/></linearGradient><filter id="bvG" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
-+'<g class="bv-head"><path d="M100 8C48 8 18 52 18 104c0 40 14 72 30 88h104c16-16 30-48 30-88C182 52 152 8 100 8z" fill="url(#bvH)" stroke="#3b82f6" stroke-width="3" filter="url(#bvG)"/>'
-+'<circle cx="30" cy="108" r="17" fill="#cfd8ea"/><circle cx="30" cy="108" r="9" fill="#0b1224" stroke="#4aa3ff" stroke-width="3" filter="url(#bvG)"/><circle cx="170" cy="108" r="17" fill="#cfd8ea"/><circle cx="170" cy="108" r="9" fill="#0b1224" stroke="#4aa3ff" stroke-width="3" filter="url(#bvG)"/>'
-+'<rect x="40" y="58" width="120" height="96" rx="44" fill="#e8edf7"/><rect x="47" y="64" width="106" height="82" rx="38" fill="url(#bvV)"/>'
-+'<g class="bv-eyes" filter="url(#bvG)"><path class="bv-eye" d="M66 100q11-14 22 0" fill="none" stroke="#5fd0ff" stroke-width="6" stroke-linecap="round"/><path class="bv-eye" d="M112 100q11-14 22 0" fill="none" stroke="#5fd0ff" stroke-width="6" stroke-linecap="round"/></g>'
-+'<path id="bvMouth" d="M86 122q14 8 28 0" fill="#5fd0ff" fill-opacity=".25" stroke="#5fd0ff" stroke-width="5" stroke-linecap="round" filter="url(#bvG)"/></g></svg>';
+var FACE='<svg viewBox="0 0 900 1254"><defs><filter id="bvG" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="bvB"><feGaussianBlur stdDeviation="6"/></filter></defs><g class="bv-head"><image href="bilge_voice.webp" x="0" y="0" width="900" height="1254"/>'
++'<ellipse cx="486" cy="447" rx="40" ry="24" fill="#00041a" filter="url(#bvB)"/>'
++'<g class="bv-lid" filter="url(#bvB)"><ellipse cx="388" cy="376" rx="64" ry="36" fill="#000312"/><ellipse cx="571" cy="414" rx="50" ry="38" transform="rotate(18 571 414)" fill="#00051e"/></g>'
++'<path id="bvMouth" d="M462 436q24 22 48 0" fill="#7fe0ff" fill-opacity="0" stroke="#7fe0ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#bvG)"/></g></svg>';
 var O=null,T=0,last='',muted=false;
 function vmOn(){var b=$('vmBtn');return !!(b&&/Açık/.test(b.textContent))}
 function playing(){try{if(window.speechSynthesis&&speechSynthesis.speaking)return true}catch(e){}return !!window.__bvPlay}
@@ -6476,7 +6483,7 @@ function state(){if(playing())return 'speak';var mic=$('micBtn');if(mic&&mic.cla
 var LBL={speak:'Bilge konuşuyor…',listen:'Dinliyorum…',think:'Düşünüyorum…',wait:'Konuşabilirsin',idle:'Mikrofon kapalı'};
 function txt(m){if(!m)return '';var c=m.cloneNode(true);c.querySelectorAll('button,.ts,time,.ai-tools').forEach(function(x){x.remove()});return c.textContent.replace(/\s+/g,' ').trim()}
 function tick(){if(!O)return;var s=state();O.dataset.s=s;O.querySelector('.bv-st').textContent=LBL[s];var m=lastMsg(),t=txt(m);if(t!==last){last=t;O.querySelector('.bv-tx').textContent=t.length>320?t.slice(0,320)+'…':t}
-var mo=$('bvMouth');if(mo){var h=s=='speak'?4+Math.random()*16:2,w=s=='speak'?12+Math.random()*4:14;mo.setAttribute('d','M'+(100-w)+' 122q'+w+' '+h+' '+(2*w)+' 0'+(s=='speak'?'q-'+w+' '+(-h*0.35)+' -'+(2*w)+' 0z':''))}
+var mo=$('bvMouth');if(mo){if(s=='speak'){var h=10+Math.random()*30,w=18+Math.random()*8;mo.setAttribute('d','M'+(486-w)+' 438q'+w+' '+h+' '+(2*w)+' 0q-'+w+' '+(-h*.3)+' -'+(2*w)+' 0z');mo.setAttribute('fill-opacity','.9')}else{mo.setAttribute('d','M462 436q24 22 48 0');mo.setAttribute('fill-opacity','0')}}
 var hl=O.querySelector('.bv-halo');if(s=='speak')hl.style.transform='scale('+(1+Math.random()*.12)+')';else hl.style.transform=''}
 function stopTalk(){try{speechSynthesis.cancel()}catch(e){}try{(window.__bvAud||[]).forEach(function(a){try{a.pause()}catch(e){}})}catch(e){}window.__bvPlay=0}
 function open(){if(O)return;O=document.createElement('div');O.id='bvO';O.innerHTML='<div class="bv-top"><b>BİLGE</b><span></span></div><div class="bv-mid"><div class="bv-face"><div class="bv-halo"></div>'+FACE+'</div><div class="bv-st"></div><div class="bv-tx"></div></div><div class="bv-bot"><button type="button" class="bv-ask">Bilge\'ye sor</button><button type="button" class="bv-b bv-m" aria-label="Mikrofon">'+MIC+'</button><button type="button" class="bv-b x" aria-label="Kapat">'+X+'</button></div>';
