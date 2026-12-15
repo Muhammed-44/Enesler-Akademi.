@@ -6606,4 +6606,39 @@ html body #page-sohbet .v3-cin #v3Th svg{width:21px;height:21px}
 #bvO .bv-cover,#bvO .bv-ring{z-index:2}
 </style>
 <style id="eaElV">.el-vl{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;opacity:.92;margin-top:4px}.el-vl input{font-weight:400}</style>
+<style id="eaLightFix">
+html.tema-acik{--ba:#0b7a55!important}
+html.tema-acik body .msg.bot,html.tema-acik body #page-asistan .msg.bot.explain{color:var(--ink,#16181d)!important}
+html.tema-acik body .msg.bot [dir=rtl],html.tema-acik body .msg.bot span[lang=ar]{color:inherit!important}
+html.tema-acik body .msg.bot button{color:#4b5563!important}
+html.tema-acik .pp-tag{background:linear-gradient(90deg,#b45309,#b91c1c)!important}
+html.tema-acik .mz-h,html.tema-acik .mz-h small,html.tema-acik .mz-h *{color:#7a5610!important}
+.kudus-hero{background:linear-gradient(135deg,#1e293b,#0f172a)}#page-kudus .kudus-title h2{text-shadow:0 2px 12px rgba(0,0,0,.6)}
+body:has(#page-asistan.active) #eaEdBtn{display:none!important}
+#v3G:not([hidden]){position:fixed!important;left:0;right:0;bottom:0;top:auto;max-height:86dvh;overflow:auto;z-index:2147482000;margin:0!important;border:0!important;border-radius:26px 26px 0 0!important;background:var(--panel,#111827)!important;color:var(--ink,#fff);padding:26px 18px calc(env(safe-area-inset-bottom,0px) + 22px)!important;box-shadow:0 0 0 100vmax rgba(0,0,0,.55),0 -10px 30px rgba(0,0,0,.35)!important;animation:v3Up .22s ease-out;-webkit-overflow-scrolling:touch}
+html.tema-acik #v3G:not([hidden]){background:#fff!important;color:#16181d}
+#v3G:not([hidden])::before{content:"";position:absolute;top:9px;left:50%;width:42px;height:5px;margin-left:-21px;border-radius:9px;background:rgba(127,127,127,.45)}
+@keyframes v3Up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+#v3G .v3-gin{border:0!important;padding:0 0 14px!important;margin:0 0 6px!important;align-items:center!important}
+#v3G .v3-gx{width:40px;height:40px;border-radius:50%;background:rgba(127,127,127,.15)!important;opacity:1!important;font-size:22px!important;display:grid;place-items:center;flex:0 0 40px}
+#v3G .v3-gs,#v3G .v3-gsw{border:0!important;background:rgba(127,127,127,.09);border-radius:18px;padding:14px!important;margin:0 0 12px!important;gap:10px!important}
+#v3G textarea,#v3G input:not([type=checkbox]):not([type=file]){border-radius:14px!important;padding:11px 14px!important;font-size:15px!important;width:100%;box-sizing:border-box}
+#v3G .v3-row{flex-wrap:nowrap!important;gap:8px!important;align-items:center}
+#v3G .v3-row input{flex:1 1 auto;min-width:0!important}
+#v3G .v3-gif .v3-row{flex-wrap:wrap!important}
+#v3G .btn{border-radius:999px!important;min-height:40px;padding:0 16px!important;margin:0!important;font-size:13.5px!important;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+#v3G .v3-ml{background:rgba(127,127,127,.09);border-radius:18px;padding:4px 14px}
+#v3G .v3-ml::before{content:"Üyeler";display:block;font-size:13px;font-weight:700;opacity:.75;padding:10px 0 4px}
+#v3G .v3-mr{display:flex!important;flex-wrap:wrap!important;gap:8px!important;padding:12px 0!important;border-bottom:1px solid rgba(127,127,127,.16)!important;align-items:center}
+#v3G .v3-mr:last-child{border-bottom:0!important}
+#v3G .v3-mi{flex:1 1 100%;min-width:0}
+#v3G .v3-mi b{display:block;font-size:15px}
+#v3G .v3-mi small{opacity:.7;font-size:12.5px}
+#v3G .v3-mr .btn,#v3G .v3-mr select{flex:1 1 0;min-width:0;height:40px;border-radius:999px!important;font-size:13px!important}
+#v3G .v3-mr select{padding:0 30px 0 14px!important;width:auto}
+#v3G .v3-mr .btn{background:rgba(127,127,127,.16)!important;color:inherit!important;border:0!important;box-shadow:none!important;font-weight:600}#v3G .v3-mr [data-tg]{flex:0 0 auto}#v3G .v3-mr .dang{color:#ef4444!important;background:rgba(239,68,68,.1)!important;border-color:transparent!important}
+#v3G .v3-gc{border-radius:14px!important;padding:12px 14px!important}
+</style>
+<script id="eaGrpSheet">(function(){setInterval(function(){var g=document.getElementById('v3G');if(g&&g.parentNode!==document.body){document.body.appendChild(g)}if(g&&!g.hidden){var a=document.querySelector('#page-sohbet.active');if(!a)g.hidden=true}},400);
+document.addEventListener('click',function(e){var g=document.getElementById('v3G');if(!g||g.hidden)return;if(g.contains(e.target)||(e.target.closest&&e.target.closest('#v3Top')))return;if(!document.body.contains(e.target))return;g.hidden=true},true)})();</script>
 </body></html>
