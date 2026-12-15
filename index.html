@@ -6573,8 +6573,8 @@ function run(){var c=document.getElementById('v3Cm');if(!c)return;c.querySelecto
 var t;new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,30)}).observe(document.documentElement,{childList:true,subtree:true});run()})();</script>
 <style id="eaChatUI2">
 html body #page-sohbet #v3Top{background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;margin:10px 18px 8px!important;padding:6px 4px!important}
-html body #page-sohbet .v3-r:not(.me) .v3-msg,html body #page-sohbet .v3-r:not(.me) .v3-msg.t,html body #page-sohbet .v3-r:not(.me) .v3-msg.pinned{background:hsl(var(--nh,215) 42% 24%)!important;color:#fff!important}
-html.tema-acik body #page-sohbet .v3-r:not(.me) .v3-msg{background:hsl(var(--nh,215) 75% 93%)!important;color:#111!important}
+html body #page-sohbet .v3-r:not(.me) .v3-msg,html body #page-sohbet .v3-r:not(.me) .v3-msg.t,html body #page-sohbet .v3-r:not(.me) .v3-msg.pinned,html body #page-sohbet .v3-r:not(.me) .v3-msg.ment{background:#243247!important;color:#fff!important}
+html.tema-acik body #page-sohbet .v3-r:not(.me) .v3-msg{background:#fff!important;color:#111!important;box-shadow:0 2px 8px rgba(0,0,0,.1)!important}
 html body #page-sohbet .v3-r:not(.me) .v3-msg.ment{box-shadow:0 0 0 2px color-mix(in srgb,var(--gold,#e8b84a) 70%,transparent)!important}
 html body #page-sohbet .v3-mh .v3-pinm{color:inherit!important;opacity:.75}
 html body #page-sohbet .v3-pinbar .v3-pinit{background:color-mix(in srgb,var(--ink,#fff) 8%,transparent)!important;color:var(--ink,#fff)!important;margin:0 6px}
