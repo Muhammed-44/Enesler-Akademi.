@@ -6421,4 +6421,79 @@ html body #page-asistan .ai-bar textarea:focus,html body #page-asistan .ai-bar t
 html body #page-asistan .ai-bar:focus-within{border-color:color-mix(in srgb,currentColor 28%,transparent)!important}
 html body #page-asistan .msg.bot::before{display:block!important;left:0!important;top:0!important;width:26px!important;height:26px!important}
 </style>
+<style id="eaVoice">
+#bvO{position:fixed;inset:0;z-index:2147483100;background:radial-gradient(120% 80% at 50% 38%,#0b1a3a 0,#03060f 55%,#000 100%);color:#fff;display:flex;flex-direction:column;align-items:center;opacity:0;transition:opacity .25s;font-family:inherit;-webkit-user-select:none;user-select:none}
+#bvO.on{opacity:1}
+#bvO .bv-top{width:100%;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 16px) 18px 0}
+#bvO .bv-top b{font-size:15px;letter-spacing:.04em;opacity:.85}
+#bvO .bv-c{width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;display:grid;place-items:center;cursor:pointer}
+#bvO .bv-c svg{width:20px;height:20px}
+#bvO .bv-mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;width:100%;padding:0 22px}
+#bvO .bv-face{width:min(70vw,300px);aspect-ratio:1;position:relative;cursor:pointer}
+#bvO .bv-face svg{width:100%;height:100%;overflow:visible}
+#bvO .bv-halo{position:absolute;inset:-14%;border-radius:50%;background:radial-gradient(circle,rgba(56,140,255,.45) 0,rgba(56,140,255,.12) 45%,transparent 70%);filter:blur(6px);transition:transform .12s,opacity .3s;opacity:.7}
+#bvO[data-s=listen] .bv-halo{animation:bvPulse 1.6s ease-in-out infinite}
+#bvO[data-s=think] .bv-halo{animation:bvSpin 2.4s linear infinite;background:conic-gradient(from 0deg,transparent,rgba(56,198,217,.55),transparent 40%,rgba(120,90,255,.5),transparent 75%);filter:blur(14px);opacity:.9}
+@keyframes bvPulse{0%,100%{transform:scale(.95);opacity:.55}50%{transform:scale(1.06);opacity:.95}}
+@keyframes bvSpin{to{transform:rotate(360deg)}}
+#bvO .bv-eye{transform-box:fill-box;transform-origin:center;animation:bvBlink 4.6s infinite}
+@keyframes bvBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+#bvO[data-s=think] .bv-eyes{animation:bvLook 2.4s ease-in-out infinite}
+@keyframes bvLook{0%,100%{transform:translateX(0)}30%{transform:translateX(-7px)}70%{transform:translateX(7px)}}
+#bvO .bv-head{transform-origin:50% 60%;animation:bvBob 5s ease-in-out infinite}
+#bvO[data-s=speak] .bv-head{animation:bvTalk 1.3s ease-in-out infinite}
+@keyframes bvBob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(-1deg)}}
+@keyframes bvTalk{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-3px) rotate(1.5deg)}75%{transform:translateY(-1px) rotate(-1.5deg)}}
+#bvO .bv-st{font-size:17px;font-weight:700;letter-spacing:.02em;min-height:24px;text-align:center}
+#bvO .bv-tx{max-width:520px;max-height:22vh;overflow:auto;text-align:center;font-size:15px;line-height:1.5;color:rgba(255,255,255,.72);scrollbar-width:none}
+#bvO .bv-tx::-webkit-scrollbar{display:none}
+#bvO .bv-bot{width:100%;display:flex;align-items:center;gap:12px;padding:0 16px calc(env(safe-area-inset-bottom,0px) + 22px)}
+#bvO .bv-ask{flex:1;height:56px;border-radius:999px;border:0;background:rgba(255,255,255,.12);color:rgba(255,255,255,.6);text-align:left;padding:0 22px;font:inherit;font-size:16px;cursor:pointer}
+#bvO .bv-b{width:56px;height:56px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;flex:0 0 auto;background:rgba(255,255,255,.12);color:#fff}
+#bvO .bv-b svg{width:24px;height:24px}
+#bvO .bv-b.x{background:#fff;color:#000}
+#bvO .bv-b.mute{background:#ef4444}
+.bv-open{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:linear-gradient(135deg,#2f7bff,#7c4dff);color:#fff;box-shadow:0 6px 16px rgba(47,123,255,.35)}
+.bv-open svg{width:20px;height:20px}
+</style>
+<script id="eaVoiceJs">
+(function(){var $=function(i){return document.getElementById(i)};
+var WAVE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg>';
+var MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg>';
+var MICX='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M9 9v2a3 3 0 005 2.2M15 10V6a3 3 0 00-5.7-1.3M5 11a7 7 0 0011.5 5.4M19 11a7 7 0 01-.6 2.8M12 18v3"/></svg>';
+var X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+var FACE='<svg viewBox="0 0 200 200"><defs><radialGradient id="bvV" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#0c1630"/><stop offset="1" stop-color="#02040a"/></radialGradient><linearGradient id="bvH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2240"/><stop offset="1" stop-color="#05070f"/></linearGradient><filter id="bvG" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
++'<g class="bv-head"><path d="M100 8C48 8 18 52 18 104c0 40 14 72 30 88h104c16-16 30-48 30-88C182 52 152 8 100 8z" fill="url(#bvH)" stroke="#3b82f6" stroke-width="3" filter="url(#bvG)"/>'
++'<circle cx="30" cy="108" r="17" fill="#cfd8ea"/><circle cx="30" cy="108" r="9" fill="#0b1224" stroke="#4aa3ff" stroke-width="3" filter="url(#bvG)"/><circle cx="170" cy="108" r="17" fill="#cfd8ea"/><circle cx="170" cy="108" r="9" fill="#0b1224" stroke="#4aa3ff" stroke-width="3" filter="url(#bvG)"/>'
++'<rect x="40" y="58" width="120" height="96" rx="44" fill="#e8edf7"/><rect x="47" y="64" width="106" height="82" rx="38" fill="url(#bvV)"/>'
++'<g class="bv-eyes" filter="url(#bvG)"><path class="bv-eye" d="M66 100q11-14 22 0" fill="none" stroke="#5fd0ff" stroke-width="6" stroke-linecap="round"/><path class="bv-eye" d="M112 100q11-14 22 0" fill="none" stroke="#5fd0ff" stroke-width="6" stroke-linecap="round"/></g>'
++'<path id="bvMouth" d="M86 122q14 8 28 0" fill="#5fd0ff" fill-opacity=".25" stroke="#5fd0ff" stroke-width="5" stroke-linecap="round" filter="url(#bvG)"/></g></svg>';
+var O=null,T=0,last='',muted=false;
+function vmOn(){var b=$('vmBtn');return !!(b&&/Açık/.test(b.textContent))}
+function playing(){try{if(window.speechSynthesis&&speechSynthesis.speaking)return true}catch(e){}return !!window.__bvPlay}
+function lastMsg(){var c=$('chatbox');if(!c)return null;var m=c.querySelectorAll('.msg');return m[m.length-1]||null}
+function state(){if(playing())return 'speak';var mic=$('micBtn');if(mic&&mic.classList.contains('on'))return 'listen';var l=lastMsg();if(l&&(l.classList.contains('me')||l.classList.contains('typing')||/typing|dot/.test(l.className)))return 'think';return muted?'idle':'wait'}
+var LBL={speak:'Bilge konuşuyor…',listen:'Dinliyorum…',think:'Düşünüyorum…',wait:'Konuşabilirsin',idle:'Mikrofon kapalı'};
+function txt(m){if(!m)return '';var c=m.cloneNode(true);c.querySelectorAll('button,.ts,time,.ai-tools').forEach(function(x){x.remove()});return c.textContent.replace(/\s+/g,' ').trim()}
+function tick(){if(!O)return;var s=state();O.dataset.s=s;O.querySelector('.bv-st').textContent=LBL[s];var m=lastMsg(),t=txt(m);if(t!==last){last=t;O.querySelector('.bv-tx').textContent=t.length>320?t.slice(0,320)+'…':t}
+var mo=$('bvMouth');if(mo){var h=s=='speak'?4+Math.random()*16:2,w=s=='speak'?12+Math.random()*4:14;mo.setAttribute('d','M'+(100-w)+' 122q'+w+' '+h+' '+(2*w)+' 0'+(s=='speak'?'q-'+w+' '+(-h*0.35)+' -'+(2*w)+' 0z':''))}
+var hl=O.querySelector('.bv-halo');if(s=='speak')hl.style.transform='scale('+(1+Math.random()*.12)+')';else hl.style.transform=''}
+function stopTalk(){try{speechSynthesis.cancel()}catch(e){}try{(window.__bvAud||[]).forEach(function(a){try{a.pause()}catch(e){}})}catch(e){}window.__bvPlay=0}
+function open(){if(O)return;O=document.createElement('div');O.id='bvO';O.innerHTML='<div class="bv-top"><b>BİLGE</b><span></span></div><div class="bv-mid"><div class="bv-face"><div class="bv-halo"></div>'+FACE+'</div><div class="bv-st"></div><div class="bv-tx"></div></div><div class="bv-bot"><button type="button" class="bv-ask">Bilge\'ye sor</button><button type="button" class="bv-b bv-m" aria-label="Mikrofon">'+MIC+'</button><button type="button" class="bv-b x" aria-label="Kapat">'+X+'</button></div>';
+document.body.appendChild(O);requestAnimationFrame(function(){O&&O.classList.add('on')});muted=false;last='';
+O.querySelector('.x').onclick=close;
+O.querySelector('.bv-ask').onclick=function(){close();setTimeout(function(){var q=$('assistantQuestion');if(q)q.focus()},260)};
+O.querySelector('.bv-face').onclick=function(){if(playing()){stopTalk();if(!muted&&!vmOn()&&window.toggleVoiceMode)toggleVoiceMode()}};
+var mb=O.querySelector('.bv-m');mb.onclick=function(){muted=!muted;mb.classList.toggle('mute',muted);mb.innerHTML=muted?MICX:MIC;if(muted){if(vmOn()&&window.toggleVoiceMode)toggleVoiceMode()}else if(!vmOn()&&window.toggleVoiceMode)toggleVoiceMode()};
+if(!vmOn()&&window.toggleVoiceMode)toggleVoiceMode();
+T=setInterval(tick,110);tick()}
+function close(){if(!O)return;clearInterval(T);if(vmOn()&&window.toggleVoiceMode)toggleVoiceMode();stopTalk();var o=O;O=null;o.classList.remove('on');setTimeout(function(){o.remove()},250)}
+window.EA_BILGE_VOICE=open;
+function hook(W){try{var P=W.HTMLMediaElement.prototype;if(P.__bv)return;P.__bv=1;var op=P.play;P.play=function(){var a=this;window.__bvAud=window.__bvAud||[];if(window.__bvAud.indexOf(a)<0){window.__bvAud.push(a);if(window.__bvAud.length>20)window.__bvAud.shift();var f=function(){window.__bvPlay=window.__bvAud.some(function(x){return !x.paused&&!x.ended})?1:0};['playing','pause','ended','error'].forEach(function(e){a.addEventListener(e,f)})}var r=op.apply(this,arguments);setTimeout(function(){window.__bvPlay=window.__bvAud.some(function(x){return !x.paused&&!x.ended})?1:0},60);return r}}catch(e){}}
+hook(window);setInterval(function(){var f=$('nrAudF');if(f&&f.contentWindow)hook(f.contentWindow)},1000);
+function up(){var bar=document.querySelector('#page-asistan .ai-bar');if(bar&&!$('bvOpen')){var b=document.createElement('button');b.type='button';b.id='bvOpen';b.className='bv-open';b.title='Sesli sohbet';b.setAttribute('aria-label','Sesli sohbet');b.innerHTML=WAVE;b.onclick=open;var send=bar.querySelector(':scope>.btn');bar.insertBefore(b,send||null)}
+var vm=$('vmBtn');if(vm&&!vm.__bv){vm.__bv=1;vm.addEventListener('click',function(e){if(!O){e.stopImmediatePropagation();e.preventDefault();var bs=document.getElementById('bgSet');if(bs)bs.querySelector('.bgs-x').click();setTimeout(open,260)}},true)}}
+setInterval(up,1000);up();
+document.addEventListener('keydown',function(e){if(O&&e.key=='Escape')close()})})();
+</script>
 </body></html>
