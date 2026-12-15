@@ -6267,7 +6267,12 @@ if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',u
 #page-asistan .ai-box{height:auto!important;min-height:52vh!important;max-height:62vh!important;padding:16px 12px!important;scrollbar-width:none!important}
 #page-asistan .ai-box::-webkit-scrollbar{display:none!important}
 #page-asistan .msg{border-radius:18px!important;line-height:1.55!important;max-width:92%!important}
-#page-asistan .msg.bot{border-top-left-radius:6px!important}
+html body #page-asistan .msg.bot,html body #page-asistan .msg.bot.explain{background:none!important;border:0!important;border-left:0!important;box-shadow:none!important;padding:2px 2px 0!important;max-width:100%!important;border-radius:0!important;outline:0!important}
+html body #page-asistan .msg.bot:before,html body #page-asistan .msg.bot:after{display:none!important}
+html body #page-asistan .msg.user,html body #page-asistan .msg.me{color:inherit!important;background:color-mix(in srgb,currentColor 11%,transparent)!important;border:0!important;box-shadow:none!important;border-radius:20px 20px 6px 20px!important;padding:10px 14px!important;max-width:82%!important}
+html body #page-asistan .ai-box{background:none!important;gap:18px!important}
+#page-asistan .msg .msg-act button,#page-asistan .msg button{background:none!important;border:0!important;box-shadow:none!important;opacity:.7}
+#page-asistan .msg small,#page-asistan .msg time{opacity:.45}
 #page-asistan .msg.user{border-top-right-radius:6px!important}
 #page-asistan .ai-sug{padding:4px 12px 6px!important;gap:8px!important}
 #page-asistan .ai-sug button{border-radius:999px!important;font-size:12.5px!important;padding:7px 12px!important;white-space:nowrap;background:color-mix(in srgb,currentColor 6%,transparent)!important;border:1px solid color-mix(in srgb,currentColor 14%,transparent)!important;color:inherit!important;box-shadow:none!important}
@@ -6317,5 +6322,35 @@ function up(){var h=document.querySelector('#page-asistan .ai-head');if(h&&!$('b
 var t=document.querySelector('#vlTg b');if(t){var ar=($('vLang')||{}).value=='ar-SA';var w=ar?'AR':'TR';if(t.textContent!==w)t.textContent=w}
 var q=$('assistantQuestion');if(q&&q.placeholder!=='Bilge\'ye sor…')q.placeholder='Bilge\'ye sor…'}
 setInterval(up,1000);up()})();
+</script>
+<style id="eaGem">
+#page-asistan>.page-head{display:none!important}
+html body #page-asistan .ai-card{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important;margin:0 -6px!important}
+html body #page-asistan .ai-head{position:sticky!important;top:0;z-index:5;background:var(--bg,#111)!important;box-shadow:none!important;color:inherit!important;padding:8px 6px!important;border-bottom:1px solid color-mix(in srgb,currentColor 8%,transparent)}
+html body #page-asistan .ai-head:before,html body #page-asistan .ai-head:after{display:none!important}
+#page-asistan .ai-head .ai-av{width:34px!important;height:34px!important;box-shadow:none!important}
+#page-asistan .ai-head>div:not(.ai-av) b,#page-asistan .ai-head>div:not(.ai-av) strong,#page-asistan .ai-head>div:not(.ai-av)>:first-child{font-size:1.05rem!important}
+#page-asistan .ai-head>div:not(.ai-av)>:not(:first-child){display:none!important}
+html body #page-asistan .ai-head .ai-ic{background:none!important;border:0!important;box-shadow:none!important;color:inherit!important;opacity:.8}
+html body #page-asistan .ai-box{height:auto!important;min-height:58vh!important;max-height:none!important;overflow:visible!important;padding:18px 8px 8px!important}
+#page-asistan .msg .ts,#page-asistan .msg:after,#page-asistan .msg .tm,#page-asistan .msg .time,#page-asistan .msg>small:last-child,#page-asistan .msg .msg-time{display:none!important}
+#page-asistan .msg{font-size:15.5px!important}
+#page-asistan .ai-sug{padding:4px 8px 8px!important}
+#page-asistan .ai-tools{display:none!important;padding:0 8px 8px!important}
+#page-asistan.gem-tools .ai-tools{display:flex!important;position:fixed!important;left:12px;right:12px;bottom:84px;z-index:2147480000;flex-wrap:wrap!important;overflow:visible!important;gap:8px!important;padding:12px!important;border-radius:20px;background:var(--panel,#1c2226)!important;border:1px solid color-mix(in srgb,currentColor 12%,transparent);box-shadow:0 12px 36px rgba(0,0,0,.45);max-width:540px;margin:0 auto}
+#page-asistan.gem-tools .ai-tools .ai-chip{flex:1 1 calc(33% - 8px);justify-content:center;padding:12px 8px!important;border-radius:14px!important}
+html body #page-asistan .ai-bar{position:sticky!important;bottom:8px;z-index:6;margin:6px 4px 10px!important;background:var(--panel,#1c2226)!important;border:1px solid color-mix(in srgb,currentColor 12%,transparent)!important;box-shadow:0 6px 24px rgba(0,0,0,.35)!important;border-radius:28px!important;padding:6px!important}
+#page-asistan .gem-plus{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:0;background:color-mix(in srgb,currentColor 8%,transparent);color:inherit;display:grid;place-items:center;cursor:pointer;transition:transform .2s}
+#page-asistan.gem-tools .gem-plus{transform:rotate(45deg)}
+#page-asistan .gem-plus svg{width:20px;height:20px}
+html body #page-asistan .ai-bar .btn{background:var(--ink,#eee)!important;color:var(--bg,#111)!important;box-shadow:none!important}
+html body #page-asistan .vl-tg{background:none!important;border:0!important}
+body:has(#page-asistan.active) #toast{top:72px!important;bottom:auto!important}
+</style>
+<script id="eaGemJs">
+(function(){function up(){var bar=document.querySelector('#page-asistan .ai-bar');if(bar&&!document.getElementById('gemPlus')){var b=document.createElement('button');b.type='button';b.id='gemPlus';b.className='gem-plus';b.title='Araçlar';b.setAttribute('aria-label','Araçlar');b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>';b.onclick=function(){document.getElementById('page-asistan').classList.toggle('gem-tools')};bar.insertBefore(b,bar.firstChild)}
+var cb=document.getElementById('chatbox'),sg=document.querySelector('#page-asistan .ai-sug');if(cb&&sg){var n=cb.querySelectorAll('.msg').length;sg.style.display=n>1?'none':''}}
+setInterval(up,800);up();
+document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('#page-asistan .ai-chip');if(c)setTimeout(function(){var p=document.getElementById('page-asistan');if(p)p.classList.remove('gem-tools')},100)},true)})();
 </script>
 </body></html>
