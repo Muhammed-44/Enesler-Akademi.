@@ -3521,7 +3521,7 @@ function resetT(){T.run=false;T.left=T.dur*60;saveT();ambStop();upd()}
 function finish(){T.run=false;ambStop();saveT();chime();
  if(T.mode=='f'){D.sessions.push({t:Date.now(),m:T.dur});D.sessions=D.sessions.slice(-300);dirty=true;try{toast('Odak oturumu tamamlandı. 5 dakika mola ver.')}catch(e){}T.mode='b';T.dur=5;T.left=300}
  else{try{toast('Mola bitti. Hazır olunca yeni oturum başlat.')}catch(e){}T.mode='f';T.dur=T.fdur;T.left=T.dur*60}
- save();upd();if($('page-masa')&&$('page-masa').classList.contains('active'))render()}
+ save();upd();if(($('page-masa')&&$('page-masa').classList.contains('active'))||($('page-odak')&&$('page-odak').classList.contains('active')))render()}
 /* ---- halka ---- */
 var RID=0;
 function ring(p,size,sw){var r=(size-sw)/2,c=2*Math.PI*r,id='mzg'+(RID++);p=Math.max(0,Math.min(1,p));return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 '+size+' '+size+'"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6d34"/><stop offset="1" stop-color="#f6dd9a"/></linearGradient></defs><circle cx="'+size/2+'" cy="'+size/2+'" r="'+r+'" fill="none" stroke="currentColor" stroke-opacity=".13" stroke-width="'+sw+'"/><circle class="rp" data-c="'+c+'" cx="'+size/2+'" cy="'+size/2+'" r="'+r+'" fill="none" stroke="url(#'+id+')" stroke-width="'+sw+'" stroke-linecap="round" stroke-dasharray="'+c+'" stroke-dashoffset="'+c*(1-p)+'" style="transition:stroke-dashoffset .6s"/></svg>'}
@@ -3563,7 +3563,7 @@ function examHTML(){var e=D.exam;if(!e||!e.date)return '<p class="mz-sub">Bir s�
  return '<div class="mz-exam"><div class="n">'+(left>0?left:'0')+'</div><div style="flex:1"><b style="font-size:15px">'+esc(e.n||'Hedef tarih')+'</b><div class="mz-sub">'+(left>0?'gün kaldı · '+new Date(e.date+'T00:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long'}):'Tarih geldi. Başarılar!')+'</div><div class="mz-bar"><i style="width:'+Math.round(p*100)+'%"></i></div></div></div><div class="mz-row" style="margin-top:14px"><button class="mz-btn ghost sm" data-act="exc">Kaldır</button></div>'+(left>0&&left<=30?'<p class="mz-note">Kalan günlerde her gün düzenli kısa çalışma, son gün yoğun çalışmadan daha etkilidir.</p>':'')}
 function idx(n,m){var d=new Date(),s=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5);return (s*m)%n}
 /* ---- sayfa ---- */
-function render(){var root=$('mzRoot');if(!root)return;var t=tot(dkey()),tk=tasks(),v=VERSES[idx(VERSES.length,1)],w=WORDS[idx(WORDS.length,7)],bd=breakdown(),wk=weekDays().reduce(function(s,d){return s+tot(dkey(d))},0),ses=D.sessions.filter(function(s){return dkey(new Date(s.t))==dkey()}).length;
+function render(){render0();mvOdak()} function mvOdak(){var o=$('mzOdak'),root=$('mzRoot');if(!o||!root)return;var tr=root.querySelector('#mzTR'),c=tr&&tr.closest('.mz-card');if(!c)return;o.innerHTML='';var w=document.createElement('div');w.className='mz-wrap mz-odakw';c.classList.add('mz-span');w.appendChild(c);o.appendChild(w)} function render0(){var root=$('mzRoot');if(!root)return;var t=tot(dkey()),tk=tasks(),v=VERSES[idx(VERSES.length,1)],w=WORDS[idx(WORDS.length,7)],bd=breakdown(),wk=weekDays().reduce(function(s,d){return s+tot(dkey(d))},0),ses=D.sessions.filter(function(s){return dkey(new Date(s.t))==dkey()}).length;
  root.innerHTML='<div class="mz-wrap">'+
  '<div class="mz-card mz-span"><div class="mz-h">Bugünkü hedef<small>'+DWF[new Date().getDay()]+', '+new Date().getDate()+' '+MON[new Date().getMonth()]+'</small></div><div class="mz-hero"><div class="mz-ring" id="mzGR">'+ring(t/(D.goal*60),150,12)+'<div class="mz-c"><b id="mzGM">'+mins(t)+'</b><span>/ '+D.goal+' dk</span></div></div><div style="flex:1;min-width:0"><div class="mz-stats"><div class="mz-stat"><b id="mzWK">'+fmt(wk)+'</b><small>Bu hafta</small></div><div class="mz-stat"><b id="mzSK">'+streak()+' gün</b><small>Çalışma serisi</small></div><div class="mz-stat"><b>'+bestStreak()+' gün</b><small>En uzun seri</small></div><div class="mz-stat"><b id="mzSS">'+ses+'</b><small>Bugünkü odak oturumu</small></div></div></div></div><div class="mz-chips">'+[15,30,45,60,90].map(function(g){return '<button class="mz-chip'+(g==D.goal?' on':'')+'" data-g="'+g+'">'+g+' dk</button>'}).join('')+'</div><p class="mz-sub" id="mzMsg" style="margin-top:12px">'+msg()+'</p></div>'+
  '<div class="mz-card"><div class="mz-h">Odak oturumu<small id="mzTM">'+(T.mode=='f'?'Çalışma':'Mola')+'</small></div><div class="mz-timer"><div class="mz-ring" id="mzTR">'+ring(T.mode=='f'&&!T.run&&T.left==T.dur*60?0:1-T.left/(T.dur*60),190,10)+'<div class="mz-c"><b id="mzTT">'+tf(T.left)+'</b></div></div><div class="mz-row" id="mzDur">'+(T.mode=='f'?[15,25,45].map(function(m){return '<button class="mz-chip'+(m==T.fdur?' on':'')+'" data-d="'+m+'">'+m+' dk</button>'}).join(''):'<span class="mz-sub">5 dakikalık mola</span>')+'</div><div class="mz-row"><button class="mz-btn" id="mzGo" data-act="tt">'+(T.run?'Duraklat':'Başlat')+'</button><button class="mz-btn ghost" data-act="tr">Sıfırla</button></div><div class="mz-amb"><span>Ortam sesi:</span>'+[['off','Kapalı'],['rain','Yağmur'],['wind','Rüzgâr']].map(function(a){return '<button class="mz-chip'+(amb==a[0]?' on':'')+'" data-a="'+a[0]+'">'+a[1]+'</button>'}).join('')+'<input type="range" min="0" max="1" step=".05" value="'+avol+'" id="mzVol" aria-label="Ses düzeyi"></div></div></div>'+
@@ -3589,8 +3589,8 @@ function upd(){var t=tot(dkey()),g=D.goal*60;
 function go(id){if(id=='akademi'&&window.akGo){try{showPage('akademi');akGo('hm');return}catch(e){}}showPage(id)}
 document.addEventListener('click',function(e){
  var go_=e.target.closest('[data-go]');if(go_&&(go_.closest('#mzRoot')||go_.closest('#mzDash'))){go(go_.dataset.go);return}
- var f=e.target.closest('[data-focus]');if(f){showPage('masa');T.mode='f';T.dur=T.fdur=25;T.left=1500;T.run=false;render();startT();return}
- var r=e.target.closest('#mzRoot');if(!r)return;
+ var f=e.target.closest('[data-focus]');if(f){showPage('odak');T.mode='f';T.dur=T.fdur=25;T.left=1500;T.run=false;render();startT();return}
+ var r=e.target.closest('#mzRoot')||e.target.closest('#mzOdak');if(!r)return;
  var b;
  if(b=e.target.closest('[data-g]')){D.goal=+b.dataset.g;dirty=true;save();render();return}
  if(b=e.target.closest('[data-d]')){if(!T.run){T.fdur=T.dur=+b.dataset.d;T.left=T.dur*60;render()}return}
@@ -3610,20 +3610,20 @@ document.addEventListener('keydown',function(e){if((e.key=='Enter'||e.key==' ')&
 document.addEventListener('visibilitychange',function(){if(document.hidden)save()});window.addEventListener('pagehide',save);
 /* ---- yerleşim ---- */
 var dash=$('page-dashboard');
-if(dash&&!$('page-masa'))dash.insertAdjacentHTML('afterend',"<section class=\"page\" id=\"page-masa\"><div class=\"page-head\"><div><div class=\"eyebrow\">ÇALIŞMA MASASI</div><h1 id=\"mzGreet\">Bugün ne çalışacaksın?</h1><p class=\"sub\" id=\"mzSub\"></p></div></div><div id=\"mzRoot\"></div></section>");
+if(dash&&!$('page-masa'))dash.insertAdjacentHTML('afterend',"<section class=\"page\" id=\"page-masa\"><div class=\"page-head\"><div><div class=\"eyebrow\">ÇALIŞMA MASASI</div><h1 id=\"mzGreet\">Bugün ne çalışacaksın?</h1><p class=\"sub\" id=\"mzSub\"></p></div></div><div id=\"mzRoot\"></div></section><section class=\"page\" id=\"page-odak\"><div class=\"page-head\"><div><div class=\"eyebrow\">ODAK OTURUMU</div><h1>Odaklan ve çalış</h1><p class=\"sub\">Süreyi seç ve başlat; bitince kısa bir mola ver. Oturumların Çalışma Masası’ndaki günlük hedefine eklenir.</p></div></div><div id=\"mzOdak\"></div></section>");
 var qb=document.querySelector('#page-dashboard .quran-banner');
 if(qb&&!$('mzDash'))qb.insertAdjacentHTML('beforebegin','<div class="mz-dash" id="mzDash"><div class="mz-ring" id="mzDRing"></div><div class="tx"><h3 id="mzDT">Bugünkü çalışman</h3><p id="mzDP"></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="mz-btn sm" data-go="masa">Çalışma masasına git</button><button class="mz-btn ghost sm" data-focus="1">25 dk odak başlat</button></div></div></div>');
 var nav=document.querySelector('.nav a[data-page="dashboard"]');
-if(nav&&!document.querySelector('.nav a[data-page="masa"]')){var a=document.createElement('a');a.href='#masa';a.dataset.page='masa';a.innerHTML='<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 1.8M9.5 2.5h5"/></svg></span>Çalışma Masası <em style="font-size:11px;opacity:.8;margin-left:4px">Yeni</em>';a.addEventListener('click',function(ev){ev.preventDefault();showPage('masa')});nav.insertAdjacentElement('afterend',a)}
-try{titles.masa='Çalışma Masası'}catch(e){}
-var _sp=window.showPage;if(typeof _sp=='function')window.showPage=function(id){var r=_sp.apply(this,arguments);if(id=='masa'){load0();render()}if(id=='dashboard')setTimeout(upd,30);return r};
+if(nav&&!document.querySelector('.nav a[data-page="masa"]')){var a=document.createElement('a');a.href='#masa';a.dataset.page='masa';a.innerHTML='<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 1.8M9.5 2.5h5"/></svg></span>Çalışma Masası <em style="font-size:11px;opacity:.8;margin-left:4px">Yeni</em>';a.addEventListener('click',function(ev){ev.preventDefault();showPage('masa')});nav.insertAdjacentElement('afterend',a)} var mnav=document.querySelector('.nav a[data-page="masa"]');if(mnav&&!document.querySelector('.nav a[data-page="odak"]')){var a2=document.createElement('a');a2.href='#odak';a2.dataset.page='odak';a2.innerHTML='<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>Odak Oturumu';a2.addEventListener('click',function(ev){ev.preventDefault();showPage('odak')});mnav.insertAdjacentElement('afterend',a2)}
+try{titles.masa='Çalışma Masası';titles.odak='Odak Oturumu'}catch(e){}
+var _sp=window.showPage;if(typeof _sp=='function')window.showPage=function(id){var r=_sp.apply(this,arguments);if(id=='masa'||id=='odak'){load0();render()}if(id=='dashboard')setTimeout(upd,30);return r};
 function load0(){}
 /* ---- ana döngü ---- */
 setInterval(function(){var now=Date.now(),dt=Math.min(65,(now-lastTick)/1000);lastTick=now;hook();
  if(T.run){T.left=Math.max(0,Math.round((T.endsAt-now)/1000));if(T.mode=='f')add('f',dt);if(T.left<=0){finish();return}}
  else if(document.visibilityState=='visible'&&now-lastAct<120000){var c=curCat();if(c)add(c,dt)}
  if(dirty&&Math.round(now/1000)%10==0)save();
- var id=curId();if(id=='masa'||id=='dashboard')upd()},1000);
+ var id=curId();if(id=='masa'||id=='odak'||id=='dashboard')upd()},1000);
 if($('mzDRing'))upd();
 }catch(e){console.log('masa',e)}})();
 
@@ -6664,11 +6664,11 @@ document.addEventListener('click',function(e){var g=document.getElementById('v3G
 #kvCard .kv-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 </style>
 <script id="eaGuideJs">(function(){
-var N=13,BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';
+var N=11,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
 function $(i){return document.getElementById(i)}
 function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
-var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp">';
-o.innerHTML='<div class="kv-h"><b>Kullanım Kılavuzu<small>'+(first?'Hoş geldin! Uygulamayı tanımak için göz at.':'Enesler Akademi · 13 sayfa')+'</small></b><a class="kv-a" href="'+PDF+'" download target="_blank" rel="noopener">PDF indir</a><button type="button" class="kv-a kv-x" aria-label="Kapat">×</button></div><div class="kv-b">'+imgs+'</div><div class="kv-f"><span id="kvPg">Sayfa 1 / '+N+'</span><button type="button" class="kv-go">'+(first?'Anladım, başlayalım':'Kapat')+'</button></div>';
+var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp'+VV+'">';
+o.innerHTML='<div class="kv-h"><b>Kullanım Kılavuzu<small>'+(first?'Hoş geldin! Uygulamayı tanımak için göz at.':'Enesler Akademi · '+N+' sayfa')+'</small></b><a class="kv-a" href="'+PDF+VV+'" download target="_blank" rel="noopener">PDF indir</a><button type="button" class="kv-a kv-x" aria-label="Kapat">×</button></div><div class="kv-b">'+imgs+'</div><div class="kv-f"><span id="kvPg">Sayfa 1 / '+N+'</span><button type="button" class="kv-go">'+(first?'Anladım, başlayalım':'Kapat')+'</button></div>';
 document.body.appendChild(o);document.documentElement.style.overflow='hidden';
 var b=o.querySelector('.kv-b');b.addEventListener('scroll',function(){var im=b.querySelectorAll('img'),k=1;for(var i=0;i<im.length;i++){if(im[i].offsetTop-b.scrollTop<b.clientHeight/2)k=i+1}$('kvPg').textContent='Sayfa '+k+' / '+N},{passive:true});
 function close(){o.remove();document.documentElement.style.overflow=''}
@@ -6677,11 +6677,12 @@ window.EA_GUIDE=function(){open(false)};
 function key(){var m=window.EA_ME;return m&&m.id?'ea_guide_seen_'+m.id:null}
 function vis(e){return e&&e.offsetParent!==null&&getComputedStyle(e).display!='none'}
 function card(){var pg=$('page-profil');if(!pg||$('kvCard')||!window.EA_ME)return;var c=document.createElement('div');c.className='card';c.id='kvCard';c.style.marginBottom='16px';
-c.innerHTML='<h3 style="margin:0">Kullanım kılavuzu</h3><p class="muted" style="margin:6px 0 0">Uygulamanın bütün bölümlerini, Ücretsiz ve Pro farklarını adım adım anlatan 13 sayfalık rehber.</p><div class="kv-row"><button type="button" class="btn" id="kvOpen">Kılavuzu aç</button><a class="btn ghost" href="'+PDF+'" download target="_blank" rel="noopener">PDF indir</a></div>';
+c.innerHTML='<h3 style="margin:0">Kullanım kılavuzu</h3><p class="muted" style="margin:6px 0 0">Uygulamanın bütün bölümlerini, Ücretsiz ve Pro farklarını adım adım anlatan rehber. Her yenilikte güncellenir.</p><div class="kv-row"><button type="button" class="btn" id="kvOpen">Kılavuzu aç</button><a class="btn ghost" href="'+PDF+'" download target="_blank" rel="noopener">PDF indir</a></div>';
 var pc=$('eaPlanCard'),tr=$('trCard');if(pc&&pc.parentNode===pg)pg.insertBefore(c,pc.nextSibling);else if(tr&&tr.parentNode===pg)pg.insertBefore(c,tr);else{var h=pg.querySelector('.page-head');if(h&&h.nextSibling)pg.insertBefore(c,h.nextSibling);else pg.appendChild(c)}
 $('kvOpen').onclick=function(){open(false)}}
 var W0=0;function ready(){var a=$('eaAuth');if(!window.EA_ME||(a&&vis(a)))return false;if(!window.EA_PLAN_KNOWN&&(!W0||Date.now()-W0<12000)){if(!W0)W0=Date.now();return false}
 if(document.getElementById('fxSplash')||document.getElementById('preBlack')||document.querySelector('.login.show,.lg-o,#eaPlans,.pp-ok,.qr-so,.ea-pf,.dl-o,#eaTourO,.tr-o'))return false;return document.visibilityState=='visible'}
 function tick(){card();var k=key();if(!k)return;var seen=null;try{seen=localStorage.getItem(k)}catch(e){}if(seen||$('eaGuide'))return;if(!ready())return;try{localStorage.setItem(k,'1')}catch(e){}setTimeout(function(){if(!$('eaGuide'))open(true)},1200)}
 setInterval(tick,1500)})();</script>
+<style id="eaOdakCss">#mzOdak .mz-odakw{display:block;max-width:560px;margin:0 auto}#mzOdak .mz-card{padding:22px 18px}</style>
 </body></html>

@@ -59,3 +59,12 @@ Findings from the code (for the implementation):
 - Never put the super admin's e-mail address, passwords, keys or Pro codes
   in the repo.
 - Commit on `claude/amazing-galileo-xcccot` and push it to `main` as well.
+
+## Kullanım kılavuzu (her değişiklikte güncelle)
+
+The user asked (16.12.2026): every new feature or change must also update the
+user guide. Source: `kilavuz/kilavuz.html` (Turkish, A4 print CSS). After
+editing it run `node kilavuz/olustur.js`: it rebuilds
+`kilavuz/Enesler_Akademi_Kullanim_Kilavuzu.pdf`, the page images
+`kilavuz/sNN.webp` and `kilavuz/sayfalar.json` (page count; the in-app viewer
+reads it). Commit them together with the feature.

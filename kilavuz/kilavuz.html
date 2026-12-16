@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Enesler Akademi Kapsamlı Uygulama Kılavuzu</title>
+<style>
+@page{size:A4;margin:16mm 15mm 18mm}
+*{box-sizing:border-box}
+body{font-family:"Inter","Segoe UI","Noto Sans",Arial,sans-serif;color:#1f2430;font-size:10.6pt;line-height:1.55;margin:0}
+h1,h2,h3{color:#8b1c24;line-height:1.25}
+h2{font-size:17pt;margin:22px 0 10px;padding-bottom:6px;border-bottom:2px solid #8b1c24;break-after:avoid}
+h3{font-size:12.5pt;margin:16px 0 6px;color:#6f1820;break-after:avoid}
+p{margin:6px 0}
+ul,ol{margin:6px 0 6px 0;padding-left:22px}li{margin:3px 0}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.8pt}
+th{background:#8b1c24;color:#fff;text-align:left;padding:8px 9px;font-weight:700}
+td{padding:7px 9px;border-bottom:1px solid #e6dcdc;vertical-align:top}
+tr:nth-child(even) td{background:#fbf6f6}
+tr{break-inside:avoid}
+.hero{background:linear-gradient(135deg,#8b1c24,#4a0d12);color:#fff;border-radius:12px;padding:24px 26px;margin-bottom:18px}
+.hero .ey{font-size:9pt;letter-spacing:.12em;font-weight:700;color:#ffc9c9}
+.hero h1{color:#fff;font-size:24pt;margin:8px 0 10px}
+.hero p{color:#f3dede}
+.hero .meta{border-top:1px solid #ffffff33;margin-top:14px;padding-top:10px;font-size:9.6pt}
+.toc{border:1px solid #ecd9d9;background:#fdf8f8;border-radius:12px;padding:14px 20px}
+.toc h3{margin-top:0;border-bottom:2px solid #8b1c24;padding-bottom:6px}
+.toc ol{padding-left:20px}
+.note{border-left:4px solid #b45309;background:#f7f7f9;border-radius:6px;padding:10px 14px;margin:12px 0;break-inside:avoid}
+.box{border-left:4px solid #8b1c24;background:#fbf6f6;border-radius:6px;padding:10px 14px;margin:10px 0;break-inside:avoid}
+.box b.t{color:#8b1c24}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}
+.two>div{border:1px solid #e6dcdc;border-radius:10px;padding:10px 12px;break-inside:avoid}
+.two h4{margin:0 0 4px;color:#8b1c24;font-size:10.8pt}
+.tag{display:inline-block;font-size:8.2pt;font-weight:700;padding:2px 7px;border-radius:5px;background:#e8e8ec;color:#333}
+.tag.pro{background:#fff1c2;color:#8a5a00}
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{position:relative;padding-left:34px;margin:8px 0;counter-increment:s;break-inside:avoid}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#8b1c24;color:#fff;font-weight:700;font-size:9.5pt;text-align:center;line-height:24px}
+code{background:#f1eded;border-radius:4px;padding:1px 5px;font-size:9.4pt}
+.pb{break-before:page}
+</style></head><body>
+
+<div class="hero">
+<div class="ey">FEN VE TEKNOLOJİ AİHL · BİLİM VE İRFAN</div>
+<h1>Enesler Akademi<br>Kapsamlı Uygulama Kılavuzu</h1>
+<p>İlk açılış ve kayıt işlemlerinden Ücretsiz/Pro sürüm farklarına, Arapça ve Kur'an akademilerinin alt sekmelerinden Bilge yapay zekâ asistanına, sınıf sohbetine, oyunlara, ayarlara ve öğretmen paneline kadar eksiksiz başvuru rehberi.</p>
+<div class="meta"><b>Web Adresi:</b> muhammed-44.github.io/Enesler-Akademi./<br><b>Yapımcılar:</b> Taha Karaca · Muhammed Anıl Kaya · Serkan Kurt<br><b>Kılavuz sürümü:</b> <span id="kvDate">__TARIH__</span></div>
+</div>
+
+<div class="toc"><h3>İçindekiler</h3><ol>
+<li>İlk Açılış, Giriş ve Hesap Oluşturma</li>
+<li>Ana Arayüz: Üst Çubuk ve Sol Menü</li>
+<li>Ücretsiz ve Pro Plan, Günlük Sınırlar ve Aktivasyon</li>
+<li>Genel Modüller (Bakış, Akademi, Çalışma Masası, Odak Oturumu, Portfolyo, Rehberlik, Ödevler, APK)</li>
+<li>Arapça Akademisi (A0–C1, 92 Diyalog, Dil Bilgisi, Kelime)</li>
+<li>Kur'an Akademisi (Okuma, Elif Ba, Kelime, 18 Tecvid Konusu)</li>
+<li>Keşif ve Değerler (Kudüs'ü Tanı, Bilge, Oyunlar)</li>
+<li>Sınıf Sohbeti, Takip, Dürtme ve Bildirimler</li>
+<li>Profil ve Ayarlar, Hesap Güvenliği ve Öğretmen Paneli</li>
+<li>Örnek Çalışma Akışı ve Hızlı Erişim Tablosu</li>
+</ol></div>
+
+<div class="note"><b>Kapsam notu:</b> Bu kılavuz Enesler Akademi web sitesini ve aynı siteyi açan Android uygulamasını anlatır. Uygulamada yapılan her yenilikle birlikte güncellenir; en güncel hali her zaman <i>Profil ve Ayarlar &gt; Kullanım kılavuzu</i> kartındadır.</div>
+
+<h2 class="pb">1. İlk Açılış, Giriş ve Hesap Oluşturma</h2>
+<p>Uygulama açıldığında önce açılış ekranı, ardından giriş ekranı gelir. Giriş ekranının üstünde Enesler Akademi tanıtımı, altında giriş ve kayıt bölümü bulunur.</p>
+<h3>1.1 Giriş yöntemleri</h3>
+<table><tr><th>Yöntem</th><th>Nasıl çalışır?</th></tr>
+<tr><td><b>Google ile devam et</b></td><td>Google hesabınla tek dokunuşla giriş yaparsın. İlk kez giriyorsan bir kez kullanıcı adı seçersin. Gmail adresinle zaten hesabın varsa aynı hesaba girersin.</td></tr>
+<tr><td><b>E-posta kodu</b></td><td>E-posta adresini yazıp <b>Kod gönder</b>'e basarsın; gelen 6 haneli kodu girince şifresiz giriş yapılır. Kod 3 dakika geçerlidir, süre dolunca yenisini isteyebilirsin. Art arda 5 yanlış denemede 10 dakika beklenir.</td></tr>
+<tr><td><b>Şifre</b></td><td>E-posta ve şifre ile giriş. <b>Şifremi unuttum</b> bağlantısı e-postana kod gönderir; kodu girince yeni şifre belirlersin.</td></tr>
+<tr><td><b>QR kodla giriş</b></td><td>İkinci bir cihazda (ör. bilgisayar) ekranda QR kod çıkar. Giriş yapılı telefonda <i>Profil ve Ayarlar &gt; Cihaz bağla</i> ile kodu tarayıp <b>Onayla ve bağla</b> dersin.</td></tr>
+</table>
+<h3>1.2 Hesap oluşturma</h3>
+<ol>
+<li><b>Kullanıcı adı:</b> 3–20 karakter; harf, rakam, nokta ve alt çizgi. Her kullanıcı adı tektir.</li>
+<li><b>Ad soyad</b>, <b>e-posta adresi</b> ve <b>şifre</b> (iki kez).</li>
+<li><b>Hesap türü:</b> Öğrenci veya Öğretmen (öğretmen için kayıt anahtarı gerekir).</li>
+<li><b>Sınıf</b> ve isteğe bağlı <b>sınıf kodu</b> (öğretmeninin verdiği kod).</li>
+</ol>
+<div class="box"><b class="t">KVKK onayı ve doğrulama:</b> <b>Hesabı oluştur</b>'a basınca önce KVKK ve onay ekranı açılır (aydınlatma metni, gizlilik, kullanım koşulları, telif politikası). Onaydan sonra e-postana gelen 6 haneli kodu girip <b>Doğrula ve gir</b> dersin. Aynı e-posta ile ikinci bir hesap açılamaz; bir hesap birden fazla cihazda kullanılabilir.</div>
+<h3>1.3 İlk girişte seni neler karşılar?</h3>
+<ul><li><b>Plan seçimi:</b> Ücretsiz planda kalabilir ya da Pro kodunu girebilirsin.</li>
+<li><b>Kullanım kılavuzu:</b> Bu kılavuz bir kez otomatik açılır.</li>
+<li><b>Site tanıtımı:</b> Ardından menüdeki bölümleri tek tek gösteren kısa bir tanıtım başlar.</li></ul>
+
+<h2>2. Ana Arayüz: Üst Çubuk ve Sol Menü</h2>
+<h3>2.1 Üst çubuk</h3>
+<table><tr><th>Konum</th><th>Öğe</th><th>Ne işe yarar?</th></tr>
+<tr><td>Sol</td><td>Menü düğmesi ve sayfa başlığı</td><td>Telefonda sol menüyü açar; açık sayfanın adını gösterir.</td></tr>
+<tr><td>Orta</td><td>ENESLER AKADEMİ</td><td>Uygulama adı.</td></tr>
+<tr><td>Sağ</td><td>Puan rozeti</td><td>Toplam puanını gösterir.</td></tr>
+<tr><td>Sağ</td><td>Tema seçici</td><td>2 ücretsiz ve Pro temalar arasında geçiş yapar.</td></tr>
+<tr><td>Sağ köşe</td><td>Profil resmi</td><td>Seçtiğin avatar ve kazandığın çerçeveyle görünür.</td></tr>
+</table>
+<h3>2.2 Sol menü</h3>
+<p>Menüdeki bir başlığa dokununca alt başlıkları açılır ve ilgili sayfaya gidebilirsin.</p>
+<table><tr><th>Kategori</th><th>Menü öğeleri</th></tr>
+<tr><td><b>Genel</b></td><td>Genel Bakış · Akademi Ana Sayfa · Çalışma Masası · Odak Oturumu · Kişisel Portfolyo · Rehberlik ve Takip · Ödevler · Sınıf Sohbeti · Mobil Uygulama (APK)</td></tr>
+<tr><td><b>Arapça Akademisi</b></td><td>Arapça–Türkçe Çeviri · Okuma Kütüphanesi (Diyaloglar) · Kelime Bankası</td></tr>
+<tr><td><b>Kur'an Akademisi</b></td><td>Kur'an Okuma Alanı · Elif Ba · Kelime Kelime İnceleme · Tecvid Öğreniyorum</td></tr>
+<tr><td><b>Keşif ve Değerler</b></td><td>Kudüs'ü Tanı · Bilge (Asistan) · Oyunlar · Puan ve Çerçeveler · Profil ve Ayarlar</td></tr>
+</table>
+<p>Öğretmen hesaplarında menünün en üstünde <b>Öğretmen Paneli</b> de bulunur. Menünün altında <b>Seriye bas</b> (günlük seri), <b>Hatırlatmalara izin ver</b>, kullanıcı satırı (<b>Çıkış yap</b>, <b>Hakkında ve gizlilik</b>, <b>Sınıf koduna katıl</b>) bulunur.</p>
+
+<h2 class="pb">3. Ücretsiz ve Pro Plan</h2>
+<p>Kur'an eğitimi ve temel araçlar herkese ücretsizdir. Genişletilmiş diyalog arşivi, ek oyunlar, Pro temalar, daha yüksek günlük sınırlar ve günlük bonus puan <b>Pro Plan</b> ile açılır. Kilitli bir öğeye dokununca ya da <i>Profil ve Ayarlar &gt; Üyeliğim</i> kartından plan penceresi açılır.</p>
+<table><tr><th>Özellik</th><th>Ücretsiz (0 TL)</th><th>Pro (29,99 TL/ay · 299,99 TL/yıl)</th></tr>
+<tr><td>Diyaloglar</td><td>Her seviyeden 1 diyalog (6 diyalog)</td><td>92 diyaloğun tamamı</td></tr>
+<tr><td>Oyunlar</td><td>Kaydır ve Hafıza Kartları</td><td>Puan Çarkı ve Tabu dahil hepsi</td></tr>
+<tr><td>Temalar</td><td>Varsayılan ve Beyaz</td><td>Bütün temalar</td></tr>
+<tr><td>Bilge (yapay zekâ)</td><td>Günde 40 soru</td><td>Günde 60 soru</td></tr>
+<tr><td>Sınıf sohbeti</td><td>Günde 50 mesaj, mesaj başına 10.000 karakter</td><td>Sınırsız mesaj, mesaj başına 50.000 karakter</td></tr>
+<tr><td>Dosya gönderme</td><td>Günde 10 dosya</td><td>Günde 45 dosya</td></tr>
+<tr><td>Dosya boyutu</td><td colspan="2">Herkes için dosya başına en fazla 30 MB</td></tr>
+<tr><td>Kur'an, Elif Ba, Tecvid, kelime bankası</td><td>Tamamen açık</td><td>Tamamen açık</td></tr>
+<tr><td>Günlük bonus</td><td>Yok</td><td>Her gün ilk girişte +30 puan</td></tr>
+</table>
+<p>Günlük sınırlar her gün Türkiye saatiyle 00:00'da yenilenir. Sohbette kalan hakkın mesaj kutusunun üstünde yazar.</p>
+<h3>3.1 Pro'yu etkinleştirme</h3>
+<ol class="steps">
+<li><b>Plan penceresini aç:</b> <i>Profil ve Ayarlar &gt; Üyeliğim</i> kartında <b>Pro plana geç</b> (ya da <b>Süreyi uzat</b>).</li>
+<li><b>Kodu gir:</b> Sana verilen <code>PRO-XXXX-XXXX-XXXX</code> biçimindeki kodu yaz. Her kod bir kez kullanılır.</li>
+<li><b>Pro başlar:</b> Kod 1 yıl Pro üyelik verir; bitiş tarihi Üyeliğim kartında görünür.</li>
+</ol>
+
+<h2>4. Genel Modüller</h2>
+<h3>4.1 Genel Bakış</h3>
+<ul><li>Puan ve çerçeve özeti, <b>Çerçevelerim</b> ve <b>Portfolyoma git</b> düğmeleri.</li>
+<li>Bugünkü çalışma halkası, <b>Çalışma masasına git</b> ve <b>25 dk odak başlat</b> düğmeleri.</li>
+<li>Arapça, Kur'an ve rehberlik alanlarına hızlı geçiş kartları ve son etkinlikler.</li>
+<li><b>Arkadaşını dürt:</b> Kullanıcı adını yazıp arkadaşına çalışma hatırlatması gönderebilirsin.</li></ul>
+<div class="two">
+<div><h4>Akademi Ana Sayfa</h4>Arapçayı diyaloglarla öğrenme merkezi: Ana Sayfa, Okuma Kütüphanesi, Kelime Testi, Dinleme, Kur'an Okuma ve İlerleme sekmeleri.</div>
+<div><h4>Çalışma Masası</h4>Günlük dakika hedefi halkası (15–90 dk), çalışma serisi, haftalık toplam, günün çalışma listesi, günün teşviki, günün kelimesi, sınav geri sayımı ve çalışma takvimi.</div>
+</div>
+<h3>4.2 Odak Oturumu (ayrı sekme)</h3>
+<p>Sol menüde Çalışma Masası'nın hemen altındadır. Büyük sayaçla 15, 25 veya 45 dakikalık odak süresi seçip <b>Başlat</b> dersin; <b>Duraklat</b> ve <b>Sıfırla</b> ile yönetirsin. İstersen <b>Yağmur</b> veya <b>Rüzgâr</b> ortam sesi açıp sesini ayarlayabilirsin. Oturum bitince zil çalar ve 5 dakikalık mola başlar. Tamamlanan oturumlar Çalışma Masası'ndaki günlük hedefine eklenir. Genel Bakış'taki <b>25 dk odak başlat</b> düğmesi doğrudan bu sekmeyi açar.</p>
+<h3>4.3 Kişisel Portfolyo</h3>
+<ul><li>Üstte <b>Portfolyoyu dışa aktar</b>, <b>Yazdır / PDF</b> düğmeleri.</li>
+<li>Sekmeler: <b>Portfolyom</b>, <b>Liderlik Tablosu</b>, <b>Sınav ve Yarışmalar</b>, <b>Projelerim</b>.</li>
+<li>Öğrenme özeti, hedefler, Kur'an ve Arapça çalışmaları, projeler ve etkinlik geçmişi.</li></ul>
+<h3>4.4 Rehberlik ve Takip</h3>
+<table><tr><th>Bölüm</th><th>Alanlar</th><th>Düğme</th></tr>
+<tr><td>Yeni hedef</td><td>Hedef, alan, tarih</td><td>Hedefi kaydet</td></tr>
+<tr><td>Haftalık plan</td><td>Gün, görev, süre (dk)</td><td>Plana ekle</td></tr>
+<tr><td>Gün sonu öz değerlendirme</td><td>Bugün ne öğrendim, nasıl hissettim</td><td>Günlük değerlendirmeyi kaydet</td></tr>
+<tr><td>Öğretmen görüşmesi</td><td>Öğretmen adı, geri bildirim</td><td>Geri bildirimi kaydet</td></tr>
+<tr><td>Çalışma dengem</td><td>Otomatik özet</td><td>—</td></tr>
+</table>
+<h3>4.5 Ödevler</h3>
+<p>Öğretmeninin sana verdiği ödevler burada listelenir.</p>
+<h3>4.6 Mobil Uygulama (APK)</h3>
+<p>Android kurulum rehberi; <b>Uygulamayı indir</b>, <b>Paylaş</b> ve <b>Bağlantıyı kopyala</b> düğmeleri.</p>
+
+<h2 class="pb">5. Arapça Akademisi</h2>
+<h3>5.1 Öğrenme merkezi ve metin okuyucu</h3>
+<ul><li><b>Seviyeler:</b> A0, A1, A2, B1, B2, C1.</li>
+<li><b>Alt sekmeler:</b> Öğrenme yolu, Metin okuyucu, Metin kütüphanesi, Dil bilgisi laboratuvarı, Dinleme ve telaffuz, Alıştırmalar.</li>
+<li><b>Okuyucu:</b> Harekeleri aç/kapat, metni dinle, okumayı tamamladım, alıştırmalara geç; kelimeye dokununca anlamı açılır.</li></ul>
+<h3>5.2 Diyalog kütüphanesi (92 diyalog)</h3>
+<p>Arama ve seviye filtreleri: Tümü (92), A0 (15), A1 (16), A2 (16), B1 (15), B2 (15), C1 (15). Ücretsiz planda her seviyenin ilk diyaloğu, Pro'da hepsi açıktır.</p>
+<ul><li><b>Okuma ekranı:</b> Cümleleri dinle, kelimelere dokunarak anlamlarına bak, <b>Metnin anlamına bak</b> ile Türkçe çeviriyi aç. Cümlenin solundaki harfli yuvarlak konuşanı gösterir (erkek, kadın, çocuk, yaşlı).</li>
+<li><b>Alıştırmalar:</b> Eşleştirme, 3 şıklı soru-cevap, doğru/yanlış, boşluk doldurma ve 9 soruluk dinleme çalışması.</li>
+<li><b>Ses seçenekleri:</b> Cihaz sesi veya kendi ElevenLabs anahtarınla Pro sesler; anahtarı ses menüsündeki <b>ElevenLabs anahtarını değiştir</b> ile güncelleyebilir ya da silebilirsin.</li></ul>
+<div class="two">
+<div><h4>Sarf ve Nahiv atölyesi</h4>Kök ve türetim, i'rab ve cümle çözümleme dersleri, fiil çekim tablosu ve "Kendi cümleni çözümle" formu.</div>
+<div><h4>Kelime Bankam</h4>Arapça kelime, Türkçe anlam ve not ile <b>Kelimeyi kaydet</b>; tekrar modunda <b>Rastgele kelime getir</b>; arama kutusu.</div>
+</div>
+<h3>5.3 Arapça–Türkçe çeviri</h3>
+<p>İki yönlü çeviri; Arapça sonuçlar harekeli verilir.</p>
+
+<h2>6. Kur'an Akademisi</h2>
+<p>Kur'an Akademisi'nin tamamı Ücretsiz ve Pro kullanıcılara açıktır.</p>
+<h3>6.1 Kur'an Okuma Alanı</h3>
+<ul><li><b>Okuma:</b> Fihrist, sure arama, Mekkî/Medenî filtresi, Sureler/Cüzler listesi, okuma hedefi ve kontrol listesi.</li>
+<li><b>Ezber takibi:</b> Sure/ayet aralığı, durum ve tekrar tarihi ile ezber kaydı.</li>
+<li><b>Meal ve tefsir notları:</b> Sure/ayet ve notlarını kaydetme.</li></ul>
+<h3>6.2 Elif Ba ve Kelime Kelime İnceleme</h3>
+<p><b>Elif Ba</b> 28 harfi harekelerle öğretir (Harfler, Harekeler, Harekeli kelimeler, Alıştırma). <b>Kelime Kelime İnceleme</b> Besmele analizi ve kelime inceleme kartları sunar.</p>
+<h3>6.3 Tecvid Öğreniyorum (18 konu)</h3>
+<table><tr><th>#</th><th>Konu</th><th>#</th><th>Konu</th></tr>
+<tr><td>1</td><td>Tecvid Nedir?</td><td>10</td><td>Mim-i Sakin</td></tr>
+<tr><td>2</td><td>Temel İşaretler</td><td>11</td><td>Med: Asli</td></tr>
+<tr><td>3</td><td>Harflerin Mahreçleri</td><td>12</td><td>Med: Fer'î</td></tr>
+<tr><td>4</td><td>Kalın ve İnce Harfler</td><td>13</td><td>Kalkale</td></tr>
+<tr><td>5</td><td>İzhar-ı Halkî</td><td>14</td><td>Ra Harfi</td></tr>
+<tr><td>6</td><td>İdğam</td><td>15</td><td>Lafza-i Celâl</td></tr>
+<tr><td>7</td><td>İklab</td><td>16</td><td>Elif-Lâm ve Hemze-i Vasl</td></tr>
+<tr><td>8</td><td>İhfa-i Hakîkî</td><td>17</td><td>Vakıf ve İbtida</td></tr>
+<tr><td>9</td><td>Ğunne ve Şeddeli Nun/Mim</td><td>18</td><td>Sık Yapılan Hatalar</td></tr>
+</table>
+<p>Dersler, Mahreç Haritası, Harf Dedektifi, Test, Kartlar ve İlerleme bölümleri ile Dinleme ve Mahreç sekmesi bulunur.</p>
+
+<h2 class="pb">7. Keşif ve Değerler</h2>
+<h3>7.1 Kudüs'ü Tanı</h3>
+<p>Kudüs haritası ve tarih çizelgesi, tarihi mekân kartları, bölge filtreli 12 Arap ülkesi kartı (her birinde <b>Dinle</b>), "Hangi ülke?" mini testi ve kaynaklar.</p>
+<h3>7.2 Bilge (yapay zekâ asistanı)</h3>
+<ul><li><b>Sohbet:</b> Ders soruları, Arapça ve Kur'an konuları, genel kültür ve günlük sohbet. Mesaj kutusuna yazıp gönderirsin; artı (+) düğmesi fotoğraf, sınav, görsel, kod ve PDF araçlarını açar.</li>
+<li><b>Sesli sohbet:</b> Mikrofon düğmesiyle tam ekran sesli sohbete geçilir; Bilge konuşurken başını oynatır ve elindeki kitap döner.</li>
+<li><b>Ayarlar:</b> Ses (Leyla – kadın, Emre – erkek), okuma hızı (0,5×–1,5×), günlük kullanım hakkı, isteğe bağlı Gemini ve ElevenLabs anahtarları, <b>Bağlantıyı kontrol et</b>.</li>
+<li><b>Sınır:</b> Ücretsiz planda günde 40, Pro'da 60 soru.</li></ul>
+<h3>7.3 Oyunlar</h3>
+<table><tr><th>Oyun</th><th>Plan</th><th>Oynanış</th></tr>
+<tr><td>Puan Çarkı</td><td><span class="tag pro">PRO</span></td><td>Seviye, soru sayısı, süre ve grup sayısı seçilerek gruplar halinde oynanır.</td></tr>
+<tr><td>Tabu</td><td><span class="tag pro">PRO</span></td><td>Robotla ya da arkadaşla; seviye ve rol seçilerek oynanır.</td></tr>
+<tr><td>Kaydır</td><td><span class="tag">ÜCRETSİZ</span></td><td>Arapça kelime ile Türkçe anlam eşleşmesini sağa (doğru) ya da sola (yanlış) kaydırırsın.</td></tr>
+<tr><td>Hafıza Kartları</td><td><span class="tag">ÜCRETSİZ</span></td><td>Kartları açıp Arapça kelimeleri anlamlarıyla eşleştirirsin.</td></tr>
+</table>
+
+<h2>8. Sınıf Sohbeti, Takip ve Bildirimler</h2>
+<h3>8.1 Sınıf Sohbeti</h3>
+<ul><li>Sohbet, öğretmeninin sınıf koduna katılınca açılır; sınıfa katılmadıysan sohbet sayfasında sınıf kodu girme alanı çıkar. Güvenlik için öğretmenin bulunmadığı bir grupta kimseyle yazışılmaz.</li>
+<li>Kendi mesajların sağda, diğerleri solda; mesajın yanında gönderenin profil resmi görünür.</li>
+<li>Mesaj menüsü (⋮): sabitle, <b>benden sil</b>, <b>herkesten sil</b> (yetkiye göre); dosyalarda <b>İndir</b>.</li>
+<li><b>@kullanıcıadı</b> ile etiketlenen kişiye bildirim gider. Fotoğraf ve dosya gönderilebilir; mikrofon düğmesi konuştuğunu yazıya çevirir (uzun basınca Türkçe/Arapça değişir).</li>
+<li>Grup adına dokununca grup bilgisi açılır: logo, ad, açıklama, üyeler. Öğretmen ve yöneticiler adı, logoyu, açıklamayı ve yazma iznini değiştirebilir, üye ekleyip susturabilir.</li></ul>
+<h3>8.2 Takip, arkadaşlık ve dürtme</h3>
+<ul><li>Kullanıcı adını aratıp profili gördükten sonra <b>Takip et</b> dersin; istek karşı tarafın onayına gider ve "İstek beklemede" görünür.</li>
+<li>Profilde takipçi, takip edilen ve istek sayıları görünür.</li>
+<li>Arkadaşını dürtebilir, sesli bildirim gönderebilirsin; dürtmeleri sessize alabilirsin.</li></ul>
+<h3>8.3 Liderlik tablosu</h3>
+<p><i>Kişisel Portfolyo &gt; Liderlik Tablosu</i> sekmesinde bütün kullanıcıların puan sıralaması bulunur; e-postalar değil kullanıcı adları ve profiller görünür.</p>
+
+<h2 class="pb">9. Profil ve Ayarlar, Hesap Güvenliği, Öğretmen Paneli</h2>
+<h3>9.1 Profil ve Ayarlar kartları</h3>
+<ol>
+<li><b>Üyeliğim:</b> Plan durumu ve bitiş tarihi; <b>Pro plana geç / Süreyi uzat</b>, <b>Planları gör</b>.</li>
+<li><b>Kullanım kılavuzu:</b> Bu kılavuzu uygulama içinde açar ya da PDF olarak indirir.</li>
+<li><b>Puan ve Çerçeveler:</b> Puanına göre açılan avatar ve isim çerçeveleri; kilitliler için gereken puan yazar.</li>
+<li><b>Profil:</b> Profil resmi, ad, sınıf ve Arapça seviyesi.</li>
+<li><b>Cihaz bağla:</b> Başka cihazdaki QR kodu tarayarak o cihazda oturum açar.</li>
+<li><b>Bildirimler ve sesler:</b> Cihaz bildirimleri, dürtme bildirimleri, tuş ve oyun sesleri.</li>
+<li><b>Geri bildirim:</b> Beğendiğin, beğenmediğin, önerin veya hata bildirimin doğrudan yöneticilere gider.</li>
+<li><b>Verilerim:</b> Verilerimi indir (JSON), yedekten yükle, portfolyoyu yazdır.</li>
+<li><b>Site tanıtımı:</b> Tanıtımı yeniden başlatır.</li>
+<li><b>Hesabı sil:</b> E-postana gelen kodla onaylanır; hesap 3 gün bekletildikten sonra kalıcı olarak silinir. Bu süre içinde <b>Silmeyi iptal et</b> ile vazgeçebilirsin.</li>
+</ol>
+<h3>9.2 Öğretmen Paneli</h3>
+<p>Öğretmen hesaplarında görünür. Öğretmen sınıf kodunu görür; kodla katılan öğrencilerin listesini, puanlarını ve geri bildirimlerini yönetir, öğrencilere <b>ödev</b> verir. Öğrenciler ödevleri <i>Ödevlerim</i> bölümünde görür. Sınıf kodları ve ödevler hesaba bağlıdır, her cihazda aynı görünür.</p>
+<h3>9.3 Güvenlik</h3>
+<ul><li>Oturumun, sen çıkış yapmadıkça hiçbir cihazda kapanmaz; bir cihazda çıkış yapmak diğerlerini etkilemez.</li>
+<li>Kurallara uymayan hesaplar yöneticiler tarafından gerekçeli olarak geçici ya da süresiz askıya alınabilir.</li></ul>
+
+<h2>10. Örnek Çalışma Akışı ve Hızlı Erişim</h2>
+<ol class="steps">
+<li><b>Giriş ve seri:</b> Google, e-posta kodu, şifre veya QR ile gir; menünün altındaki <b>Seriye bas</b> ile serini işaretle.</li>
+<li><b>Odak ve Kur'an:</b> <i>Odak Oturumu</i> sekmesinde 25 dakikalık oturum başlat; Kur'an Okuma Alanı'nda fihristten sure seçip oku, ezberini kaydet.</li>
+<li><b>Arapça:</b> Seviyene uygun diyaloğu oku ve dinle, alıştırmaları çöz, yeni kelimeleri Kelime Bankası'na ekle, Kaydır veya Hafıza Kartları ile tekrar et.</li>
+<li><b>Gün sonu:</b> Rehberlik ve Takip'te öz değerlendirmeni yaz; ilerlemeni Portfolyo'da incele.</li>
+</ol>
+<table><tr><th>İhtiyaç</th><th>Yeri</th><th>Erişim</th></tr>
+<tr><td>Odak sayacı</td><td>Genel &gt; Odak Oturumu</td><td><span class="tag">HERKES</span></td></tr>
+<tr><td>92 diyaloğun tamamı</td><td>Arapça Akademisi &gt; Okuma Kütüphanesi</td><td><span class="tag pro">PRO (Ücretsiz: 6)</span></td></tr>
+<tr><td>Kur'an, Elif Ba, 18 tecvid konusu</td><td>Kur'an Akademisi</td><td><span class="tag">ÜCRETSİZ</span></td></tr>
+<tr><td>Puan Çarkı ve Tabu</td><td>Keşif ve Değerler &gt; Oyunlar</td><td><span class="tag pro">PRO</span></td></tr>
+<tr><td>Kaydır ve Hafıza Kartları</td><td>Keşif ve Değerler &gt; Oyunlar</td><td><span class="tag">ÜCRETSİZ</span></td></tr>
+<tr><td>Bilge ve sesli sohbet</td><td>Keşif ve Değerler &gt; Bilge</td><td><span class="tag">HERKES (40/60 soru)</span></td></tr>
+<tr><td>Sınıf sohbeti</td><td>Genel &gt; Sınıf Sohbeti</td><td><span class="tag">SINIF KODUYLA</span></td></tr>
+<tr><td>Pro kodu, kılavuz, cihaz bağlama</td><td>Profil ve Ayarlar</td><td><span class="tag">HERKES</span></td></tr>
+</table>
+</body></html>
