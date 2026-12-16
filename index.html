@@ -5714,7 +5714,7 @@ function end(done){if(!T.on)return;T.on=false;hush();try{localStorage.setItem(ke
 function start(){if(T.on||!window.EA_ME)return;T.on=true;T.o=build();addEventListener('resize',place);addEventListener('scroll',place,true);step(0,1)}
 window.eaTour=start;
 var GONE=0;var PW0=0;function planWait(){if(window.EA_PLAN_KNOWN)return false;if(!PW0)PW0=Date.now();return Date.now()-PW0<12000}function opened(){if(document.getElementById('fxSplash')||document.getElementById('preBlack')||document.querySelector('.login.show,.lg-o,#eaPlans,.pp-ok')||planWait()){GONE=0;return false}if(!GONE)GONE=Date.now();return Date.now()-GONE>=4000}
-function ready(){var a=$('eaAuth');return window.EA_ME&&opened()&&(!a||!vis(a))&&document.visibilityState=='visible'&&!document.querySelector('.qr-so,.ea-pf,.dl-o')}
+function ready(){var a=$('eaAuth');return window.EA_ME&&opened()&&(!a||!vis(a))&&document.visibilityState=='visible'&&!document.querySelector('.qr-so,.ea-pf,.dl-o,#eaGuide')}
 var checked=false;
 function check(){if(checked||!ready())return;var k=key();if(!k)return;var done=null;try{done=localStorage.getItem(k)}catch(e){}if(done){checked=true;return}
  var S2=window.EA_SB;if(!S2)return;checked=true;S2.from('profiles').select('created_at').eq('id',window.EA_ME.id).maybeSingle().then(function(r){var c=r&&r.data&&Date.parse(r.data.created_at);
@@ -6650,4 +6650,38 @@ html.tema-acik #v3G:not([hidden]){background:#fff!important;color:#16181d}
 <script id="eaGrpSheet">(function(){setInterval(function(){var g=document.getElementById('v3G');if(g&&g.parentNode!==document.body){document.body.appendChild(g)}if(g&&!g.hidden){var a=document.querySelector('#page-sohbet.active');if(!a)g.hidden=true}},400);
 document.addEventListener('click',function(e){var g=document.getElementById('v3G');if(!g||g.hidden)return;if(g.contains(e.target)||(e.target.closest&&e.target.closest('#v3Top')))return;if(!document.body.contains(e.target))return;g.hidden=true},true)})();</script>
 <style id="eaQuota">.v3-q{font-size:12px;opacity:.75;text-align:center;margin:2px 12px 6px}html.tema-acik .v3-q{color:#4b5563;opacity:1}</style>
+<style id="eaGuideCss">
+#eaGuide{position:fixed;inset:0;z-index:2147482000;background:rgba(6,8,12,.9);backdrop-filter:blur(6px);display:flex;flex-direction:column}
+#eaGuide .kv-h{display:flex;align-items:center;gap:10px;padding:12px 14px;padding-top:max(12px,env(safe-area-inset-top));color:#fff}
+#eaGuide .kv-h b{flex:1;font-size:16px;line-height:1.25}#eaGuide .kv-h small{display:block;font-weight:400;opacity:.7;font-size:12px}
+#eaGuide .kv-a{border:0;border-radius:999px;padding:9px 14px;background:#ffffff1f;color:#fff;font:inherit;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer}
+#eaGuide .kv-x{width:40px;height:40px;padding:0;font-size:22px;line-height:40px;text-align:center}
+#eaGuide .kv-b{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:4px 12px 16px}
+#eaGuide .kv-b img{display:block;width:100%;max-width:820px;margin:0 auto 12px;border-radius:10px;background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.4);aspect-ratio:1077/1523}
+#eaGuide .kv-f{padding:10px 14px;padding-bottom:max(10px,env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;color:#fff}
+#eaGuide .kv-f span{flex:1;font-size:13px;opacity:.75}
+#eaGuide .kv-go{border:0;border-radius:999px;padding:12px 20px;background:var(--gold,#b91c1c);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+#kvCard .kv-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+</style>
+<script id="eaGuideJs">(function(){
+var N=13,BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';
+function $(i){return document.getElementById(i)}
+function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
+var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp">';
+o.innerHTML='<div class="kv-h"><b>Kullanım Kılavuzu<small>'+(first?'Hoş geldin! Uygulamayı tanımak için göz at.':'Enesler Akademi · 13 sayfa')+'</small></b><a class="kv-a" href="'+PDF+'" download target="_blank" rel="noopener">PDF indir</a><button type="button" class="kv-a kv-x" aria-label="Kapat">×</button></div><div class="kv-b">'+imgs+'</div><div class="kv-f"><span id="kvPg">Sayfa 1 / '+N+'</span><button type="button" class="kv-go">'+(first?'Anladım, başlayalım':'Kapat')+'</button></div>';
+document.body.appendChild(o);document.documentElement.style.overflow='hidden';
+var b=o.querySelector('.kv-b');b.addEventListener('scroll',function(){var im=b.querySelectorAll('img'),k=1;for(var i=0;i<im.length;i++){if(im[i].offsetTop-b.scrollTop<b.clientHeight/2)k=i+1}$('kvPg').textContent='Sayfa '+k+' / '+N},{passive:true});
+function close(){o.remove();document.documentElement.style.overflow=''}
+o.querySelector('.kv-x').onclick=close;o.querySelector('.kv-go').onclick=close}
+window.EA_GUIDE=function(){open(false)};
+function key(){var m=window.EA_ME;return m&&m.id?'ea_guide_seen_'+m.id:null}
+function vis(e){return e&&e.offsetParent!==null&&getComputedStyle(e).display!='none'}
+function card(){var pg=$('page-profil');if(!pg||$('kvCard')||!window.EA_ME)return;var c=document.createElement('div');c.className='card';c.id='kvCard';c.style.marginBottom='16px';
+c.innerHTML='<h3 style="margin:0">Kullanım kılavuzu</h3><p class="muted" style="margin:6px 0 0">Uygulamanın bütün bölümlerini, Ücretsiz ve Pro farklarını adım adım anlatan 13 sayfalık rehber.</p><div class="kv-row"><button type="button" class="btn" id="kvOpen">Kılavuzu aç</button><a class="btn ghost" href="'+PDF+'" download target="_blank" rel="noopener">PDF indir</a></div>';
+var pc=$('eaPlanCard'),tr=$('trCard');if(pc&&pc.parentNode===pg)pg.insertBefore(c,pc.nextSibling);else if(tr&&tr.parentNode===pg)pg.insertBefore(c,tr);else{var h=pg.querySelector('.page-head');if(h&&h.nextSibling)pg.insertBefore(c,h.nextSibling);else pg.appendChild(c)}
+$('kvOpen').onclick=function(){open(false)}}
+var W0=0;function ready(){var a=$('eaAuth');if(!window.EA_ME||(a&&vis(a)))return false;if(!window.EA_PLAN_KNOWN&&(!W0||Date.now()-W0<12000)){if(!W0)W0=Date.now();return false}
+if(document.getElementById('fxSplash')||document.getElementById('preBlack')||document.querySelector('.login.show,.lg-o,#eaPlans,.pp-ok,.qr-so,.ea-pf,.dl-o,#eaTourO,.tr-o'))return false;return document.visibilityState=='visible'}
+function tick(){card();var k=key();if(!k)return;var seen=null;try{seen=localStorage.getItem(k)}catch(e){}if(seen||$('eaGuide'))return;if(!ready())return;try{localStorage.setItem(k,'1')}catch(e){}setTimeout(function(){if(!$('eaGuide'))open(true)},1200)}
+setInterval(tick,1500)})();</script>
 </body></html>
