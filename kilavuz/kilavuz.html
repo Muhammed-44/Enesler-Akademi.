@@ -48,7 +48,7 @@ code{background:#f1eded;border-radius:4px;padding:1px 5px;font-size:9.4pt}
 <li>İlk Açılış, Giriş ve Hesap Oluşturma</li>
 <li>Ana Arayüz: Üst Çubuk ve Sol Menü</li>
 <li>Ücretsiz ve Pro Plan, Günlük Sınırlar ve Aktivasyon</li>
-<li>Genel Modüller (Bakış, Akademi, Çalışma Masası, Odak Oturumu, Portfolyo, Rehberlik, Ödevler, APK)</li>
+<li>Genel Modüller (Bakış, Akademi, Çalışma Masası ve Odak Oturumu, Portfolyo, Rehberlik, Ödevler, APK)</li>
 <li>Arapça Akademisi (A0–C1, 92 Diyalog, Dil Bilgisi, Kelime)</li>
 <li>Kur'an Akademisi (Okuma, Elif Ba, Kelime, 18 Tecvid Konusu)</li>
 <li>Keşif ve Değerler (Kudüs'ü Tanı, Bilge, Oyunlar)</li>
@@ -93,7 +93,7 @@ code{background:#f1eded;border-radius:4px;padding:1px 5px;font-size:9.4pt}
 <h3>2.2 Sol menü</h3>
 <p>Menüdeki bir başlığa dokununca alt başlıkları açılır ve ilgili sayfaya gidebilirsin.</p>
 <table><tr><th>Kategori</th><th>Menü öğeleri</th></tr>
-<tr><td><b>Genel</b></td><td>Genel Bakış · Akademi Ana Sayfa · Çalışma Masası · Odak Oturumu · Kişisel Portfolyo · Rehberlik ve Takip · Ödevler · Sınıf Sohbeti · Mobil Uygulama (APK)</td></tr>
+<tr><td><b>Genel</b></td><td>Genel Bakış · Akademi Ana Sayfa · Çalışma Masası (Odak Oturumu sekmesiyle) · Kişisel Portfolyo · Rehberlik ve Takip · Ödevler · Sınıf Sohbeti · Mobil Uygulama (APK)</td></tr>
 <tr><td><b>Arapça Akademisi</b></td><td>Arapça–Türkçe Çeviri · Okuma Kütüphanesi (Diyaloglar) · Kelime Bankası</td></tr>
 <tr><td><b>Kur'an Akademisi</b></td><td>Kur'an Okuma Alanı · Elif Ba · Kelime Kelime İnceleme · Tecvid Öğreniyorum</td></tr>
 <tr><td><b>Keşif ve Değerler</b></td><td>Kudüs'ü Tanı · Bilge (Asistan) · Oyunlar · Puan ve Çerçeveler · Profil ve Ayarlar</td></tr>
@@ -131,8 +131,8 @@ code{background:#f1eded;border-radius:4px;padding:1px 5px;font-size:9.4pt}
 <div><h4>Akademi Ana Sayfa</h4>Arapçayı diyaloglarla öğrenme merkezi: Ana Sayfa, Okuma Kütüphanesi, Kelime Testi, Dinleme, Kur'an Okuma ve İlerleme sekmeleri.</div>
 <div><h4>Çalışma Masası</h4>Günlük dakika hedefi halkası (15–90 dk), çalışma serisi, haftalık toplam, günün çalışma listesi, günün teşviki, günün kelimesi, sınav geri sayımı ve çalışma takvimi.</div>
 </div>
-<h3>4.2 Odak Oturumu (ayrı sekme)</h3>
-<p>Sol menüde Çalışma Masası'nın hemen altındadır. Büyük sayaçla 15, 25 veya 45 dakikalık odak süresi seçip <b>Başlat</b> dersin; <b>Duraklat</b> ve <b>Sıfırla</b> ile yönetirsin. İstersen <b>Yağmur</b> veya <b>Rüzgâr</b> ortam sesi açıp sesini ayarlayabilirsin. Oturum bitince zil çalar ve 5 dakikalık mola başlar. Tamamlanan oturumlar Çalışma Masası'ndaki günlük hedefine eklenir. Genel Bakış'taki <b>25 dk odak başlat</b> düğmesi doğrudan bu sekmeyi açar.</p>
+<h3>4.2 Odak Oturumu</h3>
+<p>Çalışma Masası sayfasının üstünde iki sekme vardır: <b>Çalışma Masası</b> ve <b>Odak Oturumu</b>. Odak Oturumu sekmesinde büyük sayaçla 15, 25 veya 45 dakikalık odak süresi seçip <b>Başlat</b> dersin; <b>Duraklat</b> ve <b>Sıfırla</b> ile yönetirsin. İstersen <b>Yağmur</b> veya <b>Rüzgâr</b> ortam sesi açıp sesini ayarlayabilirsin. Oturum bitince zil çalar ve 5 dakikalık mola başlar. Tamamlanan oturumlar Çalışma Masası'ndaki günlük hedefine eklenir. Genel Bakış'taki <b>25 dk odak başlat</b> düğmesi doğrudan bu sekmeyi açıp sayacı başlatır.</p>
 <h3>4.3 Kişisel Portfolyo</h3>
 <ul><li>Üstte <b>Portfolyoyu dışa aktar</b>, <b>Yazdır / PDF</b> düğmeleri.</li>
 <li>Sekmeler: <b>Portfolyom</b>, <b>Liderlik Tablosu</b>, <b>Sınav ve Yarışmalar</b>, <b>Projelerim</b>.</li>
@@ -209,7 +209,9 @@ code{background:#f1eded;border-radius:4px;padding:1px 5px;font-size:9.4pt}
 <h3>8.1 Sınıf Sohbeti</h3>
 <ul><li>Sohbet, öğretmeninin sınıf koduna katılınca açılır; sınıfa katılmadıysan sohbet sayfasında sınıf kodu girme alanı çıkar. Güvenlik için öğretmenin bulunmadığı bir grupta kimseyle yazışılmaz.</li>
 <li>Kendi mesajların sağda, diğerleri solda; mesajın yanında gönderenin profil resmi görünür.</li>
-<li>Mesaj menüsü (⋮): sabitle, <b>benden sil</b>, <b>herkesten sil</b> (yetkiye göre); dosyalarda <b>İndir</b>.</li>
+<li>Mesaj menüsü (⋮): <b>Yanıtla</b>, kopyala, sabitle, <b>benden sil</b>, <b>herkesten sil</b> (yetkiye göre); dosyalarda <b>İndir</b>.</li>
+<li><b>Yanıtlama:</b> Menüden <b>Yanıtla</b> deyince mesaj kutusunun üstünde yanıtladığın mesaj görünür; × ile vazgeçebilirsin. Gönderilen yanıtın üstünde asıl mesajın kısa hali durur, ona dokununca asıl mesaja gidilir.</li>
+<li><b>Anket:</b> Mesaj kutusunun yanındaki grafik simgesiyle anket oluşturulur: soru, 2–10 seçenek ve isteğe bağlı <i>Birden fazla seçime izin ver</i>. Herkes bir seçeneğe dokunarak oy verir, oyunu sonradan değiştirebilir; her seçeneğin oy sayısı ve kaç kişinin oy verdiği görünür. Anket de günlük mesaj hakkından sayılır.</li>
 <li><b>@kullanıcıadı</b> ile etiketlenen kişiye bildirim gider. Fotoğraf ve dosya gönderilebilir; mikrofon düğmesi konuştuğunu yazıya çevirir (uzun basınca Türkçe/Arapça değişir).</li>
 <li>Grup adına dokununca grup bilgisi açılır: logo, ad, açıklama, üyeler. Öğretmen ve yöneticiler adı, logoyu, açıklamayı ve yazma iznini değiştirebilir, üye ekleyip susturabilir.</li></ul>
 <h3>8.2 Takip, arkadaşlık ve dürtme</h3>
@@ -242,12 +244,12 @@ code{background:#f1eded;border-radius:4px;padding:1px 5px;font-size:9.4pt}
 <h2>10. Örnek Çalışma Akışı ve Hızlı Erişim</h2>
 <ol class="steps">
 <li><b>Giriş ve seri:</b> Google, e-posta kodu, şifre veya QR ile gir; menünün altındaki <b>Seriye bas</b> ile serini işaretle.</li>
-<li><b>Odak ve Kur'an:</b> <i>Odak Oturumu</i> sekmesinde 25 dakikalık oturum başlat; Kur'an Okuma Alanı'nda fihristten sure seçip oku, ezberini kaydet.</li>
+<li><b>Odak ve Kur'an:</b> <i>Çalışma Masası &gt; Odak Oturumu</i> sekmesinde 25 dakikalık oturum başlat; Kur'an Okuma Alanı'nda fihristten sure seçip oku, ezberini kaydet.</li>
 <li><b>Arapça:</b> Seviyene uygun diyaloğu oku ve dinle, alıştırmaları çöz, yeni kelimeleri Kelime Bankası'na ekle, Kaydır veya Hafıza Kartları ile tekrar et.</li>
 <li><b>Gün sonu:</b> Rehberlik ve Takip'te öz değerlendirmeni yaz; ilerlemeni Portfolyo'da incele.</li>
 </ol>
 <table><tr><th>İhtiyaç</th><th>Yeri</th><th>Erişim</th></tr>
-<tr><td>Odak sayacı</td><td>Genel &gt; Odak Oturumu</td><td><span class="tag">HERKES</span></td></tr>
+<tr><td>Odak sayacı</td><td>Çalışma Masası &gt; Odak Oturumu sekmesi</td><td><span class="tag">HERKES</span></td></tr>
 <tr><td>92 diyaloğun tamamı</td><td>Arapça Akademisi &gt; Okuma Kütüphanesi</td><td><span class="tag pro">PRO (Ücretsiz: 6)</span></td></tr>
 <tr><td>Kur'an, Elif Ba, 18 tecvid konusu</td><td>Kur'an Akademisi</td><td><span class="tag">ÜCRETSİZ</span></td></tr>
 <tr><td>Puan Çarkı ve Tabu</td><td>Keşif ve Değerler &gt; Oyunlar</td><td><span class="tag pro">PRO</span></td></tr>
