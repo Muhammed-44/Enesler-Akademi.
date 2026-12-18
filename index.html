@@ -5044,7 +5044,7 @@ function kb(n){return n>1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.rou
    var L=vis(),atEnd=w.scrollHeight-w.scrollTop-w.clientHeight<80;
    var P=L.filter(function(m){return m.pinned_at}).sort(function(x,y){return x.pinned_at<y.pinned_at?1:-1}).slice(0,3),pb=$('v3Pin');pb.hidden=!P.length;
    pb.innerHTML=P.map(function(m){return '<button type="button" class="v3-pinit" data-go="'+m.id+'"><span class="v3-pini">'+IC.pin+'</span><span class="v3-pint"><b>'+E(m.sender_name)+':</b> '+(m.body?E(m.body):m.file_name?E(m.file_name):'Fotoğraf')+'</span></button>'}).join('');
-   w.innerHTML=L.length?L.map(function(m){var mine=m.sender_id===ME.id,b=m.sender_role=='teacher'?'<span class="v3-badge">Öğretmen</span>':m.sender_role=='admin'?'<span class="v3-badge">Yönetici</span>':'';
+   w.innerHTML=L.length?L.map(function(m){var mine=m.sender_id===ME.id,b=m.sender_role=='teacher'?'<span class="v3-role" title="Öğretmen"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg>Öğretmen</span>':m.sender_role=='admin'?'<span class="v3-role adm" title="Yönetici"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Yönetici</span>':'';
      var im=m.has_img?(IMG[m.id]?'<img class="v3-img" data-img="'+m.id+'" src="'+IMG[m.id]+'" alt="Fotoğraf">':'<div class="v3-imgph">Fotoğraf yükleniyor…</div>'):'';
      var fl=m.file_name?'<button type="button" class="v3-file" data-dl="'+m.id+'"><span class="v3-fi">'+IC.file+'</span><span class="v3-fn">'+E(m.file_name)+'<small>'+E((/\.([a-z0-9]{1,6})$/i.exec(m.file_name||'')||[0,(m.file_mime||'').split('/').pop()])[1].toUpperCase().slice(0,8))+' · dokun ve indir</small></span><span class="v3-fd">'+IC.dl+'</span></button>':'';
      var rq='';if(m.reply_to){var q0=M.filter(function(x){return x.id==m.reply_to})[0];rq='<button type="button" class="v3-rq" data-rq="'+m.reply_to+'"><b>'+(q0?E(nmOf(q0)):'Yanıtlanan mesaj')+'</b><span>'+(q0?E(snip(q0)):'Bu mesaj artık yüklü değil')+'</span></button>'} if(m.poll)im=pollHTML(m.id); var men=m.body&&ME.username&&new RegExp('@'+ME.username.replace(/\./g,'\\.')+'\\b','i').test(m.body);
@@ -6724,5 +6724,12 @@ html.tema-acik .v3-pls{background:#fff;color:#111}
 html.tema-acik .v3-pls textarea,html.tema-acik .v3-pls #plO input{border-color:#d1d5db;background:#f9fafb}
 #plO{display:flex;flex-direction:column;gap:8px}.v3-plb{font-size:13px;font-weight:600}
 .v3-pls label.v3-plm{flex-direction:row;align-items:center;gap:8px;font-weight:500}
+</style>
+<style id="eaRoleBadge">
+#page-sohbet .v3-role{display:inline-flex;align-items:center;gap:4px;margin-left:6px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold,#c9a14a);opacity:.95;background:none;border:0;padding:0;line-height:1;vertical-align:middle;white-space:nowrap}
+#page-sohbet .v3-role svg{flex:none}
+#page-sohbet .v3-role.adm{color:#60a5fa}
+#page-sohbet .v3-msg.me .v3-role{color:inherit;opacity:.85}
+html.tema-acik #page-sohbet .v3-role{color:#8a5a00}html.tema-acik #page-sohbet .v3-role.adm{color:#1d4ed8}
 </style>
 </body></html>
