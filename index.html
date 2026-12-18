@@ -5193,7 +5193,41 @@ function kb(n){return n>1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.rou
    return Promise.resolve(sb.rpc('admin_class_list')).then(function(x){if(!x||x.error||!x.data)return;var sel=$('v3Csel');CL=x.data;if(!own&&!cls&&CL.length)setTimeout(function(){sw(CL[0].teacher_id)},0);
     sel.innerHTML=(own?'':'<option value="">Sınıf seç…</option>')+x.data.map(function(c){return '<option value="'+c.teacher_id+'">'+E(c.name||c.username)+' (@'+E(c.username)+') · '+c.students+' öğrenci · '+c.msgs+' mesaj'+(c.teacher_id===own?' · senin sınıfın':'')+'</option>'}).join('');
     if(own)sel.value=own;sel.onchange=function(){sw(sel.value)};draw()})}).catch(function(){});
-  load();if(location.hash=='#sohbet')showPage('sohbet')}
+  
+var LV=document.createElement('div');LV.id='v3List';LV.className='v3-list';pg.insertBefore(LV,pg.querySelector('.v3-chat'));
+var LQ='',LD={},LT=null;
+function gIds(){var a=[];if(own)a.push(own);(CL||[]).forEach(function(c){if(a.indexOf(c.teacher_id)<0)a.push(c.teacher_id)});return a}
+function seenK(id){return 'ea_chat_seen_'+ME.id+'_'+id}
+function seen(id){try{return localStorage.getItem(seenK(id))||''}catch(e){return ''}}
+function markSeen(id){if(!id)return;try{localStorage.setItem(seenK(id),new Date().toISOString())}catch(e){}}
+function lTime(d){if(!d)return '';var t=new Date(d),n=new Date(),y=new Date(n);y.setDate(n.getDate()-1);function p(x){return (x<10?'0':'')+x}if(t.toDateString()==n.toDateString())return p(t.getHours())+':'+p(t.getMinutes());if(t.toDateString()==y.toDateString())return 'Dün';return p(t.getDate())+'.'+p(t.getMonth()+1)+'.'+t.getFullYear()}
+function lPrev(m){if(!m)return 'Henüz mesaj yok';var w=m.sender_id===ME.id?'Sen':(m.sender_name||m.sender_username||'');var b=m.poll?'Anket':m.has_img?'Fotoğraf':m.file_name?('Dosya: '+m.file_name):(m.body||'');b=String(b).replace(/\s+/g,' ').slice(0,90);return (w?w+': ':'')+b}
+function lIni(n){return (String(n).replace(/[^A-Za-zÇĞİÖŞÜçğıöşü0-9 ]/g,'').trim().split(/\s+/).slice(0,2).map(function(w){return w[0]}).join('')||'S').toUpperCase()}
+function lName(id){var d=LD[id]||{},c=(CL||[]).filter(function(x){return x.teacher_id===id})[0];return d.gname||(d.tn?d.tn+' sınıfı':c?(c.name||c.username)+' sınıfı':'Sınıf grubu')}
+function lRender(){var ids=gIds(),q=LQ.toLocaleLowerCase('tr');
+var rows=ids.map(function(id){var d=LD[id]||{};return {id:id,n:lName(id),m:d.last,u:d.unread||0,t:d.last?d.last.created_at:''}}).filter(function(r){return !q||r.n.toLocaleLowerCase('tr').indexOf(q)>=0}).sort(function(a,b){return a.t<b.t?1:a.t>b.t?-1:0});
+var sIc='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>';
+var h='<div class="v3-lh"><div><div class="v3-lhe">SINIF</div><h1>Sohbetler</h1></div><span class="v3-lhc">'+ids.length+' grup</span></div><label class="v3-ls">'+sIc+'<input id="v3Lq" type="search" placeholder="Grup ara" value="'+E(LQ)+'" autocomplete="off"></label><div class="v3-lr">';
+h+=rows.length?rows.map(function(r){var d=LD[r.id]||{},lg=d.glogo?'<img src="'+d.glogo+'" alt="">':E(lIni(r.n));return '<button type="button" class="v3-li'+(r.u?' un':'')+'" data-g="'+r.id+'"><span class="v3-lav">'+lg+'</span><span class="v3-lx"><span class="v3-lt"><b>'+E(r.n)+'</b><time>'+lTime(r.t)+'</time></span><span class="v3-lb"><span class="v3-lp">'+E(lPrev(r.m))+'</span>'+(r.u?'<span class="v3-ub">'+(r.u>99?'99+':r.u)+'</span>':'')+'</span></span></button>'}).join(''):'<p class="v3-le">'+(q?'Aramana uyan grup yok.':'Henüz grup yok.')+'</p>';
+h+='</div><p class="v3-lnote"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Gruplar öğretmenler tarafından oluşturulur. Güvenliğin için kişisel mesajlaşma yoktur.</p>';
+var foc=document.activeElement&&document.activeElement.id=='v3Lq',pos=foc?document.activeElement.selectionStart:0;LV.innerHTML=h;var qi=$('v3Lq');qi.oninput=function(){LQ=qi.value;lRender()};if(foc){qi.focus();try{qi.setSelectionRange(pos,pos)}catch(e){}}
+LV.querySelectorAll('.v3-li').forEach(function(b){b.onclick=function(){openConv(b.getAttribute('data-g'))}})}
+function lLoad(){var ids=gIds();if(!ids.length){lRender();return}
+Promise.resolve(sb.from('class_settings').select('teacher_id,gname,glogo').in('teacher_id',ids)).then(function(r){[].concat(r&&r.data||[]).forEach(function(d){var o=LD[d.teacher_id]=LD[d.teacher_id]||{};o.gname=d.gname;o.glogo=d.glogo});lRender()}).catch(function(){});
+Promise.resolve(sb.from('profiles').select('id,name,username').in('id',ids)).then(function(r){(r&&r.data||[]).forEach(function(d){var o=LD[d.id]=LD[d.id]||{};o.tn=d.name||d.username});lRender()}).catch(function(){});
+Promise.resolve(sb.from('class_messages').select('id,teacher_id,sender_id,sender_name,sender_username,body,poll,file_name,has_img,created_at').in('teacher_id',ids).order('created_at',{ascending:false}).limit(400)).then(function(r){if(!r||r.error)return;var c={};ids.forEach(function(id){var o=LD[id]=LD[id]||{};o.last=null;o.unread=0});(r.data||[]).forEach(function(m){if(HID[m.id])return;var o=LD[m.teacher_id];if(!o)return;if(!o.last)o.last=m;if(m.sender_id!==ME.id&&m.created_at>seen(m.teacher_id))o.unread++});lRender()}).catch(function(){})}
+function bg(){var b=getComputedStyle(document.body);pg.style.backgroundColor=b.backgroundColor&&b.backgroundColor!='rgba(0, 0, 0, 0)'?b.backgroundColor:'#0b0f14';pg.style.backgroundImage=b.backgroundImage}
+function inConv(){return document.documentElement.classList.contains('ea-chat-conv')}
+function openList(){if(!gIds().length){pg.classList.remove('v3-lm','v3-cv');document.documentElement.classList.remove('ea-chat-conv');pg.style.backgroundImage='';pg.style.backgroundColor='';return}
+if(inConv())markSeen(cls);if(cls&&(SET.gname||SET.glogo)){var so=LD[cls]=LD[cls]||{};if(SET.gname)so.gname=SET.gname;if(SET.glogo)so.glogo=SET.glogo}pg.classList.add('v3-lm');pg.classList.remove('v3-cv');document.documentElement.classList.remove('ea-chat-conv');pg.style.backgroundImage='';pg.style.backgroundColor='';try{$('v3G').hidden=true}catch(e){}lRender();lLoad();clearInterval(LT);LT=setInterval(function(){if(pg.classList.contains('active')&&pg.classList.contains('v3-lm'))lLoad()},20000)}
+function openConv(id){if(id&&id!==cls)sw(id);pg.classList.remove('v3-lm');pg.classList.add('v3-cv');bg();document.documentElement.classList.add('ea-chat-conv');markSeen(id||cls);var o=LD[id||cls];if(o)o.unread=0;try{if(!(history.state&&history.state.eaChat))history.pushState({eaChat:1},'')}catch(e){}setTimeout(function(){var w=$('v3Cm');if(w)w.scrollTop=w.scrollHeight},60)}
+window.eaChatOpen=openConv;window.eaChatList=openList;
+(function(){var t=$('v3Top');if(!t||$('v3Back'))return;var b=document.createElement('button');b.type='button';b.id='v3Back';b.className='v3-back';b.setAttribute('aria-label','Gruplara dön');b.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>';t.insertBefore(b,t.firstChild);b.addEventListener('click',function(e){e.stopPropagation();e.preventDefault();if(history.state&&history.state.eaChat)history.back();else openList()},true)})();
+window.addEventListener('popstate',function(){if(inConv())openList()});
+setInterval(function(){if(inConv()){if(!pg.classList.contains('active')){document.documentElement.classList.remove('ea-chat-conv');pg.classList.remove('v3-cv')}else markSeen(cls)}},1500);
+var _sp2=window.showPage;window.showPage=function(id){var r=_sp2.apply(this,arguments);if(id=='sohbet')openList();else if(inConv()){document.documentElement.classList.remove('ea-chat-conv');pg.classList.remove('v3-cv')}return r};
+var _sct=window.eaChatSetClass;window.eaChatSetClass=function(t){_sct(t);if(pg.classList.contains('active'))openList()};
+load();if(location.hash=='#sohbet')showPage('sohbet')}
 
  
 /* ================= 7. Yönetim paneli ================= */
@@ -6775,5 +6809,58 @@ html.tema-acik .v3-plt i{background:#d1d5db}
 .v3-plt input:checked+i{background:var(--gold,#c9a14a)}.v3-plt input:checked+i:after{transform:translateX(18px)}
 .v3-plgo{width:100%;border:0;border-radius:16px;padding:15px;font:inherit;font-size:15.5px;font-weight:800;letter-spacing:.01em;color:#fff;cursor:pointer;background:linear-gradient(135deg,var(--gold,#c9a14a),color-mix(in srgb,var(--gold,#c9a14a) 60%,#000));box-shadow:0 8px 22px color-mix(in srgb,var(--gold,#c9a14a) 35%,transparent)}
 .v3-plgo:disabled{opacity:.6}
+</style>
+<style id="eaChatList">
+#page-sohbet.v3-lm>.page-head,#page-sohbet.v3-lm .v3-chat{display:none!important}
+#page-sohbet:not(.v3-lm) #v3List{display:none}
+.v3-list{max-width:760px;margin:0 auto;padding:4px 2px 24px}
+.v3-lh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:6px 4px 14px}
+.v3-lhe{font-size:11px;letter-spacing:.14em;font-weight:700;opacity:.6}
+.v3-lh h1{margin:2px 0 0;font-size:28px;font-weight:800;letter-spacing:-.01em}
+.v3-lhc{font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:#ffffff12;border:1px solid #ffffff1f;opacity:.85}
+.v3-ls{display:flex;align-items:center;gap:10px;margin:0 2px 12px;padding:0 14px;height:46px;border-radius:14px;background:#ffffff0f;border:1px solid #ffffff1c;transition:border-color .2s,background .2s}
+.v3-ls:focus-within{border-color:var(--accent,#60a5fa);background:#ffffff16}
+.v3-ls svg{opacity:.6;flex:none}
+html body #v3List .v3-ls input#v3Lq,html body #v3List .v3-ls input#v3Lq:focus{-webkit-appearance:none;appearance:none;min-width:0;background:none!important;border:0!important;outline:0!important;box-shadow:none!important;color:inherit;font-size:15px;padding:0!important;height:100%}
+.v3-lr{display:flex;flex-direction:column;gap:6px}
+.v3-li{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:13px;width:100%;padding:11px 12px;border-radius:16px;cursor:pointer;background:#ffffff08;border:1px solid #ffffff12;transition:background .18s,transform .12s,border-color .18s}
+.v3-li:hover{background:#ffffff12;border-color:#ffffff22}
+.v3-li:active{transform:scale(.985)}
+.v3-lav{flex:none;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,var(--accent,#3b82f6),#7c3aed);box-shadow:0 4px 14px #0005,inset 0 1px 0 #ffffff40;overflow:hidden}
+.v3-lav img{width:100%;height:100%;object-fit:cover}
+.v3-lx{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.v3-lt{display:flex;align-items:baseline;gap:8px}
+.v3-lt b{flex:1;min-width:0;font-size:15.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v3-lt time{flex:none;font-size:12px;opacity:.55}
+.v3-li.un .v3-lt time{opacity:1;color:#34d399;font-weight:700}
+.v3-lb{display:flex;align-items:center;gap:8px}
+.v3-lp{flex:1;min-width:0;font-size:13.5px;opacity:.65;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v3-li.un .v3-lp{opacity:.9}
+.v3-ub{flex:none;min-width:22px;height:22px;padding:0 7px;border-radius:999px;background:#22c55e;color:#04210f;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.v3-le{text-align:center;opacity:.6;padding:28px 0}
+.v3-lnote{display:flex;align-items:center;justify-content:center;gap:7px;font-size:12px;opacity:.55;margin:18px 10px 0;text-align:center}
+.v3-lnote svg{flex:none}
+.v3-back{all:unset;box-sizing:border-box;display:none;flex:none;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;cursor:pointer;margin-right:2px;transition:background .15s}
+.v3-back:hover,.v3-back:active{background:#ffffff1a}
+html.ea-chat-conv .v3-back{display:inline-flex}
+html.ea-chat-conv body{overflow:hidden!important}
+html.ea-chat-conv #page-sohbet.active{position:fixed!important;inset:0!important;z-index:10050!important;margin:0!important;padding:0!important;max-width:none!important;width:auto!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;background-attachment:fixed}
+html.ea-chat-conv #page-sohbet>.page-head,html.ea-chat-conv #v3List,html.ea-chat-conv #v3Cadm{display:none!important}
+html.ea-chat-conv body #page-sohbet .v3-chat{flex:1 1 auto!important;height:auto!important;max-height:none!important;min-height:0!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;display:flex!important;flex-direction:column!important}
+html.ea-chat-conv body #page-sohbet #v3Top{position:relative!important;top:auto!important;margin:0!important;border-radius:0!important;padding:calc(10px + env(safe-area-inset-top)) 12px 10px 6px!important;background:#0b0f14cc!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:0!important;border-bottom:1px solid #ffffff14!important;box-shadow:0 4px 18px #0004!important}
+html.ea-chat-conv body #page-sohbet #v3Cm{flex:1 1 auto!important;min-height:0!important;height:auto!important;max-height:none!important;overflow:auto!important;padding:14px 12px!important}
+html.ea-chat-conv body #page-sohbet .v3-cin{padding-bottom:calc(10px + env(safe-area-inset-bottom))!important;background:#0b0f14cc;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+html.ea-chat-conv #scBub,html.ea-chat-conv #scFx,html.ea-chat-conv #eaEdBtn,html.ea-chat-conv #eaEdBar{display:none!important}
+html.ea-chat-conv .v3-menu{z-index:10100!important}
+html.ea-chat-conv .v3-view{z-index:10200!important}
+html.ea-chat-conv #v3G{z-index:10150!important}
+html.ea-chat-conv #toast,html.ea-chat-conv .toast{z-index:10300!important}
+html.tema-acik .v3-li{background:#fff;border-color:#e5e7eb;box-shadow:0 1px 2px #0000000d}
+html.tema-acik .v3-li:hover{background:#f8fafc}
+html.tema-acik .v3-ls{background:#fff;border-color:#e5e7eb}html.tema-acik body #v3List .v3-ls input#v3Lq{color:#111827}
+html.tema-acik .v3-lhc{background:#f1f5f9;border-color:#e2e8f0;color:#334155}
+html.tema-acik .v3-li.un .v3-lt time{color:#059669}
+html.tema-acik.ea-chat-conv body #page-sohbet #v3Top,html.tema-acik.ea-chat-conv body #page-sohbet .v3-cin{background:#ffffffe6!important;border-color:#e5e7eb!important}
+html.tema-acik .v3-back:hover{background:#0000000d}
 </style>
 </body></html>
