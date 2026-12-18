@@ -5928,7 +5928,7 @@ var n=0,t=setInterval(function(){hook();card();if(adm()&&!FB.length)load();if(++
 .fb-tag{font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(148,163,184,.16);color:inherit}.fb-good .fb-tag{background:rgba(22,163,74,.16);color:#4ade80}.fb-bad .fb-tag{background:rgba(225,29,72,.14);color:#fb7185}.fb-idea .fb-tag{background:rgba(37,99,235,.16);color:#7aa7ff}.fb-bug .fb-tag{background:rgba(245,158,11,.16);color:#fbbf24}html[data-tema=beyaz] .fb-good .fb-tag{color:#15803d}html[data-tema=beyaz] .fb-bad .fb-tag{color:#be123c}html[data-tema=beyaz] .fb-idea .fb-tag{color:#1d4ed8}html[data-tema=beyaz] .fb-bug .fb-tag{color:#b45309}.fb-rt{color:#f5b301;letter-spacing:1px}.fb-rt i{font-style:normal;color:#94a3b860}.fb-who{opacity:.75}
 .fb-b{margin:8px 0;white-space:pre-wrap;word-break:break-word;line-height:1.5}
 .fb-if{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-.fb-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;border-radius:12px;z-index:99999;font-size:14px}
+.fb-toast{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top));transform:translateX(-50%);background:linear-gradient(180deg,#1c2436f2,#121826f2);color:#f1f5f9;padding:11px 16px;border-radius:16px;border:1px solid #ffffff1a;box-shadow:0 16px 40px -12px #000d;backdrop-filter:blur(18px);z-index:2147483600;font-size:14px;font-weight:600}
 </style>
 <script id="eaNavSub">
 (function(){
@@ -7171,4 +7171,33 @@ html.tema-acik body #page-sohbet .v3-r:not(.me) .v3-msg.t{border-color:#f5c45e80
 <style id="eaNuriChat">
 html.ea-chat-conv body:has(#nuri:not([hidden])) #page-sohbet #v3Cm{padding-bottom:84px!important}html.ea-chat-conv #nuri{z-index:10060!important;bottom:calc(84px + env(safe-area-inset-bottom))!important;right:12px!important;top:auto!important;left:auto!important}
 </style>
+<style id="eaToastPro">
+#toast{display:none!important}
+#eaTs{position:fixed;left:0;right:0;top:calc(12px + env(safe-area-inset-top));z-index:2147483600;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none;padding:0 12px}
+.ea-t{pointer-events:auto;position:relative;overflow:hidden;display:flex;align-items:center;gap:11px;width:max-content;max-width:min(440px,100%);box-sizing:border-box;padding:10px 14px 10px 10px;border-radius:16px;color:#f1f5f9;font-size:14px;font-weight:600;line-height:1.35;background:linear-gradient(180deg,#1c2436f2,#121826f2);border:1px solid #ffffff1a;box-shadow:0 16px 40px -12px #000d,inset 0 1px 0 #ffffff14;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);animation:eaTIn .32s cubic-bezier(.2,.9,.3,1.15)}
+.ea-t.out{animation:eaTOut .22s ease-in forwards}
+@keyframes eaTIn{from{transform:translateY(-14px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+@keyframes eaTOut{to{transform:translateY(-10px) scale(.97);opacity:0}}
+.ea-ti{flex:none;width:30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff}
+.ea-t.ok .ea-ti{background:linear-gradient(135deg,#34d399,#059669)}
+.ea-t.err .ea-ti{background:linear-gradient(135deg,#fb7185,#dc2626)}
+.ea-t.warn .ea-ti{background:linear-gradient(135deg,#fbbf24,#d97706)}
+.ea-t.info .ea-ti{background:linear-gradient(135deg,#60a5fa,#6366f1)}
+.ea-tm{flex:1;min-width:0}
+.ea-tb{position:absolute;left:0;bottom:0;height:2px;background:currentColor;opacity:.25;animation:eaTB linear forwards}
+.ea-t.ok .ea-tb{color:#34d399}.ea-t.err .ea-tb{color:#fb7185}.ea-t.warn .ea-tb{color:#fbbf24}.ea-t.info .ea-tb{color:#60a5fa}
+@keyframes eaTB{from{width:100%}to{width:0}}
+html[data-tema=beyaz] .ea-t,.tema-acik .ea-t{background:#fffffff2;color:#0f172a;border-color:#e5e7eb;box-shadow:0 16px 40px -14px #0f172a40}
+</style>
+<script id="eaToastProJs">(function(){
+var IC={ok:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',err:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',warn:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 7v6"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>',info:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 11v6"/><circle cx="12" cy="7.5" r=".6" fill="currentColor"/></svg>'};
+function kind(m){m=String(m||'');if(/(edilemedi|olmadı|olamadı|hata|yapılamadı|gönderilemedi|açılamadı|okunamadı|yüklenemedi|indirilemedi|kaydedilemedi|geçersiz|reddedildi|yanlış|bulunamadı|izin yok|engellendi|başarısız|ulaşılamadı|bağlanılamadı|kurulamadı|alınamadı|silinemedi)/i.test(m))return 'err';if(/(doldu|dolu|bekle|en fazla|en az|sınır|gerekiyor|gerekli|önce |yalnızca|uyarı|dikkat|seçmelisin|yazmalısın|giriş yap)/i.test(m)||/(yaz|seç|ekle)\.$/i.test(m))return 'warn';if(/(edildi|açıldı|kapatıldı|kapandı|gönderildi|kaydedildi|oluşturuldu|kopyalandı|eklendi|silindi|tamam|başarı|katıldın|güncellendi|kaldırıldı|verildi|alındı|bağlandı|yapıldı|hazır|tebrik|kazandın)/i.test(m))return 'ok';return 'info'}
+function box(){var b=document.getElementById('eaTs');if(!b){b=document.createElement('div');b.id='eaTs';b.setAttribute('aria-live','polite');document.body.appendChild(b)}return b}
+var last='',lastT=0;
+window.toast=function(msg){msg=String(msg==null?'':msg);if(!msg)return;var now=Date.now();if(msg===last&&now-lastT<1200)return;last=msg;lastT=now;var b=box(),k=kind(msg),dur=Math.min(6000,2400+msg.length*35);
+while(b.children.length>=3)b.firstChild.remove();
+var t=document.createElement('div');t.className='ea-t '+k;t.setAttribute('role',k=='err'?'alert':'status');t.innerHTML='<span class="ea-ti">'+IC[k]+'</span><span class="ea-tm"></span><span class="ea-tb" style="animation-duration:'+dur+'ms"></span>';t.querySelector('.ea-tm').textContent=msg;b.appendChild(t);
+function rm(){if(t.classList.contains('out'))return;t.classList.add('out');setTimeout(function(){t.remove()},220)}t.onclick=rm;setTimeout(rm,dur)};
+try{toast=window.toast}catch(e){}
+})();</script>
 </body></html>
