@@ -7400,4 +7400,22 @@ d.onclick=function(e){var b=e.target.closest('[data-tc]');if(!b)return;var code=
 if(b.dataset.tc=='share'&&navigator.share){navigator.share({text:msg}).catch(function(){});return}
 var t=b.dataset.tc=='share'?msg:code;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){try{toast(b.dataset.tc=='share'?'Davet mesajı kopyalandı.':'Sınıf kodu kopyalandı.')}catch(x){}}).catch(function(){try{prompt('Kopyala:',t)}catch(x){}})}}
 if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
+<style id="eaAppPro">
+html:not([data-tema=beyaz]) body:not(.tema-acik) .page input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file]),html:not([data-tema=beyaz]) body:not(.tema-acik) .page select,html:not([data-tema=beyaz]) body:not(.tema-acik) .page textarea{background:#141416!important;color:#f2ede6!important;-webkit-text-fill-color:#f2ede6;border:1px solid #2a2a2e!important;border-radius:12px!important;box-shadow:inset 0 1px 2px #0006!important;color-scheme:dark}
+html:not([data-tema=beyaz]) body:not(.tema-acik) .page input:focus,html:not([data-tema=beyaz]) body:not(.tema-acik) .page select:focus,html:not([data-tema=beyaz]) body:not(.tema-acik) .page textarea:focus{border-color:#8e1010!important;box-shadow:0 0 0 3px #8e101033!important;outline:none!important}
+html:not([data-tema=beyaz]) body:not(.tema-acik) .page input::placeholder,html:not([data-tema=beyaz]) body:not(.tema-acik) .page textarea::placeholder{color:#7d776f!important;-webkit-text-fill-color:#7d776f}
+html:not([data-tema=beyaz]) body:not(.tema-acik) .page select option{background:#141416;color:#f2ede6}
+.page .btn.small{border-radius:999px!important;padding:8px 14px!important;font-size:12.5px!important;font-weight:700!important;letter-spacing:.1px;transition:transform .15s,background .2s}
+.page .btn.small:active{transform:scale(.96)}
+html:not([data-tema=beyaz]) body:not(.tema-acik) .page .btn.small.light{background:#161618!important;color:#e7e1d8!important;border:1px solid #2a2a2e!important;box-shadow:inset 0 1px 0 #ffffff08!important}
+html:not([data-tema=beyaz]) body:not(.tema-acik) .page .btn.small:not(.light):not(.gold):not(.green):not(.danger){background:linear-gradient(180deg,#8e1010,#5e0606)!important;color:#fff!important;border:1px solid #7a0b0b!important;box-shadow:0 6px 14px -8px #8e1010cc,inset 0 1px 0 #ffffff22!important}
+.bkBtn{border:1px solid #ffffff14!important;background:#121214cc!important;color:#ece6dd!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 18px -10px #000!important;padding:6px 14px 6px 6px!important}
+.bkBtn i{background:#1f1f23!important;color:#ece6dd!important;border:1px solid #2e2e33}
+.bkBtn i svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+html[data-tema=beyaz] .bkBtn,.tema-acik .bkBtn{background:#fff!important;color:#0f172a!important;border-color:#e2e8f0!important}
+html[data-tema=beyaz] .bkBtn i,.tema-acik .bkBtn i{background:#f1f5f9!important;color:#0f172a!important;border-color:#e2e8f0}
+html body .pp-tag{background:#c9a24a14!important;color:#e8c979!important;border:1px solid #c9a24a59;padding:3px 8px!important;font-size:10px!important;letter-spacing:.8px!important;font-weight:800}
+html body .pp-tag svg{width:10px;height:10px}
+html[data-tema=beyaz] .pp-tag,.tema-acik .pp-tag{background:#fef3c7!important;color:#92400e!important;border-color:#f59e0b66}
+</style>
 </body></html>
