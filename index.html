@@ -5261,13 +5261,13 @@ load();if(location.hash=='#sohbet')showPage('sohbet')}
  function admin(ME,sb){var U=[],q='',SRV=true,ST=null,TOT=0,OFF=0,BUSY=false,QT=null;
   var content=document.querySelector('#page-dashboard')&&document.querySelector('#page-dashboard').parentNode;if(!content||$('page-yonetim'))return;
   var pg=document.createElement('section');pg.className='page';pg.id='page-yonetim';
-  pg.innerHTML='<div class="page-head"><div><div class="eyebrow">YÖNETİCİ</div><h1>Yönetim Paneli</h1><p class="sub">Tüm kullanıcıları gör, gerekirse gerekçe yazarak 1 gün ile 1 hafta arasında geçici olarak banla.</p></div></div><div class="v3-st v3-adst" id="v3AdSt"></div><div class="card"><div class="v3-row" style="margin-bottom:12px"><input id="v3Q" placeholder="İsim, kullanıcı adı veya e-posta ara"><select id="v3F" style="max-width:180px"><option value="">Herkes</option><option value="student">Öğrenciler</option><option value="teacher">Öğretmenler</option><option value="ban">Banlılar</option><option value="admin">Yöneticiler</option></select></div><div class="muted" id="v3Cnt" style="font-size:13px;margin:-4px 2px 10px"></div><div class="eo-l" id="v3U"><p class="muted">Yükleniyor…</p></div></div>';
+  pg.innerHTML='<div class="page-head"><div><div class="eyebrow">YÖNETİCİ</div><h1>Yönetim Paneli</h1><p class="sub">Kullanıcıları, geri bildirimleri, e-postaları ve işlem kaydını üstteki sekmelerden yönet.</p></div></div><div class="v3-st v3-adst" id="v3AdSt"></div><div class="card"><div class="v3-row" style="margin-bottom:12px"><input id="v3Q" placeholder="İsim, kullanıcı adı veya e-posta ara"><select id="v3F" style="max-width:180px"><option value="">Herkes</option><option value="student">Öğrenciler</option><option value="teacher">Öğretmenler</option><option value="ban">Banlılar</option><option value="admin">Yöneticiler</option></select></div><div class="muted" id="v3Cnt" style="font-size:13px;margin:-4px 2px 10px"></div><div class="eo-l" id="v3U"><p class="muted">Yükleniyor…</p></div></div>';
   content.appendChild(pg);try{titles.yonetim='Yönetim Paneli'}catch(e){}
   var nav=document.querySelector('.nav'),a=document.createElement('a');a.href='#yonetim';a.dataset.page='yonetim';a.innerHTML='<span><svg class=ic><use href=#i-gear></use></svg></span>Yönetim Paneli';nav.prepend(a);
   a.addEventListener('click',function(e){e.preventDefault();showPage('yonetim')});
   function draw(){var f=$('v3F').value,s=q.toLowerCase();
    var L=SRV?U:U.filter(function(u){if(f=='admin'&&!u.admin)return false;if(f=='ban'&&!u.ban_until)return false;if((f=='student'||f=='teacher')&&u.role!=f)return false;return !s||((u.name||'')+' '+u.username+' '+(u.email||'')).toLowerCase().indexOf(s)>=0});
-   if(SRV){var N=function(x){return Number(x||0).toLocaleString('tr-TR')};$('v3AdSt').innerHTML=ST?'<div><b>'+N(ST.total)+'</b><small class="muted">Toplam kullanıcı</small></div><div><b>'+N(ST.students)+'</b><small class="muted">Öğrenci</small></div><div><b>'+N(ST.teachers)+'</b><small class="muted">Öğretmen</small></div><div><b>'+N(ST.banned)+'</b><small class="muted">Banlı</small></div><div><b>'+N(ST.today)+'</b><small class="muted">Son 24 saatte katılan</small></div>':'';$('v3Cnt').textContent=TOT?N(TOT)+' sonuç'+(U.length<TOT?' · ilk '+N(U.length)+' gösteriliyor':''):''}else{$('v3Cnt').textContent=L.length+' sonuç';
+   if(SRV){var N=function(x){return Number(x||0).toLocaleString('tr-TR')};$('v3AdSt').innerHTML=ST?'<div><b>'+N(ST.total)+'</b><small class="muted">Toplam kullanıcı</small></div><div><b>'+N(ST.students)+'</b><small class="muted">Öğrenci</small></div><div><b>'+N(ST.teachers)+'</b><small class="muted">Öğretmen</small></div><div><b>'+N(ST.banned)+'</b><small class="muted">Banlı</small></div><div><b>'+N(ST.today)+'</b><small class="muted">Bugün katılan</small></div>':'';$('v3Cnt').textContent=TOT?N(TOT)+' sonuç'+(U.length<TOT?' · ilk '+N(U.length)+' gösteriliyor':''):''}else{$('v3Cnt').textContent=L.length+' sonuç';
    $('v3AdSt').innerHTML='<div><b>'+U.length+'</b><small class="muted">Toplam kullanıcı</small></div><div><b>'+U.filter(function(u){return u.role=='student'}).length+'</b><small class="muted">Öğrenci</small></div><div><b>'+U.filter(function(u){return u.role=='teacher'}).length+'</b><small class="muted">Öğretmen</small></div><div><b>'+U.filter(function(u){return u.ban_until}).length+'</b><small class="muted">Banlı</small></div>'}
    $('v3U').innerHTML=L.length?L.map(function(u){return '<div class="v3-u'+(u.ban_until?' ban':'')+'"><span class="eo-av">'+E((u.name||u.username||'?').charAt(0).toUpperCase())+'</span><div class="nm"><b>'+E(u.name)+(u.admin?'<span class="v3-badge">'+(u.is_super?'Admin':'Yönetici')+'</span>':'')+'</b><small>@'+E(u.username)+' · '+E(u.email||'')+'</small><small>'+(u.is_super?'Admin':(u.role=='teacher'?'Öğretmen':'Öğrenci')+(u.cls?' · '+E(u.cls):''))+' · Kayıt: '+E(fdt(u.created_at))+' · Son giriş: '+E(fdt(u.last_sign_in_at))+' · '+u.points+' puan</small>'+
     (u.ban_until?'<small style="color:#fca5a5">'+(String(u.ban_until).slice(0,4)>='2999'?'Süresiz askıda':'Banlı: '+E(fdt(u.ban_until))+' tarihine kadar')+' · '+E(u.ban_reason)+'</small>':'')+'</div>'+
@@ -7281,4 +7281,90 @@ html body .login .login-art>p{max-width:330px;margin:4px auto 0!important;font-s
 }
 @media (prefers-reduced-motion:reduce){html body .login .login-art>img{animation:none}}
 </style>
+<style id="eaAdmPro">
+#page-yonetim .page-head .sub{font-size:13.5px;opacity:.8}
+#page-yonetim .v3-adst{display:grid!important;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 14px!important}
+#page-yonetim .v3-adst:empty{display:none!important}
+#page-yonetim .v3-adst>div{background:linear-gradient(180deg,#141416,#0c0c0e)!important;border:1px solid #ffffff12!important;border-radius:16px!important;padding:12px 14px!important;display:flex;flex-direction:column;gap:2px;text-align:left!important}
+#page-yonetim .v3-adst>div b{font-size:22px;font-weight:800;color:#f4efe8;letter-spacing:-.3px}
+#page-yonetim .v3-adst>div small{font-size:12px;opacity:.7}
+#page-yonetim .v3-adst>div:first-child{grid-column:1/-1;background:linear-gradient(135deg,#2a0606,#120202 60%,#0c0c0e)!important;border-color:#5a0b0b66!important}
+#page-yonetim .v3-adst>div:first-child b{font-size:28px}
+#admTabs{position:sticky;top:62px;z-index:20;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px;margin:0 0 14px;background:#0b0b0cee;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff12;border-radius:16px}
+#admTabs::-webkit-scrollbar{display:none}
+#admTabs button{flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:7px;border:0;background:transparent;color:#cfc8bf;font-weight:700;font-size:13.5px;padding:10px 12px;border-radius:11px;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
+#admTabs button svg{width:16px;height:16px;opacity:.85}
+#admTabs button.on{background:linear-gradient(180deg,#8e1010,#5e0606);color:#fff;box-shadow:0 6px 16px -8px #8e1010cc,inset 0 1px 0 #ffffff22}
+#admTabs button i{font-style:normal;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#22c55e;color:#04210f;font-size:11px;line-height:18px}
+#admTabs button i:empty{display:none}
+#page-yonetim .adm-off{display:none!important}
+#page-yonetim>.card{border-radius:18px!important;padding:16px!important}
+#page-yonetim>.card>h2,#page-yonetim>.card>h3,#page-yonetim>.card .fb-h h3{font-size:17px!important}
+#page-yonetim input:not([type=checkbox]):not([type=radio]):not([type=file]),#page-yonetim select,#page-yonetim textarea{background:#141416!important;color:#f2ede6!important;-webkit-text-fill-color:#f2ede6;border:1px solid #2a2a2e!important;border-radius:12px!important;padding:11px 13px!important;font-size:14.5px!important;box-shadow:none!important;outline:none}
+#page-yonetim input:focus,#page-yonetim select:focus,#page-yonetim textarea:focus{border-color:#8e1010!important;box-shadow:0 0 0 3px #8e101033!important}
+#page-yonetim input::placeholder,#page-yonetim textarea::placeholder{color:#8a847d!important;-webkit-text-fill-color:#8a847d}
+#page-yonetim select{appearance:none;-webkit-appearance:none;padding-right:34px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23cfc8bf' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right 12px center!important}
+#page-yonetim .v3-row{display:grid!important;grid-template-columns:1fr auto;gap:8px}
+#page-yonetim .v3-u{display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px;padding:12px!important;margin:0 0 8px!important;border-radius:14px!important;background:#111113!important;border:1px solid #ffffff0f!important}
+#page-yonetim .v3-u.ban{border-color:#7f1d1d88!important;background:linear-gradient(180deg,#1a0808,#111113)!important}
+#page-yonetim .v3-u .eo-av{width:42px;height:42px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,#8e1010,#3a0606)!important;color:#fff!important;border:1px solid #ffffff1a}
+#page-yonetim .v3-u .nm{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+#page-yonetim .v3-u .nm b{font-size:15px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#page-yonetim .v3-u .nm small{font-size:12px;line-height:1.45;opacity:.72;overflow-wrap:anywhere}
+#page-yonetim .v3-u .v3-badge{font-size:10.5px!important;padding:2px 8px!important;border-radius:999px!important;background:#c9a24a22!important;color:#e8c977!important;border:1px solid #c9a24a55!important;font-weight:700}
+#page-yonetim .v3-u>.btn,#page-yonetim .v3-u .adm-act{align-self:center;border-radius:10px!important}
+#page-yonetim .v3-u .adm-act{display:flex;align-items:center;gap:6px;background:#1c1c1f!important;color:#e9e3db!important;border:1px solid #2a2a2e!important;padding:8px 12px!important;font-weight:700;font-size:13px}
+#page-yonetim .v3-u .adm-act svg{transition:transform .2s}
+#page-yonetim .v3-u.open .adm-act svg{transform:rotate(180deg)}
+#page-yonetim .v3-u .sp-b{display:none!important;width:100%;flex-basis:100%;grid-template-columns:1fr 1fr;gap:6px;padding-top:10px;border-top:1px solid #ffffff10}
+#page-yonetim .v3-u.open .sp-b{display:grid!important}
+#page-yonetim .v3-u .sp-b .btn{width:100%;margin:0!important;border-radius:10px!important;padding:9px 8px!important;font-size:13px!important}
+#page-yonetim .v3-u .sp-b .btn:not(.light){background:linear-gradient(180deg,#8e1010,#5e0606)!important;color:#fff!important;border-color:#7a0b0b!important}
+#page-yonetim .v3-u .sp-b .btn.light{background:#1a1a1d!important;color:#e9e3db!important;border:1px solid #2a2a2e!important}
+#page-yonetim #v3Cnt{font-size:12.5px!important;opacity:.7}
+#page-yonetim #v3More{border-radius:12px!important}
+#page-yonetim .adm-h{display:flex;align-items:center;gap:10px;margin:0 0 4px}
+html[data-tema=beyaz] #admTabs,.tema-acik #admTabs{background:#ffffffee;border-color:#e5e7eb}
+html[data-tema=beyaz] #admTabs button,.tema-acik #admTabs button{color:#334155}
+html[data-tema=beyaz] #page-yonetim .v3-adst>div,.tema-acik #page-yonetim .v3-adst>div,html[data-tema=beyaz] #page-yonetim .v3-u,.tema-acik #page-yonetim .v3-u{background:#fff!important;border-color:#e5e7eb!important}
+html[data-tema=beyaz] #page-yonetim .v3-adst>div b,.tema-acik #page-yonetim .v3-adst>div b{color:#0f172a}
+html[data-tema=beyaz] #page-yonetim input,html[data-tema=beyaz] #page-yonetim select,html[data-tema=beyaz] #page-yonetim textarea,.tema-acik #page-yonetim input,.tema-acik #page-yonetim select,.tema-acik #page-yonetim textarea{background:#f8fafc!important;color:#0f172a!important;-webkit-text-fill-color:#0f172a;border-color:#e2e8f0!important}
+</style>
+<style id="eaAdmPro2">
+#page-yonetim .v3-adst{grid-template-columns:repeat(4,1fr)!important;gap:8px!important}
+#page-yonetim .v3-adst>div{padding:10px 8px!important;border-radius:14px!important;text-align:center!important;align-items:center}
+#page-yonetim .v3-adst>div b{font-size:17px!important}
+#page-yonetim .v3-adst>div small{font-size:10.5px!important;line-height:1.25}
+#page-yonetim .v3-adst>div:first-child{flex-direction:row!important;justify-content:space-between;align-items:center;text-align:left!important;padding:14px 16px!important}
+#page-yonetim .v3-adst>div:first-child b{font-size:26px!important;order:2}
+#page-yonetim .v3-adst>div:first-child small{font-size:13px!important;opacity:.85}
+#admTabs{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:4px!important;padding:5px!important}
+#admTabs button{flex-direction:column;gap:3px!important;padding:8px 4px!important;font-size:11.5px!important;min-width:0}
+#admTabs button span{overflow:hidden;text-overflow:ellipsis;max-width:100%}
+#admTabs button svg{width:18px!important;height:18px!important}
+#admTabs button{position:relative}
+#admTabs button i{position:absolute;top:4px;right:6px}
+#page-yonetim .v3-u{position:relative}
+#page-yonetim .v3-u .adm-act{position:absolute;top:10px;right:10px;padding:6px 10px!important;font-size:12.5px!important}
+#page-yonetim .v3-u:has(.adm-act) .nm b{padding-right:96px}
+#page-yonetim .v3-u:has(.adm-act) .sp-b{margin-top:2px}
+</style>
+<script id="eaAdmProJs">(function(){
+var IC={u:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M21.5 20a6.5 6.5 0 00-4-6"/></svg>',m:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>',f:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>',l:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',o:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg>'};
+var CH='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
+var cur=null;try{cur=sessionStorage.getItem('ea_adm_tab')}catch(e){}
+function kind(c){if(c.querySelector('#v3U'))return 'u';if(c.id=='spMail')return 'm';if(c.id=='fbAdm'||c.classList.contains('fb-adm'))return 'f';if(c.id=='admLog')return 'l';return 'o'}
+var NM={u:'Kullanıcılar',m:'E-posta',f:'Geri bildirim',l:'İşlem kaydı',o:'Diğer'},ORD=['u','f','m','l','o'];
+function build(){var pg=document.getElementById('page-yonetim');if(!pg)return;var cards=[].slice.call(pg.children).filter(function(c){return c.classList.contains('card')});if(!cards.length)return;
+var have={};cards.forEach(function(c){var k=kind(c);c.dataset.admk=k;have[k]=1});
+var tb=document.getElementById('admTabs');if(!tb){tb=document.createElement('div');tb.id='admTabs';tb.setAttribute('role','tablist');var st=document.getElementById('v3AdSt');pg.insertBefore(tb,st?st.nextSibling:cards[0]);tb.addEventListener('click',function(e){var b=e.target.closest('button[data-k]');if(!b)return;cur=b.dataset.k;try{sessionStorage.setItem('ea_adm_tab',cur)}catch(x){}apply();try{var y=tb.getBoundingClientRect().top+scrollY-70;if(scrollY>y)scrollTo({top:y,behavior:'smooth'})}catch(x){}})}
+var ks=ORD.filter(function(k){return have[k]}),sig=ks.join(',');if(tb.dataset.sig!==sig){tb.dataset.sig=sig;tb.innerHTML=ks.map(function(k){return '<button type="button" role="tab" data-k="'+k+'">'+IC[k]+'<span>'+NM[k]+'</span><i></i></button>'}).join('')}
+if(!cur||!have[cur])cur='u';apply();badge()}
+function apply(){var pg=document.getElementById('page-yonetim');if(!pg)return;[].slice.call(pg.children).forEach(function(c){if(c.dataset&&c.dataset.admk)c.classList.toggle('adm-off',c.dataset.admk!==cur)});var tb=document.getElementById('admTabs');if(tb)[].forEach.call(tb.children,function(b){b.classList.toggle('on',b.dataset.k===cur);b.setAttribute('aria-selected',b.dataset.k===cur)})}
+function badge(){var tb=document.getElementById('admTabs');if(!tb)return;var b=tb.querySelector('[data-k=f] i');if(!b)return;var f=document.getElementById('fbAdm'),n='';if(f){var m=(f.textContent||'').match(/(\d+)\s*yeni/);if(m&&+m[1]>0)n=m[1]}if(b.textContent!==n)b.textContent=n}
+function rows(){var L=document.getElementById('v3U');if(!L)return;[].forEach.call(L.querySelectorAll('.v3-u'),function(r){var sp=r.querySelector('.sp-b');if(!sp||r.querySelector('.adm-act'))return;var b=document.createElement('button');b.type='button';b.className='btn small adm-act';b.innerHTML='İşlemler '+CH;b.onclick=function(e){e.stopPropagation();var o=r.classList.contains('open');[].forEach.call(L.querySelectorAll('.v3-u.open'),function(x){x.classList.remove('open')});if(!o)r.classList.add('open')};r.insertBefore(b,sp)})}
+var t=0;function tick(){clearTimeout(t);t=setTimeout(function(){build();rows()},60)}
+function init(){var pg=document.getElementById('page-yonetim');if(!pg)return setTimeout(init,1000);new MutationObserver(tick).observe(pg,{childList:true,subtree:true,characterData:true});tick()}
+if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();</script>
 </body></html>
