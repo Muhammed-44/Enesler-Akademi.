@@ -7579,7 +7579,7 @@ for(var i=0;i<34;i++)P.push({x:Math.random(),y:Math.random(),r:.4+Math.random()*
 (function f(){if(!document.body.classList.contains('locked')||!a.offsetParent){setTimeout(function(){requestAnimationFrame(f)},800);return}if(c.width!=Math.round(a.clientWidth*d))fit();x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,W,H);for(var i=0;i<P.length;i++){var q=P[i];q.y-=q.v;q.a+=.012;if(q.y<-.02){q.y=1.02;q.x=Math.random()}var al=(.25+.35*Math.sin(q.a))*q.s;x.globalAlpha=al<0?0:al;x.fillStyle='#e8c979';x.beginPath();x.arc(q.x*W+Math.sin(q.a)*6,q.y*H,q.r,0,6.28);x.fill()}requestAnimationFrame(f)})()}
 if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
 <style id="eaThPro">
-html body #thBtn{border:1px solid #ffffff1a!important;background:#141416!important;box-shadow:none!important;color:#ece6dd!important}
+html body #thBtn{box-shadow:none!important;color:inherit!important;border-radius:999px!important;width:36px!important;height:36px!important;display:grid;place-items:center}html body .top-actions{gap:8px!important}
 html body #thBtn:focus-visible{outline:2px solid #c9a24a88}
 html body #thPop{width:min(330px,calc(100vw - 20px))!important;max-height:min(72vh,620px)!important;overflow:auto!important;padding:14px 12px 12px!important;border-radius:22px!important;background:#0d0d0ff7!important;border:1px solid #ffffff14!important;box-shadow:0 30px 70px -20px #000,0 0 0 1px #000!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);display:none;grid-template-columns:1fr 1fr;gap:6px;scrollbar-width:none}
 html body #thPop::-webkit-scrollbar{display:none}
@@ -7609,7 +7609,7 @@ html[data-tema=beyaz] #thPop,.tema-acik #thPop{background:#fffffff7!important;bo
 html[data-tema=beyaz] #thPop .thdot,html[data-tema=beyaz] #thPop #fxSnd,html[data-tema=beyaz] #thPop #fxAnim,.tema-acik #thPop .thdot,.tema-acik #thPop #fxSnd,.tema-acik #thPop #fxAnim{background:#f8fafc!important;border-color:#e5e7eb!important;color:#0f172a!important}
 html[data-tema=beyaz] #thPop .thdot.on,.tema-acik #thPop .thdot.on{background:#fff7ed!important;border-color:#d4a24c!important;color:#0f172a!important}
 html[data-tema=beyaz] #thPop .icst>div,.tema-acik #thPop .icst>div{background:#f1f5f9;border-color:#e2e8f0}
-html[data-tema=beyaz] #thBtn,.tema-acik #thBtn{background:#fff!important;color:#0f172a!important;border-color:#e2e8f0!important}
+
 html body #thPop .thdot .pp-tag{top:5px!important;bottom:auto!important;right:5px!important;width:16px;height:16px;padding:0!important;display:grid!important;place-items:center;font-size:0!important;border-radius:50%!important}
 html body #thPop .thdot .pp-tag svg{width:9px!important;height:9px!important}
 html body #thPop .thdot>span:not(.pp-tag){padding-right:10px}
@@ -7634,4 +7634,7 @@ setInterval(go,800);go()})();</script>
 <script id="eaThProJs">(function(){function fix(){var P=document.getElementById('thPop');if(!P)return;['fxSnd','fxAnim'].forEach(function(id){var b=document.getElementById(id);if(!b)return;var sp=b.querySelector('span');if(sp&&/:\s*(Açık|Kapalı)$/.test(sp.textContent))sp.textContent=sp.textContent.replace(/:\s*(Açık|Kapalı)$/,'')});var cur='';try{cur=document.documentElement.dataset.ic||''}catch(e){}}
 setInterval(fix,700)})();</script>
 <script id="eaNuriReset">(function(){try{if(localStorage.getItem('ea_nuri_reset2'))return;localStorage.removeItem('enesler_nuri_pos');localStorage.setItem('ea_nuri_reset2','1')}catch(e){}function go(){var n=document.getElementById('nuri');if(!n)return setTimeout(go,500);n.style.left='';n.style.top='';n.style.right='';n.style.bottom=''}go()})();</script>
+<script id="eaThBtnAv">(function(){function go(){var b=document.getElementById('thBtn'),c=document.getElementById('ptChip');if(b&&c&&c.offsetParent){var k=getComputedStyle(c);b.style.setProperty('background-color',k.backgroundColor,'important');b.style.setProperty('background-image',k.backgroundImage,'important');b.style.setProperty('border',k.borderTopWidth+' solid '+k.borderTopColor,'important');b.style.setProperty('color',k.color,'important')}
+var a=document.getElementById('avatar');if(a){var bi=a.classList.contains('ph')?a.style.backgroundImage:'';document.querySelectorAll('.fri .avatar').forEach(function(e){if(e.__bi===bi)return;e.__bi=bi;e.style.backgroundImage=bi||'';e.classList.toggle('ph',!!bi)})}}
+setInterval(go,1000);go()})();</script>
 </body></html>
