@@ -5484,8 +5484,8 @@ var st=document.createElement('style');st.textContent='#eaVerBar{position:fixed;
 setTimeout(chk,4000);setInterval(chk,180000);document.addEventListener('visibilitychange',function(){if(!document.hidden)chk();});})();
 </script>
 <style id="eaLayout2">
-body:has(#page-sohbet.active) #nuri{display:none!important}
-@media (max-width:760px){body:has(#page-sosyal.active) #nuri{display:none!important}}
+
+@media (max-width:760px){}
 .v3-cin{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:6px}
 .v3-cin #v3Ci{flex:1 1 auto;min-width:0;height:44px;border-radius:22px;padding:0 16px}
 .v3-cin .v3-tool{flex:0 0 40px;width:40px;height:40px;border-radius:50%;padding:0;display:grid;place-items:center}
@@ -7167,5 +7167,8 @@ html body #page-sohbet .v3-r .v3-msg .v3-mm{opacity:.45!important}
 html body #page-sohbet .v3-r .v3-msg .v3-mb{font-size:15px}
 html.tema-acik body #page-sohbet .v3-r:not(.me) .v3-msg{background:#fff!important;border-color:#e6e9ef!important;box-shadow:0 8px 20px -14px #0f172a40!important;color:#111827!important}
 html.tema-acik body #page-sohbet .v3-r:not(.me) .v3-msg.t{border-color:#f5c45e80!important}
+</style>
+<style id="eaNuriChat">
+html.ea-chat-conv body:has(#nuri:not([hidden])) #page-sohbet #v3Cm{padding-bottom:84px!important}html.ea-chat-conv #nuri{z-index:10060!important;bottom:calc(84px + env(safe-area-inset-bottom))!important;right:12px!important;top:auto!important;left:auto!important}
 </style>
 </body></html>
