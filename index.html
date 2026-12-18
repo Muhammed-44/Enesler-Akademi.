@@ -7592,7 +7592,7 @@ html body .login .lgcred b{color:#c9b58a!important;font-weight:600}
 }
 </style>
 <script id="eaLoginPro2Js">(function(){function go(){var a=document.querySelector('.login .login-art');if(!a)return setTimeout(go,500);var im=a.querySelector(':scope>img');if(im&&!a.querySelector('.lg-wrap')){var w=document.createElement('span');w.className='lg-wrap';im.parentNode.insertBefore(w,im);w.appendChild(im);w.appendChild(document.createElement('i'))}
-if(a.querySelector('.lg-dust')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=document.createElement('canvas');c.className='lg-dust';a.prepend(c);var x=c.getContext('2d'),d=(Math.max(innerWidth,innerHeight)>=1000?1:Math.min(2,devicePixelRatio||1)),W,H,P=[];function fit(){W=a.clientWidth;H=a.clientHeight;c.width=W*d;c.height=H*d}fit();addEventListener('resize',fit);
+if(a.querySelector('.lg-dust')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=document.createElement('canvas');c.className='lg-dust';a.prepend(c);var x=c.getContext('2d'),d=(Math.max(innerWidth,innerHeight)>=1000?1:Math.min(2,devicePixelRatio||1)),W,H,P=[];function fit(){W=Math.min(a.clientWidth,2600);H=Math.min(a.clientHeight,1800);c.width=Math.max(1,W*d);c.height=Math.max(1,H*d)}fit();addEventListener('resize',fit);
 for(var i=0;i<34;i++)P.push({x:Math.random(),y:Math.random(),r:.4+Math.random()*1.2,v:.0002+Math.random()*.0005,a:Math.random()*6.28,s:.4+Math.random()*.6});
 (function f(){if(!document.body.classList.contains('locked')||!a.offsetParent){setTimeout(function(){requestAnimationFrame(f)},800);return}if(c.width!=Math.round(a.clientWidth*d))fit();x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,W,H);for(var i=0;i<P.length;i++){var q=P[i];q.y-=q.v;q.a+=.012;if(q.y<-.02){q.y=1.02;q.x=Math.random()}var al=(.25+.35*Math.sin(q.a))*q.s;x.globalAlpha=al<0?0:al;x.fillStyle='#e8c979';x.beginPath();x.arc(q.x*W+Math.sin(q.a)*6,q.y*H,q.r,0,6.28);x.fill()}requestAnimationFrame(f)})()}
 if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
@@ -7723,4 +7723,18 @@ html body #fxSplash.out *,html body #fxSplash.out *:before,html body #fxSplash.o
 html body #fxSplash.out canvas{display:none!important}
 </style>
 <style id="eaCrashCss">#eaCrashCard{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2147483646;width:min(460px,calc(100vw - 24px));background:#111114f7;color:#f3eee6;border:1px solid #e8c97944;border-radius:18px;padding:14px 14px 12px;box-shadow:0 18px 50px #000c;font:13px/1.45 system-ui,sans-serif;display:flex;flex-direction:column;gap:6px}#eaCrashCard small{opacity:.75}#eaCrashCard pre{margin:4px 0;max-height:34vh;overflow:auto;background:#000;border-radius:10px;padding:8px;font:11.5px/1.45 ui-monospace,monospace;white-space:pre-wrap;color:#e8c979}#eaCrashCard button{align-self:flex-end;border:0;border-radius:999px;padding:8px 16px;background:linear-gradient(180deg,#c01818,#7a0c0c);color:#fff;font-weight:700}</style>
+<style id="eaLgDustFix">
+html body .login .login-art{position:relative}
+html body .login .login-art>canvas.lg-dust{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:100%;max-height:100%;pointer-events:none;z-index:0;display:block}
+</style>
+<style id="eaPtDashFit">
+@media (min-width:761px){
+html body #ptDash{padding-top:64px!important;padding-bottom:64px!important;overflow:visible}
+html body #ptDash>.avatar{margin:0 84px 0 64px!important}
+html body #ptDash .dashNf .nf{margin-top:34px!important;margin-bottom:34px!important}
+}
+@media (max-width:760px){
+html body #ptDash>.avatar{margin:44px auto 56px!important}
+}
+</style>
 </body></html>
