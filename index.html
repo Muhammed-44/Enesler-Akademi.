@@ -7637,4 +7637,27 @@ setInterval(fix,700)})();</script>
 <script id="eaThBtnAv">(function(){function go(){var b=document.getElementById('thBtn'),c=document.getElementById('ptChip');if(b&&c&&c.offsetParent){var k=getComputedStyle(c);b.style.setProperty('background-color',k.backgroundColor,'important');b.style.setProperty('background-image',k.backgroundImage,'important');b.style.setProperty('border',k.borderTopWidth+' solid '+k.borderTopColor,'important');b.style.setProperty('color',k.color,'important')}
 var a=document.getElementById('avatar');if(a){var bi=a.classList.contains('ph')?a.style.backgroundImage:'';document.querySelectorAll('.fri .avatar').forEach(function(e){if(e.__bi===bi)return;e.__bi=bi;e.style.backgroundImage=bi||'';e.classList.toggle('ph',!!bi)})}}
 setInterval(go,1000);go()})();</script>
+<style id="eaChatListFull">
+html.ea-chat-list body{overflow:hidden!important}
+html.ea-chat-list #page-sohbet.active{position:fixed!important;inset:0!important;z-index:10040!important;margin:0!important;padding:calc(64px + env(safe-area-inset-top)) 14px calc(24px + env(safe-area-inset-bottom))!important;max-width:none!important;width:auto!important;min-height:0!important;overflow-y:auto!important;overscroll-behavior:contain}
+html.ea-chat-list .site-foot,html.ea-chat-list #eaEdBtn,html.ea-chat-list #eaEdBar{display:none!important}
+#chLHd{display:none}
+html.ea-chat-list #chLHd{display:flex;position:fixed;left:0;right:0;top:0;z-index:10045;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:linear-gradient(180deg,#0b1120f5,#0b1120d9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #ffffff0f}
+#chLHd button{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #ffffff14;background:#ffffff0a;color:#e8edf5;display:grid;place-items:center;padding:0}
+#chLHd button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#chLHd b{flex:1;font-size:19px;font-weight:800;color:#f1f5f9;letter-spacing:-.2px}
+#chLHd small{display:block;font-size:12px;font-weight:600;color:#8b98ad;letter-spacing:0}
+html.ea-chat-list #nuri{z-index:10046!important}
+html[data-tema=beyaz].ea-chat-list #chLHd,html.ea-chat-list body.tema-acik #chLHd{background:#ffffffee;border-color:#e2e8f0}
+html[data-tema=beyaz] #chLHd b,body.tema-acik #chLHd b{color:#0f172a}
+html[data-tema=beyaz] #chLHd button,body.tema-acik #chLHd button{background:#f1f5f9;border-color:#e2e8f0;color:#0f172a}
+html.ea-chat-list #chLHd{left:auto;right:auto;width:auto;padding:0;top:calc(14px + env(safe-area-inset-top));left:12px;background:none!important;border:0!important;backdrop-filter:none;-webkit-backdrop-filter:none}
+html.ea-chat-list #chLHd b{display:none}
+html.ea-chat-list #chLHd button{width:42px;height:42px;background:#0b1120cc;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 16px -8px #000}
+html.ea-chat-list #page-sohbet.active{padding-top:calc(14px + env(safe-area-inset-top))!important}
+html.ea-chat-list #page-sohbet.active #v3List>*:first-child{padding-left:54px;min-height:42px}
+</style>
+<script id="eaChatListFullJs">(function(){var R=document.documentElement;function hd(){var pg=document.getElementById('page-sohbet');if(!pg||document.getElementById('chLHd'))return;var h=document.createElement('div');h.id='chLHd';h.innerHTML='<button type="button" aria-label="Geri"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><b>Sınıf Sohbeti<small>Gruplar ve mesajlar</small></b>';document.body.appendChild(h);h.querySelector('button').onclick=function(){try{showPage('dashboard')}catch(e){history.back()}}}
+function tick(){hd();var pg=document.getElementById('page-sohbet');var on=!!(pg&&pg.classList.contains('active'))&&!R.classList.contains('ea-chat-conv')&&!document.body.classList.contains('locked');R.classList.toggle('ea-chat-list',on)}
+setInterval(tick,250);tick()})();</script>
 </body></html>
