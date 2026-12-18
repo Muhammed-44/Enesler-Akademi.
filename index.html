@@ -7660,4 +7660,16 @@ html.ea-chat-list #page-sohbet.active #v3List>*:first-child{padding-left:54px;mi
 <script id="eaChatListFullJs">(function(){var R=document.documentElement;function hd(){var pg=document.getElementById('page-sohbet');if(!pg||document.getElementById('chLHd'))return;var h=document.createElement('div');h.id='chLHd';h.innerHTML='<button type="button" aria-label="Geri"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><b>Sınıf Sohbeti<small>Gruplar ve mesajlar</small></b>';document.body.appendChild(h);h.querySelector('button').onclick=function(){try{showPage('dashboard')}catch(e){history.back()}}}
 function tick(){hd();var pg=document.getElementById('page-sohbet');var on=!!(pg&&pg.classList.contains('active'))&&!R.classList.contains('ea-chat-conv')&&!document.body.classList.contains('locked');R.classList.toggle('ea-chat-list',on)}
 setInterval(tick,250);tick()})();</script>
+<style id="eaZFix">
+html body .topbar:has(#thPop.open),html body .topbar:has(#pmenu:not([hidden])),html body .topbar:has(.open){z-index:9000!important}
+html body #thPop.open{z-index:9001!important}
+html body #admTabs{z-index:18!important}
+</style>
+<style id="eaChatAvPro">
+html body .v3-lav,html body #v3Top .v3-lg,html body #v3G .v3-gin .v3-lg.big,html body #v3G .v3-lg.big,html body .v3-nwi{background:radial-gradient(120% 100% at 28% 18%,#ffffff2b,transparent 42%),linear-gradient(150deg,#26324a 0%,#121a2b 70%,#0b1120 100%)!important;color:#f3e6c4!important;font-weight:800!important;letter-spacing:.06em!important;text-shadow:0 1px 2px #000a;box-shadow:0 0 0 1.5px #c9a24a73,0 0 0 4px #0b112099,0 10px 22px -12px #000!important;border:0!important}
+html body #v3G .v3-mav{background:radial-gradient(120% 100% at 28% 18%,#ffffff24,transparent 45%),linear-gradient(150deg,#334155,#1e293b 75%)!important;color:#e2e8f0!important;font-weight:700!important;letter-spacing:.04em;box-shadow:0 0 0 1px #ffffff1f,0 6px 14px -8px #000!important;border:0!important}
+html body .v3-lav[style*=background-image],html body .v3-lg[style*=background-image],html body .v3-mav[style*=background-image]{color:transparent!important;text-shadow:none}
+html body .v3-li.unread .v3-lav,html body .v3-li.un .v3-lav{box-shadow:0 0 0 2px #e8c979,0 0 0 5px #0b112099,0 0 18px -2px #e8c97966!important}
+html[data-tema=beyaz] .v3-lav,html[data-tema=beyaz] #v3Top .v3-lg,html[data-tema=beyaz] #v3G .v3-lg.big,body.tema-acik .v3-lav{background:radial-gradient(120% 100% at 28% 18%,#ffffff,transparent 45%),linear-gradient(150deg,#e2e8f0,#cbd5e1)!important;color:#0f172a!important;text-shadow:none;box-shadow:0 0 0 1.5px #c9a24a88,0 8px 18px -12px #0f172a66!important}
+</style>
 </body></html>
