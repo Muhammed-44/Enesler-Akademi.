@@ -1,6 +1,24 @@
 <!DOCTYPE html>
 <html lang="tr">
-<head><script id="eaNrAudio">
+<head><script id="eaCrashBc">(function(){var K='ea_bc2',ev=[],t0=Date.now();
+function now(){return Math.round((Date.now()-t0)/100)/10}
+function st(){var a=document.querySelector('.page.active'),d=document.documentElement;return{w:innerWidth,h:innerHeight,dpr:devicePixelRatio,pg:a?a.id.replace('page-',''):'-',th:d.getAttribute('data-tema')||'-',sp:!!document.getElementById('fxSplash'),it:!!document.getElementById('eaIntro'),bl:d.classList.contains('ea-bilge-full')}}
+function save(c){try{var o=st();o.ev=ev.slice(-12);o.c=c?1:0;o.t=Date.now();o.up=now();localStorage.setItem(K,JSON.stringify(o))}catch(e){}}
+function add(x){ev.push(now()+'s '+x);save(0)}
+var prev=null;try{prev=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
+save(0);
+addEventListener('resize',function(){add('boyut '+innerWidth+'x'+innerHeight)});
+addEventListener('orientationchange',function(){add('dondur')});
+document.addEventListener('click',function(e){var b=e.target.closest('button,a,[data-page],#fxSplash');if(b)add('dokun '+(b.id||b.getAttribute('data-page')||(b.textContent||'').trim().slice(0,18)))},true);
+setInterval(function(){save(0)},700);
+function clean(){save(1)}
+addEventListener('pagehide',clean);document.addEventListener('visibilitychange',function(){if(document.hidden)clean();else save(0)});
+if(prev&&!prev.c&&Date.now()-prev.t<10*60*1000){var show=function(){if(!document.body||document.getElementById('fxSplash')||document.getElementById('preBlack'))return setTimeout(show,500);var d=document.createElement('div');d.id='eaCrashCard';
+d.innerHTML='<b>Önceki açılış beklenmedik şekilde kapandı</b><small>Bu ekranın görüntüsünü alıp gönderirsen sorunu bulmamıza yardım eder.</small><pre></pre><button type="button">Kapat</button>';
+d.querySelector('pre').textContent='Ekran '+prev.w+'x'+prev.h+' · dpr '+prev.dpr+' · sayfa '+prev.pg+' · tema '+prev.th+(prev.sp?' · açılış':'')+(prev.it?' · tanıtım':'')+(prev.bl?' · bilge':'')+' · süre '+prev.up+'s\n'+(prev.ev||[]).join('\n');
+d.querySelector('button').onclick=function(){d.remove()};document.body.appendChild(d)};setTimeout(show,2500)}
+})();</script>
+<script id="eaNrAudio">
 window.__ttsP=function(t,tl){var U='https://obmaexhbhkcvcndxbmzt.supabase.co/functions/v1/',K='sb_publishable_hJRczPfIonEXKeQbwNHj2w_4VdJmE4N';function q(n){return fetch(U+n,{method:'POST',headers:{'Content-Type':'application/json',apikey:K,Authorization:'Bearer '+K},body:JSON.stringify({action:'tts',text:String(t).slice(0,190),tl:tl})}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(!j||!j.audio)throw 0;return 'data:audio/mpeg;base64,'+j.audio})}return q('Qr').catch(function(){return q('qr')})};
 window.__eaSC={};window.eaSayAr=function(t,rate){t=String(t||'').replace(/<[^>]+>/g,' ').trim();if(!t)return;try{speechSynthesis.cancel()}catch(e){}var x=window.__eaAudGet?window.__eaAudGet():new Audio();
 function dev(){try{var vs=speechSynthesis.getVoices().filter(function(v){return /^ar/i.test(v.lang)});var u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';if(vs.length)u.voice=vs[0];u.rate=rate||.85;speechSynthesis.speak(u);if(!vs.length&&window.toast)setTimeout(function(){if(!speechSynthesis.speaking)toast('Ses alınamadı; internet bağlantını kontrol et.')},1200)}catch(e){}}
@@ -7704,4 +7722,5 @@ html body #fxSplash.out{transform:none!important;transition:opacity .7s ease!imp
 html body #fxSplash.out *,html body #fxSplash.out *:before,html body #fxSplash.out *:after{animation-play-state:paused!important}
 html body #fxSplash.out canvas{display:none!important}
 </style>
+<style id="eaCrashCss">#eaCrashCard{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2147483646;width:min(460px,calc(100vw - 24px));background:#111114f7;color:#f3eee6;border:1px solid #e8c97944;border-radius:18px;padding:14px 14px 12px;box-shadow:0 18px 50px #000c;font:13px/1.45 system-ui,sans-serif;display:flex;flex-direction:column;gap:6px}#eaCrashCard small{opacity:.75}#eaCrashCard pre{margin:4px 0;max-height:34vh;overflow:auto;background:#000;border-radius:10px;padding:8px;font:11.5px/1.45 ui-monospace,monospace;white-space:pre-wrap;color:#e8c979}#eaCrashCard button{align-self:flex-end;border:0;border-radius:999px;padding:8px 16px;background:linear-gradient(180deg,#c01818,#7a0c0c);color:#fff;font-weight:700}</style>
 </body></html>
