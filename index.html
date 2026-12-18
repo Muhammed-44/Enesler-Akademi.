@@ -7633,4 +7633,5 @@ setInterval(go,800);go()})();</script>
 
 <script id="eaThProJs">(function(){function fix(){var P=document.getElementById('thPop');if(!P)return;['fxSnd','fxAnim'].forEach(function(id){var b=document.getElementById(id);if(!b)return;var sp=b.querySelector('span');if(sp&&/:\s*(Açık|Kapalı)$/.test(sp.textContent))sp.textContent=sp.textContent.replace(/:\s*(Açık|Kapalı)$/,'')});var cur='';try{cur=document.documentElement.dataset.ic||''}catch(e){}}
 setInterval(fix,700)})();</script>
+<script id="eaNuriReset">(function(){try{if(localStorage.getItem('ea_nuri_reset2'))return;localStorage.removeItem('enesler_nuri_pos');localStorage.setItem('ea_nuri_reset2','1')}catch(e){}function go(){var n=document.getElementById('nuri');if(!n)return setTimeout(go,500);n.style.left='';n.style.top='';n.style.right='';n.style.bottom=''}go()})();</script>
 </body></html>
