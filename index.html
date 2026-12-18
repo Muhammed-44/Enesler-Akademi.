@@ -7535,4 +7535,47 @@ o.addEventListener('click',function(e){if(e.target.closest('.ei-skip')){close();
 addEventListener('keydown',function kd(e){if(!document.getElementById('eaIntro')){removeEventListener('keydown',kd);return}if(e.key=='ArrowRight'||e.key==' ')go(i+1);if(e.key=='ArrowLeft')go(i-1);if(e.key=='Escape')close()});
 draw()}
 window.eaIntro=open})();</script>
+<style id="eaLoginPro2">
+@media (max-width:899px){
+html body .login{background:#040404!important}
+html body .login .login-art{background:radial-gradient(52% 30% at 50% 20%,#6b0c0c4d,transparent 72%),radial-gradient(140% 100% at 50% 20%,transparent 50%,#000 100%),#040404!important;padding:26px 22px 30px!important}
+html body .login .login-art:before{content:"";position:absolute;left:50%;top:-8%;width:130%;height:60%;transform:translateX(-50%);pointer-events:none;background:conic-gradient(from 180deg at 50% 0,transparent 160deg,#e8c9790d 175deg,#e8c97914 180deg,#e8c9790d 185deg,transparent 200deg);filter:blur(6px);animation:fxBeam 6s ease-in-out infinite}
+html body .login .login-art .lg-dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+html body .login .login-art>*{position:relative;z-index:1}
+html body .login .login-art .lg-wrap{position:relative;display:block;width:200px;height:200px;margin:0 auto;overflow:hidden;-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
+html body .login .login-art .lg-wrap>img{width:100%!important;height:100%!important;margin:0!important;border-radius:0!important;box-shadow:none!important;animation:none!important;mix-blend-mode:lighten;object-fit:cover;transform:scale(1.18);filter:contrast(1.35) brightness(1.05)!important}
+html body .login .login-art .lg-wrap>i{position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#fff6dd99 50%,transparent 65%);mix-blend-mode:overlay;transform:translateX(-120%);animation:fxSh 5s cubic-bezier(.4,0,.2,1) 1.2s infinite}
+html body .login .login-art>.big{margin:8px 0 2px!important;background:linear-gradient(180deg,#fff3cf,#d6b35e 60%,#a9822f);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none!important;filter:drop-shadow(0 0 14px #e8c97933)}
+html body .login .login-art>h1{font-size:30px!important;font-weight:800!important;letter-spacing:-.3px!important;text-shadow:none!important;filter:none!important;-webkit-text-fill-color:transparent;background:linear-gradient(180deg,#ffffff,#efe2bf 70%,#cdb27a);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+html body .login .login-art>h1:after{width:120px!important;height:1px!important;background:linear-gradient(90deg,transparent,#e8c979aa,transparent)!important}
+html body .login .login-art>p{color:#b9b0a3!important;font-size:14px!important}
+html body .login .login-art:after{display:none}
+html body .login .login-box{background:transparent!important;padding:0 14px 30px!important}
+html body .login #eaAuth.login-card{margin-top:6px;border-radius:24px!important;padding:16px 16px 20px!important;background:linear-gradient(180deg,#121112f2,#0b0a0bf2) padding-box,linear-gradient(160deg,#e8c97955,#ffffff0d 35%,#ffffff08 65%,#8e101066) border-box!important;border:1px solid transparent!important;box-shadow:0 30px 60px -30px #000,0 0 0 1px #00000080!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+html body .login #eaAuth .lgtabs{display:grid!important;grid-template-columns:1fr 1fr;gap:4px!important;padding:4px;border-radius:14px;background:#000000aa;border:1px solid #ffffff0f}
+html body .login #eaAuth .lgtabs button{border:0!important;border-radius:11px!important;background:transparent!important;color:#b9b0a3!important;font-weight:700!important;height:40px;box-shadow:none!important}
+html body .login #eaAuth .lgtabs button.on{background:linear-gradient(180deg,#a51616,#650707)!important;color:#fff!important;box-shadow:0 8px 18px -10px #a51616,inset 0 1px 0 #ffffff26!important}
+html body .login #eaAuth h2{font-size:22px!important;font-weight:800!important;margin-top:18px!important;color:#f5efe6!important}
+html body .login #eaAuth .sub{color:#a89f92!important;font-size:13.5px!important}
+html body .login #eaAuth .ea-mode{background:#000000aa!important;border:1px solid #ffffff0f!important;border-radius:14px!important;padding:4px!important}
+html body .login #eaAuth .ea-mode button{border-radius:11px!important;color:#b9b0a3!important}
+html body .login #eaAuth .ea-mode button.on{color:#fff!important}
+html body .login #eaAuth label{color:#cfc6b8!important;font-size:12px!important;letter-spacing:.4px;font-weight:700}
+html body .login #eaAuth input:not([type=checkbox]){background:#0a0a0b!important;color:#f5efe6!important;-webkit-text-fill-color:#f5efe6;border:1px solid #2a2a2e!important;border-radius:14px!important;height:50px;padding:0 15px!important;font-size:15px!important;box-shadow:inset 0 1px 2px #0008!important}
+html body .login #eaAuth input:focus{border-color:#c9a24a99!important;box-shadow:0 0 0 3px #c9a24a22!important;outline:none}
+html body .login #eaAuth input::placeholder{color:#6f685f!important;-webkit-text-fill-color:#6f685f}
+html body .login #eaAuth .btn:not(.light){position:relative;overflow:hidden;height:52px;border-radius:14px!important;border:0!important;background:linear-gradient(180deg,#a51616,#650707)!important;color:#fff!important;font-weight:800!important;font-size:15.5px!important;box-shadow:0 16px 30px -16px #a51616,inset 0 1px 0 #ffffff33!important}
+html body .login #eaAuth .btn:not(.light):after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#ffffff2e 50%,transparent 65%);transform:translateX(-120%);animation:fxSh 4.5s ease 2s infinite}
+html body .login #eaAuth .btn.light{height:50px;border-radius:14px!important;background:#0f0f11!important;color:#e7e1d8!important;border:1px solid #2a2a2e!important}
+html body .login #eaAuth .qr-or span{color:#7d7568!important;letter-spacing:2px;text-transform:uppercase;font-size:11px!important}
+html body .login .lgnote{color:#8f877a!important;font-size:12.5px!important;text-align:center}
+html body .login .lgcred{color:#6f685f!important;font-size:11.5px!important;text-align:center}
+html body .login .lgcred b{color:#c9b58a!important;font-weight:600}
+}
+</style>
+<script id="eaLoginPro2Js">(function(){function go(){var a=document.querySelector('.login .login-art');if(!a)return setTimeout(go,500);var im=a.querySelector(':scope>img');if(im&&!a.querySelector('.lg-wrap')){var w=document.createElement('span');w.className='lg-wrap';im.parentNode.insertBefore(w,im);w.appendChild(im);w.appendChild(document.createElement('i'))}
+if(a.querySelector('.lg-dust')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=document.createElement('canvas');c.className='lg-dust';a.prepend(c);var x=c.getContext('2d'),d=Math.min(2,devicePixelRatio||1),W,H,P=[];function fit(){W=a.clientWidth;H=a.clientHeight;c.width=W*d;c.height=H*d}fit();addEventListener('resize',fit);
+for(var i=0;i<34;i++)P.push({x:Math.random(),y:Math.random(),r:.4+Math.random()*1.2,v:.0002+Math.random()*.0005,a:Math.random()*6.28,s:.4+Math.random()*.6});
+(function f(){if(!document.body.classList.contains('locked')||!a.offsetParent){setTimeout(function(){requestAnimationFrame(f)},800);return}if(c.width!=Math.round(a.clientWidth*d))fit();x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,W,H);for(var i=0;i<P.length;i++){var q=P[i];q.y-=q.v;q.a+=.012;if(q.y<-.02){q.y=1.02;q.x=Math.random()}var al=(.25+.35*Math.sin(q.a))*q.s;x.globalAlpha=al<0?0:al;x.fillStyle='#e8c979';x.beginPath();x.arc(q.x*W+Math.sin(q.a)*6,q.y*H,q.r,0,6.28);x.fill()}requestAnimationFrame(f)})()}
+if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
 </body></html>
