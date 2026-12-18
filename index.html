@@ -7618,7 +7618,13 @@ html body #thPop .thdot>span:not(.pp-tag){padding-right:10px}
 html body #thPop .icst .ai-chip{display:flex!important;justify-content:center;align-items:center;text-align:center!important}
 html body #thPop.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;box-sizing:border-box!important}html body #thPop>*{box-sizing:border-box!important;min-width:0!important;max-width:100%}html body #thPop #fxSnd,html body #thPop #fxAnim{width:auto!important}
 html body #thPop .thdot>span:not(.pp-tag){white-space:normal!important;overflow:visible!important;text-overflow:clip!important;font-size:12.5px;line-height:1.2}html body #thPop{background:#0c0c0e!important}html body #thPop .thdot{padding-right:18px!important}
-</style>
+html body #thPop .thdot>i{width:30px!important;height:30px!important;border:0!important;border-radius:10px!important;background:var(--sw,#333)!important;box-shadow:inset 0 1px 0 #ffffff40,inset 0 -6px 10px -6px #0009,0 0 0 1px #ffffff1a,0 6px 14px -8px var(--swg,#000)!important;position:relative;overflow:hidden}
+html body #thPop .thdot>i:after{content:"";position:absolute;left:-30%;top:-60%;width:90%;height:120%;background:linear-gradient(115deg,#ffffff55,#ffffff00 60%);transform:rotate(-12deg)}
+</style><script id="eaThSwJs">(function(){var F={varsayilan:['#2a0404','#8e1010','#e8c979'],beyaz:['#e2e8f0','#ffffff','#94a3b8']};
+function go(){var P=document.getElementById('thPop');if(!P)return;P.querySelectorAll('.thdot[data-th]>i').forEach(function(i){var th=i.parentNode.dataset.th;if(i.__sw===th)return;var a,b,c;if(F[th]){a=F[th][0];b=F[th][1];c=F[th][2]}else{a=i.style.borderColor;b=i.style.backgroundColor||i.style.background;c=b}
+if(!a||!b)return;i.__sw=th;i.style.setProperty('--sw','radial-gradient(120% 90% at 85% 15%,'+c+' 0,transparent 45%),linear-gradient(145deg,'+b+' 0%,'+a+' 100%)');i.style.setProperty('--swg',a)})}
+setInterval(go,800);go()})();</script>
+
 <script id="eaThProJs">(function(){function fix(){var P=document.getElementById('thPop');if(!P)return;['fxSnd','fxAnim'].forEach(function(id){var b=document.getElementById(id);if(!b)return;var sp=b.querySelector('span');if(sp&&/:\s*(Açık|Kapalı)$/.test(sp.textContent))sp.textContent=sp.textContent.replace(/:\s*(Açık|Kapalı)$/,'')});var cur='';try{cur=document.documentElement.dataset.ic||''}catch(e){}}
 setInterval(fix,700)})();</script>
 </body></html>
