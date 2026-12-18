@@ -5020,11 +5020,21 @@ return '<div class="v3-poll" data-poll="'+id+'"><div class="v3-pq"><svg viewBox=
 function pollsLoad(ids){ids=ids.filter(function(x){return x});if(!ids.length)return;Promise.resolve(sb.rpc('class_polls_get',{ids:ids})).then(function(r){if(r&&!r.error&&r.data){r.data.forEach(function(p){POLL[p.msg_id]=p});draw()}},function(){})}
 function pollVote(id,i){var p=POLL[id];if(!p)return;var sel=(p.mine||[]).slice();if(p.multi){var k=sel.indexOf(i);if(k>-1)sel.splice(k,1);else sel.push(i)}else sel=sel.length==1&&sel[0]===i?[]:[i];Promise.resolve(sb.rpc('vote_class_poll',{mid:+id,opts:sel})).then(function(r){if(r&&r.error){T(/v28|function/i.test(r.error.message||'')?'Anketler için yöneticinin v28.sql kurulumunu yapması gerekiyor.':'Oy verilemedi.');return}(r.data||[]).forEach(function(x){POLL[x.msg_id]=x});draw()},function(){T('Oy verilemedi.')})}
 setInterval(function(){var pg0=$('page-sohbet');if(!pg0||!pg0.classList.contains('active')||document.hidden)return;pollsLoad(M.filter(function(m){return m.poll}).slice(-15).map(function(m){return m.id}))},15000);
-function pollNew(){if(!cls)return;var o=document.createElement('div');o.className='v3-plo';o.innerHTML='<div class="v3-pls" role="dialog" aria-label="Anket oluştur"><div class="v3-plh"><b>Anket oluştur</b><button type="button" class="v3-rpx" data-x aria-label="Kapat">×</button></div><label>Soru<textarea id="plQ" maxlength="300" rows="2" placeholder="Örneğin: Sınav hangi gün olsun?"></textarea></label><div class="v3-plb">Seçenekler</div><div id="plO"></div><button type="button" class="btn ghost small" id="plAdd">+ Seçenek ekle</button><label class="v3-plm"><input type="checkbox" id="plM"> Birden fazla seçime izin ver</label><button type="button" class="btn" id="plGo" style="width:100%">Anketi gönder</button></div>';document.body.appendChild(o);
-function add(){var n=$('plO').children.length;if(n>=10){T('En fazla 10 seçenek ekleyebilirsin.');return}var i=document.createElement('input');i.maxLength=100;i.placeholder=(n+1)+'. seçenek';$('plO').appendChild(i)}add();add();$('plAdd').onclick=add;
-o.onclick=function(e){if(e.target===o||e.target.closest('[data-x]'))o.remove()};
-$('plGo').onclick=function(){var q=$('plQ').value.trim(),op=[].map.call($('plO').querySelectorAll('input'),function(x){return x.value.trim()}).filter(function(x){return x});if(!q){T('Anket sorusunu yaz.');return}if(op.length<2){T('En az 2 seçenek yaz.');return}if(!qOk('',null))return;this.disabled=true;var asAdm=ADM&&cls&&cls!==own,b=this;
-Promise.resolve(sb.rpc('create_class_poll',{q:q,opts:op,multi:$('plM').checked,cls:asAdm?cls:null})).then(function(r){b.disabled=false;if(r&&r.error){if(r.error.code=='PGRST202'||/Could not find the function/i.test(r.error.message||'')){T('Anketler için yöneticinin v28.sql kurulumunu yapması gerekiyor.');return}err(r);return}o.remove();qBump(null);T('Anket gönderildi');pollsLoad([r.data])},function(){b.disabled=false;T('Anket gönderilemedi.')})}}
+function pollNew(){if(!cls)return;var o=document.createElement('div');o.className='v3-plo';var IX='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+o.innerHTML='<div class="v3-pls" role="dialog" aria-label="Anket oluştur"><div class="v3-plg"></div><div class="v3-plh"><span class="v3-pli"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></span><div><b>Anket oluştur</b><small>Sınıfına bir soru sor, herkes oy versin</small></div><button type="button" class="v3-plx" data-x aria-label="Kapat">'+IX+'</button></div>'+
+'<div class="v3-plf"><div class="v3-pll"><span>Soru</span><em id="plQc">0/300</em></div><textarea id="plQ" maxlength="300" rows="2" placeholder="Örneğin: Sınav hangi gün olsun?"></textarea></div>'+
+'<div class="v3-plf"><div class="v3-pll"><span>Seçenekler</span><em id="plOc">2/10</em></div><div id="plO"></div><button type="button" class="v3-pla" id="plAdd"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Seçenek ekle</button></div>'+
+'<label class="v3-plt"><span><b>Birden fazla seçim</b><small>Katılımcılar birden çok seçeneği işaretleyebilir</small></span><input type="checkbox" id="plM"><i></i></label>'+
+'<button type="button" class="v3-plgo" id="plGo">Anketi gönder</button></div>';document.body.appendChild(o);
+function cnt(){var n=$('plO').children.length;$('plOc').textContent=n+'/10';$('plAdd').hidden=n>=10;[].forEach.call($('plO').children,function(r,i){r.querySelector('.v3-pon').textContent=i+1;r.querySelector('input').placeholder=(i+1)+'. seçenek';r.querySelector('.v3-prm').hidden=n<=2})}
+function add(){var n=$('plO').children.length;if(n>=10)return;var r=document.createElement('div');r.className='v3-por';r.innerHTML='<span class="v3-pon"></span><input class="v3-pin" maxlength="100"><button type="button" class="v3-prm" aria-label="Seçeneği kaldır">'+IX+'</button>';r.querySelector('.v3-prm').onclick=function(){r.remove();cnt()};r.querySelector('input').addEventListener('keydown',function(e){if(e.key=='Enter'){e.preventDefault();var nx=r.nextElementSibling;if(nx)nx.querySelector('input').focus();else{add();$('plO').lastChild.querySelector('input').focus()}}});$('plO').appendChild(r);cnt()}
+add();add();$('plAdd').onclick=function(){add();$('plO').lastChild.querySelector('input').focus()};
+$('plQ').oninput=function(){$('plQc').textContent=this.value.length+'/300'};
+requestAnimationFrame(function(){o.classList.add('in')});
+function close(){o.classList.remove('in');setTimeout(function(){o.remove()},220)}
+o.onclick=function(e){if(e.target===o||e.target.closest('[data-x]'))close()};
+$('plGo').onclick=function(){var q=$('plQ').value.trim(),op=[].map.call($('plO').querySelectorAll('input'),function(x){return x.value.trim()}).filter(function(x){return x});if(!q){T('Anket sorusunu yaz.');$('plQ').focus();return}if(op.length<2){T('En az 2 seçenek yaz.');return}if(!qOk('',null))return;this.disabled=true;this.textContent='Gönderiliyor…';var asAdm=ADM&&cls&&cls!==own,b=this;
+Promise.resolve(sb.rpc('create_class_poll',{q:q,opts:op,multi:$('plM').checked,cls:asAdm?cls:null})).then(function(r){b.disabled=false;b.textContent='Anketi gönder';if(r&&r.error){if(r.error.code=='PGRST202'||/Could not find the function/i.test(r.error.message||'')){T('Anketler için yöneticinin v28.sql kurulumunu yapması gerekiyor.');return}err(r);return}close();qBump(null);T('Anket gönderildi');pollsLoad([r.data])},function(){b.disabled=false;b.textContent='Anketi gönder';T('Anket gönderilemedi.')})}}
 var Q=null;function qPro(){return Q?Q.pro:!!(window.EA_IS_PRO&&window.EA_IS_PRO())}
 function qMsg(m){var p=qPro(),w='';if(/TOO_LONG/.test(m))w=p?'Bir mesaj en fazla 50.000 karakter olabilir.':'Ücretsiz planda bir mesaj en fazla 10.000 karakter olabilir. Pro’da 50.000.';else if(/DAY_LIMIT/.test(m))w='Bugünkü 50 mesaj hakkın doldu; yarın 00:00’da yenilenir. Pro’da mesaj sınırı yok.';else if(/FILE_LIMIT/.test(m))w=p?'Bugünkü 45 dosya hakkın doldu; yarın yenilenir.':'Bugünkü 10 dosya hakkın doldu; yarın yenilenir. Pro’da günde 45 dosya.';T(w);if(!p&&window.EA_PRO_OPEN)setTimeout(function(){window.EA_PRO_OPEN(/TOO_LONG/.test(m)?'50.000 karakterlik mesajlar':/FILE_LIMIT/.test(m)?'Günde 45 dosya':'Sınırsız sohbet mesajı')},900)}
 function qUi(){var e=$('v3Q'),i=$('v3Ci');if(i)i.maxLength=Q?Q.chars:(qPro()?50000:10000);if(!Q){if(e)e.hidden=true;return}if(!e){var bar=i&&i.parentNode;if(!bar)return;e=document.createElement('div');e.id='v3Q';e.className='v3-q';bar.parentNode.insertBefore(e,bar)}e.hidden=false;e.textContent=Q.pro?('Pro · sınırsız mesaj · bugün '+Math.max(0,Q.file_lim-Q.files)+'/'+Q.file_lim+' dosya hakkın kaldı'):('Bugün '+Math.max(0,Q.msg_lim-Q.msgs)+'/'+Q.msg_lim+' mesaj · '+Math.max(0,Q.file_lim-Q.files)+'/'+Q.file_lim+' dosya hakkın kaldı')}
@@ -6731,5 +6741,39 @@ html.tema-acik .v3-pls textarea,html.tema-acik .v3-pls #plO input{border-color:#
 #page-sohbet .v3-role.adm{color:#60a5fa}
 #page-sohbet .v3-msg.me .v3-role{color:inherit;opacity:.85}
 html.tema-acik #page-sohbet .v3-role{color:#8a5a00}html.tema-acik #page-sohbet .v3-role.adm{color:#1d4ed8}
+</style>
+<style id="eaPollSheet">
+html body .v3-plo{background:rgba(4,6,10,0);backdrop-filter:blur(0);transition:background .22s,backdrop-filter .22s}
+html body .v3-plo.in{background:rgba(4,6,10,.62);backdrop-filter:blur(6px)}
+html body .v3-pls{position:relative;gap:16px!important;padding:10px 18px calc(18px + env(safe-area-inset-bottom))!important;border-radius:26px 26px 0 0!important;background:linear-gradient(180deg,color-mix(in srgb,var(--panel,#161c27) 92%,#fff 8%),var(--panel,#161c27))!important;box-shadow:0 -18px 48px rgba(0,0,0,.45);border-top:1px solid #ffffff14;transform:translateY(100%);transition:transform .26s cubic-bezier(.2,.8,.2,1)}
+html body .v3-plo.in .v3-pls{transform:none}
+html.tema-acik body .v3-pls{background:#fff!important;border-top-color:#0000000f;box-shadow:0 -12px 40px rgba(0,0,0,.18)}
+.v3-plg{width:40px;height:4px;border-radius:9px;background:currentColor;opacity:.22;margin:0 auto 2px}
+html body .v3-plh{display:flex;align-items:center;gap:12px}
+.v3-plh>div{flex:1;min-width:0}.v3-plh b{display:block;font-size:18px;letter-spacing:-.01em}.v3-plh small{display:block;font-size:12.5px;opacity:.65;margin-top:2px}
+.v3-pli{flex:none;width:42px;height:42px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,var(--gold,#c9a14a),color-mix(in srgb,var(--gold,#c9a14a) 55%,#000))}
+.v3-plx{flex:none;width:36px;height:36px;border-radius:50%;border:0;background:#ffffff12;color:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer}html.tema-acik .v3-plx{background:#0000000b}
+.v3-plf{display:flex;flex-direction:column;gap:8px}
+.v3-pll{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.v3-pll em{font-style:normal;font-weight:600;letter-spacing:0;opacity:.8}
+html body .v3-pls textarea,html body #plO .v3-por input.v3-pin{width:100%;box-sizing:border-box;border-radius:14px!important;border:1px solid #ffffff1c!important;background:#ffffff0a!important;color:inherit!important;font:inherit;font-size:15px!important;padding:12px 14px!important;outline:0;box-shadow:none!important;transition:border-color .15s,background .15s;resize:none}
+html body .v3-pls textarea:focus,html body #plO .v3-por input.v3-pin:focus{border-color:var(--gold,#c9a14a)!important;background:#ffffff12!important}
+html.tema-acik body .v3-pls textarea,html.tema-acik body #plO .v3-por input.v3-pin{border-color:#e5e7eb!important;background:#f8fafc!important}
+html body #plO{display:flex;flex-direction:column;gap:8px}
+.v3-por{position:relative;display:flex;align-items:center}
+.v3-pon{position:absolute;left:12px;width:22px;height:22px;border-radius:50%;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center;background:#ffffff1a;color:inherit;opacity:.85;pointer-events:none}html.tema-acik .v3-pon{background:#0000000f}
+html body #plO .v3-por input.v3-pin{padding-left:44px!important;padding-right:44px!important}
+.v3-prm{position:absolute;right:8px;width:30px;height:30px;border-radius:50%;border:0;background:none;color:inherit;opacity:.55;display:flex;align-items:center;justify-content:center;cursor:pointer}.v3-prm:hover{opacity:1}.v3-prm[hidden]{display:none}
+.v3-pla{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:11px;border-radius:14px;border:1.5px dashed color-mix(in srgb,var(--gold,#c9a14a) 55%,transparent);background:none;color:var(--gold,#c9a14a);font:inherit;font-weight:700;font-size:14px;cursor:pointer}.v3-pla[hidden]{display:none}
+html.tema-acik .v3-pla{color:#8a5a00;border-color:#d6b97a}
+.v3-plt{display:flex!important;flex-direction:row!important;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:#ffffff08;cursor:pointer;font-weight:400!important}
+html.tema-acik .v3-plt{background:#f8fafc}
+.v3-plt>span{flex:1;display:flex;flex-direction:column}.v3-plt b{font-size:14.5px}.v3-plt small{font-size:12px;opacity:.65;margin-top:2px}
+.v3-plt input{position:absolute;opacity:0;pointer-events:none}
+.v3-plt i{flex:none;position:relative;width:46px;height:28px;border-radius:99px;background:#ffffff26;transition:background .2s}
+html.tema-acik .v3-plt i{background:#d1d5db}
+.v3-plt i:after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.3);transition:transform .2s}
+.v3-plt input:checked+i{background:var(--gold,#c9a14a)}.v3-plt input:checked+i:after{transform:translateX(18px)}
+.v3-plgo{width:100%;border:0;border-radius:16px;padding:15px;font:inherit;font-size:15.5px;font-weight:800;letter-spacing:.01em;color:#fff;cursor:pointer;background:linear-gradient(135deg,var(--gold,#c9a14a),color-mix(in srgb,var(--gold,#c9a14a) 60%,#000));box-shadow:0 8px 22px color-mix(in srgb,var(--gold,#c9a14a) 35%,transparent)}
+.v3-plgo:disabled{opacity:.6}
 </style>
 </body></html>
