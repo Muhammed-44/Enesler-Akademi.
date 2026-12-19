@@ -8371,6 +8371,7 @@ html body #page-profil.ps-on .card h3{font:600 17px/1.3 Georgia,"Times New Roman
 html body #page-profil.ps-on .card p,html body #page-profil.ps-on .card .muted{font-size:13.5px;line-height:1.6;color:var(--muted)}
 html body #page-profil.ps-on .field label{font:700 10.5px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 html body #page-profil.ps-on :is(input,select,textarea){border-radius:10px!important;background:var(--bg)!important;border:1px solid var(--line)!important;color:var(--ink)!important;box-shadow:none!important}
+html body #page-profil.ps-on #psRole{opacity:.85;cursor:default}
 html body #page-profil.ps-on :is(input,select,textarea):focus{border-color:color-mix(in srgb,var(--ink) 45%,transparent)!important;outline:none}
 html body #page-profil.ps-on .btn:not(.light):not(.ea-danger):not([data-fbk]):not(.fb-k){background:var(--ink)!important;color:var(--bg)!important;border:1px solid var(--ink)!important;box-shadow:none!important;border-radius:10px!important;font-weight:600}
 html body #page-profil.ps-on .btn.light{background:transparent!important;border:1px solid var(--line)!important;color:var(--ink)!important;border-radius:10px!important;box-shadow:none!important}
@@ -8400,11 +8401,19 @@ var cb=pg.querySelector('.btn[onclick="clearData()"]');if(cb)cb.classList.add('p
 pg.classList.add('ps-on');info();apply()}
 function info(){var h=document.getElementById('psHero');if(!h)return;var nm=txt('profileName')||txt('sbName')||'Öğrenci';h.querySelector('.ps-n').textContent=nm;
 var av=document.getElementById('avatar'),a=h.querySelector('.ps-av'),bg=av?getComputedStyle(av).backgroundImage:'none';if(bg&&bg!='none'&&/url/.test(bg)){a.style.backgroundImage=bg;a.textContent=''}else{a.style.backgroundImage='';a.textContent=nm.charAt(0).toLocaleUpperCase('tr')}
-var role=(window.ME&&ME.role)||'';var tc=document.getElementById('profileClass'),lv=document.getElementById('profileLevel');
-h.querySelector('.ps-k').textContent=role=='teacher'?'Öğretmen hesabı':(role=='admin'||role=='super')?'Yönetici hesabı':'Öğrenci hesabı';
-var m=[];if(tc&&tc.value)m.push(tc.value);if(lv&&lv.value)m.push('Arapça '+lv.value);try{var pl=JSON.parse(localStorage.getItem('ea_plan_cache')||'{}');m.push(pl.pro||pl.exempt?'Pro üyelik':'Ücretsiz plan')}catch(e){}
+var K=kind(),tc=document.getElementById('profileClass'),lv=document.getElementById('profileLevel');
+h.querySelector('.ps-k').textContent={teacher:'Öğretmen hesabı',admin:'Yönetici hesabı',student:'Öğrenci hesabı',user:'Kullanıcı hesabı'}[K];form(K);
+var m=[];if(K=='teacher')m.push('Öğretmen');else if(K=='admin')m.push('Yönetici');else if(K=='student'){if(tc&&tc.value)m.push(tc.value)}else m.push('Kullanıcı');if(K!='teacher'&&lv&&lv.value)m.push('Arapça '+lv.value);try{var pl=JSON.parse(localStorage.getItem('ea_plan_cache')||'{}');m.push(pl.pro||pl.exempt?'Pro üyelik':'Ücretsiz plan')}catch(e){}
 h.querySelector('.ps-m').innerHTML=m.map(function(x){return '<span>'+x+'</span>'}).join('');
 var pt=(txt('pmPts').match(/\d[\d.]*/)||['0'])[0];h.querySelector('.ps-pt b').textContent=pt}
+function kind(){var M=window.EA_ME||{},pl={};try{pl=JSON.parse(localStorage.getItem('ea_plan_cache')||'{}')}catch(e){}
+var role=M.role;if(!role){try{var R=JSON.parse(localStorage.getItem('enesler_users')||'{}'),u=R[localStorage.getItem('enesler_current_user')||''];role=u&&u.role}catch(e){}}
+if(pl.exempt)return 'admin';if(role=='teacher')return 'teacher';if(role=='student'&&(M.teacher_id||M.cls||!window.EA_ME))return 'student';return 'user'}
+function form(K){var tc=document.getElementById('profileClass'),lv=document.getElementById('profileLevel');if(!tc)return;var card=tc.closest('.card'),fc=tc.closest('.field'),fl=lv&&lv.closest('.field'),h3=card&&card.querySelector('h3');
+if(h3)h3.textContent={teacher:'Öğretmen profilim',admin:'Yönetici profilim',student:'Öğrenci profilim',user:'Kullanıcı profilim'}[K];
+var rt=document.getElementById('psRole');if(!rt){rt=document.createElement('div');rt.className='field';rt.id='psRoleF';rt.innerHTML='<label>Hesap türü</label><input id="psRole" readonly tabindex="-1">';fc.before(rt);rt=document.getElementById('psRole')}
+rt.value={teacher:'Öğretmen',admin:'Yönetici',student:'Öğrenci',user:'Kullanıcı'}[K];rt.parentElement.style.display=K=='student'?'none':'';
+fc.style.display=K=='student'?'':'none';if(fl)fl.style.display=K=='teacher'||K=='admin'?'none':''}
 function apply(){var pg=document.getElementById('page-profil');if(!pg)return;[].forEach.call(pg.querySelectorAll(':scope>[data-ps]'),function(c){c.classList.toggle('ps-show',c.dataset.ps==cur)});
 [].forEach.call(document.querySelectorAll('#psTabs [data-pt]'),function(b){b.classList.toggle('on',b.dataset.pt==cur);b.setAttribute('aria-selected',b.dataset.pt==cur)})}
 build();setInterval(function(){var pg=document.getElementById('page-profil');if(pg&&pg.classList.contains('active'))build()},1200);
