@@ -846,8 +846,8 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
  </section>
  <!-- JERUSALEM -->
  <section class="page" id="page-kudus">
-  <div class="page-head"><div><div class="eyebrow">KÜLTÜR, TARİH VE COĞRAFYA</div><h1>Kudüs'ü Tanı</h1><p class="sub">Kudüs'ün tarihini, coğrafyasını, kültürel mirasını ve doğal çevresini harita ve görsellerle keşfet.</p></div><span class="pill">Eğitim ve araştırma alanı</span></div>
-  <div class="kudus-hero"><img loading="lazy" decoding="async" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_from_Mount_of_Olives.jpg?width=1600" alt="Zeytin Dağı'ndan Kudüs panoraması" onerror="this.style.display='none'"><div class="kudus-title"><div class="eyebrow" style="color:var(--c110)">KUDÜS · AL-QUDS</div><h2>Bir şehrin hafızası</h2><p>Üç semavi din için önemli kutsal mekânları, tarihî katmanları ve yaşayan kültürüyle Kudüs.</p></div></div>
+  <div class="page-head"><div><h1>Kudüs</h1></div></div>
+  <div class="kudus-hero"><img loading="lazy" decoding="async" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem_panorama_from_Mount_of_Olives.jpg?width=1600" alt="Zeytin Dağı'ndan Kudüs panoraması" onerror="this.style.display='none'"><div class="kudus-title"><div class="eyebrow">KUDÜS · AL-QUDS</div></div></div>
   <div class="grid g2"><div class="card"><h3>Kudüs canlı haritası</h3><p>Eski Şehir ve çevresini harita üzerinde incele. Harita verileri OpenStreetMap üzerinden yüklenir.</p><iframe class="mapframe" title="Kudüs etkileşimli haritası" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=35.213%2C31.765%2C35.255%2C31.795&layer=mapnik&marker=31.778%2C35.235"></iframe><div class="actions"><a class="btn light small" href="https://www.openstreetmap.org/#map=14/31.778/35.235" target="_blank" rel="noreferrer">Büyük haritada aç <svg class=ic><use href=#i-ext></use></svg></a></div></div>
    <div class="card"><h3>Kudüs tarih çizelgesi</h3><div class="timeline">
     <div class="timeitem"><b>1517</b><p>Kudüs Osmanlı yönetimine geçti. 16. yüzyılda Kanûnî Sultan Süleyman döneminde bugünkü Eski Şehir surlarının büyük bölümü inşa edildi.</p></div>
@@ -8164,4 +8164,10 @@ Object.keys(NM).forEach(function(k){var b=P.querySelector('.thdot[data-th="'+k+'
 var anchor=first.previousSibling,par=first.parentNode,prev=null;ORD.forEach(function(k){var b=par.querySelector('.thdot[data-th="'+k+'"]');if(!b)return;var want=prev?prev.nextSibling:(anchor?anchor.nextSibling:par.firstChild);if(b!==want)par.insertBefore(b,want);prev=b});
 try{if(window.ENT&&GONE[ENT.cur()])ENT.apply('varsayilan')}catch(e){}}
 fix();setInterval(fix,1000);document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#thBtn'))setTimeout(fix,20)},true)})();</script>
+<style id="eaKudusHero">
+html body #page-kudus .kudus-hero img{filter:saturate(1.45) contrast(1.12) brightness(1.06)}
+html body #page-kudus .kudus-hero:after{background:linear-gradient(180deg,#0000008c 0,#00000026 26%,transparent 45%)!important}
+html body #page-kudus .kudus-title{left:18px!important;top:16px!important;bottom:auto!important}
+html body #page-kudus .kudus-title .eyebrow{display:inline-block;margin:0;padding:6px 12px;border-radius:999px;background:#0000005c;border:1px solid #ffffff2e;backdrop-filter:blur(6px);color:#fff!important;font-size:11.5px;letter-spacing:.16em;text-shadow:0 1px 6px #0009}
+</style>
 </body></html>
