@@ -3627,7 +3627,7 @@ function render(){render0();mvOdak()} function mvOdak(){var o=$('mzOdak'),root=$
  '<div class="mz-card mz-span"><div class="mz-h">Günün teşviki<small>'+esc(v.src)+'</small></div><div class="mz-verse"><div class="mz-ar" dir="rtl" lang="ar">'+v.ar+'</div><p>'+esc(v.tr)+'</p><em>'+esc(v.src)+'</em></div><p class="mz-note" style="text-align:center">Mealler özet niteliğindedir; ayrıntı için tefsir ve öğretmenine başvur.</p></div>'+
  '<div class="mz-card"><div class="mz-h">Günün kelimesi<small>Kartı çevirmek için dokun</small></div><div class="mz-flip"><div class="mz-fc" id="mzFC" data-act="flip" role="button" tabindex="0"><div class="fr1"><div class="w" dir="rtl" lang="ar">'+w[0]+'</div><small>Anlamını hatırlıyor musun?</small></div><div class="fr2"><div class="t">'+esc(w[1])+'</div><small>okunuşu: '+esc(w[2])+'</small></div></div></div><div class="mz-row" style="margin-top:12px"><button class="mz-btn ghost sm" data-act="spk">Telaffuzu dinle</button></div></div>'+
  '<div class="mz-card"><div class="mz-h">Sınav geri sayımı</div><div id="mzExam">'+examHTML()+'</div></div>'+
- '<div class="mz-card"><div class="mz-h">Bu hafta<small>'+fmt(bd.total)+' toplam</small></div>'+weekSVG()+bd.html+'</div>'+
+ '<div class="mz-card"><div class="mz-h">Dijital ayak izi<small>Bu hafta · '+fmt(bd.total)+' toplam</small></div>'+weekSVG()+bd.html+'</div>'+
  '<div class="mz-card"><div class="mz-h">Çalışma takvimi</div><div id="mzCal">'+calHTML()+'</div></div>'+
  '</div><p class="mz-note" style="text-align:center;margin-top:16px">Süreler bu cihazda, siteyi kullandığın sırada otomatik kaydedilir. Başka cihazla giriş yaparsan o cihazın kaydı ayrı tutulur.</p>';
  upd()}
@@ -6796,7 +6796,7 @@ document.addEventListener('click',function(e){var g=document.getElementById('v3G
 #kvCard .kv-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 </style>
 <script id="eaGuideJs">(function(){
-var N=9,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
+var N=10,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
 function $(i){return document.getElementById(i)}
 function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
 var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp'+VV+'">';
