@@ -8088,12 +8088,26 @@ html body #kdCard .kd-cnt{min-width:54px;height:32px;padding:0 11px;display:inli
 html body #kdCard .kd-cnt i{font-style:normal;color:#a8915c;font-weight:600}
 html[data-tema=beyaz] body #kdCard .kd-cnt{color:#8a6414;background:linear-gradient(135deg,#fff7e3,#fbe9bf);border-color:#e3c27a}
 </style>
+<style id="eaExitCss">
+#eaExit{position:fixed;inset:0;z-index:2147483600;display:flex;align-items:flex-end;justify-content:center;background:#0009;backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .2s}
+#eaExit.on{opacity:1;pointer-events:auto}
+#eaExit .ex-b{width:min(420px,calc(100% - 24px));margin:0 0 calc(18px + env(safe-area-inset-bottom));padding:22px 20px 16px;border-radius:22px;background:linear-gradient(180deg,#1a1214,#0c0a0b);border:1px solid #c9a24a40;box-shadow:0 20px 60px #000c,inset 0 1px 0 #ffffff10;color:#f1ece4;transform:translateY(20px);transition:transform .25s}
+#eaExit.on .ex-b{transform:none}
+#eaExit .ex-i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin:0 auto 12px;background:linear-gradient(135deg,#8e1010,#3d0707);border:1px solid #c9a24a55;color:#f3d78a}
+#eaExit h4{margin:0 0 6px;text-align:center;font-size:17px;font-weight:700;color:#fff}
+#eaExit p{margin:0 0 16px;text-align:center;font-size:13.5px;line-height:1.5;color:#cfc6ba}
+#eaExit p b{color:#f3d78a}
+#eaExit button{display:block;width:100%;height:46px;border-radius:14px;border:1px solid #c9a24a66;background:linear-gradient(180deg,#c9a24a,#9c7a2e);color:#1a1206;font-weight:700;font-size:14.5px}
+html[data-tema=beyaz] #eaExit .ex-b{background:#fff;color:#0f172a;border-color:#e5e7eb}
+html[data-tema=beyaz] #eaExit h4{color:#0f172a}html[data-tema=beyaz] #eaExit p{color:#475569}html[data-tema=beyaz] #eaExit p b{color:#9c1c1c}
+</style>
 <script id="eaBackNav">(function(){
-var top=history.state,popping=0,ST=[],exitAt=0,leaving=0;
-function act(){var a=document.querySelector('.page.active');return a?a.id.replace('page-',''):'dashboard'}
+var top=history.state,popping=0,ST=[],leaving=0,DEPTH=25;
 var ps=history.pushState;history.pushState=function(st){top=st;return ps.apply(history,arguments)};
-function guard(){if(leaving)return;var s=history.state;if(s&&(s.eaG||s.eaChat||s.eaSub||s.eaBilge))return;try{history.pushState({eaG:1},'')}catch(e){}}
-setInterval(function(){top=history.state;guard()},400);
+function act(){var a=document.querySelector('.page.active');return a?a.id.replace('page-',''):'dashboard'}
+function own(s){return s&&(s.eaChat||s.eaSub||s.eaBilge)}
+function topUp(){if(leaving)return;var s=history.state;if(own(s))return;var k=(s&&s.eaG)||0;if(k>=DEPTH)return;try{for(var n=k+1;n<=DEPTH;n++)ps.call(history,{eaG:n},'')}catch(e){}top=history.state}
+document.addEventListener('click',topUp,true);document.addEventListener('keydown',topUp,true);
 function vis(e){if(!e||e.hidden)return false;var c=getComputedStyle(e);return c.display!='none'&&c.visibility!='hidden'}
 function btn(r,re){return [].slice.call(r.querySelectorAll('button')).filter(function(q){return re.test(q.textContent)})[0]}
 function closeOv(){
@@ -8105,21 +8119,21 @@ var tp=document.getElementById('thPop');if(tp&&tp.classList.contains('open')){tp
 var sb=document.getElementById('sidebar');if(sb&&sb.classList.contains('open')){sb.classList.remove('open');sb.style.transform='';return 1}
 return 0}
 function akBack(){try{if(act()!='akademi')return 0;var w=document.getElementById('akFrame').contentWindow,d=w.document;var t=(d.querySelector('#pt')||{}).textContent||'';var o=d.querySelector('nav button.on');var g=o?o.dataset.go:'hm';var to=/Okuma$/.test(t)?'lib':(g&&g!='hm'?'hm':'');if(!to)return 0;w.postMessage({akgo:to},'*');return 1}catch(e){return 0}}
-function hook(){var o=window.showPage;if(!o||o.__eaBk)return;var f=function(){var before=act();var r=o.apply(this,arguments);var after=act();if(!popping&&after!=before){ST.push(before);if(ST.length>50)ST.shift()}if(after=='dashboard')ST=[];guard();return r};f.__eaBk=1;window.showPage=f}
+function hook(){var o=window.showPage;if(!o||o.__eaBk)return;var f=function(){var before=act();var r=o.apply(this,arguments);var after=act();if(!popping&&after!=before){ST.push(before);if(ST.length>60)ST.shift()}if(after=='dashboard')ST=[];return r};f.__eaBk=1;window.showPage=f}
 hook();setInterval(hook,1000);
 function go(pg){popping=1;try{window.showPage(pg)}catch(x){}popping=0}
+function exitBox(){var d=document.getElementById('eaExit');if(!d){d=document.createElement('div');d.id='eaExit';d.innerHTML='<div class="ex-b" role="dialog" aria-modal="true"><div class="ex-i"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg></div><h4>Uygulamadan çıkılsın mı?</h4><p>Çıkmak için geri tuşuna <b>bir kez daha</b> bas.</p><button type="button" data-nosfx>Uygulamada kal</button></div>';document.body.appendChild(d);d.querySelector('button').onclick=stay;d.onclick=function(e){if(e.target===d)stay()}}return d}
+function stay(){leaving=0;var d=document.getElementById('eaExit');if(d)d.classList.remove('on');topUp()}
 window.addEventListener('popstate',function(e){
 var was=top;top=e.state;
-if(was&&(was.eaChat||was.eaSub||was.eaBilge)){setTimeout(guard,30);return}
-if(e.state&&(e.state.eaChat||e.state.eaSub||e.state.eaBilge))return;
-if(closeOv()||akBack()){guard();return}
+if(leaving)return;
+if(own(was)||own(e.state))return;
+if(closeOv()||akBack())return;
 var c=act(),prev=null;while(ST.length){var q=ST.pop();if(q&&q!=c&&document.getElementById('page-'+q)){prev=q;break}}
 if(!prev&&c!='dashboard')prev='dashboard';
-if(prev){go(prev);guard();return}
-var n=Date.now();if(n-exitAt<2500){leaving=1;try{history.back()}catch(x){}setTimeout(function(){leaving=0},1500);return}
-exitAt=n;try{window.toast&&window.toast('Çıkmak için tekrar geri tuşuna basın')}catch(x){}guard()});
-document.addEventListener('click',guard,true);
-guard();
+if(prev){go(prev);return}
+leaving=1;var k=(e.state&&e.state.eaG)||0;if(k>0){try{history.go(-k)}catch(x){}}
+setTimeout(function(){exitBox().classList.add('on')},30)});
 })();</script>
 <style id="eaFxTapCss">html body #thPop #fxTap{display:flex!important;align-items:center;gap:10px;width:100%;min-height:48px;margin:0!important;padding:0 12px!important;border:1px solid #ffffff0d!important;border-radius:14px!important;background:#ffffff06!important;color:#e7e1d8!important;font-size:13.5px!important;font-weight:600}
 html body #thPop #fxTap svg{opacity:.8}
