@@ -63,8 +63,11 @@ Findings from the code (for the implementation):
 ## Kullanım kılavuzu (her değişiklikte güncelle)
 
 The user asked (16.12.2026): every new feature or change must also update the
-user guide. Source: `kilavuz/kilavuz.html` (Turkish, A4 print CSS). After
-editing it run `node kilavuz/olustur.js`: it rebuilds
+user guide text in `kilavuz/kilavuz.html` (Turkish, A4 print CSS).
+Update (19.12.2026): do NOT rebuild the PDF on every change. Edit the HTML
+each time and add 1 to the number in `kilavuz/bekleyen.txt`; when it reaches
+10, run the rebuild below, reset the file to 0 and tell the user the PDF was
+refreshed. Rebuild: run `node kilavuz/olustur.js`: it rebuilds
 `kilavuz/Enesler_Akademi_Kullanim_Kilavuzu.pdf`, the page images
 `kilavuz/sNN.webp` and `kilavuz/sayfalar.json` (page count; the in-app viewer
 reads it). Commit them together with the feature.
