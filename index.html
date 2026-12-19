@@ -7977,4 +7977,11 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
 function nuri(){try{if(localStorage.getItem('enesler_nuri')=='1')localStorage.setItem('enesler_nuri','0');localStorage.removeItem('enesler_nuri_pos')}catch(e){}var n=document.getElementById('nuri');if(!n)return;if(n.hidden)n.hidden=false;if(n.style.left||n.style.top){n.style.left='';n.style.top='';n.style.right='';n.style.bottom=''}}
 document.addEventListener('pointerup',function(){setTimeout(nuri,30)},true);
 setInterval(function(){ensure();nuri()},1000);ensure();nuri()})();</script>
+<style id="eaNavReorgCss">
+html body .sidebar .userbox{display:none!important}
+html body .sidebar .navlabel.ea-kesif,html body .sidebar nav.nav.ea-kesif{display:none!important}
+html body .sidebar .navlabel.ea-ar{color:#e11d2a!important;letter-spacing:.14em}
+html body .sidebar .nav a[data-page="profil"],html body .sidebar .nav a[data-page="profil"]+.ns-sub{display:none!important}
+</style>
+<script id="eaNavReorg">(function(){function run(){try{var sb=document.getElementById('sidebar');if(!sb)return;var L=sb.querySelectorAll('.navlabel'),ar=null,ke=null;L.forEach(function(l){var t=(l.textContent||'').trim().toLocaleUpperCase('tr');if(t.indexOf('ARAPÇA AKADEM')===0)ar=l;if(t.indexOf('KEŞİF')===0)ke=l});if(ar){ar.classList.add('ea-ar');var an=ar.nextElementSibling;var g=sb.querySelector('.nav a[data-page="oyunlar"]');if(an&&an.tagName=='NAV'&&g&&g.parentNode!==an){var sub=g.nextElementSibling&&g.nextElementSibling.classList.contains('ns-sub')?g.nextElementSibling:null;an.appendChild(g);if(sub)an.appendChild(sub)}}if(ke){ke.classList.add('ea-kesif');var kn=ke.nextElementSibling;if(kn&&kn.tagName=='NAV')kn.classList.add('ea-kesif')}}catch(e){}}run();document.addEventListener('DOMContentLoaded',run);setInterval(run,1500)})();</script>
 </body></html>
