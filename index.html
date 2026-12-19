@@ -8592,4 +8592,29 @@ html[data-tema=beyaz] #v3U .au-c.tch{color:#0369a1}html[data-tema=beyaz] #v3U .a
 </style>
 <script id="auJs">document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('#v3U .au-h');if(!h)return;var r=h.parentNode,o=!r.classList.contains('open');r.classList.toggle('open',o);h.setAttribute('aria-expanded',o)});</script>
 <style id="akTrim">html body #page-akademi #akTabs{display:none!important}</style>
+<style id="auPgCss">
+html body #v3U .au-r.au-off{display:none!important}
+html body #v3U>#v3More{display:none!important}
+#auPg{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0 0}
+#auPg[hidden]{display:none}
+#auPg button{all:unset;box-sizing:border-box;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;cursor:pointer;border:1px solid var(--line,#ffffff24);color:var(--ink,#fff);transition:background .15s}
+#auPg button:hover:not([disabled]){background:color-mix(in srgb,var(--ink,#fff) 8%,transparent)}
+#auPg button[disabled]{opacity:.3;cursor:default}
+#auPg button:focus-visible{outline:2px solid var(--ink,#fff);outline-offset:2px}
+#auPg span{min-width:110px;text-align:center;font-size:13px;opacity:.8;font-variant-numeric:tabular-nums}
+</style>
+<script id="auPgJs">(function(){var PS=5,pg=0,lastN=0,lastFirst='',busy=false;
+function rows(){var L=document.getElementById('v3U');return L?[].slice.call(L.querySelectorAll(':scope>.au-r')):[]}
+function more(){return document.getElementById('v3More')}
+function total(n){var c=document.getElementById('v3Cnt'),m=c&&(c.textContent||'').replace(/\./g,'').match(/(\d+)\s*sonuç/);return m?Math.max(n,+m[1]):n}
+function bar(){var L=document.getElementById('v3U');if(!L)return null;var b=document.getElementById('auPg');if(!b){b=document.createElement('div');b.id='auPg';b.innerHTML='<button type="button" data-p="-1" aria-label="Önceki 5 kişi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button><span></span><button type="button" data-p="1" aria-label="Sonraki 5 kişi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>';
+b.onclick=function(e){var x=e.target.closest('[data-p]');if(!x||x.disabled)return;var d=+x.dataset.p,R=rows();if(d>0&&(pg+1)*PS>=R.length){var m=more();if(m&&!busy){busy=true;pg++;m.click();setTimeout(function(){busy=false},4000)}return}pg=Math.max(0,pg+d);show()}}
+if(b.previousElementSibling!==L)L.after(b);return b}
+function show(){var R=rows(),b=bar();if(!b)return;var n=R.length,T=total(n),pages=Math.max(1,Math.ceil(T/PS));if(pg*PS>=n&&!busy)pg=Math.max(0,Math.ceil(n/PS)-1);
+R.forEach(function(r,i){var on=i>=pg*PS&&i<(pg+1)*PS;r.classList.toggle('au-off',!on);if(!on)r.classList.remove('open')});
+b.hidden=T<=PS;var a=pg*PS+1,z=Math.min((pg+1)*PS,n);b.querySelector('span').textContent=n?a+'–'+z+' / '+T:'';b.querySelector('[data-p="-1"]').disabled=pg==0;b.querySelector('[data-p="1"]').disabled=!((pg+1)*PS<n||more())}
+function chk(){var R=rows(),f=R[0]?R[0].textContent:'';if(R.length<lastN||f!==lastFirst){if(!busy)pg=0}else if(R.length>lastN)busy=false;lastN=R.length;lastFirst=f;show()}
+var mo=null;function hook(){var L=document.getElementById('v3U');if(!L||L.__auPg)return;L.__auPg=1;mo=new MutationObserver(function(){chk()});mo.observe(L,{childList:true});chk()}
+var sx=0,sy=0;document.addEventListener('touchstart',function(e){var L=e.target.closest&&e.target.closest('#v3U');if(!L){sx=0;return}sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});document.addEventListener('touchend',function(e){if(!sx)return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=0;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.5)return;var b=document.querySelector('#auPg [data-p="'+(dx<0?1:-1)+'"]');if(b&&!b.disabled)b.click()},{passive:true});
+setInterval(hook,1000);hook()})();</script>
 </body></html>
