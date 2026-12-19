@@ -579,7 +579,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
 </section>
  <!-- PORTFOLIO -->
  <section class="page" id="page-portfolio">
-  <div class="page-head"><div><div class="eyebrow">ÖĞRENCİ GELİŞİM DOSYASI</div><h1>Kişisel Portfolyom</h1><p class="sub">Bu tarayıcıda kaydettiğin çalışmalar, kelimeler, ezberler, sınavlar, projeler, hedefler ve öğretmen notları burada toplanır.</p></div><button class="btn" onclick="exportPortfolio()"><svg class=ic><use href=#i-download></use></svg> Portfolyoyu dışa aktar</button></div>
+  <div class="page-head"><div><div class="eyebrow">ÖĞRENCİ GELİŞİM DOSYASI</div><h1>Kişisel Portfolyom</h1><p class="sub">Kaydettiğin çalışmalar, kelimeler, ezberler ve sınavlar burada toplanır.</p></div><button class="btn" onclick="exportPortfolio()"><svg class=ic><use href=#i-download></use></svg> Portfolyoyu dışa aktar</button></div>
   <div class="grid g4" id="portfolioStats"></div>
   <div class="grid g2" style="margin-top:15px">
    <div class="card"><h3>Öğrenme özeti</h3><div id="portfolioSummary" class="list"></div></div>
@@ -587,9 +587,9 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
    <div class="card"><h3>Kur'an çalışmaları</h3><div id="portfolioQuran" class="list"></div></div>
    <div class="card"><h3>Arapça çalışmaları</h3><div id="portfolioArabic" class="list"></div></div>
    <div class="card"><h3>Sınavlar ve yarışmalar</h3><div id="portfolioQuizzes" class="list"></div></div>
-   <div class="card"><h3>Projeler ve öğretmen geri bildirimi</h3><div id="portfolioProjects" class="list"></div></div>
+   <div hidden><div id="portfolioProjects"></div></div>
   </div>
-  <div class="card" style="margin-top:15px"><div class="row"><h3>Tüm etkinlik geçmişi</h3><button class="btn light small" onclick="printPortfolio()">Yazdır / PDF</button></div><div style="overflow:auto"><table class="table"><thead><tr><th>Tarih</th><th>Alan</th><th>Etkinlik</th><th>Sonuç / Not</th></tr></thead><tbody id="allActivities"></tbody></table></div></div>
+  <div hidden><table><tbody id="allActivities"></tbody></table></div>
  </section>
  <!-- GUIDANCE -->
  <section class="page" id="page-rehberlik">
@@ -1119,9 +1119,9 @@ const aw=document.getElementById('arStatWords');if(aw)aw.textContent=data.vocab.
 }
 function renderPortfolio(){
 if(!document.getElementById('portfolioStats'))return;
-let stats=[['Etkinlik',data.activities.length],['Kelime',data.vocab.length],['Ezber',data.memorization.length],['Proje',data.projects.length]];
+let stats=[['Toplam puan',totalPoints()],['Kelime',data.vocab.length],['Ezber',data.memorization.length],['Sınav',(data.quizzes||[]).length]];
 portfolioStats.innerHTML=stats.map(x=>`<div class="card"><div class="metric">${x[1]}</div><div class="metric-label">${x[0]}</div></div>`).join('');
-portfolioSummary.innerHTML=[['Toplam puan (site + akademi)',totalPoints()],['Site çalışma puanı (rehberlik, kelime, ezber, sınav, dil bilgisi)',data.points],['Akademi puanı (metin, kelime, test, Kur\'an)',akPoints()],['Günlük değerlendirme',data.reflections.length],['Öğretmen geri bildirimi',data.teachers.length],['Ders notu',data.arabicNotes.length],['Meal/tefsir notu',data.tafsir.length]].map(x=>`<div class="list-item"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');
+portfolioSummary.innerHTML=[['Toplam puan (site + akademi)',totalPoints()],['Site çalışma puanı (kelime, ezber, sınav, dil bilgisi)',data.points],['Akademi puanı (metin, kelime, test, Kur\'an)',akPoints()],['Ders notu',data.arabicNotes.length],['Meal/tefsir notu',data.tafsir.length]].map(x=>`<div class="list-item"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');
 portfolioGoals.innerHTML=data.goals.length?data.goals.map((g,i)=>`<div class="list-item"><span>${esc(g.text)}<small>${esc(g.area)} · ${esc(g.date||'Tarih yok')}</small></span><button class="btn ${g.done?'soft':'light'} small" onclick="toggleGoal(${i})">${g.done?'Tamamlandı':'Hedef'}</button></div>`).join(''):'<div class="empty">Henüz hedef yok.</div>';
 portfolioQuran.innerHTML=[...data.memorization.map(x=>({t:x.surah+' '+x.ayah,d:x.status})),...data.tafsir.map(x=>({t:x.ref,d:'Meal/tefsir notu'})),...data.activities.filter(x=>x.area==='Kur’an').map(x=>({t:x.title,d:x.result}))].slice(0,12).map(x=>`<div class="list-item"><span>${esc(x.t)}</span><b>${esc(x.d)}</b></div>`).join('')||'<div class="empty">Henüz Kur’an çalışması yok.</div>';
 portfolioArabic.innerHTML=[...data.vocab.map(x=>({t:x.ar+' — '+x.meaning,d:'Kelime'})),...data.arabicNotes.map(x=>({t:x.title,d:'Ders notu'})),...data.activities.filter(x=>x.area==='Arapça').map(x=>({t:x.title,d:x.result}))].slice(0,12).map(x=>`<div class="list-item"><span>${esc(x.t)}</span><b>${esc(x.d)}</b></div>`).join('')||'<div class="empty">Henüz Arapça çalışması yok.</div>';
@@ -3174,7 +3174,7 @@ var TVH=[
  var head=pf.querySelector('.page-head'),main=wrapKids(pf,true),lb=wrapKids(L,false),sn=wrapKids(S,false),pr=wrapKids(P,false);fix(lb);fix(sn);fix(pr);
  var pn={portfolyo:main,liderlik:lb,sinav:sn,projeler:pr};
  var d=document.createElement('div');d.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px';
- var items=[['portfolyo','Portfolyom'],['liderlik','Liderlik Tablosu'],['sinav','Sınav ve Yarışmalar'],['projeler','Projelerim']];
+ var items=[['portfolyo','Portfolyom'],['liderlik','Liderlik Tablosu'],['sinav','Sınav ve Yarışmalar']];
  d.innerHTML=items.map(function(t,i){return '<button type="button" class="btn small'+(i?' light':'')+'" data-sub="'+t[0]+'">'+t[1]+'</button>'}).join('');
  window.portTab=function(k){Object.keys(pn).forEach(function(x){pn[x].hidden=x!=k});d.querySelectorAll('[data-sub]').forEach(function(x){x.classList.toggle('light',x.dataset.sub!=k)});
   try{if(k=='liderlik'&&window.renderLB)renderLB();if(k=='sinav'&&!quizStarted)startQuiz();if(k=='portfolyo'&&window.renderPortfolio)renderPortfolio()}catch(e){}};
@@ -3182,7 +3182,7 @@ var TVH=[
  head.after(d);Object.keys(pn).forEach(function(k){pf.appendChild(pn[k])});window.portTab('portfolyo');
  var o=window.showPage;
  window.showPage=function(id){
-  if(id==='liderlik'||id==='sinav'||id==='projeler'){o('portfolio');window.portTab(id);return}
+  if(id==='projeler'){return o('portfolio')}if(id==='liderlik'||id==='sinav'){o('portfolio');window.portTab(id);return}
   var r=o.apply(this,arguments);if(id==='portfolio')window.portTab('portfolyo');return r};
  var h=(location.hash||'').replace('#','');if(h==='liderlik'||h==='sinav'||h==='projeler')showPage(h);
 }catch(e){console.log('move2 patch',e)}})();
@@ -7778,6 +7778,7 @@ html body .login .login-box{background:#070707!important}
 <script id="eaNoReh">(function(){function w(){if(typeof window.showPage!='function'||window.showPage.__nr)return setTimeout(w,300);var o=window.showPage;var f=function(id){if(id==='rehberlik')id='dashboard';return o.apply(this,[id].concat([].slice.call(arguments,1)))};f.__nr=1;for(var k in o)try{f[k]=o[k]}catch(e){}window.showPage=f;if(location.hash=='#rehberlik')f('dashboard')}w()})();</script>
 <style id="eaNoRehCss">@media (min-width:761px){#page-portfolio .grid.g2:has(#portfolioGoals)>.card:last-of-type{grid-column:1/-1}}html body .topbar .tbrand{cursor:pointer;pointer-events:auto!important;-webkit-tap-highlight-color:transparent}html body .topbar .tbrand *{pointer-events:none}.topbar .tbrand:active{opacity:.7}#page-dashboard .grid.g2:has(#dashPlan)>.card{grid-column:1/-1}@media (min-width:761px){#page-dashboard .grid.g3:not(:has(>.card:nth-of-type(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}}#page-rehberlik,.nav a[data-page="rehberlik"],#mvReh{display:none!important}</style>
 <style id="dtCss">
+#page-projeler,[data-sub="projeler"],.nav a[data-page="projeler"]{display:none!important}
 #thPop .icst{display:none!important}
 #page-dashboard>.grid.g4,#page-dashboard>.grid.g2:has(#dashActivity),#page-dashboard #mvAk,#page-dashboard>.bridge,#page-dashboard .quran-banner,#page-dashboard #mzDash{display:none!important}
 #dtCard,#dtCardA{position:relative;overflow:hidden;padding:22px 22px 20px!important;border-radius:22px!important;background:radial-gradient(90% 120% at 100% 0,#8e10102e,transparent 60%),linear-gradient(180deg,#141214,#0c0b0c)!important;border:1px solid #e8c97926!important}
