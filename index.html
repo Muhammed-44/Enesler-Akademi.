@@ -949,7 +949,7 @@ function save(){localStorage.setItem(KEY,JSON.stringify(data));refreshAll()}
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2400)}
 const titles={dashboard:'Genel Bakış',portfolio:'Kişisel Portfolyo',rehberlik:'Rehberlik ve Takip',mushaf:'Kur’an Okuma Alanı',kelime:'Kelime Kelime İnceleme',tecvid:'Tecvid Öğreniyorum',ezber:'Ezber ve Tekrar Takibi',dinleme:'Dinleme ve Mahreç',tefsir:'Meal ve Tefsir Notları',arapca:'Arapça Dersleri',hikaye:'Hikâye ve Metinler',gramer:'Sarf ve Nahiv',kelimebankasi:'Kelime Bankam',sinav:'Sınav ve Yarışmalar',projeler:'Projelerim',kudus:'Kudüs’ü Tanı',asistan:'Öğrenme Asistanı',profil:'Profil ve Ayarlar',uygulama:'Mobil Uygulama (APK)',kaydir:'Kaydır Oyunu'};
-function showPage(id){if(['hikaye','gramer','kelimebankasi','dilbilgisi'].indexOf(id)>-1)id='dashboard';document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));let page=document.getElementById('page-'+id);if(!page)return;page.classList.add('active');document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===id));document.getElementById('crumb').textContent=(titles[id]||'')+' / '+(window.ROLE=='teacher'?'Öğretmen paneli':'Öğrenci paneli');document.getElementById('sidebar').classList.remove('open');if(id==='sinav'&&!quizStarted)startQuiz();if(id==='kelimebankasi')renderVocab();if(id==='portfolio')renderPortfolio();if(id==='ogretmen'&&window.renderTeacher)renderTeacher();if(id==='kudus'){}window.location.hash=id}
+function showPage(id){if(['hikaye','gramer','kelimebankasi','dilbilgisi'].indexOf(id)>-1)id='dashboard';document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));let page=document.getElementById('page-'+id);if(!page)return;page.classList.add('active');document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===id));document.getElementById('crumb').textContent=(titles[id]||'')+' / '+(window.ROLE=='teacher'?'Öğretmen paneli':'Öğrenci paneli');document.getElementById('sidebar').classList.remove('open');if(id==='sinav'&&!quizStarted)startQuiz();if(id==='kelimebankasi')renderVocab();if(id==='portfolio')renderPortfolio();if(id==='ogretmen'&&window.renderTeacher)renderTeacher();if(id==='kudus'){}try{history.replaceState(history.state,'','#'+id)}catch(e){window.location.hash=id}}
 function toggleMenu(){document.getElementById('sidebar').classList.toggle('open')}document.addEventListener('keydown',function(e){if(e.key=='Escape')document.getElementById('sidebar').classList.remove('open')});
 document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.page)}));
 function logActivity(area,title,result){data.activities.unshift({date:new Date().toLocaleString('tr-TR'),area,title,result});data.points+=5;save();toast('Çalışman portfolyona kaydedildi (+5 puan)')}
@@ -8089,10 +8089,11 @@ html body #kdCard .kd-cnt i{font-style:normal;color:#a8915c;font-weight:600}
 html[data-tema=beyaz] body #kdCard .kd-cnt{color:#8a6414;background:linear-gradient(135deg,#fff7e3,#fbe9bf);border-color:#e3c27a}
 </style>
 <script id="eaBackNav">(function(){
-var top=history.state,popping=0;
+var top=history.state,popping=0,ST=[],exitAt=0,leaving=0;
 function act(){var a=document.querySelector('.page.active');return a?a.id.replace('page-',''):'dashboard'}
 var ps=history.pushState;history.pushState=function(st){top=st;return ps.apply(history,arguments)};
-setInterval(function(){top=history.state},400);
+function guard(){if(leaving)return;var s=history.state;if(s&&(s.eaG||s.eaChat||s.eaSub||s.eaBilge))return;try{history.pushState({eaG:1},'')}catch(e){}}
+setInterval(function(){top=history.state;guard()},400);
 function vis(e){if(!e||e.hidden)return false;var c=getComputedStyle(e);return c.display!='none'&&c.visibility!='hidden'}
 function btn(r,re){return [].slice.call(r.querySelectorAll('button')).filter(function(q){return re.test(q.textContent)})[0]}
 function closeOv(){
@@ -8103,18 +8104,21 @@ var pm=document.getElementById('pmenu');if(pm&&!pm.hidden){pm.hidden=true;return
 var tp=document.getElementById('thPop');if(tp&&tp.classList.contains('open')){tp.classList.remove('open');return 1}
 var sb=document.getElementById('sidebar');if(sb&&sb.classList.contains('open')){sb.classList.remove('open');sb.style.transform='';return 1}
 return 0}
-function anyOv(){var pm=document.getElementById('pmenu'),tp=document.getElementById('thPop'),sb=document.getElementById('sidebar');return !!((pm&&!pm.hidden)||(tp&&tp.classList.contains('open'))||(sb&&sb.classList.contains('open'))||document.querySelector('.modal.open,.ea-psh,.ea-crop'))}
-function akBack(){try{var w=document.getElementById('akFrame').contentWindow,d=w.document;var t=(d.querySelector('#pt')||{}).textContent||'';var o=d.querySelector('nav button.on');var g=o?o.dataset.go:'hm';var to=/Okuma$/.test(t)?'lib':(g&&g!='hm'?'hm':'');if(!to)return 0;w.postMessage({akgo:to},'*');return 1}catch(e){return 0}}
-var wasOv=0;setInterval(function(){var o=anyOv();if(o&&!wasOv&&!(top&&top.eaOv)){try{history.pushState({eaOv:1},'')}catch(e){}}wasOv=o},250);
+function akBack(){try{if(act()!='akademi')return 0;var w=document.getElementById('akFrame').contentWindow,d=w.document;var t=(d.querySelector('#pt')||{}).textContent||'';var o=d.querySelector('nav button.on');var g=o?o.dataset.go:'hm';var to=/Okuma$/.test(t)?'lib':(g&&g!='hm'?'hm':'');if(!to)return 0;w.postMessage({akgo:to},'*');return 1}catch(e){return 0}}
+function hook(){var o=window.showPage;if(!o||o.__eaBk)return;var f=function(){var before=act();var r=o.apply(this,arguments);var after=act();if(!popping&&after!=before){ST.push(before);if(ST.length>50)ST.shift()}if(after=='dashboard')ST=[];guard();return r};f.__eaBk=1;window.showPage=f}
+hook();setInterval(hook,1000);
+function go(pg){popping=1;try{window.showPage(pg)}catch(x){}popping=0}
 window.addEventListener('popstate',function(e){
 var was=top;top=e.state;
-if(was&&(was.eaChat||was.eaSub||was.eaBilge))return;
-if(closeOv()){wasOv=0;return}
-var c=act(),hp=(location.hash||'').slice(1);
-if(c=='akademi'&&hp!='akademi'&&akBack()){try{ps.call(history,{eaAk:1},'','#akademi');top={eaAk:1}}catch(x){}return}
-if(hp&&hp!=c&&document.getElementById('page-'+hp)){popping=1;try{window.showPage(hp)}catch(x){}popping=0;return}
-if(!hp&&c!='dashboard'){popping=1;try{window.showPage('dashboard')}catch(x){}popping=0;return}
-if(was&&was.eaOv&&hp==c){try{history.back()}catch(x){}}
-});
+if(was&&(was.eaChat||was.eaSub||was.eaBilge)){setTimeout(guard,30);return}
+if(e.state&&(e.state.eaChat||e.state.eaSub||e.state.eaBilge))return;
+if(closeOv()||akBack()){guard();return}
+var c=act(),prev=null;while(ST.length){var q=ST.pop();if(q&&q!=c&&document.getElementById('page-'+q)){prev=q;break}}
+if(!prev&&c!='dashboard')prev='dashboard';
+if(prev){go(prev);guard();return}
+var n=Date.now();if(n-exitAt<2500){leaving=1;try{history.back()}catch(x){}setTimeout(function(){leaving=0},1500);return}
+exitAt=n;try{window.toast&&window.toast('Çıkmak için tekrar geri tuşuna basın')}catch(x){}guard()});
+document.addEventListener('click',guard,true);
+guard();
 })();</script>
 </body></html>
