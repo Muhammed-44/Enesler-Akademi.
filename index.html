@@ -2671,7 +2671,7 @@ function vdef(dt,el,s){
 /* ---------- Döngü ve tema bağlantısı ---------- */
 var ENG={varsayilan:vdef,ates:fire,elektrik:elec,mavi:stars,gunbatimi:leaves,zumrut:flies,mor:motes,turkuaz:bubbles,seker:sprinkles};
 var th,el=0,last=0,ST={},unlocked=false,anim=true;try{anim=localStorage.getItem('enesler_fxanim2')==='1'}catch(e){}
-function loop(ts){requestAnimationFrame(loop);if(ts-last<32)return;var dt=Math.min(.05,(ts-last)/1000||0);last=ts;x.clearRect(0,0,W,H);if(!anim){cv.style.display='none';return}cv.style.display='';el+=dt;x.globalAlpha=1;x.globalCompositeOperation='source-over';var E=ENG[th];if(E)E(dt,el,ST)}
+var fxBlank=false;function loop(ts){requestAnimationFrame(loop);if(ts-last<32)return;var dt=Math.min(.05,(ts-last)/1000||0);last=ts;var E=ENG[th];if(!anim||!E||document.hidden){if(!fxBlank){x.clearRect(0,0,W,H);fxBlank=true}if(!anim&&cv.style.display!=='none')cv.style.display='none';return}fxBlank=false;x.clearRect(0,0,W,H);if(cv.style.display)cv.style.display='';el+=dt;x.globalAlpha=1;x.globalCompositeOperation='source-over';E(dt,el,ST)}
 function setTheme(n,play){th=n;var aS=null,sS=null;try{aS=localStorage.getItem('enesler_fxanim2');sS=localStorage.getItem('enesler_fxsnd2')}catch(e){}if(aS===null)anim=(n==='elektrik');if(sS===null)snd=(n==='elektrik');FD=R()<.5?1:-1;ST={d:FD};el=0;if(play&&anim&&snd&&S[n]&&ac()){unlocked=true;PN.pan.cancelScheduledValues(0);PN.pan.value=0;S[n](AC.currentTime+.05)}}
 var o=ENT.apply;ENT.apply=function(){var p=ENT.cur();o.apply(this,arguments);if(ENT.cur()!==p)setTheme(ENT.cur(),true)};
 setTheme(ENT.cur(),false);requestAnimationFrame(loop);
@@ -4162,23 +4162,9 @@ setup();
   g.style.display='';g.style.left=cs.left;g.style.top=cs.top;g.style.width=cs.width;g.style.height=cs.height;
   g.style.webkitMaskImage=im;g.style.maskImage=im}
  function frames(){return document.querySelectorAll('.fr,.nf')}
- function vis(el){var r=el.getBoundingClientRect();return r.width>0&&r.bottom>-60&&r.top<innerHeight+60}
- var t0=performance.now();
- function loop(now){
-  if(!document.hidden){
-   var idle=Date.now()-lastIn>2500,t=(now-t0)/1000;
-   var ix=idle?Math.sin(t*.7)*.45:tx,iy=idle?Math.cos(t*.55)*.35:ty;
-   cx+=(ix-cx)*.08;cy+=(iy-cy)*.08;
-   var ry=cx*16,rx=-cy*14,par=3.2,gx=50+cx*38,gy=40+cy*34;
-   frames().forEach(function(el){if(!vis(el))return;
-    if(!el.classList.contains('ea3d'))el.classList.add('ea3d');
-    var s=el.style;s.setProperty('--ea-rx',rx.toFixed(2)+'deg');s.setProperty('--ea-ry',ry.toFixed(2)+'deg');
-    s.setProperty('--ea-tx',(cx*par).toFixed(2)+'px');s.setProperty('--ea-ty',(cy*par).toFixed(2)+'px');
-    s.setProperty('--ea-sx',(-cx*4).toFixed(2)+'px');s.setProperty('--ea-sy',(3-cy*3).toFixed(2)+'px');
-    s.setProperty('--ea-gx',gx.toFixed(1)+'%');s.setProperty('--ea-gy',gy.toFixed(1)+'%');
-    if(el.classList.contains('fr'))glare(el)})}
-  requestAnimationFrame(loop)}
- if(!RM)requestAnimationFrame(loop);
+var COARSE=matchMedia('(pointer:coarse)').matches,FL=[],flT=0,scT=0,lastW={};addEventListener('scroll',function(){scT=performance.now()},{passive:true,capture:true});
+function refresh(){FL=[];frames().forEach(function(el){var r=el.getBoundingClientRect();if(r.width>0&&r.bottom>-60&&r.top<innerHeight+60)FL.push(el)})}
+var t0=performance.now(),settled=false; function loop(now){ if(!document.hidden&&now-scT>180){ var idle=Date.now()-lastIn>2500,t=(now-t0)/1000; var ix,iy;if(idle&&!COARSE&&!gyro){ix=0;iy=0}else{ix=idle?Math.sin(t*.7)*.45:tx;iy=idle?Math.cos(t*.55)*.35:ty} var ncx=cx+(ix-cx)*.08,ncy=cy+(iy-cy)*.08; var moving=Math.abs(ncx-cx)>.0015||Math.abs(ncy-cy)>.0015;cx=ncx;cy=ncy; if(now-flT>500){flT=now;refresh();settled=false} if(moving||!settled){settled=!moving; var ry=cx*16,rx=-cy*14,par=3.2,gx=50+cx*38,gy=40+cy*34; FL.forEach(function(el){ if(!el.isConnected)return; if(!el.classList.contains('ea3d'))el.classList.add('ea3d'); var s=el.style;s.setProperty('--ea-rx',rx.toFixed(2)+'deg');s.setProperty('--ea-ry',ry.toFixed(2)+'deg'); s.setProperty('--ea-tx',(cx*par).toFixed(2)+'px');s.setProperty('--ea-ty',(cy*par).toFixed(2)+'px'); s.setProperty('--ea-sx',(-cx*4).toFixed(2)+'px');s.setProperty('--ea-sy',(3-cy*3).toFixed(2)+'px'); s.setProperty('--ea-gx',gx.toFixed(1)+'%');s.setProperty('--ea-gy',gy.toFixed(1)+'%'); if(el.classList.contains('fr'))glare(el)})}} requestAnimationFrame(loop)} if(!RM)requestAnimationFrame(loop);
 
  /* =============== BİLGE: ANAHTAR KARTI =============== */
  function key(){try{return localStorage.getItem('enesler_gemini')||''}catch(e){return ''}}
@@ -8066,4 +8052,13 @@ html body #bgSet .bgs{background-attachment:scroll!important}
 </style>
 <script id="eaSmoothPcJs">(function(){var mq=matchMedia('(min-width:761px)'),busy=0;function apply(){if(busy)return;busy=1;var h=document.documentElement,b=document.body;if(!b){busy=0;return}var L=document.getElementById('eaBgLayer');if(!mq.matches){h.classList.remove('ea-bgl');if(L)L.remove();h.style.backgroundColor='';busy=0;return}h.classList.remove('ea-bgl');var c=getComputedStyle(b),bi=c.backgroundImage,bc=c.backgroundColor;if(!L){L=document.createElement('div');L.id='eaBgLayer';L.setAttribute('aria-hidden','true');b.insertBefore(L,b.firstChild)}L.style.backgroundImage=bi;L.style.backgroundColor=bc;L.style.backgroundSize=c.backgroundSize;L.style.backgroundPosition=c.backgroundPosition;L.style.backgroundRepeat=c.backgroundRepeat;h.style.backgroundColor=(bc&&bc!=='rgba(0, 0, 0, 0)')?bc:'';h.classList.add('ea-bgl');busy=0}
 function go(){try{apply()}catch(e){busy=0}}if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);addEventListener('load',go);mq.addEventListener?mq.addEventListener('change',go):mq.addListener(go);new MutationObserver(function(){setTimeout(go,30)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-tema']})})();</script>
+<style id="eaPcCalm">
+@media (hover:hover) and (pointer:fine){
+html body #nuri .eye,html body #nuri .arm,html body #nuriGo{animation:none!important}
+html body #nuri:hover #nuriGo{animation:nz 2.4s ease-in-out infinite!important}
+html body #nuri:hover .eye{animation:nb 4s infinite!important}
+html body #nuri:hover .arm{animation:nw 1.2s ease-in-out infinite!important}
+html[data-tema=varsayilan] body :is(.welcome,.quran-banner,.login-art){animation:none!important;background-position:135% 0,0 0,0 0!important}
+}
+</style>
 </body></html>
