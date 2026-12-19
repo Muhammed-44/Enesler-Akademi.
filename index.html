@@ -6285,7 +6285,7 @@ function plans(opt){opt=opt||{};var o=$('eaPlans');if(o)o.remove();o=document.cr
  o.innerHTML='<div class="pp-box">'+(opt.force?'':'<button type="button" class="pp-x" aria-label="Kapat">×</button>')+
  '<div class="pp-head"><h2>'+(opt.why?'Bu özellik Pro\'ya özel':'Planını seç')+'</h2><p>'+(opt.why?E(opt.why)+' Pro üyelikle açılır.':'Enesler Akademi\'yi ücretsiz kullanabilir ya da Pro ile her şeyi açabilirsin.')+'</p></div>'+
  '<div id="ppCards" class="pp-cards">'+
- '<div class="pp-card"><h3>Ücretsiz Plan</h3><div class="pp-price"><b>0 TL</b></div><ul>'+li('Her seviyeden 1 diyalog (6 diyalog)')+li('Kaydır ve Hafıza Kartları oyunları')+li('Varsayılan ve Beyaz tema')+li('Temel kelime bankası')+li('Elif Ba, Kur\'an ve Tecvid')+li('Bilge: günde 40 soru')+li('Sohbet: günde 50 mesaj, mesaj başına 10.000 karakter')+li('Günde 10 dosya')+'</ul><button type="button" class="pp-btn ghost" id="ppFree">'+(PL.pro?'Kapat':'Free planda kal')+'</button></div>'+
+ '<div class="pp-card"><h3>Ücretsiz Plan</h3><div class="pp-price"><b>0 TL</b></div><ul>'+li('Her seviyeden 1 diyalog (6 diyalog)')+li('Kaydır ve Hafıza Kartları oyunları')+li('Koyu ve Açık tema')+li('Temel kelime bankası')+li('Elif Ba, Kur\'an ve Tecvid')+li('Bilge: günde 40 soru')+li('Sohbet: günde 50 mesaj, mesaj başına 10.000 karakter')+li('Günde 10 dosya')+'</ul><button type="button" class="pp-btn ghost" id="ppFree">'+(PL.pro?'Kapat':'Free planda kal')+'</button></div>'+
  '<div class="pp-card pro"><span class="pp-pop">En Popüler</span><h3>Pro Plan</h3><div class="pp-price"><b>29,99 TL</b><small> / ay</small></div><div class="pp-year">Yıllık 299,99 TL (%16,6 Tasarruf)</div><ul>'+li('92 diyaloğun tamamı')+li('Puan Çarkı ve Tabu dahil bütün oyunlar')+li('Bütün temalar')+li('Her gün +30 bonus puan')+li('Bilge: günde 60 soru')+li('Sınırsız sohbet mesajı, mesaj başına 50.000 karakter')+li('Günde 45 dosya')+li('Akıllı kelime tekrarı',1)+'</ul><button type="button" class="pp-btn" id="ppPro">'+(PL.pro?'Süreyi uzat (kod gir)':'Pro plana geç')+'</button></div></div>'+
  '<div id="ppCode" class="pp-code" hidden><h3>Pro kodunu gir</h3><p>Size verilen kodu girin. Kod bir kez kullanılabilir ve 1 yıl Pro üyelik verir.</p><input id="ppIn" maxlength="40" placeholder="PRO-XXXX-XXXX-XXXX" autocapitalize="characters" autocomplete="off" spellcheck="false"><div class="pp-err" id="ppErr" role="alert"></div><button type="button" class="pp-btn" id="ppGo">Pro\'yu etkinleştir</button><button type="button" class="pp-link" id="ppBack">← Planlara dön</button></div>'+
  '</div>';
@@ -8150,4 +8150,18 @@ html body #thPop #fxTap{margin-top:0!important}</style>
 function mk(){var pop=document.getElementById('thPop'),an=document.getElementById('fxAnim');if(!pop||!an||!window.SFX)return;var t=document.getElementById('fxTap');if(!t){t=document.createElement('button');t.type='button';t.id='fxTap';t.setAttribute('data-nosfx','');t.style.cssText=an.style.cssText;t.onclick=function(e){e.stopPropagation();SFX.toggle('tap');ic();if(SFX.on('tap'))SFX.play('tap')};ic()}
 if(pop.lastElementChild!==t)pop.appendChild(t)}
 mk();setInterval(mk,1500);document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#thBtn'))setTimeout(function(){mk();ic()},50)},true)})();</script>
+<style id="eaThTrim">
+html body #thPop .thdot[data-th=mavi],html body #thPop .thdot[data-th=mor],html body #thPop .thdot[data-th=ates],html body #thPop .thdot[data-th=elektrik]{display:none!important}
+html body #thPop .thdot[data-th=varsayilan]>i{background:linear-gradient(135deg,#2b2b2e,#000 70%)!important}
+html body #thPop .thdot[data-th=beyaz]>i{background:linear-gradient(135deg,#ffffff,#e2e8f0)!important}
+html body #thPop .thdot[data-th=zumrut]>i{background:linear-gradient(135deg,#34d36a,#0f7a3a)!important}
+html body #thPop .thdot[data-th=turkuaz]>i{background:linear-gradient(135deg,#48e5d6,#0e9c94)!important}
+html body #thPop .thdot[data-th=seker]>i{background:linear-gradient(135deg,#ff8cc2,#d6327f)!important}
+</style>
+<script id="eaThTrimJs">(function(){var NM={varsayilan:'Koyu Tema',beyaz:'Açık Tema',zumrut:'Yeşil',seker:'Pembe'},GONE={mavi:1,mor:1,ates:1,elektrik:1},ORD=['varsayilan','beyaz','zumrut','turkuaz','gunbatimi','seker'];
+function fix(){var P=document.getElementById('thPop');if(!P)return;var first=P.querySelector('.thdot[data-th]');if(!first)return;
+Object.keys(NM).forEach(function(k){var b=P.querySelector('.thdot[data-th="'+k+'"]');if(!b)return;var sp=[].slice.call(b.querySelectorAll('span')).filter(function(x){return !x.classList.contains('pp-tag')})[0];if(sp&&sp.textContent!==NM[k])sp.textContent=NM[k];b.setAttribute('aria-label',NM[k])});
+var anchor=first.previousSibling,par=first.parentNode,prev=null;ORD.forEach(function(k){var b=par.querySelector('.thdot[data-th="'+k+'"]');if(!b)return;var want=prev?prev.nextSibling:(anchor?anchor.nextSibling:par.firstChild);if(b!==want)par.insertBefore(b,want);prev=b});
+try{if(window.ENT&&GONE[ENT.cur()])ENT.apply('varsayilan')}catch(e){}}
+fix();setInterval(fix,1000);document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#thBtn'))setTimeout(fix,20)},true)})();</script>
 </body></html>
