@@ -512,7 +512,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
   <a href="#dashboard" data-page="dashboard" class="active"><span><svg class=ic><use href=#i-home></use></svg></span>Genel Bakış</a>
   <a href="#akademi" data-page="akademi" data-akgo="hm"><span><svg class=ic><use href=#i-layers></use></svg></span>Akademi Ana Sayfa</a>
   <a href="#portfolio" data-page="portfolio"><span><svg class=ic><use href=#i-brief></use></svg></span>Kişisel Portfolyo</a>
-  <a href="#rehberlik" data-page="rehberlik"><span><svg class=ic><use href=#i-clock></use></svg></span>Rehberlik ve Takip</a>
+  
   <a href="#uygulama" data-page="uygulama"><span><svg class=ic><use href=#i-download></use></svg></span>Mobil Uygulama (APK)<em>Yeni</em></a>
  </nav>
  <div class="navlabel">ARAPÇA AKADEMİSİ</div><nav class="nav">
@@ -563,7 +563,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
  </section>
  
 <section class="page active" id="page-dashboard">
-  <div class="welcome"><div><div class="eyebrow">BİLİM VE İRFAN · ÖĞRENCİ PANELİ</div><h1>Hoş geldin, <span id="welcomeName">Öğrenci</span>.</h1><p>Bugün küçük ama düzenli bir adım at. Kur'an, Arapça ve bilim çalışmalarını tek merkezden planla; ilerlemeni kaydet ve kendi öğrenme yolculuğunu oluştur.</p><div class="actions"><button class="btn" onclick="showPage('rehberlik')">Bugünkü planımı gör</button><button class="btn light" onclick="showPage('portfolio')">Portfolyoma git</button></div></div><div class="welcome-mark">۞</div></div>
+  <div class="welcome"><div><div class="eyebrow">BİLİM VE İRFAN · ÖĞRENCİ PANELİ</div><h1>Hoş geldin, <span id="welcomeName">Öğrenci</span>.</h1><p>Bugün küçük ama düzenli bir adım at. Kur'an, Arapça ve bilim çalışmalarını tek merkezden planla; ilerlemeni kaydet ve kendi öğrenme yolculuğunu oluştur.</p><div class="actions"><button class="btn" onclick="showPage('portfolio')">Portfolyoma git</button></div></div><div class="welcome-mark">۞</div></div>
     <div class="grid g4" style="margin-bottom:16px">
    <div class="card"><div class="metric" id="statDays">0</div><div class="metric-label">Çalışma kaydı</div></div>
    <div class="card"><div class="metric" id="statWords">0</div><div class="metric-label">Kelime bankası</div></div>
@@ -571,13 +571,13 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
    <div class="card"><div class="metric" id="statPoints">0</div><div class="metric-label">Toplam puan (site + akademi)</div></div>
   </div>
   <div class="grid g2">
-   <div class="card"><div class="row"><h3>Bugünün öğrenme planı</h3><span class="pill" id="todayLabel"></span></div><div class="list" id="dashPlan"></div><div class="actions"><button class="btn soft small" onclick="showPage('rehberlik')">Planı düzenle</button></div></div>
+   <div hidden><span id="todayLabel"></span><div id="dashPlan"></div></div>
    <div class="card"><div class="row"><h3>Son etkinliklerim</h3><button class="btn light small" onclick="showPage('portfolio')">Tümünü gör</button></div><div class="list" id="dashActivity"></div></div>
   </div>
   <div class="grid g3" style="margin-top:15px">
    <div class="card"><div class="iconbox">ع</div><h3>Arapça öğrenmeye devam et</h3><p>Hikâyeler, kelime kartları, sarf ve nahiv dersleriyle ilerle.</p><div class="actions"><button class="btn small" onclick="showPage('arapca')">Arapça alanına gir</button></div></div>
    <div class="card"><div class="iconbox">۞</div><h3>Kur'an eğitimine devam et</h3><p>Okuma, kelime analizi, tecvid ve ezber çalışmalarını ayrı ayrı takip et.</p><div class="actions"><button class="btn small" onclick="showPage('mushaf')">Kur'an alanına gir</button></div></div>
-   <div class="card"><div class="iconbox"><svg class=ic><use href=#i-spark></use></svg></div><h3>Rehberlik desteği al</h3><p>Hedeflerini belirle, çalışma düzenini oluştur ve gelişimini değerlendir.</p><div class="actions"><button class="btn small" onclick="showPage('rehberlik')">Rehberlik merkezine git</button></div></div>
+   
   </div>
  <div class="quran-banner"><div><div class="eyebrow">KUR'AN AKADEMİSİ</div><h2>Kur'an Okuma Alanı</h2><p>Kısa sureleri ayet ayet oku, dinle ve kelimelerin anlamına bak. Okuduğun sureler ilerlemene ve puanına eklenir.</p><div class="actions"><button class="btn gold" onclick="akGo('kr')">Okumaya başla</button><button class="btn light" onclick="showPage('mushaf')">Okuma alanını aç</button></div><div class="qprog">Okunan sure: <b class="qDoneN">0</b> / 18</div></div><div class="qbasmala" aria-hidden="true">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div></div>
 </section>
@@ -624,7 +624,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
   <div class="grid g3" style="margin-top:15px">
    <div class="card"><h3>Okuma hedefi</h3><p>Günlük okuma süreni belirle ve tamamladığında kaydet.</p><div class="field" style="margin-top:10px"><label>Bugün okuduğum dakika</label><input id="readingMinutes" type="number" min="1" value="15"></div><button class="btn small" style="margin-top:10px" onclick="logReading()">Okumayı kaydet</button></div>
    <div class="card"><h3>Okuma kontrol listesi</h3><p><svg class=ic><use href=#i-sq></use></svg> Harfleri doğru tanıdım<br><svg class=ic><use href=#i-sq></use></svg> Harekeleri dikkate aldım<br><svg class=ic><use href=#i-sq></use></svg> Tecvid kurallarını gözetmeye çalıştım<br><svg class=ic><use href=#i-sq></use></svg> Takıldığım yerleri işaretledim</p></div>
-   <div class="card"><h3>Öğretmenle kontrol</h3><p>Mahreç ve tilavet doğruluğu sesli öğretmen dinlemesiyle değerlendirilmelidir.</p><button class="btn light small" style="margin-top:10px" onclick="showPage('rehberlik')">Öğretmen notu ekle</button></div>
+   <div class="card"><h3>Öğretmenle kontrol</h3><p>Mahreç ve tilavet doğruluğu sesli öğretmen dinlemesiyle değerlendirilmelidir.</p></div>
   </div>
  </section>
  <!-- WORD ANALYSIS -->
@@ -3592,8 +3592,7 @@ function tasks(){var g=D.goal,q=Math.max(5,Math.round(g*.35/5)*5),a=Math.max(5,M
  return [{id:'q',t:'Kur’an çalışması',s:q+' dakika oku, dinle veya tecvid çalış',cat:'q',need:q*60,have:d.q||0,go:'mushaf'},
  {id:'a',t:'Arapça çalışması',s:a+' dakika ders, kelime veya diyalog',cat:'a',need:a*60,have:d.a||0,go:'akademi'},
  {id:'w',t:'Kelime tekrarı',s:'Dünkü kelimelere kısaca göz at',man:1,done:!!dn.w,go:'kelime'},
- {id:'b',t:'Bilge’ye bir soru sor',s:'Anlamadığın bir konuyu açıklat',cat:'b',need:180,have:d.b||0,go:'asistan'},
- {id:'r',t:'Günü değerlendir',s:'Bugün ne öğrendiğini iki cümleyle yaz',man:1,done:!!dn.r,go:'rehberlik'}]}
+ {id:'b',t:'Bilge’ye bir soru sor',s:'Anlamadığın bir konuyu açıklat',cat:'b',need:180,have:d.b||0,go:'asistan'}]}
 function taskOk(t){return t.man?t.done:t.have>=t.need}
 /* ---- parçalar ---- */
 function greet(){var h=new Date().getHours();return h>=5&&h<12?'Hayırlı sabahlar':h<18?'Hayırlı günler':h<22?'Hayırlı akşamlar':'Hayırlı geceler'}
@@ -3894,9 +3893,9 @@ function build(){
  var pf=document.getElementById('page-portfolio');
  if(pf&&!document.getElementById('mvPf')){
   var h=pf.querySelector('.page-head');var d=document.createElement('div');d.id='mvPf';d.className='mvRow';
-  d.innerHTML='<button type="button" class="btn" id="mvReh">Rehberlik ve Takip</button><button type="button" class="btn light" id="mvOdev">Ödev ve Arkadaşlar <em id="mvBadge" hidden></em></button>';
+  d.innerHTML='<button type="button" class="btn light" id="mvOdev">Ödev ve Arkadaşlar <em id="mvBadge" hidden></em></button>';
   if(h)h.after(d);else pf.prepend(d);
-  document.getElementById('mvReh').onclick=function(){go('rehberlik')};
+  
   document.getElementById('mvOdev').onclick=function(){go('sosyal')};
  }
  var dp=document.getElementById('page-dashboard');
@@ -6801,7 +6800,7 @@ document.addEventListener('click',function(e){var g=document.getElementById('v3G
 #kvCard .kv-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 </style>
 <script id="eaGuideJs">(function(){
-var N=10,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
+var N=9,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
 function $(i){return document.getElementById(i)}
 function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
 var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp'+VV+'">';
@@ -7780,4 +7779,6 @@ html body .login .login-art .lg-wrap{width:240px;height:240px}
 html body .login .login-box{background:#070707!important}
 }
 </style>
+<script id="eaNoReh">(function(){function w(){if(typeof window.showPage!='function'||window.showPage.__nr)return setTimeout(w,300);var o=window.showPage;var f=function(id){if(id==='rehberlik')id='dashboard';return o.apply(this,[id].concat([].slice.call(arguments,1)))};f.__nr=1;for(var k in o)try{f[k]=o[k]}catch(e){}window.showPage=f;if(location.hash=='#rehberlik')f('dashboard')}w()})();</script>
+<style id="eaNoRehCss">#page-dashboard .grid.g2:has(#dashPlan)>.card{grid-column:1/-1}@media (min-width:761px){#page-dashboard .grid.g3:not(:has(>.card:nth-of-type(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}}#page-rehberlik,.nav a[data-page="rehberlik"],#mvReh{display:none!important}</style>
 </body></html>
