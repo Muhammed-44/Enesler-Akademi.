@@ -8170,4 +8170,43 @@ html body #page-kudus .kudus-hero:after{background:linear-gradient(180deg,#00000
 html body #page-kudus .kudus-title{left:18px!important;top:16px!important;bottom:auto!important}
 html body #page-kudus .kudus-title .eyebrow{display:inline-block;margin:0;padding:6px 12px;border-radius:999px;background:#0000005c;border:1px solid #ffffff2e;backdrop-filter:blur(6px);color:#fff!important;font-size:11.5px;letter-spacing:.16em;text-shadow:0 1px 6px #0009}
 </style>
+<style id="eaThxCss">
+#eaThx{position:fixed;inset:0;z-index:2147483000;pointer-events:none;overflow:hidden}
+#eaThx .tx-v{position:absolute;inset:0;clip-path:circle(0 at var(--x) var(--y));animation:txVeil 1.9s cubic-bezier(.7,0,.2,1) forwards}
+#eaThx .tx-r{position:absolute;left:var(--x);top:var(--y);width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;animation:txRing 1.1s cubic-bezier(.2,.7,.2,1) .05s forwards;opacity:0}
+#eaThx .tx-r.r2{animation-delay:.22s}
+#eaThx .tx-s{position:absolute;top:-20%;bottom:-20%;width:38%;left:-45%;transform:skewX(-18deg);opacity:0;animation:txSweep 1.25s cubic-bezier(.5,0,.3,1) .45s forwards}
+#eaThx .tx-c{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);text-align:center;opacity:0;animation:txWord 1.5s ease .35s forwards;white-space:nowrap}
+#eaThx .tx-c b{display:block;font:600 clamp(22px,6vw,38px)/1.1 Georgia,serif;letter-spacing:.34em;padding-left:.34em}
+#eaThx .tx-c i{display:block;height:1px;margin:14px auto 0;width:0;animation:txLine 1.1s cubic-bezier(.3,.8,.2,1) .55s forwards}
+#eaThx .tx-c small{display:block;margin-top:10px;font:500 10.5px/1 system-ui,sans-serif;letter-spacing:.42em;padding-left:.42em;opacity:.75}
+#eaThx.dk .tx-v{background:radial-gradient(circle at var(--x) var(--y),#000 0,#050203 45%,#140405 80%,#2a0808 100%)}
+#eaThx.dk .tx-r{border:1.5px solid #e2bf68;box-shadow:0 0 18px #c9a24a99,inset 0 0 12px #c9a24a55}
+#eaThx.dk .tx-r.r2{border-color:#a3121288;box-shadow:0 0 24px #8e101077}
+#eaThx.dk .tx-s{background:linear-gradient(90deg,transparent,#e8c97922 40%,#f6dfa055 50%,#e8c97922 60%,transparent)}
+#eaThx.dk .tx-c b{color:transparent;background:linear-gradient(100deg,#9c7a2e,#f6dfa0 45%,#fff3c9 50%,#c9a24a 60%,#7a5a1e);-webkit-background-clip:text;background-clip:text;text-shadow:0 0 30px #c9a24a33}
+#eaThx.dk .tx-c i{background:linear-gradient(90deg,transparent,#e2bf68,transparent)}
+#eaThx.dk .tx-c small{color:#d8c7a0}
+#eaThx.lt .tx-v{background:radial-gradient(circle at var(--x) var(--y),#ffffff 0,#f8fafc 55%,#eef2f7 100%)}
+#eaThx.lt .tx-r{border:1.5px solid #cbd5e1;box-shadow:0 0 22px #94a3b866,inset 0 0 10px #ffffff}
+#eaThx.lt .tx-r.r2{border-color:#e2e8f0;box-shadow:0 0 26px #cbd5e188}
+#eaThx.lt .tx-s{background:linear-gradient(90deg,transparent,#ffffff99 40%,#ffffff 50%,#ffffff99 60%,transparent)}
+#eaThx.lt .tx-c b{color:transparent;background:linear-gradient(100deg,#334155,#0f172a 45%,#64748b 52%,#1e293b 62%,#475569);-webkit-background-clip:text;background-clip:text}
+#eaThx.lt .tx-c i{background:linear-gradient(90deg,transparent,#94a3b8,transparent)}
+#eaThx.lt .tx-c small{color:#64748b}
+@keyframes txVeil{0%{clip-path:circle(0 at var(--x) var(--y));opacity:1}38%{clip-path:circle(150vmax at var(--x) var(--y));opacity:1}72%{opacity:1}100%{clip-path:circle(150vmax at var(--x) var(--y));opacity:0}}
+@keyframes txRing{0%{opacity:0;transform:scale(.2)}15%{opacity:1}100%{opacity:0;transform:scale(9)}}
+@keyframes txSweep{0%{left:-45%;opacity:0}20%{opacity:1}100%{left:110%;opacity:0}}
+@keyframes txWord{0%{opacity:0;transform:translate(-50%,-44%);filter:blur(6px)}30%{opacity:1;transform:translate(-50%,-50%);filter:blur(0)}72%{opacity:1}100%{opacity:0;transform:translate(-50%,-54%);filter:blur(2px)}}
+@keyframes txLine{to{width:min(260px,60vw)}}
+@media (prefers-reduced-motion:reduce){#eaThx{display:none}}
+</style>
+<script id="eaThxJs">(function(){var armed=0,busy=0;
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#thPop .thdot'))armed=Date.now()},true);
+function play(th){if(busy)return;busy=1;var b=document.getElementById('thBtn'),r=b?b.getBoundingClientRect():{left:innerWidth-40,top:30,width:0,height:0};
+var d=document.createElement('div');d.id='eaThx';d.className=th=='beyaz'?'lt':'dk';d.style.setProperty('--x',(r.left+r.width/2)+'px');d.style.setProperty('--y',(r.top+r.height/2)+'px');
+d.innerHTML='<div class="tx-v"></div><div class="tx-r"></div><div class="tx-r r2"></div><div class="tx-s"></div><div class="tx-c"><b>'+(th=='beyaz'?'AÇIK':'KOYU')+'</b><i></i><small>ENESLER AKADEMİ</small></div>';
+var old=document.getElementById('eaThx');if(old)old.remove();document.body.appendChild(d);setTimeout(function(){d.remove();busy=0},2000)}
+function hook(){var E=window.ENT;if(!E||E.__thx)return;var o=E.apply;E.apply=function(n){var p=E.cur();var r=o.apply(this,arguments);var c=E.cur();if(c!==p&&(c=='varsayilan'||c=='beyaz')&&Date.now()-armed<1500)play(c);return r};E.__thx=1}
+hook();setInterval(hook,1000)})();</script>
 </body></html>
