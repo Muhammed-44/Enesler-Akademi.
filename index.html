@@ -5991,7 +5991,7 @@ var n=0,t=setInterval(function(){hook();card();if(adm()&&!FB.length)load();if(++
 </style>
 <script id="eaNavSub">
 (function(){
-var PAGES=['profil','dashboard','yonetim','portfolio','rehberlik','oyunlar','mushaf','elifba','kelime','kudus','asistan','uygulama'];
+var PAGES=['profil','yonetim','portfolio','rehberlik','oyunlar','mushaf','elifba','kelime','kudus','asistan','uygulama'];
 var ONLY={dashboard:['Arkadaşını çalışmaya çağır','Bugünün öğrenme planı','Son etkinliklerim']};
 var EXTRA={profil:[{l:'Dürtme ve sessize alma',p:'dashboard',f:'Arkadaşını çalışmaya çağır'}],yonetim:[{l:'Kullanıcılar ve ban',p:'yonetim',top:1,first:1}]};
 var RN={'Geri bildirimler':'Geri bildirimler','Puanım ve çerçevelerim':'Puan ve çerçeveler','Cihaz bağla':'Cihaz bağla (QR ile giriş)'};
@@ -7776,7 +7776,7 @@ html body .login .login-box{background:#070707!important}
 }
 </style>
 <script id="eaNoReh">(function(){function w(){if(typeof window.showPage!='function'||window.showPage.__nr)return setTimeout(w,300);var o=window.showPage;var f=function(id){if(id==='rehberlik')id='dashboard';return o.apply(this,[id].concat([].slice.call(arguments,1)))};f.__nr=1;for(var k in o)try{f[k]=o[k]}catch(e){}window.showPage=f;if(location.hash=='#rehberlik')f('dashboard')}w()})();</script>
-<style id="eaNoRehCss">@media (min-width:761px){#page-portfolio .grid.g2:has(#portfolioGoals)>.card:last-of-type{grid-column:1/-1}}html body .topbar .tbrand{cursor:pointer;pointer-events:auto!important;-webkit-tap-highlight-color:transparent}html body .topbar .tbrand *{pointer-events:none}.topbar .tbrand:active{opacity:.7}#page-dashboard .grid.g2:has(#dashPlan)>.card{grid-column:1/-1}@media (min-width:761px){#page-dashboard .grid.g3:not(:has(>.card:nth-of-type(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}}#page-rehberlik,.nav a[data-page="rehberlik"],#mvReh{display:none!important}</style>
+<style id="eaNoRehCss">.nav a[data-page="dashboard"],.nav a[data-page="dashboard"]+.ns-sub{display:none!important}@media (min-width:761px){#page-portfolio .grid.g2:has(#portfolioGoals)>.card:last-of-type{grid-column:1/-1}}html body .topbar .tbrand{cursor:pointer;pointer-events:auto!important;-webkit-tap-highlight-color:transparent}html body .topbar .tbrand *{pointer-events:none}.topbar .tbrand:active{opacity:.7}#page-dashboard .grid.g2:has(#dashPlan)>.card{grid-column:1/-1}@media (min-width:761px){#page-dashboard .grid.g3:not(:has(>.card:nth-of-type(3))){grid-template-columns:repeat(2,minmax(0,1fr))!important}}#page-rehberlik,.nav a[data-page="rehberlik"],#mvReh{display:none!important}</style>
 <style id="dtCss">
 #page-projeler,[data-sub="projeler"],.nav a[data-page="projeler"]{display:none!important}
 #thPop .icst{display:none!important}
