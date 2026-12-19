@@ -7790,9 +7790,11 @@ html[data-tema=beyaz] .dt-card .dt-nav button{background:#f1f5f9;border-color:#e
 function day(){return Math.floor((Date.now()+3*3600e3)/864e5)}
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function ensure(){var q=document.getElementById('dtCard');if(!q)return;q.setAttribute('data-dt','q');if(!document.getElementById('dtCardA')){var a=document.createElement('div');a.className='card dt-card';a.id='dtCardA';a.setAttribute('data-dt','a');a.style.marginTop='15px';q.before(a)}}
-function draw(k){var c=document.querySelector('[data-dt="'+k+'"]');if(!c)return;var S=SETS[k],n=S.T.length,L=Math.min(10,n),o=((S.o%L)+L)%L,i=((day()*3+S.k+o)%n+n)%n,t=S.T[i];
-c.innerHTML='<div class="dt-top"><span class="dt-k">'+S.h+'</span><span class="dt-tag">'+esc(t[0])+'</span></div><h3>'+esc(t[1])+'</h3><p class="dt-p">'+esc(t[2])+'</p><div class="dt-ar" lang="ar">'+esc(t[3])+'</div><div class="dt-tr">'+esc(t[4])+'</div><div class="dt-act"><button type="button" class="btn small" data-dt-go="'+t[5]+'">Bu konuyu çalış</button><button type="button" class="btn light small" data-dt-ask="1">Bilge’ye sor</button><span class="dt-nav"><button type="button" data-dt-m="-1" aria-label="Önceki konu">&#8249;</button><span class="dt-cnt">'+(o+1)+'<i>/</i>'+L+'</span><button type="button" data-dt-m="1" aria-label="Sonraki konu">&#8250;</button></span></div>';
-c.__t=t}
+function draw(k){var c=document.querySelector('[data-dt="'+k+'"]');if(!c)return;var S=SETS[k],n=S.T.length,L=Math.min(10,n),o=((S.o%L)+L)%L,d=day();
+if(c.__d!==d||!c.querySelector('.dt-stk')){c.__d=d;var sl='';for(var m=0;m<L;m++){var x=S.T[((d*3+S.k+m)%n+n)%n];sl+='<div class="dt-sl'+(m===o?' on':'')+'" data-i="'+m+'"><div class="dt-top2"><span class="dt-tag">'+esc(x[0])+'</span></div><h3>'+esc(x[1])+'</h3><p class="dt-p">'+esc(x[2])+'</p><div class="dt-ar" lang="ar">'+esc(x[3])+'</div><div class="dt-tr">'+esc(x[4])+'</div></div>'}
+c.innerHTML='<div class="dt-top"><span class="dt-k">'+S.h+'</span></div><div class="dt-stk">'+sl+'</div><div class="dt-act"><button type="button" class="btn small" data-dt-go="1">Bu konuyu çalış</button><button type="button" class="btn light small" data-dt-ask="1">Bilge’ye sor</button><span class="dt-nav"><button type="button" data-dt-m="-1" aria-label="Önceki konu">&#8249;</button><span class="dt-cnt"></span><button type="button" data-dt-m="1" aria-label="Sonraki konu">&#8250;</button></span></div>'}
+c.querySelectorAll('.dt-sl').forEach(function(e){var on=+e.getAttribute('data-i')===o;e.classList.toggle('on',on);e.setAttribute('aria-hidden',on?'false':'true')});
+c.querySelector('.dt-cnt').innerHTML=(o+1)+'<i>/</i>'+L;var t=S.T[((d*3+S.k+o)%n+n)%n];c.querySelector('[data-dt-go]').setAttribute('data-dt-go',t[5]);c.__t=t}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-dt] [data-dt-go],[data-dt] [data-dt-ask],[data-dt] [data-dt-m]');if(!b)return;var c=b.closest('[data-dt]'),k=c.getAttribute('data-dt'),t=c.__t;
 if(b.dataset.dtM){SETS[k].o+=+b.dataset.dtM;draw(k);return}
 if(b.dataset.dtGo){try{showPage(b.dataset.dtGo)}catch(x){}return}
@@ -8066,5 +8068,12 @@ html body .dt-card .dt-cnt{min-width:58px;height:34px;padding:0 12px;display:inl
 html body .dt-card .dt-cnt i{font-style:normal;color:#a8915c;font-weight:600}
 html[data-tema=beyaz] body .dt-card .dt-cnt{color:#8a6414;background:linear-gradient(135deg,#fff7e3,#fbe9bf);border-color:#e3c27a}
 html body .dt-card .dt-d{display:none!important}
+</style>
+<style id="dtStkCss">
+html body .dt-card .dt-stk{display:grid!important}
+html body .dt-card .dt-sl{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .25s ease;min-width:0}
+html body .dt-card .dt-sl.on{visibility:visible;opacity:1}
+html body .dt-card .dt-top2{margin:0 0 6px}
+html body .dt-card .dt-top{margin-bottom:10px}
 </style>
 </body></html>
