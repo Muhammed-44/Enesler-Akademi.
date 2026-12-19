@@ -3851,7 +3851,7 @@ window.SFX={play:function(n,a){var g=n=='tap'?'tap':'game';if(!on(g))return;if(P
 addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;if(t.closest('[data-nosfx],[data-qa],[data-whz],[data-mt],[data-xo],.quiz-option,textarea,input'))return;var b=t.closest('button,.btn,a,[role=button],.dc,.cd,.arabic-tab,summary,.ni,.reader-word,[onclick]');if(!b||b.disabled)return;SFX.play('tap')},true);
 })();
 
-(function(){var pg=document.getElementById('page-profil');if(pg){var c=document.createElement('div');c.className='card';c.style.marginTop='15px';c.innerHTML='<h3>Sesler</h3><p>Tuş ve test/oyun efektlerini buradan açıp kapatabilirsin. Ayar Enesler Akademi için de geçerlidir.</p><div class="actions"><button class="btn light" data-sfx="tap"></button><button class="btn light" data-sfx="game"></button><button class="btn light" data-nosfx onclick="SFX.play(\'ok\')">Sesi dene</button></div>';pg.appendChild(c)}
+(function(){var pg=document.getElementById('page-profil');if(pg&&0){var c=document.createElement('div');c.className='card';c.style.marginTop='15px';c.innerHTML='<h3>Sesler</h3><p>Tuş ve test/oyun efektlerini buradan açıp kapatabilirsin. Ayar Enesler Akademi için de geçerlidir.</p><div class="actions"><button class="btn light" data-sfx="tap"></button><button class="btn light" data-sfx="game"></button><button class="btn light" data-nosfx onclick="SFX.play(\'ok\')">Sesi dene</button></div>';pg.appendChild(c)}
 function lbl(){document.querySelectorAll('[data-sfx]').forEach(function(b){b.textContent=(b.dataset.sfx=='tap'?'Tuş sesleri: ':'Test ve oyun sesleri: ')+(SFX.on(b.dataset.sfx)?'Açık':'Kapalı')})}lbl();
 document.addEventListener('click',function(e){var x=e.target.closest&&e.target.closest('[data-sfx]');if(x){SFX.toggle(x.dataset.sfx);lbl();SFX.play(x.dataset.sfx=='tap'?'tap':'ok')}},true);
 try{var _a=window.answerQuestion;window.answerQuestion=function(i){if(!quizAnswered)SFX.play(i===questions[quizIndex][2]?'ok':'bad');return _a.apply(this,arguments)};
@@ -8121,4 +8121,18 @@ exitAt=n;try{window.toast&&window.toast('Çıkmak için tekrar geri tuşuna bas�
 document.addEventListener('click',guard,true);
 guard();
 })();</script>
+<style id="eaFxTapCss">html body #thPop #fxTap{display:flex!important;align-items:center;gap:10px;width:100%;min-height:48px;margin:0!important;padding:0 12px!important;border:1px solid #ffffff0d!important;border-radius:14px!important;background:#ffffff06!important;color:#e7e1d8!important;font-size:13.5px!important;font-weight:600}
+html body #thPop #fxTap svg{opacity:.8}
+html body #thPop #fxTap>span{flex:1;text-align:left}
+html body #thPop #fxTap:after{content:"";flex:none;width:40px;height:24px;border-radius:999px;background:#2a2a2e radial-gradient(circle at 12px 50%,#bdb5aa 8px,transparent 8.5px);transition:background .25s}
+html body #thPop #fxTap[aria-pressed=true]:after{background:#8e1010 radial-gradient(circle at 28px 50%,#fff 8px,transparent 8.5px)}
+html[data-tema=beyaz] #thPop #fxTap,.tema-acik #thPop #fxTap{background:#f8fafc!important;border-color:#e5e7eb!important;color:#0f172a!important}
+html body #thPop #fxTap{width:auto!important}
+html body #thPop #fxTap{width:100%!important;background:transparent!important;border:0!important;border-top:1px solid #ffffff0d!important;border-radius:0!important;padding:0 8px!important}
+html[data-tema=beyaz] #thPop #fxTap{background:transparent!important;border-top-color:#e5e7eb!important}
+html body #thPop #fxTap{margin-top:0!important}</style>
+<script id="eaFxTap">(function(){function ic(){var t=document.getElementById('fxTap');if(!t)return;var on=SFX.on('tap');t.setAttribute('aria-pressed',on);t.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V6a2 2 0 0 1 4 0v5"/><path d="M13 10a2 2 0 0 1 4 0v2a7 7 0 0 1-7 7h-.5A5.5 5.5 0 0 1 5 14.5V12a2 2 0 0 1 4 0"/>'+(on?'':'<path d="M4 4l16 16"/>')+'</svg><span>Tuş sesleri</span>'}
+function mk(){var pop=document.getElementById('thPop'),an=document.getElementById('fxAnim');if(!pop||!an||!window.SFX)return;var t=document.getElementById('fxTap');if(!t){t=document.createElement('button');t.type='button';t.id='fxTap';t.setAttribute('data-nosfx','');t.style.cssText=an.style.cssText;t.onclick=function(e){e.stopPropagation();SFX.toggle('tap');ic();if(SFX.on('tap'))SFX.play('tap')};ic()}
+if(pop.lastElementChild!==t)pop.appendChild(t)}
+mk();setInterval(mk,1500);document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#thBtn'))setTimeout(function(){mk();ic()},50)},true)})();</script>
 </body></html>
