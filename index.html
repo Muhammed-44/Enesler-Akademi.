@@ -6796,7 +6796,7 @@ document.addEventListener('click',function(e){var g=document.getElementById('v3G
 #kvCard .kv-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 </style>
 <script id="eaGuideJs">(function(){
-var N=10,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
+var N=9,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
 function $(i){return document.getElementById(i)}
 function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
 var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp'+VV+'">';
@@ -7837,4 +7837,44 @@ html[data-tema=beyaz] #thPop #fxSnd,html[data-tema=beyaz] #thPop #fxAnim{backgro
 #abCard{display:flex;align-items:center;gap:14px;margin-top:16px}#abCard .abI{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#ffffff0a;border:1px solid #ffffff14;color:#c9a24a}#abCard .abT{flex:1;min-width:0}#abCard .abT b{display:block;font-size:15px}#abCard .abT small{display:block;opacity:.7;font-size:12.5px;margin-top:2px}
 html[data-tema=beyaz] #abCard .abI{background:#f8fafc;border-color:#e5e7eb}</style>
 <script id="eaAbtMoveJs">(function(){function go(){var pg=document.getElementById('page-profil');if(!pg||document.getElementById('abCard'))return;var c=document.createElement('div');c.className='card';c.id='abCard';c.innerHTML='<span class="abI"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M12 11v5M12 8h.01"/></svg></span><span class="abT"><b>Hakkında ve gizlilik</b><small>Uygulama, yapımcılar, gizlilik ve KVKK bilgileri</small></span><button type="button" class="btn light small">Aç</button>';c.querySelector('button').onclick=function(){if(window.openAbout)openAbout()};pg.appendChild(c)}setInterval(go,1000);go()})();</script>
+<style id="eaPmMore">
+html body #pmenu:not([hidden]){display:flex!important;flex-direction:column!important;gap:2px!important;width:min(270px,calc(100vw - 20px))!important;padding:8px!important;border-radius:18px!important;background:#0d0d0ff7!important;border:1px solid #ffffff14!important;box-shadow:0 30px 70px -20px #000,0 0 0 1px #000!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+html body #pmenu #pmName{display:block;padding:8px 12px 6px!important;font-size:12px!important;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#8f877a!important}
+html body #pmenu #pmName:empty{display:none}
+html body #pmenu>[hidden]{display:none!important}
+html body #pmenu>button{display:flex!important;align-items:center;justify-content:flex-start!important;width:100%!important;min-height:44px;margin:0!important;padding:8px 12px!important;border:0!important;border-radius:12px!important;background:transparent!important;color:#e7e1d8!important;font-size:14px!important;font-weight:600!important;text-align:left!important;box-shadow:none!important}
+html body #pmenu>button:hover,html body #pmenu>button:focus-visible{background:#ffffff0a!important}
+html body #pmenu>button.pm-mem{background:#ffffff06!important;border:1px solid #ffffff0d!important;margin:4px 0!important}
+html body #pmenu #pmOut{color:#ef6b6b!important;border-top:1px solid #ffffff0d!important;border-radius:0 0 12px 12px!important;margin-top:4px!important}
+html[data-tema=beyaz] body #pmenu:not([hidden]){background:#fffffff7!important;border-color:#e5e7eb!important;box-shadow:0 24px 60px -20px #0f172a55!important}
+html[data-tema=beyaz] body #pmenu>button{color:#0f172a!important}
+html[data-tema=beyaz] body #pmenu>button:hover{background:#f1f5f9!important}
+html[data-tema=beyaz] body #pmenu>button.pm-mem{background:#f8fafc!important;border-color:#e5e7eb!important}
+html[data-tema=beyaz] body #pmenu #pmOut{color:#b91c1c!important;border-top-color:#e5e7eb!important}
+
+#page-profil #eaPlanCard,#page-profil #kvCard,#page-profil #qrCard{display:none!important}
+#pmenu .pm-mem{display:flex;align-items:center;gap:10px;width:100%;text-align:left;cursor:pointer}
+#pmenu .pm-mem .pm-mt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+#pmenu .pm-mem small{font-size:11.5px;opacity:.7;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pmenu .pm-st{flex:none;font-size:10px;font-weight:800;letter-spacing:.8px;padding:3px 8px;border-radius:999px;background:#ffffff12;color:#d8d1c6}
+#pmenu .pm-st.pro{background:linear-gradient(180deg,#e8c979,#b48a32);color:#1a1205}
+#eaQrTop{width:36px;height:36px;border-radius:999px;display:grid;place-items:center;padding:0;cursor:pointer;background:transparent;color:inherit;border:1px solid #ffffff1f}
+#eaQrTop svg{width:18px;height:18px}
+#eaQrTop:active{transform:scale(.94)}
+html[data-tema=beyaz] #eaQrTop{border-color:#e5e7eb}
+html[data-tema=beyaz] #pmenu .pm-st{background:#f1f5f9;color:#334155}
+</style>
+<script id="eaPmMoreJs">(function(){var $=function(i){return document.getElementById(i)};
+var QR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3M21 14v.01M17 21h4v-4M14 18v3"/></svg>';
+function memInfo(){var c=$('eaPlanCard');if(!c)return null;var b=c.querySelector('.pp-st'),pr=c.querySelector('p');var st=b?b.textContent.trim():'',d=pr&&pr.querySelector('b');return {st:st,pro:!!(b&&b.classList.contains('pro')),full:st=='PRO',date:d?d.textContent.trim():'',sub:pr?pr.textContent.trim():''}}
+function build(){var m=$('pmenu');if(!m)return;
+ if(!$('pmMem')){var bt=document.createElement('button');bt.type='button';bt.className='btn light small pm-mem';bt.id='pmMem';var set=$('pmSet');set?set.after(bt):m.appendChild(bt);
+  bt.onclick=function(){m.hidden=true;var x=$('ppMinePlans');if(x){x.click();return}var i=memInfo();try{(window.toast||alert)(i&&i.sub?i.sub:'Üyelik bilgisi yükleniyor…')}catch(e){}}}
+ if(!$('pmKv')){var k=document.createElement('button');k.type='button';k.className='btn light small';k.id='pmKv';k.textContent='Kullanım kılavuzu';var o=$('pmOut');o?m.insertBefore(k,o):m.appendChild(k);
+  k.onclick=function(){m.hidden=true;var x=$('kvOpen');if(x)x.click();else try{(window.toast||alert)('Kılavuz yükleniyor, birazdan tekrar dene.')}catch(e){}}}
+ var i=memInfo(),bt2=$('pmMem');var sm=!i?'Yükleniyor…':i.full?(i.date?'Bitiş: '+i.date:'Pro üye'):i.pro?'Tüm özellikler açık':'Ücretsiz plan · Pro’ya geç',tg=!i?'…':i.full?'PRO':i.pro?'TAM':'FREE';var h='<span class="pm-mt"><b>Üyeliğim</b><small>'+sm+'</small></span><span class="pm-st'+(i&&i.pro?' pro':'')+'">'+tg+'</span>';if(bt2.__h!==h){bt2.__h=h;bt2.innerHTML=h}
+ var ta=document.querySelector('.topbar .top-actions');if(ta&&!$('eaQrTop')&&window.EA_ME){var q=document.createElement('button');q.type='button';q.id='eaQrTop';q.title='Cihaz bağla';q.setAttribute('aria-label','Cihaz bağla (QR kodu tara)');q.innerHTML=QR;var th=$('thm');th?ta.insertBefore(q,th):ta.prepend(q);
+  q.onclick=function(){var x=$('qrScan');if(x)x.click();else try{(window.toast||alert)('Cihaz bağlama hazırlanıyor, birazdan tekrar dene.')}catch(e){}}}
+}
+setInterval(build,1000);build()})();</script>
 </body></html>
