@@ -4414,7 +4414,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
    '<div class="field"><label for="eaP2">Şifre (tekrar)</label><input id="eaP2" type="password" maxlength="64" autocomplete="new-password"></div>'+
    '<div class="field"><label for="eaRole">Hesap türü</label><select id="eaRole"><option value="student">Öğrenci</option><option value="teacher">Öğretmen</option></select></div>'+
    '<div id="eaSt"><div class="field"><label for="eaCls">Sınıf</label><select id="eaCls"><option>Hazırlık</option><option selected>9. Sınıf</option><option>10. Sınıf</option><option>11. Sınıf</option><option>12. Sınıf</option></select></div>'+
-   '<div class="field"><label for="eaCode">Sınıf kodu (öğretmenin verdiyse)</label><input id="eaCode" maxlength="8" placeholder="Örn. K7M2QX" autocapitalize="characters" autocomplete="off"></div></div>'+
+   '<div class="field"><label for="eaCode">Sınıf kodu (öğretmenin verdiyse)</label><input id="eaCode" maxlength="8" placeholder="Örn. K7M2QX" autocapitalize="characters" autocomplete="off"></div><div class="field"><label for="eaCName">Sınıfın adı (kodla birlikte)</label><input id="eaCName" maxlength="40" placeholder="Örn. 9A" autocomplete="off"></div></div>'+
    '<div id="eaTc" hidden><div class="field"><label for="eaTKey">Öğretmen kayıt anahtarı</label><input id="eaTKey" type="password" placeholder="Okul yönetiminden alınan anahtar" autocomplete="off"></div></div>'+
    '<div class="lgerr" id="eaUpErr" role="alert"></div><button class="btn" type="button" id="eaUpGo">Hesabı oluştur</button><div class="ea-g" hidden><div class="ea-gw"></div><div class="ea-gm"></div></div></div>'+
   '<div id="eaNp" hidden><h2>Yeni şifre oluştur</h2><p class="sub">Kod doğrulandı. Hesabın için yeni bir şifre belirle.</p><div class="field"><label for="eaNp1">Yeni şifre</label><input id="eaNp1" type="password" maxlength="64" placeholder="En az 6 karakter" autocomplete="new-password"></div><div class="field"><label for="eaNp2">Yeni şifre (tekrar)</label><input id="eaNp2" type="password" maxlength="64" autocomplete="new-password"></div><div class="lgerr" id="eaNpErr" role="alert"></div><button class="btn" type="button" id="eaNpGo">Şifreyi kaydet ve gir</button></div>'+
@@ -4457,7 +4457,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
    try{
     var av=await sb.rpc('username_available',{u:u});if(av.error)throw av.error;if(!av.data){busy(b,false);return e.textContent='@'+u+' alınmış. Başka bir kullanıcı adı seç.'}
     if(role=='teacher'){var k=$('eaTKey').value;if(!k){busy(b,false);return e.textContent='Öğretmen kayıt anahtarını yaz.'}if(window.__sha&&window.__sha(k)!=='6dda81d80d724e57af83ad4c70b98eb7603412a8ab99ac9058b533d26b6a8feb'){busy(b,false);return e.textContent='Öğretmen kayıt anahtarı yanlış.'}meta.tkey=k}
-    else{meta.cls=$('eaCls').value;var cc=($('eaCode').value||'').trim().toUpperCase();if(cc){var cv=await sb.rpc('class_code_valid',{c:cc});if(cv.error)throw cv.error;if(!cv.data){busy(b,false);return e.textContent='Sınıf kodu bulunamadı. Öğretmeninden kodu tekrar iste.'}meta.class_code=cc}}
+    else{meta.cls=$('eaCls').value;var cc=($('eaCode').value||'').trim().toUpperCase();if(cc){var cv=await sb.rpc('class_code_valid',{c:cc});if(cv.error)throw cv.error;if(!cv.data){busy(b,false);return e.textContent='Sınıf kodu geçersiz ya da süresi dolmuş (kodlar 24 saat geçerli). Öğretmeninden yeni kod iste.'}var cn=(($('eaCName')||{}).value||'').trim();var nk=await sb.rpc('class_name_ok',{c:cc,n:cn});if(!nk.error&&!nk.data){busy(b,false);return e.textContent=cn?'Sınıfın adı bu kodla eşleşmiyor. Öğretmenine sor.':'Sınıfın adını da yaz (öğretmenin söyler).'}meta.class_code=cc;meta.class_name=cn}}
     busy(b,true,'Kod gönderiliyor…');
     var r=await sb.auth.signUp({email:m,password:p1,options:{data:meta}});busy(b,false);
     if(r.error)return e.textContent=emsg(r.error);
@@ -4641,7 +4641,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
    else{h+='<div class="eo-l">'+open.map(card).join('')+'</div>';if(dn.length)h+='<h4 style="margin:18px 0 8px;opacity:.8">Tamamlananlar ('+dn.length+')</h4><div class="eo-l">'+dn.map(card).join('')+'</div>'}
    body.innerHTML=h+'</div>';badge();
    var j=$('eoJoin');if(j&&window.eaJoinClass)j.onclick=function(){window.eaJoinClass();setTimeout(function(){var i=document.getElementById('eaJmIn'),v=($('eoCode').value||'').trim();if(i&&v){i.value=v;document.getElementById('eaJmGo').click()}},60)};else if(j)j.onclick=function(){var c=($('eoCode').value||'').trim().toUpperCase();if(c.length!=6){T('Sınıf kodu 6 karakter olmalı');return}
-    j.disabled=true;sb.rpc('join_class',{code:c}).then(function(r){j.disabled=false;if(r.error){T('Sınıf kodu bulunamadı');return}
+    j.disabled=true;sb.rpc('join_class',{code:c}).then(function(r){j.disabled=false;if(r.error||/^(ERR_|NEED$)/.test(String(r.data||''))){T(String(r.data)=='NEED'?'Sınıfın adını da yazman gerekiyor; Sınıfa katıl penceresini kullan.':'Sınıf kodu geçersiz ya da süresi dolmuş');return}
      if(/^G\|/.test(r.data||'')){T(String(r.data).slice(2)+' grubuna katıldın. Sohbet bölümünden ulaşabilirsin.');try{window.eaGrpReload&&eaGrpReload()}catch(e){}return} sb.from('profiles').select('teacher_id').eq('id',ME.id).single().then(function(p){if(p.data)ME.teacher_id=p.data.teacher_id;T(r.data+' öğretmeninin sınıfına katıldın');render()})})};
    body.querySelectorAll('[data-eo-done],[data-eo-undo]').forEach(function(b){b.onclick=function(){var id=+(b.dataset.eoDone||b.dataset.eoUndo),on=!!b.dataset.eoDone;
     b.disabled=true;sb.rpc('homework_done',{hid:id,done:on}).then(function(r){if(r.error){b.disabled=false;T('Kaydedilemedi, internetini kontrol et');return}
@@ -4661,7 +4661,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   function setupPanel(){if(!pg||$('eoTCard'))return;
    var c=$('tCode');if(c)c.textContent=ME.class_code||'—';
    var note=c&&c.parentNode.querySelector('p.muted');if(note)note.textContent='Öğrencilerin hesap açarken ya da sonradan "Ödevlerim" sayfasından bu kodu girince aşağıdaki listene eklenir. Liste her cihazda aynıdır.';
-   if(c){var cp=document.createElement('button');cp.className='btn light small';cp.type='button';cp.textContent='Kodu kopyala';cp.style.marginTop='6px';cp.onclick=function(){try{navigator.clipboard.writeText(ME.class_code||'');T('Sınıf kodu kopyalandı')}catch(e){}};c.after(cp)}
+   
    ['tTabs','tList','tQuran','tArabic'].forEach(function(i){var e=$(i);if(e)e.style.display='none'});
    var card=document.createElement('div');card.className='card';card.id='eoTCard';card.style.marginTop='15px';
    card.innerHTML='<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0">Öğrencilerim</h3><span class="muted" id="eoTCnt" style="font-size:12.5px"></span><button class="btn small" type="button" id="eoAll" style="margin-left:auto">Tüm sınıfa ödev ver</button></div><p class="muted" style="font-size:12.5px">Bir öğrenciye dokun: ilerlemesini gör, ona özel ödev ver.</p><div class="eo-l" id="eoSt"><p class="muted">Yükleniyor…</p></div>';
@@ -5146,7 +5146,7 @@ function kb(n){return n>1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.rou
    var h='<div class="v3-gin"><span class="v3-lg big">'+$('v3Lg').innerHTML+'</span><div class="v3-ginf"><b>'+E($('v3Gn').textContent)+'</b><small>'+E($('v3Gs').textContent)+'</small><p>'+(SET.gdesc?E(SET.gdesc):'<span class="muted">Grup açıklaması eklenmemiş.</span>')+'</p></div><button type="button" class="v3-gx" aria-label="Kapat">&times;</button></div>';
    if(ADM&&CL.length>1)h+='<div class="v3-gsw"><h4>Grubu değiştir</h4>'+CL.map(function(c){return '<button type="button" class="v3-gc'+(c.teacher_id===cls?' on':'')+'" data-gsw="'+c.teacher_id+'"><b>'+E(c.name||c.username)+' sınıfı</b><small>@'+E(c.username)+' · '+c.students+' öğrenci · '+c.msgs+' mesaj'+(c.teacher_id===own?' · senin sınıfın':'')+'</small></button>'}).join('')+'</div>';
    if(mod)h+='<div class="v3-gs"><textarea id="v3Gd" maxlength="300" rows="2" placeholder="Grup açıklaması (ör. 9-A Arapça dersi grubu)">'+E(SET.gdesc||'')+'</textarea><div class="v3-row"><button type="button" class="btn small" id="v3Gdsave">Açıklamayı kaydet</button></div></div>';
-   h+=mod?'<div class="v3-gs"><div class="v3-gi"><span class="v3-lg big" id="v3Lp">'+(SET.glogo?'<img src="'+SET.glogo+'" alt="">':'')+'</span><div class="v3-gif"><input id="v3Gname" maxlength="40" placeholder="Grup adı (ör. 10-A Arapça)" value="'+E(SET.gname||'')+'"><div class="v3-row"><button type="button" class="btn ghost small" id="v3Lb">Logo seç</button>'+(SET.glogo?'<button type="button" class="btn ghost small dang" id="v3Lx">Logoyu kaldır</button>':'')+'<button type="button" class="btn small" id="v3Gsave">Kaydet</button></div><input type="file" id="v3Lf" accept="image/*" hidden></div></div><label class="v3-sw"><input type="checkbox" id="v3Ao"'+(SET.admins_only?' checked':'')+'><span></span>Yalnızca öğretmen ve yöneticiler yazabilsin</label>'+(function(){var cd='';try{if(cls===ME.id)cd=ME.class_code||'';(typeof GR!='undefined'?GR:[]).forEach(function(g){if(g.id===cls&&g.code)cd=g.code})}catch(e){}return cd?'<div class="v3-code"><div class="v3-cdt"><small>Grup kodu</small><b>'+E(cd)+'</b></div><button type="button" class="btn ghost small" data-cp-code="'+E(cd)+'">Kopyala</button><p>Bu kodu girenler bu gruba katılır. Kod değişmez; önceden katılanlar grupta kalır. Yeni açtığın her grubun kendi kodu olur.</p></div>':''})()+
+   h+=mod?'<div class="v3-gs"><div class="v3-gi"><span class="v3-lg big" id="v3Lp">'+(SET.glogo?'<img src="'+SET.glogo+'" alt="">':'')+'</span><div class="v3-gif"><input id="v3Gname" maxlength="40" placeholder="Grup adı (ör. 10-A Arapça)" value="'+E(SET.gname||'')+'"><div class="v3-row"><button type="button" class="btn ghost small" id="v3Lb">Logo seç</button>'+(SET.glogo?'<button type="button" class="btn ghost small dang" id="v3Lx">Logoyu kaldır</button>':'')+'<button type="button" class="btn small" id="v3Gsave">Kaydet</button></div><input type="file" id="v3Lf" accept="image/*" hidden></div></div><label class="v3-sw"><input type="checkbox" id="v3Ao"'+(SET.admins_only?' checked':'')+'><span></span>Yalnızca öğretmen ve yöneticiler yazabilsin</label>'+(function(){var cd='';try{if(cls===ME.id)cd=ME.class_code||'';(typeof GR!='undefined'?GR:[]).forEach(function(g){if(g.id===cls&&g.code)cd=g.code})}catch(e){}return cd?'<div class="v3-code"><div class="v3-cdt"><small>Grup kodu</small><b>'+E(cd)+'</b></div><button type="button" class="btn ghost small" data-cp-code="'+E(cd)+'">Kopyala</button>'+(cls!==ME.id?'<button type="button" class="btn ghost small" data-rot-gid="'+E(cls)+'">Yeni kod</button>':'')+'<p>Yeni katılan kişi bu kodu ve grubun adını birlikte girer. Kod 24 saatte bir kendiliğinden değişir; önceden katılanlar grupta kalır, yeniden kod girmez.</p></div>':''})()+
     '<div class="v3-row"><input id="v3Au" placeholder="Kullanıcı adıyla üye ekle (ör. ahmet)" autocomplete="off"><button type="button" class="btn small" id="v3Ab">Ekle</button></div></div>':'';
    h+='<div class="v3-ml">'+MB.map(function(u){var mu=u.muted_until&&new Date(u.muted_until)>now,canAct=mod&&u.role!='teacher'&&u.id!==ME.id;
      return '<div class="v3-mr"><div class="v3-mi"><b>'+E(u.name)+'</b><small>@'+E(u.username)+(u.role=='teacher'?' · Öğretmen':'')+(mu?' · '+tm(u.muted_until)+' saatine kadar susturuldu':'')+'</small></div>'+
@@ -5365,16 +5365,21 @@ load();if(location.hash=='#sohbet')showPage('sohbet')}
   m.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:18px';
   m.innerHTML='<div class="card" style="max-width:360px;width:100%"><h3 style="margin-top:0">Sınıfa katıl</h3><p class="muted" style="font-size:13px">Öğretmeninin verdiği 6 haneli sınıf kodunu yaz. Hesabına kaydedilir; her cihazda geçerlidir.</p>'+
    '<input id="eaJmIn" maxlength="8" placeholder="ÖRN. K7M2QX" autocapitalize="characters" autocomplete="off" style="width:100%;text-transform:uppercase;letter-spacing:4px;font-size:20px;text-align:center">'+
+   '<div id="eaJmNm" style="display:none;margin-top:12px"><label style="display:block;font-size:12px;letter-spacing:.6px;text-transform:uppercase;opacity:.75;margin-bottom:6px">Sınıfın adı</label><input id="eaJmName" maxlength="40" placeholder="Örn. 9A" autocomplete="off" style="width:100%;font-size:17px;text-align:center"><small class="muted" style="display:block;margin-top:6px;font-size:12px">Kod doğru. Katılmak istediğin sınıfın adını yaz (öğretmenin söyler).</small></div>'+
    '<div id="eaJmErr" class="lgerr" role="alert" style="min-height:18px;margin:8px 0"></div>'+
    '<div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn light" id="eaJmNo">Vazgeç</button><button type="button" class="btn" id="eaJmGo">Katıl</button></div></div>';
   document.body.appendChild(m);var inp=$('eaJmIn'),err=$('eaJmErr'),go=$('eaJmGo');setTimeout(function(){inp.focus()},50);
   $('eaJmNo').onclick=function(){m.remove()};m.addEventListener('click',function(e){if(e.target===m)m.remove()});
-  inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go.click()}});
-  go.onclick=function(){var c=(inp.value||'').replace(/\s+/g,'').toUpperCase();
+  inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go.click()}});var nmw=$('eaJmNm'),nmi=$('eaJmName');nmi.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go.click()}});inp.addEventListener('input',function(){if(nmw.style.display!='none'){nmw.style.display='none';nmi.value=''}});
+  go.onclick=function(){var c=(inp.value||'').replace(/\s+/g,'').toUpperCase(),askN=nmw.style.display!='none',nv=(nmi.value||'').trim();if(askN&&!nv){err.textContent='Sınıfın adını yaz.';nmi.focus();return}
    if(c.length!==6){err.textContent='Sınıf kodu 6 karakter olmalı.';return}
    go.disabled=true;go.textContent='Kontrol ediliyor…';err.textContent='';
    var done=false,to=setTimeout(function(){if(done)return;done=true;go.disabled=false;go.textContent='Katıl';err.textContent='Sunucu yanıt vermedi. İnternetini kontrol edip tekrar dene.'},15000);
-   Promise.resolve(sb.rpc('join_class',{code:c})).then(function(r){if(done)return;done=true;clearTimeout(to);go.disabled=false;go.textContent='Katıl';
+   Promise.resolve(sb.rpc('join_class',askN?{code:c,cname:nv}:{code:c})).then(function(r){if(done)return;done=true;clearTimeout(to);go.disabled=false;go.textContent='Katıl';
+    var rd=r&&!r.error?String(r.data||''):'';if(rd==='NEED'){nmw.style.display='';err.textContent='';setTimeout(function(){nmi.focus()},30);return}
+    if(rd==='ERR_NAME'){err.textContent='Sınıf adı bu kodla eşleşmiyor. Öğretmenine sor.';nmi.select();return}
+    if(rd==='ERR_CODE'){nmw.style.display='none';err.textContent='Bu kod geçersiz ya da süresi dolmuş (kodlar 24 saat geçerli). Öğretmeninden yeni kod iste.';return}
+    if(rd==='ERR_WAIT'){err.textContent='Çok fazla yanlış deneme. 10 dakika sonra tekrar dene.';return}
     if(!r||r.error){var msg=String(r&&r.error&&r.error.message||'');
      err.textContent=/invalid code/i.test(msg)?'Bu sınıf kodu bulunamadı. Öğretmeninden kodu tekrar iste.':/JWT|auth|permission|denied/i.test(msg)?'Oturumun yenilenemedi. Sayfayı yenileyip tekrar dene.':'Katılınamadı. İnternetini kontrol edip tekrar dene.';return}
     if(/^G\|/.test(r.data||'')){m.remove();T(String(r.data).slice(2)+' grubuna katıldın. Sohbet bölümünden ulaşabilirsin.');try{window.eaGrpReload&&eaGrpReload()}catch(e){}return} try{localStorage.setItem('ea_tname_'+me.id,r.data||'')}catch(e){}
@@ -6780,7 +6785,7 @@ document.addEventListener('click',function(e){var g=document.getElementById('v3G
 #kvCard .kv-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 </style>
 <script id="eaGuideJs">(function(){
-var N=10,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
+var N=11,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
 function $(i){return document.getElementById(i)}
 function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
 var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp'+VV+'">';
@@ -7427,7 +7432,7 @@ html[data-tema=beyaz] #page-ogretmen .stack .card,.tema-acik #page-ogretmen .sta
 html[data-tema=beyaz] #page-ogretmen input,html[data-tema=beyaz] #page-ogretmen select,html[data-tema=beyaz] #page-ogretmen textarea,.tema-acik #page-ogretmen input,.tema-acik #page-ogretmen select,.tema-acik #page-ogretmen textarea{background:#f8fafc!important;color:#0f172a!important;-webkit-text-fill-color:#0f172a;border-color:#e2e8f0!important}
 </style>
 <script id="eaTchProJs">(function(){function go(){var c=document.getElementById('tCode');if(!c)return setTimeout(go,1000);if(document.getElementById('tcActs'))return;var d=document.createElement('div');d.id='tcActs';d.className='tc-acts';d.innerHTML='<button type="button" class="btn small" data-tc="copy"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></svg>Kopyala</button><button type="button" class="btn small" data-tc="share"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>Paylaş</button>';c.parentNode.insertBefore(d,c.nextSibling);
-d.onclick=function(e){var b=e.target.closest('[data-tc]');if(!b)return;var code=(c.textContent||'').trim();if(!code||code=='—'){try{toast('Sınıf kodun henüz yok.')}catch(x){}return}var msg='Enesler Akademi sınıf kodum: '+code+'\nProfil ve Ayarlar’dan bu kodu girerek sınıfıma katılabilirsin.\nhttps://muhammed-44.github.io/Enesler-Akademi./';
+d.onclick=function(e){var b=e.target.closest('[data-tc]');if(!b)return;var code=(c.textContent||'').trim();if(!code||code=='—'){try{toast('Sınıf kodun henüz yok.')}catch(x){}return}var cn=(window.EA_CLS_NAME||'').trim();var msg='Enesler Akademi sınıf kodum: '+code+(cn?'\nSınıfın adı: '+cn:'')+'\nBu kod 24 saat geçerlidir. Sınıfa katıl bölümünde kodu ve sınıfın adını girerek sınıfıma katılabilirsin.\nhttps://muhammed-44.github.io/Enesler-Akademi./';
 if(b.dataset.tc=='share'&&navigator.share){navigator.share({text:msg}).catch(function(){});return}
 var t=b.dataset.tc=='share'?msg:code;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){try{toast(b.dataset.tc=='share'?'Davet mesajı kopyalandı.':'Sınıf kodu kopyalandı.')}catch(x){}}).catch(function(){try{prompt('Kopyala:',t)}catch(x){}})}}
 if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
@@ -7873,6 +7878,10 @@ setInterval(build,1000);build()})();</script>
 .v3-code p{grid-column:1/-1;margin:0;font-size:12px;opacity:.7;line-height:1.4}
 html[data-tema=beyaz] .v3-code{background:#f8fafc;border-color:#d4a24c88}html[data-tema=beyaz] .v3-code .v3-cdt b{color:#92400e}
 </style>
+<script id="eaGrpRotJs">(function(){var last=0;function T(m){try{toast(m)}catch(e){}}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-rot-gid]');if(!b||!window.EA_SB)return;if(!confirm('Bu grup için yeni kod oluşturulsun mu? Eski kod hemen geçersiz olur.'))return;b.disabled=true;
+EA_SB.rpc('rotate_class_code',{gid:b.getAttribute('data-rot-gid')}).then(function(r){b.disabled=false;if(r.error||!r.data){T('Kod yenilenemedi. Sunucu güncellemesi (v32) gerekebilir.');return}var w=b.closest('.v3-code'),c=r.data.code;if(w){var x=w.querySelector('.v3-cdt b');if(x)x.textContent=c;var cp=w.querySelector('[data-cp-code]');if(cp)cp.setAttribute('data-cp-code',c)}try{(typeof GR!='undefined'?GR:[]).forEach(function(g){if(g.id===b.getAttribute('data-rot-gid'))g.code=c})}catch(x){}T('Yeni grup kodu: '+c)},function(){b.disabled=false})});
+var sp=window.showPage;if(typeof sp=='function')window.showPage=function(id){var x=sp.apply(this,arguments);if(id==='sohbet'&&window.EA_SB&&window.EA_ME&&Date.now()-last>600000){last=Date.now();EA_SB.rpc('ea_refresh_codes').then(function(r){if(!r.error)try{window.eaGrpReload&&eaGrpReload()}catch(e){}})}return x}})();</script>
 <script id="eaGrpCodeJs">document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-cp-code]');if(!b)return;var c=b.getAttribute('data-cp-code');try{navigator.clipboard.writeText(c).then(function(){(window.toast||alert)('Grup kodu kopyalandı: '+c)},function(){(window.toast||alert)('Grup kodu: '+c)})}catch(x){(window.toast||alert)('Grup kodu: '+c)}});</script>
 <style id="dvCss">
 #mzRoot .mz-card:has(.mz-verse),#mzRoot .mz-card:has(#mzFC){display:none!important}
@@ -8505,4 +8514,41 @@ document.addEventListener('click',function(e){var t=e.target;if(!t.closest)retur
 var b=t.closest('[data-ft]');if(b&&!t.closest('#igF')&&!t.closest('#page-sosyal')){if(open(b.dataset.ft)){e.preventDefault();e.stopImmediatePropagation()}return}
 if(t.closest('#psHero .ps-pt')){var g=document.querySelector('#psTabs [data-pt=gorunum]');if(g)g.click()}},true);
 document.addEventListener('keydown',function(e){if(e.key=='Escape')close()})})();</script>
+<style id="tcRotCss">
+#tcRot{margin-top:14px;padding-top:14px;border-top:1px solid var(--line,#ffffff1f);display:grid;grid-template-columns:minmax(0,1fr);gap:12px;width:100%;max-width:100%;box-sizing:border-box}#tcRot>*{min-width:0}
+#tcRot .tr-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#tcRot .tr-exp{display:inline-flex;align-items:center;gap:7px;font-size:13px;opacity:.85}
+#tcRot .tr-exp svg{flex:none;opacity:.8}
+#tcRot .tr-new{margin-left:auto}
+#tcRot label{display:block;font-size:11.5px;letter-spacing:.7px;text-transform:uppercase;opacity:.7;margin-bottom:6px}
+#tcRot .tr-nm{display:flex;gap:8px}
+#tcRot .tr-nm input{flex:1;min-width:0;height:40px;padding:0 12px;border-radius:10px}
+#tcRot .tr-help{margin:0;font-size:12.5px;line-height:1.55;opacity:.75}
+#tcRot.warn .tr-help b{color:#f59e0b}
+html body #tcRot .btn{flex:none!important;width:auto!important;min-width:0!important;max-width:100%;margin:0!important;white-space:nowrap;transform:none!important}
+html body #tcRot .tr-nm input{width:auto!important;margin:0!important;flex:1 1 0!important;min-width:0!important}html body #tcRot .tr-new{margin-left:auto!important}
+html body #tcRot~p.muted{display:none}
+</style>
+<script id="tcRotJs">(function(){var EXP=0,busy=false;
+function T(m){try{toast(m)}catch(e){}}
+function sb(){return window.EA_SB}
+function isT(){var M=window.EA_ME;return M&&M.role==='teacher'}
+function left(){var ms=EXP-Date.now();if(ms<=0)return 'Süresi doldu, yenileniyor…';var h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000);return 'Kod 24 saat geçerli · '+(h?h+' sa ':'')+m+' dk kaldı'}
+function box(){var c=document.getElementById('tCode');if(!c)return null;var b=document.getElementById('tcRot');if(b)return b;b=document.createElement('div');b.id='tcRot';
+b.innerHTML='<div class="tr-row"><span class="tr-exp"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="tr-t">Yükleniyor…</span></span><button type="button" class="btn small light tr-new">Yeni kod oluştur</button></div>'+
+'<div><label for="tcName">Sınıfın adı</label><div class="tr-nm"><input id="tcName" maxlength="40" placeholder="Örn. 9A" autocomplete="off"><button type="button" class="btn small tr-save">Kaydet</button></div></div>'+
+'<p class="tr-help">Yeni öğrenci sınıfa katılırken bu kodu ve <b>sınıfın adını</b> birlikte girer. Kod her 24 saatte bir kendiliğinden değişir; istersen hemen yenisini oluşturabilirsin. Sınıfa daha önce katılanlar etkilenmez, yeniden kod girmezler.</p>';
+var a=document.getElementById('tcActs');(a||c).after(b);
+b.querySelector('.tr-new').onclick=function(){if(busy)return;if(!confirm('Yeni kod oluşturulsun mu? Eski kod hemen geçersiz olur; sınıftaki öğrenciler etkilenmez.'))return;call('rotate_class_code',{},'Yeni sınıf kodu oluşturuldu.')};
+b.querySelector('.tr-save').onclick=save;b.querySelector('#tcName').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();save()}});
+return b}
+function save(){var i=document.getElementById('tcName'),v=(i.value||'').trim();if(!v){T('Sınıfın adını yaz.');i.focus();return}
+sb().rpc('set_class_name',{n:v}).then(function(r){if(r.error){T('Kaydedilemedi, tekrar dene.');return}window.EA_CLS_NAME=r.data||v;upd();T('Sınıfın adı kaydedildi.')})}
+function show(d){var b=box();if(!b)return;if(d.code){window.EA_ME.class_code=d.code;var c=document.getElementById('tCode');if(c)c.textContent=d.code}
+EXP=Date.parse(d.expires)||0;window.EA_CLS_NAME=d.name||'';var i=document.getElementById('tcName');if(i&&document.activeElement!==i)i.value=d.name||'';upd()}
+function upd(){var b=document.getElementById('tcRot');if(!b)return;b.querySelector('.tr-t').textContent=left();b.classList.toggle('warn',!window.EA_CLS_NAME)}
+function call(fn,args,msg){var S=sb();if(!S||!isT())return;busy=true;S.rpc(fn,args).then(function(r){busy=false;if(r.error){var b=document.getElementById('tcRot');if(b&&!EXP)b.remove();if(msg)T('Kod yenilenemedi. Sunucu güncellemesi (v32) gerekebilir.');return}show(r.data||{});if(msg)T(msg)},function(){busy=false})}
+function tick(){if(!isT()||!sb())return;var pg=document.getElementById('page-ogretmen');if(!pg||!pg.classList.contains('active'))return;if(!document.getElementById('tcRot')||(EXP&&Date.now()>EXP))call('ea_refresh_codes',{});else upd()}
+setInterval(tick,30000);var sp=window.showPage;if(typeof sp=='function')window.showPage=function(id){var x=sp.apply(this,arguments);if(id==='ogretmen')setTimeout(function(){if(isT()&&sb())call('ea_refresh_codes',{})},300);return x};
+var n=0,iv=setInterval(function(){if(++n>120)clearInterval(iv);if(isT()&&sb()){clearInterval(iv);call('ea_refresh_codes',{})}},1000)})();</script>
 </body></html>
