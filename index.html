@@ -8054,4 +8054,16 @@ html body #avatar.ph{box-shadow:none!important}
 html body .topbar{height:auto!important;min-height:62px!important;padding-top:2px!important;padding-bottom:2px!important}
 </style>
 
+<style id="eaSmoothPc">
+@media (min-width:761px){
+html.ea-bgl body{background:transparent!important}
+#eaBgLayer{position:fixed;inset:0;z-index:-1;pointer-events:none;background-attachment:scroll!important;will-change:transform;transform:translateZ(0);contain:strict}
+html body .topbar{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html body #page-sohbet{background-attachment:local,scroll,scroll,scroll!important}
+html.ea-chat-conv body #page-sohbet.active{background-attachment:scroll!important}
+html body #bgSet .bgs{background-attachment:scroll!important}
+}
+</style>
+<script id="eaSmoothPcJs">(function(){var mq=matchMedia('(min-width:761px)'),busy=0;function apply(){if(busy)return;busy=1;var h=document.documentElement,b=document.body;if(!b){busy=0;return}var L=document.getElementById('eaBgLayer');if(!mq.matches){h.classList.remove('ea-bgl');if(L)L.remove();h.style.backgroundColor='';busy=0;return}h.classList.remove('ea-bgl');var c=getComputedStyle(b),bi=c.backgroundImage,bc=c.backgroundColor;if(!L){L=document.createElement('div');L.id='eaBgLayer';L.setAttribute('aria-hidden','true');b.insertBefore(L,b.firstChild)}L.style.backgroundImage=bi;L.style.backgroundColor=bc;L.style.backgroundSize=c.backgroundSize;L.style.backgroundPosition=c.backgroundPosition;L.style.backgroundRepeat=c.backgroundRepeat;h.style.backgroundColor=(bc&&bc!=='rgba(0, 0, 0, 0)')?bc:'';h.classList.add('ea-bgl');busy=0}
+function go(){try{apply()}catch(e){busy=0}}if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);addEventListener('load',go);mq.addEventListener?mq.addEventListener('change',go):mq.addListener(go);new MutationObserver(function(){setTimeout(go,30)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-tema']})})();</script>
 </body></html>
