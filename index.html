@@ -8733,7 +8733,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220141656';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220142431';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8839,4 +8839,12 @@ html[data-tema=beyaz] body .page:not(#page-sohbet):not(#page-asistan) .card:not(
 html:not([data-tema=beyaz]) body :is(#dtCard,#dtCardA,#kdCard,#dvCard){border-color:var(--vv-b)!important}
 html[data-tema=varsayilan] body :is(#dtCard,#dtCardA,#kdCard){background:radial-gradient(90% 120% at 100% 0,var(--vv-at),transparent 60%),linear-gradient(180deg,var(--panel),var(--bg))!important}
 html[data-tema=varsayilan] body #dvCard .dv-l,html[data-tema=varsayilan] body .dt-card .dt-k{color:var(--vv-hi)!important}
-</style></body></html>
+</style><style id="eaJustifyCss">.ea-jf{text-align:justify!important;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto;text-align-last:left;word-break:normal;overflow-wrap:break-word}</style>
+<script id="eaJustify">(function(){var SEL='p,li,.sub,.muted,.dt-d,.kd-d,.kd-tx,.kd-p,small';var SKIP='button,a,label,input,select,textarea,.ar,[dir=rtl],#page-sohbet,.msg,.ai-bar,.v3-msg,.v3-bub,.pm-item,#pmenu,#thPop,.nav,.sidebar,.topbar,#eaTs,.toast,table,.chip,.badge,.mz-stat';
+function own(e){var n=0;for(var c=e.firstChild;c;c=c.nextSibling){if(c.nodeType===3)n+=c.nodeValue.trim().length;else if(c.nodeType===1&&/^(B|STRONG|I|EM|SPAN|A|SMALL|U|MARK|SUP|SUB|BR|ABBR|CODE)$/.test(c.tagName))n+=(c.textContent||'').trim().length*0.5}return n}
+function run(d){try{if(!d||!d.body)return;var W=d.defaultView;var root=d===document?(d.querySelector('section.page.active')||d.body):d.body;var L=[].slice.call(root.querySelectorAll(SEL));root.querySelectorAll('div').forEach(function(e){if(own(e)>=60)L.push(e)});L.forEach(function(e){if(e.classList.contains('ea-jf')||e.dataset.jfNo)return;if(!e.offsetParent)return;if(e.closest(SKIP)){e.dataset.jfNo=1;return}var t=(e.textContent||'').trim();if(t.length<70){return}var r=e.getBoundingClientRect();if(r.width<180)return;var cs=W.getComputedStyle(e);if(cs.display.indexOf('inline')===0&&cs.display!=='inline-block'){e.dataset.jfNo=1;return}var ta=cs.textAlign;if(ta!=='start'&&ta!=='left'&&ta!=='justify'){e.dataset.jfNo=1;return}if(cs.whiteSpace.indexOf('nowrap')===0)return;if(/[\u0600-\u06FF]/.test(t)&&!/[a-zçğıöşü]{4}/i.test(t))return;var lh=parseFloat(cs.lineHeight)||parseFloat(cs.fontSize)*1.4;if(r.height<lh*1.8)return;e.classList.add('ea-jf')})}catch(x){}}
+function css(d){if(d&&d.head&&!d.getElementById('eaJustifyCss')){var st=d.createElement('style');st.id='eaJustifyCss';st.textContent=document.getElementById('eaJustifyCss').textContent;d.head.appendChild(st)}}
+var q=0;function all(){q=0;run(document);var f=document.getElementById('akFrame');try{var fd=f&&f.contentDocument;if(fd){css(fd);run(fd);if(!fd.__jf){fd.__jf=1;fd.addEventListener('click',later,true)}}}catch(x){}}
+function later(){if(q)return;q=1;setTimeout(all,350)}
+addEventListener('load',later);addEventListener('resize',later);document.addEventListener('click',later,true);addEventListener('hashchange',later);setTimeout(later,1200);setTimeout(later,3500);
+var f=document.getElementById('akFrame');if(f)f.addEventListener('load',function(){setTimeout(later,400)});})();</script></body></html>
