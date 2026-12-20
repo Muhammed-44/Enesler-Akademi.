@@ -8733,7 +8733,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220193759';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220201205';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9071,10 +9071,10 @@ function side(){if(V.sl==null)V.sl=V.g?'a':'d';var h=V.m==='eb'?'<div class="ebx
  return h+'</div>'+(window.eaVoiceSel?eaVoiceSel('ebx-vs'):'')}
 /* içerik */
 function head(eye,t,d){return '<div class="ebx-hd"><small>'+esc(eye)+'</small><h2>'+esc(t)+'</h2>'+(d?'<p>'+esc(d)+'</p>':'')+'</div>'}
-function tabs(){return '<div class="ebx-tabs"><button data-tab="k" class="'+(V.tab==='k'?'on':'')+'">Konu</button><button data-tab="a" class="'+(V.tab==='a'?'on':'')+'">Alıştırmalar</button><button data-tab="q" class="'+(V.tab==='q'?'on':'')+'">Quiz</button></div>'}
+function tabs(){return '<div class="ebx-tabs"><button data-tab="k" class="'+(V.tab==='k'?'on':'')+'">Konu</button><button data-tab="q" class="'+(V.tab==='q'?'on':'')+'">Quiz</button></div>'}
 function ebBody(){var x=EB[V.l],h=head('Elif Ba · '+('0'+(V.l+1)).slice(-2),x.t,'');if(x.id!=='nd')h+=tabs();
  if(V.tab==='q'&&x.id!=='nd')return h+'<div id="ebxQ" class="ebx-q"></div>';
- if(V.tab==='a'&&x.id!=='nd')return h+agList(x.id)+nav();
+ if(V.tab==='a')V.tab='k';
  if(x.id==='sk')h+='<div class="ebx-tbl"><div class="ebx-tr ebx-th"><span>Harf</span><span>Başta</span><span>Ortada</span><span>Sonda</span></div>'+L.map(function(y){var s=shapes(y[0]);return '<button class="ebx-tr" data-say="'+esc(NM[L.indexOf(y)])+'"><span lang="ar">'+s[0]+'</span><span lang="ar">'+s[1]+'</span><span lang="ar">'+s[2]+'</span><span lang="ar">'+s[3]+'</span></button>'}).join('')+'</div>';
 else if(x.id==='zl0')h+='<div class="ebx-exs">'+ZL.map(function(z){return '<div class="ebx-ex"><b lang="ar" dir="rtl">'+z[0]+'</b><div><span>'+esc(z[1])+'</span><small>'+esc(z[2])+' · '+esc(sname(+z[3].split(':')[0]))+' '+z[3]+'</small></div><button class="ebx-pl" data-ay="'+z[3]+'" aria-label="Dinle">'+ico('play')+'</button></div>'}).join('')+'</div>';
  else if(x.id==='nd')h+=ND.map(function(n,i){return '<details class="ebx-du"'+(i===0?' open':'')+'><summary>'+esc(n[0])+'</summary><p class="ebx-dar" lang="ar" dir="rtl">'+n[1]+'</p><p class="ebx-dtr'+(P.mg?' hid':'')+'">'+esc(n[2])+'</p><div class="ebx-dbt"><button class="ebx-sm" data-mg="1">'+(P.mg?'Anlamı göster':'Anlamı gizle')+'</button><button class="ebx-sm pri" data-nd="'+i+'">'+ico('play')+'<span>Dinle</span></button></div></details>'}).join('');
@@ -9084,8 +9084,8 @@ function tvBody(){var u=TV[V.u];
  if(V.t===-2||V.tab==='q'&&V.t<0)return head('Tecvid · '+('0'+(V.u+1)).slice(-2),u[0]+' · Quiz','')+'<div id="ebxQ" class="ebx-q"></div>'+nav();
  if(V.t<0){return head('Tecvid · '+('0'+(V.u+1)).slice(-2),u[0],'')+'<div class="ebx-rg">'+u[2].map(function(r,j){return '<button class="ebx-rc" data-t="'+j+'"><span class="n">'+(j+1)+'</span><span><b>'+esc(r[0])+'</b><small>'+esc(r[1])+'</small></span>'+ico('next')+'</button>'}).join('')+'<button class="ebx-rc qz" data-t="-2"><span class="n">?</span><span><b>Quiz</b><small>Örneklerle kendini dene</small></span>'+ico('next')+'</button></div>'+nav()}
  var r=u[2][V.t];return '<button class="ebx-bk" data-t="-1">'+ico('back')+'<span>'+esc(u[0])+'</span></button>'+head('Tecvid · '+u[0],r[0],r[1])+'<div class="ebx-rule"><p>'+esc(r[2])+'</p>'+(r[3]?'<div class="ebx-hf"><small>Harfler</small><b lang="ar" dir="rtl">'+esc(r[3])+'</b></div>':'')+'</div><h4 class="ebx-h">Kur’an’dan örnekler</h4><div class="ebx-exs">'+r[4].map(function(e){return '<div class="ebx-ex"><b lang="ar" dir="rtl">'+e[0]+'</b><div><span>'+esc(e[2])+'</span><small>'+esc(sname(+e[1].split(':')[0]))+' '+e[1]+'</small></div><button class="ebx-pl" data-ay="'+e[1]+'" aria-label="Ayeti dinle">'+ico('play')+'</button><button class="ebx-go" data-open="'+e[1]+'" aria-label="Ayete git">'+ico('go')+'</button></div>'}).join('')+'</div>'+nav()}
-function nav(){var n=V.m==='eb'?EB.length:TV.length,i=V.m==='eb'?V.l:V.u,dn=P.d[key()];
- return '<div class="ebx-nv"><button class="ebx-btn" data-pv="-1"'+(i===0?' disabled':'')+'>'+ico('back')+'<span>Önceki</span></button><button class="ebx-btn '+(dn?'dn':'pri')+'" data-dn="1">'+ico('check')+'<span>'+(dn?'Tamamlandı':'Tamamladım')+'</span></button><button class="ebx-btn" data-pv="1"'+(i===n-1?' disabled':'')+'><span>Sonraki</span>'+ico('next')+'</button></div>'}
+function nav(){var n=V.m==='eb'?EB.length:TV.length,i=V.m==='eb'?V.l:V.u,dn=P.d[key()],nm=function(j){return V.m==='eb'?EB[j].t:TV[j][0]};
+ return '<div class="ebx-nv2">'+(i>0?'<button class="ebx-nb" data-pv="-1">'+ico('back')+'<span><small>Önceki ders</small><b>'+esc(nm(i-1))+'</b></span></button>':'<i></i>')+'<button class="ebx-btn '+(dn?'dn':'pri')+'" data-dn="1">'+ico('check')+'<span>'+(dn?'Tamamlandı':'Tamamladım')+'</span></button>'+(i<n-1?'<button class="ebx-nb nx" data-pv="1"><span><small>Sonraki ders</small><b>'+esc(nm(i+1))+'</b></span>'+ico('next')+'</button>':'<i></i>')+'</div>'}
 /* ders oynatıcı */
 var PL={i:0,run:'',tok:0,rev:1},AU2=new Audio();AU2.preload='none';
 function wbu(r){var p=r.split(':');return 'https://audio.qurancdn.com/wbw/'+('00'+p[0]).slice(-3)+'_'+('00'+p[1]).slice(-3)+'_'+('00'+p[2]).slice(-3)+'.mp3'}
@@ -9117,8 +9117,6 @@ function prun(md){var it=curIt();if(!it)return;stopA();if(PL.run===md){PL.run=''
  (function step(){if(k!==PL.tok||!PL.run)return;var o=it[PL.i];PL.rev=md!=='o';pnUpd();
   var after=function(){if(k!==PL.tok)return;if(PL.i>=it.length-1){PL.run='';pnUpd();return}setTimeout(function(){if(k!==PL.tok)return;PL.i++;step()},P.slow?900:600)};
   if(md==='o')setTimeout(function(){if(k!==PL.tok)return;PL.rev=1;pnUpd();playItem(o,after)},P.slow?3200:2300);else playItem(o,after)})()}
-var AGM={hr:[['hz','hr','Hafıza: harf ve adı'],['qz','hr','Quiz: harfler'],['bs','','Benzer sesler'],['hs','','Harf şekilleri']],sk:[['hs','','Harf şekilleri'],['kv','','Klavye']],hk:[['qz','hk','Quiz: harekeler'],['hz','hk','Hafıza: hece ve okunuşu'],['kk','hk','Kelime kurma: harekeler']],cz:[['qz','cz','Quiz: cezm'],['kk','cz','Kelime kurma: cezm']],sd:[['qz','sd','Quiz: şedde'],['kk','sd','Kelime kurma: şedde']],md:[['qz','md','Quiz: med harfleri'],['kk','md','Kelime kurma: med harfleri']],tn:[['qz','tn','Quiz: tenvin'],['kk','tn','Kelime kurma: tenvin']],as:[['kk','md','Kelime kurma: med harfleri'],['qz','md','Quiz: med harfleri']],zl:[['qz','zl','Quiz: zamir ve lafzatullah']]};
-function agList(id){return '<div class="ebx-rg">'+(AGM[id]||[]).map(function(a){return '<button class="ebx-rc" data-ag="'+a[0]+'" data-as="'+a[1]+'"><span class="n">'+ico('play')+'</span><span><b>'+esc(a[2])+'</b><small>'+esc(secName(GL,a[0]))+'</small></span>'+ico('next')+'</button>'}).join('')+'</div>'}
 var NDA={4:[{u:'2:201',w:[4,14]}],5:[{a:'14:41'}]};
 /* quiz */
 var QZ=null;
@@ -9940,4 +9938,14 @@ html body .ebx-root .ebx-pn{order:-1;position:sticky;top:58px;z-index:5;padding:
 html body .ebx-root .ebx-pbig{min-height:92px}html body .ebx-root .ebx-pbig b{font-size:40px}
 html body .ebx-root .ebx-lw .ebx-gr{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 html body .ebx-root .ebx-lw .ebx-c{min-height:68px}html body .ebx-root .ebx-lw .ebx-c b{font-size:24px}html body .ebx-root .ebx-lw .ebx-gr.wd .ebx-c b{font-size:21px}}
-html body .ebx-root .ebx-lw .ebx-c b{white-space:nowrap}html body .ebx-root .ebx-lw .ebx-gr:not(.hr):not(.wd) .ebx-c b{font-size:clamp(18px,2.1vw,27px)}</style></body></html>
+html body .ebx-root .ebx-lw .ebx-c b{white-space:nowrap}html body .ebx-root .ebx-lw .ebx-gr:not(.hr):not(.wd) .ebx-c b{font-size:clamp(18px,2.1vw,27px)}</style><style id="eaEbxNav2">
+html body .ebx-root .ebx-nv2{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:22px 0 6px;padding-top:16px;border-top:1px solid var(--qb)}
+html body .ebx-root .ebx-nv2 .ebx-btn{margin:0;justify-self:center}
+html body .ebx-root .ebx-nb{display:flex;align-items:center;gap:10px;min-width:0;max-width:260px;justify-self:start;padding:9px 14px;border-radius:12px;border:1px solid var(--qb);background:var(--qc);text-align:left}
+html body .ebx-root .ebx-nb.nx{justify-self:end;text-align:right}
+html body .ebx-root .ebx-nb span{display:flex;flex-direction:column;min-width:0}
+html body .ebx-root .ebx-nb small{font-size:11px;color:var(--muted)}
+html body .ebx-root .ebx-nb b{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .ebx-root .ebx-nb:hover{border-color:var(--qa)}
+@media (max-width:899px){html body .ebx-root .ebx-nv2{grid-template-columns:1fr 1fr;gap:8px}html body .ebx-root .ebx-nv2 .ebx-btn{grid-column:1/-1;grid-row:1;width:100%;justify-content:center}html body .ebx-root .ebx-nb{max-width:none;width:100%}html body .ebx-root .ebx-nv2>i{display:block}}
+</style></body></html>

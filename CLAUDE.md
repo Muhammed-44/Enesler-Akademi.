@@ -151,7 +151,7 @@ battery, less storage.
   blue (`eaEbxLg`). Page/lesson descriptions removed (Elif Ba, Tecvid units,
   Çalışma Masası, Odak, word bank, academy Kelime Bankası/Diyalog Testi);
   keep only texts needed to understand a screen (game rules, calendar legend,
-  Dinleme instructions). kilavuz/bekleyen.txt = 8.
+  Dinleme instructions). kilavuz/bekleyen.txt = 9.
 - Elif Ba lessons (except sk, nd) use the player in eaEbx `/* ders oynatıcı */`
   (PL state, lesson(), pnHTML, prun; real word audio audio.qurancdn.com/wbw for
   ASW/ZLW words). eaSayAr(t,rate,cb) has an end callback.
