@@ -4513,8 +4513,8 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   var rd=q.data.data||{},ru=q.data.updated_at,lu=ls('ea_sync_at_'+cur);
   if(!Object.keys(rd).length)return false;
   if(!force&&lu&&Date.parse(ru)<=Date.parse(lu))return false;
-  Object.keys(rd).forEach(function(k){if(hasCur(k,cur)&&typeof rd[k]=='string')ls(k,rd[k])});
-  ls('ea_sync_at_'+cur,ru);LASTPUSH=JSON.stringify(snap(cur));return true}
+  var ch=false;Object.keys(rd).forEach(function(k){if(hasCur(k,cur)&&typeof rd[k]=='string'&&ls(k)!==rd[k]){ls(k,rd[k]);ch=true}});
+  ls('ea_sync_at_'+cur,ru);LASTPUSH=JSON.stringify(snap(cur));return ch}
  var LASTPUSH=null,PUSHING=false;
  async function push(cur,uid){if(PUSHING)return;var d=snap(cur),j=JSON.stringify(d);if(j===LASTPUSH)return;PUSHING=true;
   try{var now=new Date().toISOString();var r=await sb.from('user_data').upsert({id:uid,data:d,updated_at:now});if(!r.error){LASTPUSH=j;ls('ea_sync_at_'+cur,now)}}catch(e){}PUSHING=false}
@@ -4571,7 +4571,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
  sb.auth.getSession().then(async function(r){var s=r.data&&r.data.session;
   if(!s){var rf=null;try{rf=await sb.auth.refreshSession()}catch(e){}s=rf&&rf.data&&rf.data.session;if(!s){var net=!navigator.onLine||(rf&&rf.error&&/fetch|network|Failed|timeout/i.test(String(rf.error.message||rf.error.name||'')));if(net){say('İnternet bağlantısı yok; çevrimdışı devam ediliyor.');return}ls('ea_logout_why','Oturumunun süresi doldu, lütfen tekrar giriş yap.');ls('enesler_current_user',null);location.reload();return}}
   var uid=s.user.id;
-  try{if(!sessionStorage.getItem('ea_pulled_'+CUR)){sessionStorage.setItem('ea_pulled_'+CUR,'1');if(await pull(CUR,uid,false)){location.reload();return}}}catch(e){}
+  try{if(!sessionStorage.getItem('ea_pulled_'+CUR)){sessionStorage.setItem('ea_pulled_'+CUR,'1');if(await pull(CUR,uid,false)){try{sessionStorage.setItem('ea_skip_sp','1')}catch(e){}location.reload();return}}}catch(e){}
   if(LASTPUSH===null)LASTPUSH=JSON.stringify(snap(CUR));
   var p=await sb.from('profiles').select('*').eq('id',uid).single();if(!p.error){ME=p.data;ME.email=s.user.email;window.EA_ME=ME}
   setInterval(function(){push(CUR,uid)},15000);
@@ -5894,7 +5894,7 @@ document.addEventListener('contextmenu',function(e){if(bad(e.target))e.preventDe
 document.addEventListener('dragstart',function(e){if(bad(e.target))e.preventDefault()},true);})();
 </script>
 <script id="eaChatJoin">
-(function(){setInterval(function(){var me=window.EA_ME,pg=document.getElementById('page-sohbet');if(!me||!pg||me.role==='teacher'||!me.teacher_id)return;if(pg.querySelector('.v3-join')){try{sessionStorage.setItem('ea_go_sohbet','1')}catch(e){}location.reload()}},1500);
+(function(){setInterval(function(){var me=window.EA_ME,pg=document.getElementById('page-sohbet');if(!me||!pg||me.role==='teacher'||!me.teacher_id)return;if(pg.querySelector('.v3-join')){try{if(sessionStorage.getItem('ea_cj_once'))return;sessionStorage.setItem('ea_cj_once','1');sessionStorage.setItem('ea_go_sohbet','1');sessionStorage.setItem('ea_skip_sp','1')}catch(e){return}location.reload()}},1500);
 try{if(sessionStorage.getItem('ea_go_sohbet')){sessionStorage.removeItem('ea_go_sohbet');var n=0,iv=setInterval(function(){if(++n>40)clearInterval(iv);if(window.EA_ME&&document.getElementById('page-sohbet')&&!document.getElementById('fxSplash')){clearInterval(iv);showPage('sohbet')}},500)}}catch(e){}})();
 </script>
 <style id="eaChatJoinCss">.v3-join{text-align:center;max-width:420px;margin:28px auto;padding:26px 20px;border-radius:20px;background:var(--card,rgba(255,255,255,.06));border:1px solid rgba(127,127,127,.25);box-shadow:0 10px 30px rgba(0,0,0,.18)}.v3-joini{width:72px;height:72px;margin:0 auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(127,127,127,.14);color:var(--accent,#c0392b)}.v3-join h3{margin:0 0 8px}.v3-join p{margin:0 0 16px;line-height:1.5}.v3-join .btn{min-width:180px}.v3-nocls-pg .v3-top,.v3-nocls-pg #v3Mode,.v3-nocls-pg #v3G,.v3-nocls-pg #v3Pin{display:none!important}</style>
@@ -8733,15 +8733,16 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220131815';(function(){
-var busy=false,lastChk=0;
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220132404';(function(){
+var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
 function busyUI(){var a=document.activeElement;return !!(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))||!!document.querySelector('.login.show,.lg-o,#eaIntro,#eaTourO')}
 function chk(){if(busy||oauth()||Date.now()-lastChk<60000)return;lastChk=Date.now();busy=true;
-fetch(location.pathname.replace(/[^\/]*$/,'')+'surum.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(v){busy=false;v=(v||'').trim();if(!/^\d{14}$/.test(v)||v<=window.EA_BUILD)return;if(busyUI())return;var last=0;try{last=+localStorage.getItem('ea_upd_at')||0}catch(e){}if(Date.now()-last<15*60000)return;try{localStorage.setItem('ea_upd_at',Date.now());sessionStorage.setItem('ea_skip_sp','1')}catch(e){}location.replace(location.pathname+'?eav='+v+location.hash)}).catch(function(){busy=false})}
+fetch(location.pathname.replace(/[^\/]*$/,'')+'surum.txt?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(v){busy=false;v=(v||'').trim();if(!/^\d{14}$/.test(v)||v<=window.EA_BUILD)return;if(busyUI())return;var last=0;try{last=+localStorage.getItem('ea_upd_at')||0}catch(e){}if(Date.now()-last<15*60000)return;pend=v}).catch(function(){busy=false})}
+function apply(){if(!pend||oauth())return;try{localStorage.setItem('ea_upd_at',Date.now());sessionStorage.setItem('ea_skip_sp','1')}catch(e){}location.replace(location.pathname+'?eav='+pend+location.hash)}
 setTimeout(chk,4000);
-document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')chk()});
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')chk();else apply()});window.addEventListener('pagehide',function(){pend='';});
 setInterval(function(){if(document.visibilityState==='visible')chk()},10*60000);
 })();</script><style id="eaProPausedCss">#pmMem,.pp-tag,#eaPlanCard,#eaPlans,.pp-ok{display:none!important}</style><script id="eaTrvJs">addEventListener('message',function(e){var d=e.data;if(!(d&&typeof d=='object'&&'eaTrv' in d))return;document.body.classList.toggle('ea-trv',!!d.eaTrv);var f=document.getElementById('akFrame');if(!f)return;window.__eaTrvH=d.eaTrv?d.eaTrvH:0;if(d.eaTrv&&d.eaTrvH>200){f.style.setProperty('height',Math.max(320,d.eaTrvH)+'px','important');f.style.setProperty('min-height','320px','important')}});</script><style id="eaProPolish">
 html body .page .bridge{display:none!important}
