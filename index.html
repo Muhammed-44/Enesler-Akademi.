@@ -8695,7 +8695,7 @@ function local(){var me=localStorage.getItem('enesler_current_user');try{return 
 function show(){var p=g('stPress'),t=g('stTxt');if(!p||!t||!ST)return false;
 t.innerHTML='<svg class=ic><use href=#i-flame></use></svg> Seri: '+(ST.n||0)+' gün (en iyi: '+(ST.best||0)+')';
 p.disabled=!!ST.done;p.style.opacity=ST.done?.6:1;
-p.innerHTML=ST.done?'Bugün tamam · yarın yine gel':'<svg class=ic><use href=#i-flame></use></svg> Seriye bas (+20 puan)';
+p.innerHTML=ST.done?'Bugün tamamlandı':'<svg class=ic><use href=#i-flame></use></svg> Seriye bas (+20 puan)';
 var b=g('stBtn');if(b)b.hidden=('Notification' in window)&&Notification.permission=='granted';return true}
 function load(){if(!window.EA_SB||!window.EA_ME)return setTimeout(load,1500);
 Promise.resolve(EA_SB.rpc('streak_state')).then(function(r){if(!r||r.error||!r.data)return;ST=r.data;bonus(ST.bonus_pts);show()},function(){})}
@@ -8733,7 +8733,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220160101';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220161033';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9522,14 +9522,22 @@ wrap();setTimeout(wrap,1600);setTimeout(wrap,4200);
 document.addEventListener('visibilitychange',function(){if(document.hidden&&!PL.all)try{AU.pause()}catch(e){}});
 })();
 </script><style id="eaNavPro">
-html body #sidebar .nav a,html body #sidebar .nav a.featured{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:10px!important;padding:9px 12px!important;margin:1px 0!important;color:color-mix(in srgb,var(--ink) 82%,transparent)!important;font-weight:500!important;position:relative;transition:background .15s,color .15s}
-html body #sidebar .nav a:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)!important;color:var(--ink)!important}
-html body #sidebar .nav a.active{background:color-mix(in srgb,var(--gold) 13%,transparent)!important;color:var(--ink)!important;font-weight:600!important}
-html body #sidebar .nav a.active:before{content:"";position:absolute;left:0;top:9px;bottom:9px;width:3px;border-radius:3px;background:var(--gold)}
-html body #sidebar .nav a em{margin-left:auto!important;background:transparent!important;color:color-mix(in srgb,var(--gold) 85%,var(--ink))!important;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent)!important;font-size:9px!important;letter-spacing:.4px!important;text-transform:uppercase;padding:1px 7px!important}
-html body #sidebar #streak{border:1px solid color-mix(in srgb,var(--ink) 12%,transparent)!important;background:color-mix(in srgb,var(--ink) 3%,transparent)!important;border-radius:12px!important;padding:10px 12px!important;gap:8px!important}
-html body #sidebar #stTxt{font-size:12.5px;font-weight:600;color:color-mix(in srgb,var(--ink) 85%,transparent);display:flex;align-items:center;gap:6px}
-html body #sidebar #streak .btn{background:transparent!important;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent)!important;color:var(--ink)!important;box-shadow:none!important;border-radius:9px!important;font-size:12px!important;font-weight:600!important;padding:7px 10px!important}
-html body #sidebar #streak .btn:disabled{border-color:color-mix(in srgb,var(--ink) 14%,transparent)!important;color:color-mix(in srgb,var(--ink) 60%,transparent)!important;opacity:1!important}
-html[data-tema=beyaz] body #sidebar .nav a.active{background:color-mix(in srgb,var(--gold) 10%,transparent)!important}
+html body #sidebar{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 18%,transparent) transparent}
+html body #sidebar::-webkit-scrollbar{width:5px}html body #sidebar::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--ink) 18%,transparent);border-radius:5px}html body #sidebar::-webkit-scrollbar-track{background:transparent}
+html body #sidebar .brand{min-width:0}html body #sidebar .brand>span{min-width:0;display:flex;flex-direction:column}html body #sidebar .brand b{white-space:nowrap;font-size:clamp(12.5px,1.25vw,15px)!important;letter-spacing:.03em!important}html body #sidebar .brand small{white-space:nowrap;font-size:9.5px!important;letter-spacing:.08em!important}
+html body #sidebar .navlabel{font-size:10.5px!important;letter-spacing:.14em!important;font-weight:700!important;color:color-mix(in srgb,var(--ink) 50%,transparent)!important;margin:20px 12px 6px!important;padding:0!important}
+html body #sidebar .nav{display:flex!important;flex-direction:column!important;gap:2px!important}
+html body #sidebar .nav a,html body #sidebar .nav a.featured{display:flex!important;align-items:center!important;gap:12px!important;min-height:40px!important;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:10px!important;padding:0 12px!important;margin:0!important;color:color-mix(in srgb,var(--ink) 88%,transparent)!important;font-size:14px!important;font-weight:500!important;line-height:1.2!important;white-space:nowrap!important;position:relative;transition:background .15s,color .15s}
+html body #sidebar .nav a>span:first-child{width:20px;flex:none;display:inline-flex;justify-content:center;opacity:.75}
+html body #sidebar .nav a .ic{width:18px!important;height:18px!important}
+html body #sidebar .nav a em{display:none!important}
+html body #sidebar .nav a:hover{background:color-mix(in srgb,var(--ink) 7%,transparent)!important;color:var(--ink)!important}
+html body #sidebar .nav a.active{background:color-mix(in srgb,var(--gold) 15%,transparent)!important;color:var(--ink)!important;font-weight:600!important}
+html body #sidebar .nav a.active>span:first-child{opacity:1;color:var(--gold)}
+html body #sidebar .nav a.active:before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:var(--gold)}
+html body #sidebar #streak{margin:18px 0 6px!important;border:1px solid color-mix(in srgb,var(--ink) 10%,transparent)!important;background:color-mix(in srgb,var(--ink) 3%,transparent)!important;border-radius:12px!important;padding:10px 12px!important;gap:8px!important}
+html body #sidebar #stTxt{font-size:12.5px;font-weight:600;color:color-mix(in srgb,var(--ink) 80%,transparent);display:flex;align-items:center;gap:6px;white-space:nowrap}
+html body #sidebar #streak .btn{width:100%;white-space:nowrap;background:transparent!important;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent)!important;color:var(--ink)!important;box-shadow:none!important;border-radius:9px!important;font-size:12px!important;font-weight:600!important;padding:7px 10px!important}
+html body #sidebar #streak .btn:disabled{border-color:color-mix(in srgb,var(--ink) 12%,transparent)!important;color:color-mix(in srgb,var(--ink) 55%,transparent)!important;opacity:1!important}
+html[data-tema=beyaz] body #sidebar .nav a.active{background:color-mix(in srgb,var(--gold) 11%,transparent)!important}
 </style></body></html>
