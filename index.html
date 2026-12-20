@@ -8733,7 +8733,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220191755';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220192246';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8979,19 +8979,19 @@ var P=(function(){try{return JSON.parse(LS('ea_ebx')||'{}')}catch(e){return {}}}
 function save(){LS('ea_ebx',JSON.stringify(P))}
 var F='\u064E',K='\u0650',D='\u064F',SK='\u0652',SD='\u0651';
 /* harfler: [harf, ad, ses(ince), kalin, peltek, not] */
-var L=[['ا','Elif','',0,0,'Kendi başına ses vermez; harekesiyle e, i, u okunur.'],['ب','Be','b'],['ت','Te','t'],['ث','Se','s',0,1,'Dil ucu ön dişlere değerek, peltek okunur.'],['ج','Cim','c'],['ح','Ha','h',0,0,'Boğazın ortasından, hırıltısız ve sert bir h.'],['خ','Hı','h',1,0,'Boğazın üstünden, hırıltılı ve kalın.'],['د','Dal','d'],['ذ','Zel','z',0,1,'Dil ucu ön dişlere değerek, peltek bir z.'],['ر','Ra','r',2],['ز','Ze','z'],['س','Sin','s'],['ش','Şın','ş'],['ص','Sad','s',1,0,'Kalın ve dolgun bir s.'],['ض','Dad','d',1,0,'Dilin yanı azı dişlere dayanarak, kalın.'],['ط','Tı','t',1,0,'Kalın ve dolgun bir t.'],['ظ','Zı','z',1,1,'Kalın ve peltek bir z.'],['ع','Ayn','',0,0,'Boğazın ortasından, boğaz sıkılarak okunur.'],['غ','Ğayn','ğ',1,0,'Boğazın üstünden, gargara sesine yakın.'],['ف','Fe','f'],['ق','Kaf','k',1,0,'Dilin kökü yumuşak damağa değerek, kalın bir k.'],['ك','Kef','k',0,0,'İnce bir k.'],['ل','Lam','l'],['م','Mim','m'],['ن','Nun','n'],['و','Vav','v'],['ه','He','h',0,0,'Göğüsten gelen yumuşak bir nefes sesi.'],['لا','Lamelif','l',0,0,'Lam ile elifin birleşik yazılışı: lâ.'],['ي','Ye','y']];
+var L=[['ا','Elif','',0,0,'Kendi başına ses vermez; harekesiyle e, i, u okunur.'],['ب','Be','b'],['ت','Te','t'],['ث','Se','s',0,1,'Dil ucu ön dişlere değerek, peltek okunur.'],['ج','Cim','c'],['ح','Ha','h',3,0,'Boğazın ortasından, hırıltısız ve sert bir h.'],['خ','Hı','h',1,0,'Boğazın üstünden, hırıltılı ve kalın.'],['د','Dal','d'],['ذ','Zel','z',0,1,'Dil ucu ön dişlere değerek, peltek bir z.'],['ر','Ra','r',2,0,'Üstün ve ötreyle kalın (ra, ru), esreyle ince (ri) okunur.'],['ز','Ze','z'],['س','Sin','s'],['ش','Şın','ş'],['ص','Sad','s',1,0,'Kalın ve dolgun bir s.'],['ض','Dad','d',1,0,'Dilin yanı azı dişlere dayanarak, kalın.'],['ط','Tı','t',1,0,'Kalın ve dolgun bir t.'],['ظ','Zı','z',1,1,'Kalın ve peltek bir z.'],['ع','Ayn','',3,0,'Boğazın ortasından, boğaz sıkılarak okunur.'],['غ','Ğayn','ğ',1,0,'Boğazın üstünden, gargara sesine yakın.'],['ف','Fe','f'],['ق','Kaf','k',1,0,'Dilin kökü yumuşak damağa değerek, kalın bir k.'],['ك','Kef','k',0,0,'İnce bir k.'],['ل','Lam','l'],['م','Mim','m'],['ن','Nun','n'],['و','Vav','v'],['ه','He','h',0,0,'Göğüsten gelen yumuşak bir nefes sesi.'],['لا','Lamelif','l',0,0,'Lam ile elifin birleşik yazılışı: lâ.'],['ي','Ye','y']];
 var NOCON={'ا':1,'د':1,'ذ':1,'ر':1,'ز':1,'و':1,'لا':1};
 var B=L.filter(function(x){return x[0]!=='ا'&&x[0]!=='لا'});
-function rd(x,v){var c=x[2],k=x[3]===1||(x[3]===2&&v!=='i');if(x[0]==='ع')c='‘';var m={e:k?'a':'e',i:k?'ı':'i',u:'u'}[v];return c+m}
+function rd(x,v){var c=x[2],k=x[3]===1||(x[3]===2&&v!=='i')||(x[3]===3&&v==='e');if(x[0]==='ع')c='‘';var m={e:k?'a':'e',i:k?'ı':'i',u:'u'}[v];return c+m}
 function shapes(h){var t='\u0640';if(NOCON[h])return [h,h,t+h,t+h];return [h,h+t,t+h+t,t+h]}
 /* Elif Ba dersleri */
 function items(id){
  if(id==='hr')return L.map(function(x){return {ar:x[0],t:x[1],cls:(x[3]===1?'kal':'')+(x[4]?' pel':''),n:x[5]||'',say:x[0]==='لا'?'لَا':x[0]}});
- if(id==='hk')return B.map(function(x){return {ar:x[0]+F+' '+x[0]+K+' '+x[0]+D,t:rd(x,'e')+' · '+rd(x,'i')+' · '+rd(x,'u'),say:x[0]+F+' '+x[0]+K+' '+x[0]+D}});
- if(id==='cz')return B.map(function(x){return {ar:'اَ'+x[0]+SK+' اِ'+x[0]+SK+' اُ'+x[0]+SK,t:rd(x,'e').slice(-1)+x[2]+' · '+rd(x,'i').slice(-1)+x[2]+' · u'+x[2],say:'اَ'+x[0]+SK+' اِ'+x[0]+SK+' اُ'+x[0]+SK}}).map(function(o,i){var x=B[i];var a=(x[3]?'a':'e'),b=(x[3]===1?'ı':'i'),c=x[0]==='ع'?'‘':x[2];o.t=a+c+' · '+b+c+' · u'+c;return o});
+ if(id==='hk')return [L[0]].concat(B).map(function(x){return {ar:x[0]+F+' '+x[0]+K+' '+x[0]+D,t:rd(x,'e')+' · '+rd(x,'i')+' · '+rd(x,'u'),say:x[0]+F+' '+x[0]+K+' '+x[0]+D}});
+ if(id==='cz')return B.map(function(x){return {ar:'اَ'+x[0]+SK+' اِ'+x[0]+SK+' اُ'+x[0]+SK,t:rd(x,'e').slice(-1)+x[2]+' · '+rd(x,'i').slice(-1)+x[2]+' · u'+x[2],say:'اَ'+x[0]+SK+' اِ'+x[0]+SK+' اُ'+x[0]+SK}}).map(function(o,i){var x=B[i];var a=rd(x,'e').slice(-1),b=rd(x,'i').slice(-1),c=x[0]==='ع'?'‘':x[2];o.t=a+c+' · '+b+c+' · u'+c;if(x[0]==='و'||x[0]==='ي'){o.ar='اَ'+x[0]+SK;o.say=o.ar;o.t=a+c+' (lîn)'}return o});
  if(id==='sd')return B.map(function(x){var c=x[0]==='ع'?'‘':x[2],a=rd(x,'e').slice(-1),b=rd(x,'i').slice(-1);return {ar:'اَ'+x[0]+SD+F+' اِ'+x[0]+SD+K+' اُ'+x[0]+SD+D,t:a+c+c+a+' · '+b+c+c+b+' · u'+c+c+'u',say:'اَ'+x[0]+SD+F+' اِ'+x[0]+SD+K+' اُ'+x[0]+SD+D}});
  if(id==='md')return B.map(function(x){var c=x[0]==='ع'?'‘':x[2],k=x[3]===1;return {ar:x[0]+F+'ا '+x[0]+K+'ي '+x[0]+D+'و',t:c+'â · '+c+(k?'î':'î')+' · '+c+'û',say:x[0]+F+'ا '+x[0]+K+'ي '+x[0]+D+'و'}});
- if(id==='tn')return B.map(function(x){var c=x[0]==='ع'?'‘':x[2],a=rd(x,'e').slice(-1),b=rd(x,'i').slice(-1);return {ar:x[0]+'\u064Bا '+x[0]+'\u064D '+x[0]+'\u064C',t:c+a+'n · '+c+b+'n · '+c+'un',say:x[0]+'\u064Bا '+x[0]+'\u064D '+x[0]+'\u064C'}});
+ if(id==='tn')return [L[0]].concat(B).map(function(x){var c=x[0]==='ع'?'‘':x[2],a=rd(x,'e').slice(-1),b=rd(x,'i').slice(-1);var e1=x[0]==='ا'?'اً':x[0]+'\u064Bا';return {ar:e1+' '+x[0]+'\u064D '+x[0]+'\u064C',t:c+a+'n · '+c+b+'n · '+c+'un',say:e1+' '+x[0]+'\u064D '+x[0]+'\u064C'}});
  if(id==='as')return B.map(function(x){var c=x[0]==='ع'?'‘':x[2];return {ar:x[0]+'\u0670 '+x[0]+'\u0656 '+x[0]+'\u0657',t:c+'â · '+c+'î · '+c+'û',say:x[0]+F+'ا '+x[0]+K+'ي '+x[0]+D+'و'}});
  return []}
 var EB=[
@@ -9114,7 +9114,7 @@ function units(sec){
  var r=[];B.forEach(function(x){var c=x[0]==='ع'?'‘':x[2],a=rd(x,'e').slice(-1),b=rd(x,'i').slice(-1),h=x[0];
   var v={hk:[[h+F,c+a],[h+K,c+b],[h+D,c+'u']],cz:[['اَ'+h+SK,a+c],['اِ'+h+SK,b+c],['اُ'+h+SK,'u'+c]],sd:[['اَ'+h+SD+F,a+c+c+a],['اِ'+h+SD+K,b+c+c+b],['اُ'+h+SD+D,'u'+c+c+'u']],
    md:[[h+F+'ا',c+'â'],[h+K+'ي',c+'î'],[h+D+'و',c+'û']],tn:[[h+'\u064Bا',c+a+'n'],[h+'\u064D',c+b+'n'],[h+'\u064C',c+'un']]}[sec]||[];
-  v.forEach(function(y){r.push({ar:y[0],say:y[0],t:y[1],k:h})})});return r}
+  if(sec==='cz'&&(h==='و'||h==='ي'))v=v.slice(0,1);v.forEach(function(y){r.push({ar:y[0],say:y[0],t:y[1],k:h})})});return r}
 function pick(arr,a,n,same){var pool=arr.filter(function(z){return z!==a});var s=same?shuf(pool.filter(function(z){return z.k===a.k})):[];var o=s.slice(0,Math.min(s.length,2));shuf(pool).forEach(function(z){if(o.length<n&&o.indexOf(z)<0)o.push(z)});return shuf([a].concat(o))}
 function secName(arr,id){for(var i=0;i<arr.length;i++)if(arr[i][0]===id)return arr[i][1];return ''}
 function gStart(){var Q=[],n=G.n;G.st=1;G.t0=Date.now();
