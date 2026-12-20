@@ -8733,7 +8733,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220180052';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220180231';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9532,4 +9532,31 @@ html body #sidebar #stTxt{font-size:12.5px;font-weight:600;color:color-mix(in sr
 html body #sidebar #streak .btn{background:transparent!important;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent)!important;color:var(--ink)!important;box-shadow:none!important;border-radius:9px!important;font-size:12px!important;font-weight:600!important;padding:7px 10px!important}
 html body #sidebar #streak .btn:disabled{border-color:color-mix(in srgb,var(--ink) 14%,transparent)!important;color:color-mix(in srgb,var(--ink) 60%,transparent)!important;opacity:1!important}
 html[data-tema=beyaz] body #sidebar .nav a.active{background:color-mix(in srgb,var(--gold) 10%,transparent)!important}
-</style></body></html>
+</style><style id="eaNavPro2">
+@media (min-width:761px) and (max-width:1050px){html body .sidebar{width:262px!important}html body .main,html body .site-foot{margin-left:262px!important}html body #sidebar .nav a{font-size:13px!important}}
+html body #sidebar{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 16%,transparent) transparent}
+html body #sidebar::-webkit-scrollbar{width:5px}html body #sidebar::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--ink) 16%,transparent);border-radius:5px}html body #sidebar::-webkit-scrollbar-track{background:transparent}
+html body #sidebar .brand>span{min-width:0;display:flex;flex-direction:column}
+html body #sidebar .brand b{white-space:nowrap;font-size:14px!important;letter-spacing:.03em!important}
+html body #sidebar .brand small{white-space:nowrap;font-size:9.5px!important;letter-spacing:.08em!important}
+html body #sidebar .navlabel{font-size:10.5px!important;letter-spacing:.14em!important;font-weight:700!important;margin:20px 12px 6px!important;padding:0!important}
+html body #sidebar .nav a,html body #sidebar .nav a.featured{align-items:center!important;gap:11px!important;min-height:40px!important;padding:0 10px 0 12px!important;font-size:13.5px!important;line-height:1.2!important;white-space:nowrap!important;color:color-mix(in srgb,var(--ink) 88%,transparent)!important}
+html body #sidebar .nav a>span:first-child{width:20px;flex:none;display:inline-flex;justify-content:center;opacity:.7}
+html body #sidebar .nav a .ic{width:18px!important;height:18px!important}
+html body #sidebar .nav a.active>span:first-child{opacity:1;color:var(--gold)}
+html body #sidebar .nav a.active:before{top:10px!important;bottom:10px!important}
+html body #sidebar .nav a em{flex:none;border:0!important;background:color-mix(in srgb,var(--gold) 12%,transparent)!important;color:color-mix(in srgb,var(--gold) 70%,var(--ink))!important;font-size:8.5px!important;letter-spacing:.5px!important;padding:2px 6px!important;opacity:.85}
+html body #sidebar #streak{margin:18px 0 6px!important}
+html body #sidebar #stTxt{white-space:nowrap}
+html body #sidebar #streak .btn{width:100%;white-space:nowrap}
+html body #sidebar .nav a{gap:10px!important}
+html body #sidebar .nav a span.nl{flex:1 1 auto!important;min-width:0!important;width:auto!important;height:auto!important;display:block!important;text-align:left!important;white-space:normal!important;line-height:1.22!important;background:none!important;border:0!important;padding:0!important;margin:0!important;border-radius:0!important;box-shadow:none!important;opacity:1!important;color:inherit!important;font:inherit!important}
+html body #sidebar .nav a em{margin-left:6px!important}
+html body #sidebar .nav a .ns-chev{margin-left:8px!important}
+html body #sidebar .nav a span.nl{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html body #sidebar .nav a em,html body #sidebar .nav a:hover em,html body #sidebar .nav a.active em,html body #sidebar .nav a.ns-open em{font-size:0!important;line-height:0!important;color:transparent!important;overflow:hidden!important;width:7px!important;height:7px!important;min-width:7px!important;padding:0!important;border-radius:50%!important;background:var(--gold)!important;opacity:.85!important;margin-left:8px!important;border:0!important}
+html body #sidebar{padding-left:12px!important;padding-right:12px!important}
+html body #sidebar .nav a,html body #sidebar .nav a.featured{padding:0 8px 0 11px!important}
+html body #sidebar .nav a em,html body #sidebar .nav a:hover em,html body #sidebar .nav a.active em{margin-left:6px!important}
+html body #sidebar .nav a .ns-chev{margin-left:6px!important;margin-right:2px}
+</style><script id="eaNavWrap">(function(){function w(){document.querySelectorAll('#sidebar .nav a').forEach(function(a){var em=a.querySelector('em');if(em&&!a.title)a.title=em.textContent;if(a.querySelector('.nl'))return;[].slice.call(a.childNodes).forEach(function(n){if(n.nodeType===3&&n.textContent.trim()){var sp=document.createElement('span');sp.className='nl';sp.textContent=n.textContent.trim();a.replaceChild(sp,n)}})})}function fit(){document.querySelectorAll('#sidebar .nl').forEach(function(n){n.style.fontSize='';var f=13.5,i=0;while(n.scrollWidth>n.clientWidth+1&&i<6){f-=.4;n.style.setProperty('font-size',f+'px','important');i++}})}var ft=0;addEventListener('resize',function(){clearTimeout(ft);ft=setTimeout(fit,200)});document.addEventListener('click',function(ev){if(ev.target.closest('.menu-btn,#menuBtn,.hamb,[data-nav-open]'))setTimeout(fit,350)});setTimeout(fit,600);setTimeout(fit,2500);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',w);else w();setTimeout(w,1500)})();</script></body></html>
