@@ -160,3 +160,5 @@ battery, less storage.
 - ses/eb/ altında 82 klip (hr harf adları + hr29 Lamelif: Arabic-Alphabet-master 29_laaa, hk hareke özeti, tn tenvin özeti, md med özeti). Eşleştirme: ses/eb/ESLESTIRME.md.
 - eaEbx: CL tablosu + clip(); say() klip yoksa hecede SESSİZ kalır (TTS'e dönme yok, kullanıcı kuralı). Kelimeler (kk/kv) ve 4 dua hâlâ TTS.
 - Kaynak repo (noorani-master) lisanssız; kullanıcıya izin uyarısı yapıldı.
+
+- Elif Ba sesleri v2: hr = Arabic-Alphabet harf adlari (dogal uzunluk), hr29 Lamelif = laam+alif. tn_XX/md_XX/cz_XX/sd_XX (XX = L dizini+1). SYN listesi benzetilmis sesleri isaretler (panel: 'Benzetilmis ses'). Uretim betigi: kayitlardan hece bolme + birlestirme (ffmpeg rubberband).
