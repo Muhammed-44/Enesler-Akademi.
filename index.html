@@ -8626,4 +8626,9 @@ html.tema-acik.ea-bilge-full #bgExit{background:#ffffffd9;color:#1f2937;box-shad
 #bgDrw .bd-exit{display:none!important}
 </style>
 <script id="bgExitJs">(function(){function ensure(){if(document.getElementById('bgExit'))return;var b=document.createElement('button');b.type='button';b.id='bgExit';b.setAttribute('aria-label','Bilge’den çık');b.title='Çık';b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';b.onclick=function(){var bb=document.getElementById('bgBack');if(bb)bb.click();else if(window.showPage)showPage('dashboard')};document.body.appendChild(b)}setInterval(ensure,700);ensure()})();</script>
+<style id="bgHistFix">
+html.ea-bilge-full body #page-asistan #chHist{margin-top:calc(62px + env(safe-area-inset-top))!important;border-radius:14px}
+html.ea-bilge-full body #page-asistan:has(#chHist[style*="block"]) .ai-box{padding-top:12px!important}
+</style>
+<script id="nuriPcFix">(function(){function go(){var n=document.getElementById('nuri');if(!n)return setTimeout(go,500);n.addEventListener('click',function(e){if(e.defaultPrevented)return;var t=e.target;if(t&&t.closest&&(t.closest('#nuriX')||t.closest('#nuriGo')))return;if(window.showPage)showPage('asistan')})}go()})();</script>
 </body></html>
