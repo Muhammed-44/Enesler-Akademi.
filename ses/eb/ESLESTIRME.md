@@ -89,84 +89,88 @@ Kaynaklar: **N** = noorani-master (sounds/chapterNN), **A** = Arabic-Alphabet-ma
 | Tenvin | و | tn_26.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ه | tn_27.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
 | Tenvin | ي | tn_29.m4a | N chapter05 (gerçek, hızlandırıldı) |
+
 | Med Harfleri | ب | md_02.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
 | Med Harfleri | ت | md_03.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
 | Med Harfleri | ث | md_04.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
-| Med Harfleri | ج | md_05.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
+| Med Harfleri | ج | md_05.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
 | Med Harfleri | ح | md_06.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
 | Med Harfleri | خ | md_07.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
-| Med Harfleri | د | md_08.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ذ | md_09.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
+| Med Harfleri | د | md_08.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ذ | md_09.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
 | Med Harfleri | ر | md_10.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
-| Med Harfleri | ز | md_11.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | س | md_12.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ش | md_13.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ص | md_14.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ض | md_15.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ط | md_16.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ظ | md_17.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ع | md_18.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | غ | md_19.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ف | md_20.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ق | md_21.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ك | md_22.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ل | md_23.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | م | md_24.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
+| Med Harfleri | ز | md_11.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | س | md_12.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ش | md_13.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ص | md_14.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ض | md_15.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ط | md_16.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ظ | md_17.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ع | md_18.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | غ | md_19.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ف | md_20.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ق | md_21.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ك | md_22.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ل | md_23.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | م | md_24.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
 | Med Harfleri | ن | md_25.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
 | Med Harfleri | و | md_26.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
-| Med Harfleri | ه | md_27.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Med Harfleri | ي | md_29.m4a | Benzetilmiş: Harekeler hecesi, ünlü uzatıldı |
-| Cezm | ب | cz_02.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ت | cz_03.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ث | cz_04.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ج | cz_05.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ح | cz_06.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | خ | cz_07.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | د | cz_08.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ذ | cz_09.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ر | cz_10.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ز | cz_11.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | س | cz_12.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ش | cz_13.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ص | cz_14.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ض | cz_15.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ط | cz_16.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ظ | cz_17.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ع | cz_18.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | غ | cz_19.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ف | cz_20.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ق | cz_21.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ك | cz_22.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ل | cz_23.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | م | cz_24.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ن | cz_25.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | و | cz_26.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ه | cz_27.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Cezm | ي | cz_29.m4a | Benzetilmiş: elif hecesi + harfin ünsüzü |
-| Şedde | ب | sd_02.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ت | sd_03.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ث | sd_04.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ج | sd_05.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ح | sd_06.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | خ | sd_07.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | د | sd_08.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ذ | sd_09.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ر | sd_10.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ز | sd_11.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | س | sd_12.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ش | sd_13.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ص | sd_14.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ض | sd_15.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ط | sd_16.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ظ | sd_17.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ع | sd_18.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | غ | sd_19.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ف | sd_20.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ق | sd_21.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ك | sd_22.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ل | sd_23.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | م | sd_24.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ن | sd_25.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | و | sd_26.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ه | sd_27.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
-| Şedde | ي | sd_29.m4a | Benzetilmiş: elif hecesi + ünsüz + Harekeler hecesi |
+| Med Harfleri | ه | md_27.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ي | md_29.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ا | md_01.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Cezm | ا | cz_01.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ب | cz_02.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ت | cz_03.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ث | cz_04.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ج | cz_05.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ح | cz_06.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | خ | cz_07.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | د | cz_08.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ذ | cz_09.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ر | cz_10.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ز | cz_11.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | س | cz_12.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ش | cz_13.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ص | cz_14.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ض | cz_15.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ط | cz_16.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ظ | cz_17.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ع | cz_18.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | غ | cz_19.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ف | cz_20.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ق | cz_21.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ك | cz_22.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ل | cz_23.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | م | cz_24.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ن | cz_25.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | و | cz_26.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ه | cz_27.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ي | cz_29.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Şedde | ا | sd_01.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ب | sd_02.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ت | sd_03.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ث | sd_04.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ج | sd_05.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ح | sd_06.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | خ | sd_07.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | د | sd_08.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ذ | sd_09.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ر | sd_10.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ز | sd_11.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | س | sd_12.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ش | sd_13.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ص | sd_14.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ض | sd_15.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ط | sd_16.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ظ | sd_17.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ع | sd_18.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | غ | sd_19.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ف | sd_20.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ق | sd_21.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ك | sd_22.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ل | sd_23.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | م | sd_24.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ن | sd_25.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | و | sd_26.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ه | sd_27.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ي | sd_29.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
