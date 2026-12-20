@@ -562,7 +562,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
  </section>
  
 <section class="page active" id="page-dashboard">
-  <div class="welcome"><div><div class="eyebrow">BİLİM VE İRFAN · ÖĞRENCİ PANELİ</div><h1>Hoş geldin, <span id="welcomeName">Öğrenci</span>.</h1><p>Bugün küçük ama düzenli bir adım at. Kur'an, Arapça ve bilim çalışmalarını tek merkezden planla; ilerlemeni kaydet ve kendi öğrenme yolculuğunu oluştur.</p><div class="actions"><button class="btn" onclick="showPage('portfolio')">Portfolyoma git</button></div></div><div class="welcome-mark">۞</div></div>
+  <div class="welcome"><div><div class="eyebrow" id="welcomeRole">BİLİM VE İRFAN</div><h1>Hoş geldin<span id="welcomeName" hidden>Öğrenci</span></h1><p>Bugün küçük ama düzenli bir adım at. Kur'an, Arapça ve bilim çalışmalarını tek merkezden planla; ilerlemeni kaydet ve kendi öğrenme yolculuğunu oluştur.</p><div class="actions"><button class="btn" onclick="showPage('portfolio')">Portfolyoma git</button></div></div><div class="welcome-mark">۞</div></div>
     <div class="grid g4" style="margin-bottom:16px">
    <div class="card"><div class="metric" id="statDays">0</div><div class="metric-label">Çalışma kaydı</div></div>
    <div class="card"><div class="metric" id="statWords">0</div><div class="metric-label">Kelime bankası</div></div>
@@ -8459,7 +8459,7 @@ run();setInterval(run,800)})();</script>
 function suf(){var M=window.EA_ME||{},role=window.ROLE||M.role,pl={};try{pl=JSON.parse(localStorage.getItem('ea_plan_cache')||'{}')}catch(e){}
 if(!role){try{var R=JSON.parse(localStorage.getItem('enesler_users')||'{}'),u=R[localStorage.getItem('enesler_current_user')||''];role=u&&u.role}catch(e){}}
 if(pl.exempt)return 'Yönetici paneli';if(role=='teacher')return 'Öğretmen paneli';if(role=='student'&&(M.teacher_id||!window.EA_ME))return 'Öğrenci paneli';return role?'Kullanıcı paneli':''}
-var busy=0;function fix(){var c=document.getElementById('crumb');if(!c||busy)return;var t=c.textContent,s=suf();if(!s)return;var n=t.replace(/ \/ [^/]*paneli$/,'')+' / '+s;if(n!==t){busy=1;c.textContent=n;busy=0}}
+var busy=0;function fix(){var c=document.getElementById('crumb');if(!c||busy)return;var t=c.textContent,s=suf();if(!s)return;var n=t.replace(/ \/ [^/]*paneli$/,'')+' / '+s;if(n!==t){busy=1;c.textContent=n;busy=0}var w=document.getElementById('welcomeRole');if(w){var x='BİLİM VE İRFAN · '+s.toLocaleUpperCase('tr-TR');if(w.textContent!==x)w.textContent=x}}
 function hook(){var c=document.getElementById('crumb');if(!c)return setTimeout(hook,300);try{new MutationObserver(fix).observe(c,{childList:true,characterData:true,subtree:true})}catch(e){}fix()}
 hook();setInterval(fix,1000)})();</script>
 <style id="igFCss">
