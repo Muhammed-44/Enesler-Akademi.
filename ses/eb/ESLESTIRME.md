@@ -119,22 +119,22 @@ Kaynaklar: **N** = noorani-master (sounds/chapterNN), **A** = Arabic-Alphabet-ma
 | Med Harfleri | ي | md_29.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
 | Med Harfleri | ا | md_01.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
 | Cezm | ا | cz_01.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ب | cz_02.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ت | cz_03.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ث | cz_04.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ج | cz_05.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ح | cz_06.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | خ | cz_07.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | د | cz_08.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ذ | cz_09.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ر | cz_10.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ز | cz_11.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | س | cz_12.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ش | cz_13.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ص | cz_14.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ض | cz_15.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ط | cz_16.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ظ | cz_17.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ب | cz_02.m4a | Gerçek kayıt: alnawrania n10.mp3 (ب harfinin "a i u" tekrarı) |
+| Cezm | ت | cz_03.m4a | Gerçek kayıt: alnawrania n10.mp3 (ت harfinin "a i u" tekrarı) |
+| Cezm | ث | cz_04.m4a | Gerçek kayıt: alnawrania n10.mp3 (ث harfinin "a i u" tekrarı) |
+| Cezm | ج | cz_05.m4a | Gerçek kayıt: alnawrania n10.mp3 (ج harfinin "a i u" tekrarı) |
+| Cezm | ح | cz_06.m4a | Gerçek kayıt: alnawrania n10.mp3 (ح harfinin "a i u" tekrarı) |
+| Cezm | خ | cz_07.m4a | Gerçek kayıt: alnawrania n10.mp3 (خ harfinin "a i u" tekrarı) |
+| Cezm | د | cz_08.m4a | Gerçek kayıt: alnawrania n10.mp3 (د harfinin "a i u" tekrarı) |
+| Cezm | ذ | cz_09.m4a | Gerçek kayıt: alnawrania n10.mp3 (ذ harfinin "a i u" tekrarı) |
+| Cezm | ر | cz_10.m4a | Gerçek kayıt: alnawrania n10.mp3 (ر harfinin "a i u" tekrarı) |
+| Cezm | ز | cz_11.m4a | Gerçek kayıt: alnawrania n10.mp3 (ز harfinin "a i u" tekrarı) |
+| Cezm | س | cz_12.m4a | Gerçek kayıt: alnawrania n10.mp3 (س harfinin "a i u" tekrarı) |
+| Cezm | ش | cz_13.m4a | Gerçek kayıt: alnawrania n10.mp3 (ش harfinin "a i u" tekrarı) |
+| Cezm | ص | cz_14.m4a | Gerçek kayıt: alnawrania n10.mp3 (ص harfinin "a i u" tekrarı) |
+| Cezm | ض | cz_15.m4a | Gerçek kayıt: alnawrania n10.mp3 (ض harfinin "a i u" tekrarı) |
+| Cezm | ط | cz_16.m4a | Gerçek kayıt: alnawrania n10.mp3 (ط harfinin "a i u" tekrarı) |
+| Cezm | ظ | cz_17.m4a | Gerçek kayıt: alnawrania n10.mp3 (ظ harfinin "a i u" tekrarı) |
 | Cezm | ع | cz_18.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | غ | cz_19.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | ف | cz_20.m4a | Benzetilmiş: elif hecesi + harfin sessizi |

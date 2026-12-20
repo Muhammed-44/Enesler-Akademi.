@@ -166,4 +166,4 @@ battery, less storage.
 ## Dua ve Sureler (eaDuaSure)
 - page-dualar, nav 'Dua ve Sureler' (tecvid sonrasi). Sesler ses/ds/{k,n,d}_<id>.m4a (k=kisa sureler derlemesi, n=NAMAZ_DUALARI_539, d=sureler dualar klasoru). Hafiz = everyayah ayet ayet. Metin: alquran.cloud (uthmani, tr.diyanet, tr.transliteration), localStorage eaDS_t_*.
 - Elif Ba'dan Namaz Dualari dersi kaldirildi. Tecvid ornekleri exAy() ile kelime kelime (wbw). Fihrist ayet linki VIEW.one -> oneMode (tek ayet, onceki/sonraki).
-- Elif Ba tn/md eksik harfler alnawrania n5/n8 gercek kayitlari (SYN listeleri bos). Cezm/Sedde hala benzetilmis; n9-n17 yaziya dokulemedi (ElevenLabs kota bitti).
+- Elif Ba tn/md eksik harfler alnawrania n5/n8 gercek kayitlari (SYN listeleri bos). Cezm: b..zı (16 harf) alnawrania n10 gercek kayit (her harfin 5. ifadesi = "ab ib ub" tekrari); elif ve ayn..ye benzetilmis (n10 zi ile bitiyor, n11 icerigi dogrulanamadi). Sedde tamamen benzetilmis: n12 hece listesi degil, kesintisiz anlatim. ElevenLabs STT kotasi bitti.
