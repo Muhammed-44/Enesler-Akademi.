@@ -550,7 +550,6 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
 
  <!-- DASHBOARD -->
  <section class="page" id="page-akademi">
-  <div class="page-head"><div><div class="eyebrow">ENESLER AKADEMİ</div></div></div>
   <div class="arabic-tabs" id="akTabs" style="margin-bottom:12px">
    <button class="arabic-tab" data-akgo="hm">Ana Sayfa</button><button class="arabic-tab" data-akgo="lib">Okuma Kütüphanesi</button><button class="arabic-tab" data-akgo="qz">Kelime Testi</button><button class="arabic-tab" data-akgo="dl">Dinleme</button><button class="arabic-tab" data-akgo="kr">Kur'an Okuma</button><button class="arabic-tab" data-akgo="pg">İlerleme</button>
   </div>
@@ -8632,4 +8631,5 @@ html.ea-bilge-full body #page-asistan:has(#chHist[style*="block"]) .ai-box{paddi
 </style>
 <script id="nuriPcFix">(function(){function go(){var n=document.getElementById('nuri');if(!n)return setTimeout(go,500);n.addEventListener('click',function(e){if(e.defaultPrevented)return;var t=e.target;if(t&&t.closest&&(t.closest('#nuriX')||t.closest('#nuriGo')))return;if(window.showPage)showPage('asistan')})}go()})();</script>
 <style id="noBkBar">html body .page>.bkBar,html body .bkBar{display:none!important}</style>
+<script id="noEaEyebrow">(function(){function run(){document.querySelectorAll('.eyebrow').forEach(function(e){if((e.textContent||'').trim().toLocaleUpperCase('tr')==='ENESLER AKADEMİ'){var h=e.closest('.page-head');e.remove();if(h&&!(h.textContent||'').trim()&&!h.querySelector('img,svg,button,input'))h.style.display='none'}})}run();setInterval(run,1500)})();</script>
 </body></html>
