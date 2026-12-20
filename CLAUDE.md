@@ -94,3 +94,22 @@ refreshed. Rebuild: run `node kilavuz/olustur.js`: it rebuilds
 `kilavuz/Enesler_Akademi_Kullanim_Kilavuzu.pdf`, the page images
 `kilavuz/sNN.webp` and `kilavuz/sayfalar.json` (page count; the in-app viewer
 reads it). Commit them together with the feature.
+
+## Kur'an Akademisi yol haritası (20.12.2026, kullanıcı başlattı)
+
+The user is now improving the Kur'an Akademisi section step by step:
+1. **Fihrist** (topic index): a reference tool listing sure/ayet/topics
+   alphabetically or thematically (not part of the mushaf). Model:
+   https://www.kuranmeali.com/Fihrist.php ; add helpful extras (search,
+   tap reference -> open that ayet in the reader).
+2. Remove the sub-menu under the Kur'an items in the sidebar (Başlangıç:
+   Besmele, Kur'an öğrenme basamakları, Okuma hedefi, Okuma kontrol
+   listesi, Öğretmenle kontrol).
+3. **Kur'an Okuma**: make it like https://quran.com/tr and
+   https://acikkuran.com/ (surah list, meal, kelime kelime anlam,
+   audio, etc.).
+Sidebar Kur'an Akademisi section: "Kur'an Okuma" and "Fihrist" buttons;
+keep Elif Ba, Kelime Kelime İnceleme and Tecvid (to be improved later).
+Data today: academy iframe loads all 114 surahs from alquran.cloud
+(quran-uthmani + tr.diyanet, cached as localStorage eaQ_<n>), audio from
+everyayah.com.
