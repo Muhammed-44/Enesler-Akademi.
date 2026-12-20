@@ -61,7 +61,7 @@ Kaynaklar: **N** = noorani-master (sounds/chapterNN), **A** = Arabic-Alphabet-ma
 | Harekeler | و | hk26.m4a | N chapter04 özet kısmı (gerçek) |
 | Harekeler | ب | hk27.m4a | N chapter04 özet kısmı (gerçek) |
 | Harekeler | م | hk28.m4a | N chapter04 özet kısmı (gerçek) |
-| Tenvin | ا | tn_01.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
+| Tenvin | ا | tn_01.m4a | Gerçek kayıt: alnawrania n5.mp3 286,1-287,5 sn ("en in un" tekrarı) |
 | Tenvin | ب | tn_02.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ت | tn_03.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ث | tn_04.m4a | N chapter05 (gerçek, hızlandırıldı) |
@@ -135,7 +135,7 @@ Kaynaklar: **N** = noorani-master (sounds/chapterNN), **A** = Arabic-Alphabet-ma
 | Cezm | ض | cz_15.m4a | Gerçek kayıt: alnawrania n10.mp3 (ض harfinin "a i u" tekrarı) |
 | Cezm | ط | cz_16.m4a | Gerçek kayıt: alnawrania n10.mp3 (ط harfinin "a i u" tekrarı) |
 | Cezm | ظ | cz_17.m4a | Gerçek kayıt: alnawrania n10.mp3 (ظ harfinin "a i u" tekrarı) |
-| Cezm | ع | cz_18.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
+| Cezm | ع | cz_18.m4a | Gerçek kayıt: noorani-master sounds/chapter10/Page20-21.m4a (sondaki "a‘ i‘ u‘" tekrarı) |
 | Cezm | غ | cz_19.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | ف | cz_20.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | ق | cz_21.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
@@ -147,10 +147,10 @@ Kaynaklar: **N** = noorani-master (sounds/chapterNN), **A** = Arabic-Alphabet-ma
 | Cezm | ه | cz_27.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | ي | cz_29.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Şedde | ا | sd_01.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ب | sd_02.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ت | sd_03.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ب | sd_02.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page25-1, 25-5, 25-9 (her birinin son kelimesi) |
+| Şedde | ت | sd_03.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page25-19, 25-23, 25-27 (son kelime) |
 | Şedde | ث | sd_04.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ج | sd_05.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ج | sd_05.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page26-25, 26-29, 26-33 (son kelime) |
 | Şedde | ح | sd_06.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
 | Şedde | خ | sd_07.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
 | Şedde | د | sd_08.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
