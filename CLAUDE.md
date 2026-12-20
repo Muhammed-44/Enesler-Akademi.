@@ -118,3 +118,7 @@ Standing rule (20.12.2026): everything built in Kur'an Akademisi must follow
 the user having to repeat it. Reference videos showed quran.com (word tap
 popup, Ayet Ayet / Okuma modes, surah sidebar) and acikkuran.com (word popup
 with root, Kelimeler table, many meals, Kökler index by Arabic letter).
+Standing rule (20.12.2026): avoid duplicate features. If something already
+exists elsewhere in the app (e.g. surah/cüz lists in Kur'an Okuma), do not
+add it again in another section. Keep the app light: less code running, less
+battery, less storage.
