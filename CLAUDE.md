@@ -162,3 +162,8 @@ battery, less storage.
 - Kaynak repo (noorani-master) lisanssız; kullanıcıya izin uyarısı yapıldı.
 
 - Elif Ba sesleri v2: hr = Arabic-Alphabet harf adlari (dogal uzunluk), hr29 Lamelif = laam+alif. tn_XX/md_XX/cz_XX/sd_XX (XX = L dizini+1). SYN listesi benzetilmis sesleri isaretler (panel: 'Benzetilmis ses'). Uretim betigi: kayitlardan hece bolme + birlestirme (ffmpeg rubberband).
+
+## Dua ve Sureler (eaDuaSure)
+- page-dualar, nav 'Dua ve Sureler' (tecvid sonrasi). Sesler ses/ds/{k,n,d}_<id>.m4a (k=kisa sureler derlemesi, n=NAMAZ_DUALARI_539, d=sureler dualar klasoru). Hafiz = everyayah ayet ayet. Metin: alquran.cloud (uthmani, tr.diyanet, tr.transliteration), localStorage eaDS_t_*.
+- Elif Ba'dan Namaz Dualari dersi kaldirildi. Tecvid ornekleri exAy() ile kelime kelime (wbw). Fihrist ayet linki VIEW.one -> oneMode (tek ayet, onceki/sonraki).
+- Elif Ba tn/md eksik harfler alnawrania n5/n8 gercek kayitlari (SYN listeleri bos). Cezm/Sedde hala benzetilmis; n9-n17 yaziya dokulemedi (ElevenLabs kota bitti).

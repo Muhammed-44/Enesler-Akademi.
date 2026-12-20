@@ -61,63 +61,63 @@ Kaynaklar: **N** = noorani-master (sounds/chapterNN), **A** = Arabic-Alphabet-ma
 | Harekeler | و | hk26.m4a | N chapter04 özet kısmı (gerçek) |
 | Harekeler | ب | hk27.m4a | N chapter04 özet kısmı (gerçek) |
 | Harekeler | م | hk28.m4a | N chapter04 özet kısmı (gerçek) |
-| Tenvin | ا | tn_01.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
+| Tenvin | ا | tn_01.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
 | Tenvin | ب | tn_02.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ت | tn_03.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ث | tn_04.m4a | N chapter05 (gerçek, hızlandırıldı) |
-| Tenvin | ج | tn_05.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
-| Tenvin | ح | tn_06.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
-| Tenvin | خ | tn_07.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
+| Tenvin | ج | tn_05.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
+| Tenvin | ح | tn_06.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
+| Tenvin | خ | tn_07.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
 | Tenvin | د | tn_08.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ذ | tn_09.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ر | tn_10.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ز | tn_11.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | س | tn_12.m4a | N chapter05 (gerçek, hızlandırıldı) |
-| Tenvin | ش | tn_13.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
+| Tenvin | ش | tn_13.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
 | Tenvin | ص | tn_14.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ض | tn_15.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ط | tn_16.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ظ | tn_17.m4a | N chapter05 (gerçek, hızlandırıldı) |
-| Tenvin | ع | tn_18.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
-| Tenvin | غ | tn_19.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
+| Tenvin | ع | tn_18.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
+| Tenvin | غ | tn_19.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
 | Tenvin | ف | tn_20.m4a | N chapter05 (gerçek, hızlandırıldı) |
-| Tenvin | ق | tn_21.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
-| Tenvin | ك | tn_22.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
+| Tenvin | ق | tn_21.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
+| Tenvin | ك | tn_22.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
 | Tenvin | ل | tn_23.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | م | tn_24.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | ن | tn_25.m4a | N chapter05 (gerçek, hızlandırıldı) |
 | Tenvin | و | tn_26.m4a | N chapter05 (gerçek, hızlandırıldı) |
-| Tenvin | ه | tn_27.m4a | Benzetilmiş: Harekeler hecesi + nun tenvin sonu |
+| Tenvin | ه | tn_27.m4a | alnawrania n5.mp3 (gerçek, ders kaydı) |
 | Tenvin | ي | tn_29.m4a | N chapter05 (gerçek, hızlandırıldı) |
 
 | Med Harfleri | ب | md_02.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
 | Med Harfleri | ت | md_03.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
 | Med Harfleri | ث | md_04.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
-| Med Harfleri | ج | md_05.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ج | md_05.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
 | Med Harfleri | ح | md_06.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
 | Med Harfleri | خ | md_07.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
-| Med Harfleri | د | md_08.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ذ | md_09.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | د | md_08.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ذ | md_09.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
 | Med Harfleri | ر | md_10.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
-| Med Harfleri | ز | md_11.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | س | md_12.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ش | md_13.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ص | md_14.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ض | md_15.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ط | md_16.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ظ | md_17.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ع | md_18.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | غ | md_19.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ف | md_20.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ق | md_21.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ك | md_22.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ل | md_23.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | م | md_24.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ز | md_11.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | س | md_12.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ش | md_13.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ص | md_14.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ض | md_15.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ط | md_16.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ظ | md_17.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ع | md_18.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | غ | md_19.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ف | md_20.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ق | md_21.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ك | md_22.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ل | md_23.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | م | md_24.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
 | Med Harfleri | ن | md_25.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
 | Med Harfleri | و | md_26.m4a | N chapter08 (gerçek, sıra â î û yapıldı) |
-| Med Harfleri | ه | md_27.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ي | md_29.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
-| Med Harfleri | ا | md_01.m4a | Benzetilmiş: harfin sessizi + gerçek med kaydının uzun ünlüsü |
+| Med Harfleri | ه | md_27.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ي | md_29.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
+| Med Harfleri | ا | md_01.m4a | alnawrania n8.mp3 (gerçek, ders kaydı) |
 | Cezm | ا | cz_01.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | ب | cz_02.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | ت | cz_03.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
