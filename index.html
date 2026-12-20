@@ -8634,7 +8634,11 @@ html.ea-bilge-full body #page-asistan:has(#chHist[style*="block"]) .ai-box{paddi
 <script id="noEaEyebrow">(function(){function run(){document.querySelectorAll('.eyebrow').forEach(function(e){if((e.textContent||'').trim().toLocaleUpperCase('tr')==='ENESLER AKADEMİ'){var h=e.closest('.page-head');e.remove();if(h&&!(h.textContent||'').trim()&&!h.querySelector('img,svg,button,input'))h.style.display='none'}})}run();setInterval(run,1500)})();</script>
 <style id="dashAcad">
 html body #page-dashboard{--da-k:color-mix(in srgb,#c9a24a 70%,var(--ink));--da-acc:var(--c4,#8b1a1a)}
-@media(min-width:1000px){html body #page-dashboard.active{display:grid!important;grid-template-columns:1fr 1fr;gap:16px;align-items:start;max-width:1120px}
+@media(min-width:1000px){html body #page-dashboard.active{display:grid!important;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch;max-width:1120px}
+html body #page-dashboard>:is(#dtCardA,#dtCard,#kdCard,#eaPkCardD){height:auto!important;display:flex!important;flex-direction:column}
+html body #page-dashboard>#dtCardA .dt-act,html body #page-dashboard>#dtCard .dt-act{margin-top:auto}
+html body #page-dashboard>#kdCard .kd-sl{flex:1}
+html body #page-dashboard>#eaPkCardD>*:last-child,html body #page-dashboard>#kdCard>*:last-child{margin-top:auto}
 html body #page-dashboard>.welcome,html body #page-dashboard>#dvCard{grid-column:1/-1}
 html body #page-dashboard>*{margin:0!important;min-width:0}}
 html body #page-dashboard>.welcome{background:linear-gradient(180deg,color-mix(in srgb,var(--da-acc) 9%,var(--panel)),var(--panel) 70%)!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:none!important;padding:26px 26px 24px!important;overflow:hidden}
