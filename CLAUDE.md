@@ -113,3 +113,8 @@ keep Elif Ba, Kelime Kelime İnceleme and Tecvid (to be improved later).
 Data today: academy iframe loads all 114 surahs from alquran.cloud
 (quran-uthmani + tr.diyanet, cached as localStorage eaQ_<n>), audio from
 everyayah.com.
+Standing rule (20.12.2026): everything built in Kur'an Akademisi must follow
+"pro tema yap" (refined, sober, academic look on phone, PC and APK) without
+the user having to repeat it. Reference videos showed quran.com (word tap
+popup, Ayet Ayet / Okuma modes, surah sidebar) and acikkuran.com (word popup
+with root, Kelimeler table, many meals, Kökler index by Arabic letter).
