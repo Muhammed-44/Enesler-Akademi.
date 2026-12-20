@@ -48,6 +48,25 @@ Findings from the code (for the implementation):
 - Points are saved with `rpc('set_points',{p})` (supabase/v3.sql).
 - Hash helper pattern: `encode(extensions.digest(x,'sha256'),'hex')`.
 
+### Status (20.12.2026): BUILT, then PAUSED at the user's request
+
+The Pro system was built (v25, v26, v27 server; eaPro module in index.html)
+and is now switched OFF until the user says "1,2,3,4,5" again. On that
+command, first ask what to change (the user wants to review in detail which
+parts are Pro and which are free), then turn it back on:
+- index.html: `<script type="text/plain" id="eaPro">` -> `<script id="eaPro">`;
+  delete `<script id="eaProPaused">` and `<style id="eaProPausedCss">`.
+- Restore texts removed in the pause commit: chat quota line ("Pro · "),
+  profile meta (plan label), intro tour last step, academy iframe
+  `const locked=a=>!window.__PRO&&!FREE.has(+a);` (now `a=>false;window.__PRO=1;`).
+- Server: new vNN.sql restoring `ea_is_pro_id` from v25.sql (v34 made it
+  `select true` for everyone; pro_until data is untouched).
+- Guide: restore section 3 "Ücretsiz ve Pro Plan" and the PRO tags from git
+  history (commit 8f7b24b..ed03dae era, file kilavuz/kilavuz.html).
+- 20 codes (v25 + v26) were already given to the user in chat; never write them
+  in the repo.
+- Roles stay as they are: Öğrenci, Öğretmen, Yönetici, Admin.
+
 ## Working rules for this project
 
 - Site: single `index.html`, GitHub Pages
