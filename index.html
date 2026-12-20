@@ -8632,4 +8632,35 @@ html.ea-bilge-full body #page-asistan:has(#chHist[style*="block"]) .ai-box{paddi
 <script id="nuriPcFix">(function(){function go(){var n=document.getElementById('nuri');if(!n)return setTimeout(go,500);n.addEventListener('click',function(e){if(e.defaultPrevented)return;var t=e.target;if(t&&t.closest&&(t.closest('#nuriX')||t.closest('#nuriGo')))return;if(window.showPage)showPage('asistan')})}go()})();</script>
 <style id="noBkBar">html body .page>.bkBar,html body .bkBar{display:none!important}</style>
 <script id="noEaEyebrow">(function(){function run(){document.querySelectorAll('.eyebrow').forEach(function(e){if((e.textContent||'').trim().toLocaleUpperCase('tr')==='ENESLER AKADEMİ'){var h=e.closest('.page-head');e.remove();if(h&&!(h.textContent||'').trim()&&!h.querySelector('img,svg,button,input'))h.style.display='none'}})}run();setInterval(run,1500)})();</script>
+<style id="dashAcad">
+html body #page-dashboard{--da-k:color-mix(in srgb,#c9a24a 70%,var(--ink));--da-acc:var(--c4,#8b1a1a)}
+@media(min-width:1000px){html body #page-dashboard.active{display:grid!important;grid-template-columns:1fr 1fr;gap:16px;align-items:start;max-width:1120px}
+html body #page-dashboard>.welcome,html body #page-dashboard>#dvCard{grid-column:1/-1}
+html body #page-dashboard>*{margin:0!important;min-width:0}}
+html body #page-dashboard>.welcome{background:linear-gradient(180deg,color-mix(in srgb,var(--da-acc) 9%,var(--panel)),var(--panel) 70%)!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:none!important;padding:26px 26px 24px!important;overflow:hidden}
+html body #page-dashboard>.welcome::before,html body #page-dashboard>.welcome::after{display:none!important}
+html body #page-dashboard>.welcome .eyebrow{font-size:.66rem!important;letter-spacing:2px!important;color:var(--da-k)!important;font-weight:600!important;margin-bottom:8px}
+html body #page-dashboard>.welcome h1{font:600 1.75rem/1.2 Georgia,"Times New Roman",serif!important;letter-spacing:.2px;color:var(--ink)!important;margin:0 0 10px!important}
+html body #page-dashboard>.welcome p{color:var(--muted)!important;font-size:.92rem!important;line-height:1.65!important;max-width:60ch}
+html body #page-dashboard>.welcome .btn{height:36px!important;min-height:0!important;padding:0 16px!important;border-radius:999px!important;font-size:.82rem!important;font-weight:600!important;background:transparent!important;color:var(--ink)!important;border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)!important;box-shadow:none!important}
+html body #page-dashboard>.welcome .welcome-mark{opacity:.35!important;filter:none!important}
+html body #page-dashboard>.card{background:var(--panel)!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:none!important;padding:20px!important;margin-bottom:14px}
+html body #page-dashboard>.card::before,html body #page-dashboard>.card::after{display:none!important}
+html body #page-dashboard .dt-k,html body #page-dashboard .dv-l,html body #page-dashboard .kd-t small,html body #page-dashboard .kd-t{font-size:.64rem!important;letter-spacing:1.8px!important;font-weight:600!important;color:var(--da-k)!important}
+html body #page-dashboard .dt-tag{font-size:.66rem!important;padding:2px 9px!important;border-radius:999px!important;background:transparent!important;border:1px solid var(--line)!important;color:var(--muted)!important;font-weight:600!important}
+html body #page-dashboard .card h3{font:600 1.22rem/1.3 Georgia,"Times New Roman",serif!important;color:var(--ink)!important;letter-spacing:.1px}
+html body #page-dashboard .dv-hd h3{font-size:1.05rem!important}
+html body #page-dashboard .dt-p,html body #page-dashboard .kd-x{color:var(--muted)!important;font-size:.88rem!important;line-height:1.6!important}
+html body #page-dashboard .dt-ar{background:color-mix(in srgb,var(--ink) 3%,transparent)!important;border:1px solid var(--line)!important;border-radius:12px!important;box-shadow:none!important}
+html body #page-dashboard .dt-tr,html body #page-dashboard .dv-tr{color:var(--muted)!important}
+html body #page-dashboard .dv-src{color:color-mix(in srgb,var(--muted) 80%,transparent)!important;font-size:.74rem!important}
+html body #page-dashboard .card .btn{height:32px!important;min-height:0!important;padding:0 14px!important;border-radius:999px!important;font-size:.78rem!important;font-weight:600!important;box-shadow:none!important;transform:none!important}
+html body #page-dashboard .card .btn.small:not(.light){background:color-mix(in srgb,var(--da-acc) 18%,transparent)!important;color:var(--ink)!important;border:1px solid color-mix(in srgb,var(--da-acc) 60%,transparent)!important}
+html body #page-dashboard .card .btn.light{background:transparent!important;color:var(--ink)!important;border:1px solid var(--line)!important}
+html body #page-dashboard .dt-nav button,html body #page-dashboard .kd-nav button{width:30px!important;height:30px!important;min-height:0!important;border-radius:50%!important;background:transparent!important;border:1px solid var(--line)!important;box-shadow:none!important;color:var(--muted)!important}
+html body #page-dashboard .dt-cnt{height:26px!important;min-height:0!important;padding:0 10px!important;font-size:.72rem!important;background:transparent!important;border:1px solid var(--line)!important;color:var(--muted)!important;box-shadow:none!important}
+html body #page-dashboard .card input{height:40px!important;border-radius:10px!important}
+html body #page-dashboard .ea-pk-go{height:40px!important}
+html[data-tema=beyaz] body #page-dashboard{--da-k:#8a6a1f}
+</style>
 </body></html>
