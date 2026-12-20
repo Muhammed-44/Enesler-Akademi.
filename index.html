@@ -8733,7 +8733,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220190918';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220191755';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9063,7 +9063,7 @@ function side(){if(V.sl==null)V.sl=V.g?'a':'d';var h=V.m==='eb'?'<div class="ebx
  else if(V.m==='eb'){h+=EB.map(function(x,i){return '<button class="ebx-li'+(i===V.l&&!V.g?' on':'')+(P.d['eb'+i]?' dn':'')+'" data-l="'+i+'"><span>'+('0'+(i+1)).slice(-2)+'</span><b>'+esc(x.t)+'</b>'+(P.d['eb'+i]?ico('check'):'')+'</button>'}).join('');
   }
  else h+=TV.map(function(x,i){return '<button class="ebx-li'+(i===V.u?' on':'')+(P.d['tv'+i]?' dn':'')+'" data-u="'+i+'"><span>'+('0'+(i+1)).slice(-2)+'</span><b>'+esc(x[0])+'</b>'+(P.d['tv'+i]?ico('check'):'')+'</button>'+(i===V.u&&!isPhone()?'<div class="ebx-sub">'+x[2].map(function(r,j){return '<button class="'+(j===V.t?'on':'')+'" data-t="'+j+'">'+esc(r[0])+'</button>'}).join('')+'<button class="'+(V.t===-2?'on':'')+'" data-t="-2">Quiz</button></div>':'')}).join('');
- return h+'</div>'}
+ return h+'</div>'+(window.eaVoiceSel?eaVoiceSel('ebx-vs'):'')}
 /* içerik */
 function head(eye,t,d){return '<div class="ebx-hd"><small>'+esc(eye)+'</small><h2>'+esc(t)+'</h2>'+(d?'<p>'+esc(d)+'</p>':'')+'</div>'}
 function tabs(){return '<div class="ebx-tabs"><button data-tab="k" class="'+(V.tab==='k'?'on':'')+'">Konu</button><button data-tab="q" class="'+(V.tab==='q'?'on':'')+'">Quiz</button></div>'}
@@ -9496,7 +9496,7 @@ function cls(){var r=root();if(!r)return;r.classList.toggle('no-meal',!ST.meal);
 function open(s,a){s=+s;a=+a||0;if(!SR[s-1])return;stop();VIEW.s=s;var r=root();if(!r)return;var cur=document.querySelector('.page.active');if(!cur||cur.id!=='page-mushaf')window.showPage('mushaf');r.className='qr-read';
  var S=SR[s-1];
  r.innerHTML='<div class="qr-bar"><button class="qr-back" data-list="1">'+ico('back')+'<span>Sureler</span></button><div class="qr-tools"><button id="qrPlayAll" class="qr-btn">'+ico('play')+'<span>Dinle</span></button><button class="qr-btn qr-ic" data-fs="-1" title="Yazıyı küçült">'+ico('minus')+'</button><button class="qr-btn qr-ic" data-fs="1" title="Yazıyı büyüt">'+ico('plus')+'</button><button class="qr-btn qr-ic" id="qrSetB" title="Görünüm">'+ico('set')+'</button></div></div>'+
- '<div class="qr-set" id="qrSet" hidden><label class="qr-rate">Meal <select id="qrEd">'+EDS.map(function(e){return '<option value="'+e[0]+'"'+(ST.ed===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label><input type="checkbox" data-st="meal"'+(ST.meal?' checked':'')+'> Türkçe meali göster</label><label><input type="checkbox" data-st="wbw"'+(ST.wbw?' checked':'')+'> Kelime kelime anlam</label><label><input type="checkbox" data-st="tl"'+(ST.tl?' checked':'')+'> Okunuş (Latin harfleriyle)</label><label class="qr-rate">Okuyan <select id="qrRc">'+RCT.map(function(e){return '<option value="'+e[0]+'"'+(ST.rc===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label class="qr-rate">Okuma hızı <select id="qrRate"><option value="0.75">0,75×</option><option value="1">1×</option><option value="1.25">1,25×</option></select></label></div>'+
+ '<div class="qr-set" id="qrSet" hidden><label class="qr-rate">Meal <select id="qrEd">'+EDS.map(function(e){return '<option value="'+e[0]+'"'+(ST.ed===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label><input type="checkbox" data-st="meal"'+(ST.meal?' checked':'')+'> Türkçe meali göster</label><label><input type="checkbox" data-st="wbw"'+(ST.wbw?' checked':'')+'> Kelime kelime anlam</label><label><input type="checkbox" data-st="tl"'+(ST.tl?' checked':'')+'> Okunuş (Latin harfleriyle)</label><label class="qr-rate">Okuyan <select id="qrRc">'+RCT.map(function(e){return '<option value="'+e[0]+'"'+(ST.rc===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label class="qr-rate">Okuma hızı <select id="qrRate"><option value="0.75">0,75×</option><option value="1">1×</option><option value="1.25">1,25×</option></select></label><label class="qr-rate">Kelime sesi '+(window.eaVoiceSel?eaVoiceSel():'')+'</label></div>'+
  '<div class="qr-info"><div class="qr-har" lang="ar" dir="rtl">سُورَةُ '+S[2]+'</div><div class="qr-inf"><h2>'+s+'. '+esc(S[1])+' Suresi</h2><p>'+esc(MEAN[s-1])+' · '+S[3]+' ayet · '+(MED[s]?'Medenî':'Mekkî')+'<span id="qrJuz"></span></p></div><div class="qr-seg qr-mode"><button data-mode="a" class="'+(ST.mode!=='r'?'on':'')+'">Ayet ayet</button><button data-mode="r" class="'+(ST.mode==='r'?'on':'')+'">Okuma</button></div><p class="qr-meal">Meal: '+esc(edName(ST.ed))+' · Bir kelimeye dokununca anlamı, okunuşu ve kökü açılır.</p></div>'+
  (s!==1&&s!==9?'<div class="qr-besm" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>':'')+
  '<div id="qrAys"><p class="qr-empty">Sure yükleniyor… İlk açılışta internet gerekir, sonra bu cihazda saklanır.</p></div>';
@@ -9705,7 +9705,16 @@ html body #page-fihrist .qf-hd:hover .qf-t{color:var(--gold,#d6b25e)!important}
 html body #page-fihrist .qf-refs{display:none!important;padding:0 4px 14px!important}
 html body #page-fihrist .qf-row.open .qf-refs{display:flex!important}
 </style><style id="eaEbxLg">
-html body .ebx-root{--kal:#e07a3f;--pel:#4f9fe0}
+html body .ebx-root{--kal:#f59e0b;--pel:#38bdf8}
+html[data-tema="beyaz"] body .ebx-root{--kal:#c2410c;--pel:#6d28d9}
+html[data-tema="zumrut"] body .ebx-root{--kal:#ffb03a;--pel:#ff9ff3}
+html[data-tema="turkuaz"] body .ebx-root{--kal:#ff8a5c;--pel:#f5a3ff}
+html[data-tema="gunbatimi"] body .ebx-root{--kal:#fde047;--pel:#7dd3fc}
+html[data-tema="seker"] body .ebx-root{--kal:#fde047;--pel:#86efac}
+html[data-tema="mavi"] body .ebx-root{--kal:#fbbf24;--pel:#f9a8d4}
+html[data-tema="mor"] body .ebx-root{--kal:#fbbf24;--pel:#6ee7b7}
+html[data-tema="ates"] body .ebx-root{--kal:#a3e635;--pel:#7dd3fc}
+html[data-tema="elektrik"] body .ebx-root{--kal:#fbbf24;--pel:#f9a8d4}
 html body .ebx-c.pel b{color:var(--pel)!important}
 html body .ebx-c.kal b{color:var(--kal)!important}
 html body .ebx-c.pel:after{background:var(--pel)!important}
@@ -9797,17 +9806,43 @@ html body #page-fihrist #qfRoot #qfQ,html body #page-mushaf #qrRoot #qrQ{backgro
 html body .ebx-ch:not(.ebx-mode){justify-content:center;gap:8px}
 html body .ebx-ch:not(.ebx-mode) button{flex:0 0 calc((100% - (var(--c,4) - 1) * 8px) / var(--c,4));text-align:center;min-width:0}
 @media (max-width:640px){html body .ebx-ch:not(.ebx-mode) button{flex-basis:calc((100% - 8px) / 2)}}
-</style><style id="eaPsayCss">html body .qr-ph{display:flex;align-items:center;gap:6px}html body .qr-ph .qr-key{flex:1}html body .qr-psay svg{width:15px;height:15px}</style><script id="eaArVoice">(function(){
-var SS=window.speechSynthesis;
+</style><style id="eaPsayCss">html body .qr-ph{display:flex;align-items:center;gap:6px}html body .qr-ph .qr-key{flex:1}html body .qr-psay svg{width:15px;height:15px}</style><style id="eaVselCss">
+html body .ebx-vs{display:grid;grid-template-columns:1fr auto;gap:6px;margin:10px 4px 4px;padding-top:10px;border-top:1px solid var(--qb)}
+html body .ea-vsel select{min-width:0;width:100%;height:36px!important;min-height:0!important;padding:0 8px!important;font-size:12.5px!important;border-radius:9px!important}
+html body .qr-rate .ea-vsel{display:flex;gap:6px;flex:1}
+</style><script id="eaArVoice">(function(){
+var SS=window.speechSynthesis,LK='ea_qa_voice',LR='ea_qa_rate';
+var ELV={george:['JBFqnCBsd6RMkjVDRZzb','George (erkek)'],brian:['nPczCjzI2devNBz1zQrb','Brian (erkek, tok)'],sarah:['EXAVITQu4vr4xnSDxMaL','Sarah (kadın)'],alice:['Xb7hH8MSUJpSbSDYk0k2','Alice (kadın)']};
+function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
+function st(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function vs(){try{return SS?SS.getVoices().filter(function(v){return /^ar/i.test(v.lang)}):[]}catch(e){return []}}
-function speak(t,r){var v=vs();try{SS.cancel()}catch(e){}var u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';try{u.voice=v[0]}catch(e){}u.rate=r;setTimeout(function(){SS.speak(u)},60)}
+function elK(){return g('enesler_el_key','')||g('enesler_eleven','')}
+function speak(t,r,name){var v=vs(),vv=name&&v.filter(function(x){return x.name===name})[0]||v[0];try{SS.cancel()}catch(e){}var u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';try{u.voice=vv}catch(e){}u.rate=r;setTimeout(function(){SS.speak(u)},60)}
+function net(t,r){window.__eaSayNet(t,r);var x=window.__eaAud;if(x){try{x.preservesPitch=true}catch(e){}x.addEventListener('playing',function(){x.playbackRate=Math.max(.6,Math.min(1,r+.1))},{once:true})}}
+var ELC={};
+function el(t,r,id){var k=elK();if(!k)return 0;var ck=id+'|'+t,x=window.__eaAudGet?window.__eaAudGet():new Audio();
+ (ELC[ck]?Promise.resolve(ELC[ck]):fetch('https://api.elevenlabs.io/v1/text-to-speech/'+id+'?output_format=mp3_44100_128',{method:'POST',headers:{'xi-api-key':k,'Content-Type':'application/json'},body:JSON.stringify({text:t.slice(0,2500),model_id:'eleven_multilingual_v2'})}).then(function(q){if(!q.ok)throw q.status;return q.blob()}).then(function(b){return ELC[ck]=URL.createObjectURL(b)}))
+ .then(function(u){x.src=u;try{x.preservesPitch=true}catch(e){}x.playbackRate=Math.max(.6,Math.min(1,r+.15));return x.play()}).catch(function(){if(window.toast)toast('Pro ses çalışmadı (anahtar ya da kredi). Cihaz sesi kullanılıyor.');auto(t,r)});return 1}
+function auto(t,r){if(!SS)return net(t,r);if(vs().length)return speak(t,r);var done=0,go=function(){if(done)return;done=1;if(vs().length)speak(t,r);else net(t,r)};try{SS.addEventListener('voiceschanged',go,{once:true})}catch(e){}setTimeout(go,700)}
 window.eaSayAr=function(t,rate){t=String(t||'').replace(/<[^>]+>/g,' ').trim();if(!t)return;
- try{var a=window.__eaAud;if(a)a.pause()}catch(e){}
- var bare=t.replace(/[\u064B-\u0652\u0670\u0640\s]/g,''),r=bare.length<=3?.65:bare.length<=12?.75:.85;
- if(rate&&rate<r)r=rate;
- if(!SS)return window.__eaSayNet(t,r);
- if(vs().length)return speak(t,r);
- var done=0,go=function(){if(done)return;done=1;if(vs().length)speak(t,r);else{window.__eaSayNet(t,r);var x=window.__eaAud;if(x){try{x.preservesPitch=true}catch(e){}x.addEventListener('playing',function(){x.playbackRate=Math.max(.75,r+.1)},{once:true})}}};
- try{SS.addEventListener('voiceschanged',go,{once:true})}catch(e){}setTimeout(go,700)};
-try{SS&&SS.getVoices()}catch(e){}
+ try{var a=window.__eaAud;if(a)a.pause()}catch(e){}try{SS&&SS.cancel()}catch(e){}
+ var bare=t.replace(/[\u064B-\u0652\u0670\u0640\s]/g,''),r=bare.length<=3?.65:bare.length<=12?.75:.85;if(rate&&rate<r)r=rate;
+ var fr=+g(LR,0);if(fr)r=fr;
+ var v=g(LK,'auto');
+ if(v==='net')return net(t,r);
+ if(/^el:/.test(v)&&ELV[v.slice(3)]&&el(t,r,ELV[v.slice(3)][0]))return;
+ if(v!=='auto'&&!/^el:/.test(v)&&SS&&vs().some(function(x){return x.name===v}))return speak(t,r,v);
+ auto(t,r)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+window.eaVoiceSel=function(cls){var v=g(LK,'auto'),r=g(LR,'0'),d=vs();
+ var o='<option value="auto">Ses: otomatik</option>'+d.map(function(x){return '<option value="'+esc(x.name)+'"'+(v===x.name?' selected':'')+'>'+esc(x.name)+'</option>'}).join('')+'<option value="net"'+(v==='net'?' selected':'')+'>Çevrim içi ses</option><optgroup label="Pro sesler (ElevenLabs)">'+Object.keys(ELV).map(function(k){return '<option value="el:'+k+'"'+(v==='el:'+k?' selected':'')+'>Pro · '+ELV[k][1]+'</option>'}).join('')+'<option value="elkey">ElevenLabs anahtarını '+(elK()?'değiştir':'gir')+'…</option></optgroup>';
+ var ro=[['0','Hız: otomatik'],['0.5','Hız: 0,5×'],['0.65','Hız: 0,65×'],['0.8','Hız: 0,8×'],['1','Hız: 1×']].map(function(x){return '<option value="'+x[0]+'"'+(r===x[0]?' selected':'')+'>'+x[1]+'</option>'}).join('');
+ return '<div class="ea-vsel '+(cls||'')+'"><select data-eav="v" aria-label="Ses">'+o+'</select><select data-eav="r" aria-label="Ses hızı">'+ro+'</select></div>'};
+function refill(){document.querySelectorAll('.ea-vsel').forEach(function(w){var n=document.createElement('div');n.innerHTML=window.eaVoiceSel(w.className.replace('ea-vsel','').trim());w.replaceWith(n.firstChild)})}
+document.addEventListener('change',function(e){var t=e.target;if(!t||!t.dataset||!t.dataset.eav)return;
+ if(t.dataset.eav==='r'){st(LR,t.value);return}
+ if(t.value==='elkey'){var k=prompt('ElevenLabs API anahtarını yapıştır (yalnızca bu cihazda saklanır). Silmek için boş bırak:',elK());if(k!==null){k=k.trim();try{if(k)localStorage.setItem('enesler_el_key',k);else{localStorage.removeItem('enesler_el_key');localStorage.removeItem('enesler_eleven')}}catch(x){}if(!k&&/^el:/.test(g(LK,'')))st(LK,'auto')}refill();return}
+ if(/^el:/.test(t.value)&&!elK()){var k2=prompt('Pro sesler için ElevenLabs API anahtarı gerekir. Anahtarı yapıştır:','');if(!k2||!k2.trim()){refill();return}try{localStorage.setItem('enesler_el_key',k2.trim())}catch(x){}}
+ st(LK,t.value);refill();window.eaSayAr('بِسْمِ اللّٰهِ')});
+if(SS)try{SS.addEventListener('voiceschanged',refill);SS.getVoices()}catch(e){}
 })();</script></body></html>
