@@ -69,6 +69,10 @@ parts are Pro and which are free), then turn it back on:
 
 ## Working rules for this project
 
+- Before every commit that changes index.html run `./surum.sh` (sets
+  `window.EA_BUILD` in index.html and `surum.txt` to the same UTC stamp; the
+  site reloads itself once when surum.txt is newer).
+
 - Site: single `index.html`, GitHub Pages
   (https://muhammed-44.github.io/Enesler-Akademi./). The Android app loads
   the live site. Backend: Supabase project `obmaexhbhkcvcndxbmzt`.
