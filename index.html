@@ -8738,7 +8738,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220231019';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220231059';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9992,7 +9992,7 @@ var V='?v=1',TAB=localStorage.getItem('eaDS_tab')||'s',OPEN=null,AU=new Audio(),
 function $(i){return document.getElementById(i)}
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function pad(n){return ('00'+n).slice(-3)}
-function opts(it,isS){var o=it.src.map(function(s){return ['f:'+s,SRCN[s]]});if(isS||it.hz)RC.forEach(function(r){o.push(['h:'+r[0],'Hafız: '+r[1]])});return o}
+function opts(it,isS){var o=it.src.map(function(s,i){return ['f:'+s,'Ses '+(i+1)]});if(isS||it.hz)RC.forEach(function(r){o.push(['h:'+r[0],'Hafız: '+r[1]])});return o}
 function cur(it,isS){var k='eaDS_v_'+it.id,v=localStorage.getItem(k),o=opts(it,isS);if(!o.some(function(x){return x[0]===v}))v=o[0][0];return v}
 function urls(it,isS,v){if(v.indexOf('f:')===0)return [ 'ses/ds/'+v.slice(2)+'_'+it.id+'.m4a'+V ];var r=v.slice(2),a=[];
  if(isS){for(var i=it.f;i<=it.l;i++)a.push('https://everyayah.com/data/'+r+'/'+pad(it.s)+pad(i)+'.mp3')}else{var p=it.hz.split(':');a.push('https://everyayah.com/data/'+r+'/'+pad(p[0])+pad(p[1])+'.mp3')}return a}
