@@ -144,3 +144,11 @@ battery, less storage.
 - Test locally: `python3 -m http.server 8765` in the repo + Playwright
   (Chromium preinstalled); check phone 412px and PC 1366px, turquoise theme.
 - The user wants short answers and fewer tokens; work efficiently.
+- 20.12.2026 later: Elif Ba "Alıştırmalar" now has 6 games inside the eaEbx
+  module (Hafıza, Quiz, Klavye, Kelime Kurma, Benzer Sesler, Harf Şekilleri;
+  code under `/* alıştırmalar / oyunlar */`, styles `eaEbxGames`). Audio uses
+  window.eaSayAr. Odak ambient sounds removed. Kalın harf = orange, peltek =
+  blue (`eaEbxLg`). Page/lesson descriptions removed (Elif Ba, Tecvid units,
+  Çalışma Masası, Odak, word bank, academy Kelime Bankası/Diyalog Testi);
+  keep only texts needed to understand a screen (game rules, calendar legend,
+  Dinleme instructions). kilavuz/bekleyen.txt = 3.
