@@ -8443,7 +8443,7 @@ html[data-tema=beyaz] body #page-kudus .kd-mtc{color:#9c1c1c}
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]) body #page-kudus .kd-mtc{color:var(--ea-hi)}
 </style>
 <script id="kdMtJs">document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#kdMtB');if(!b)return;var p=document.getElementById('kdMtP'),o=b.getAttribute('aria-expanded')!='true';b.setAttribute('aria-expanded',o);p.hidden=!o});</script>
-<style id="eaBrandStatic">#sidebar .brand{cursor:default;-webkit-tap-highlight-color:transparent;user-select:none}</style><script id="eaBrandStaticJs">document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("#sidebar .brand");if(b){e.preventDefault();e.stopImmediatePropagation()}},true);</script>
+<style id="eaBrandStatic">#sidebar .brand{cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}</style><script id="eaBrandStaticJs">document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("#sidebar .brand");if(b){e.preventDefault();e.stopImmediatePropagation();var t=document.querySelector(".topbar .tbrand");if(t)t.click();else showPage("dashboard");if(document.body.classList.contains("menu-open")&&window.toggleMenu)toggleMenu()}},true);</script>
 <script id="fxEnterJs">document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' '&&e.code!=='NumpadEnter')return;var sp=document.getElementById('fxSplash');if(!sp||sp.__g)return;var t=e.target;if(t&&t.closest&&t!==document.body&&!t.closest('#fxSplash')&&/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(t.tagName))return;e.preventDefault();if(typeof fxGo=='function')fxGo();else sp.click()},true);</script>
 <style id="eaSocTrimCss">#page-sosyal #eaPkCardS{display:none!important}#tHwCard{margin-top:15px}#tHwCard #socBar{margin:8px 0 12px!important}</style>
 <script id="eaSocTrim">(function(){
@@ -8728,4 +8728,21 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(load,10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden)load()});
 })();</script>
-</body></html>
+<style id="sbType">
+html body #sidebar{font-feature-settings:"kern","liga";-webkit-font-smoothing:antialiased}
+html body #sidebar .brand b{font-size:14.5px!important;font-weight:700!important;letter-spacing:.6px!important}
+html body #sidebar .brand small{font-size:10px!important;font-weight:500!important;letter-spacing:1.1px!important;opacity:.75}
+html body #sidebar .navlabel{font-size:10px!important;font-weight:700!important;letter-spacing:1.8px!important;margin-top:18px!important;margin-bottom:6px!important;opacity:.9}
+html body #sidebar .navlabel.ea-ar,html body #sidebar .navlabel.gold{color:#c94a4a!important}
+html body[data-tema] #sidebar .navlabel.ea-ar,html body #sidebar .navlabel.ea-ar{letter-spacing:1.8px!important}
+html body #sidebar .nav a,html body #sidebar .nav a.featured{font-size:13.5px!important;font-weight:500!important;letter-spacing:.1px!important;line-height:1.35!important}
+html body #sidebar .nav a.featured{font-weight:600!important}
+html body #sidebar .nav a.active{font-weight:600!important}
+html body #sidebar .nav a em{font-size:9.5px!important;font-weight:700!important;font-style:normal!important;letter-spacing:.3px!important;padding:2px 7px!important;border-radius:999px!important;line-height:1.3!important}
+html body #sidebar .nav a.ns-has em:not([class]){font-size:9.5px!important}
+html body #sidebar .btn.small{font-size:12px!important;font-weight:600!important;letter-spacing:.1px!important}
+html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;line-height:1.6!important;opacity:.9}
+html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
+html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
+html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
+</style></body></html>
