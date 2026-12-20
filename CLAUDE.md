@@ -125,7 +125,7 @@ battery, less storage.
 
 ## Durum notu (20.12.2026, yeni konuşma için)
 
-- Last server file: supabase/v34.sql (next is v35). kilavuz/bekleyen.txt = 9:
+- Last server file: supabase/v34.sql (next is v35). kilavuz/bekleyen.txt = 0:
   the NEXT guide edit makes it 10 -> rebuild the PDF, set VV page count
   (`var N=..,VV=''` in index.html from kilavuz/sayfalar.json), reset to 0,
   send the PDF to the user.
@@ -151,7 +151,12 @@ battery, less storage.
   blue (`eaEbxLg`). Page/lesson descriptions removed (Elif Ba, Tecvid units,
   Çalışma Masası, Odak, word bank, academy Kelime Bankası/Diyalog Testi);
   keep only texts needed to understand a screen (game rules, calendar legend,
-  Dinleme instructions). kilavuz/bekleyen.txt = 9.
+  Dinleme instructions). kilavuz/bekleyen.txt = 0.
 - Elif Ba lessons (except sk, nd) use the player in eaEbx `/* ders oynatıcı */`
   (PL state, lesson(), pnHTML, prun; real word audio audio.qurancdn.com/wbw for
   ASW/ZLW words). eaSayAr(t,rate,cb) has an end callback.
+
+## Elif Ba gerçek ses kayıtları (Noorani Qaida)
+- ses/eb/ altında 82 klip (hr harf adları, hk hareke özeti, tn tenvin özeti, md med özeti). Eşleştirme: ses/eb/ESLESTIRME.md.
+- eaEbx: CL tablosu + clip(); say() klip yoksa hecede SESSİZ kalır (TTS'e dönme yok, kullanıcı kuralı). Kelimeler (kk/kv) ve 4 dua hâlâ TTS.
+- Kaynak repo (noorani-master) lisanssız; kullanıcıya izin uyarısı yapıldı.
