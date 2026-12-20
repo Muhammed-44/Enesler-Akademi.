@@ -86,3 +86,12 @@ Kaynak: noorani-master (Kâide-i Nûrâniyye web kodu), `sounds/` klasörü. Dos
 | 06 Med Harfleri | رَا رِي رُو | Ra | chapter08/Page14-13.m4a | 2.12-4.92s | md06.m4a |
 | 06 Med Harfleri | نَا نِي نُو | Nun | chapter08/Page14-16.m4a | 2.35-5.38s | md07.m4a |
 | 06 Med Harfleri | وَا وِي وُو | Vav | chapter08/Page14-19.m4a | 2.34-5.59s | md08.m4a |
+
+
+## İkinci kaynak: Arabic-Alphabet-master
+
+| Ders | Kutucuk | Harf | Kaynak dosya | Kullanılan kısım | Uygulamadaki dosya |
+|---|---|---|---|---|---|
+| 01 Harfler | لا | Lamelif | sounds/29_laaa.mp3 | tamamı (1.30s) | hr29.m4a |
+
+Bu kaynaktaki diğer 29 kayıt (1_alif … 30_yaa, 28_hamzah) kullanılmadı: 28 harfin adı zaten Noorani kaydıyla bağlı; Hemze için Elif Ba'da kutucuk yok. Kaynakta lisans bilgisi yok (README boş).

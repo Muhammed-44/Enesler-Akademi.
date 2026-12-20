@@ -157,6 +157,6 @@ battery, less storage.
   ASW/ZLW words). eaSayAr(t,rate,cb) has an end callback.
 
 ## Elif Ba gerçek ses kayıtları (Noorani Qaida)
-- ses/eb/ altında 82 klip (hr harf adları, hk hareke özeti, tn tenvin özeti, md med özeti). Eşleştirme: ses/eb/ESLESTIRME.md.
+- ses/eb/ altında 82 klip (hr harf adları + hr29 Lamelif: Arabic-Alphabet-master 29_laaa, hk hareke özeti, tn tenvin özeti, md med özeti). Eşleştirme: ses/eb/ESLESTIRME.md.
 - eaEbx: CL tablosu + clip(); say() klip yoksa hecede SESSİZ kalır (TTS'e dönme yok, kullanıcı kuralı). Kelimeler (kk/kv) ve 4 dua hâlâ TTS.
 - Kaynak repo (noorani-master) lisanssız; kullanıcıya izin uyarısı yapıldı.
