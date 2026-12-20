@@ -122,3 +122,25 @@ Standing rule (20.12.2026): avoid duplicate features. If something already
 exists elsewhere in the app (e.g. surah/cüz lists in Kur'an Okuma), do not
 add it again in another section. Keep the app light: less code running, less
 battery, less storage.
+
+## Durum notu (20.12.2026, yeni konuşma için)
+
+- Last server file: supabase/v34.sql (next is v35). kilavuz/bekleyen.txt = 9:
+  the NEXT guide edit makes it 10 -> rebuild the PDF, set VV page count
+  (`var N=..,VV=''` in index.html from kilavuz/sayfalar.json), reset to 0,
+  send the PDF to the user.
+- Style overrides are appended as `<style id="...">` blocks before `</body>`
+  in index.html (e.g. eaNavPro2, eaNavIcons, eaTopSolid, eaHeadPro). Use
+  `html body ...` selectors with !important; check `assert s.count(a)==1`
+  when replacing text with Python.
+- Sidebar: hidden items are hidden with `display:none!important` rules.
+  NEVER set `display` on `#sidebar .nav a` (it unhides them). Do not add
+  buttons, sub-menus or arrows when the user asks only for a visual polish.
+- Page headers: `.page-head .sub` descriptions are hidden everywhere except
+  #page-masa and #page-dashboard (dynamic greetings).
+- Kur'an module sources live outside the repo (were in the old scratchpad);
+  edit the built blocks in index.html directly (`eaQuranCss`/`eaQuran`,
+  `eaEbxCss`/`eaEbx`). Data: kuran/k/NNN.json, kuran/kok/*.json.
+- Test locally: `python3 -m http.server 8765` in the repo + Playwright
+  (Chromium preinstalled); check phone 412px and PC 1366px, turquoise theme.
+- The user wants short answers and fewer tokens; work efficiently.
