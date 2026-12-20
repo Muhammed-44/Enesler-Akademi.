@@ -1796,10 +1796,10 @@ draw();hook();
   for(var k=0;k<45;k++){var src=c.createBufferSource(),f=c.createBiquadFilter(),gn=c.createGain();src.buffer=buf;f.type='bandpass';f.frequency.value=900+Math.random()*1800;gn.gain.value=.25+Math.random()*.35;src.connect(f);f.connect(gn);gn.connect(c.destination);src.start(t+k*.032+Math.random()*.03)}
   [1047,1319,1568].forEach(function(hz,i){var o=c.createOscillator(),gn=c.createGain();o.frequency.value=hz;gn.gain.setValueAtTime(.22,t+i*.13);gn.gain.exponentialRampToValueAtTime(.001,t+i*.13+.9);o.connect(gn);gn.connect(c.destination);o.start(t+i*.13);o.stop(t+i*.13+1)});
   setTimeout(function(){c.close()},2500)}catch(e){}}
- function press(){try{v=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+ function press(){if(window.eaStreakPress&&window.eaStreakPress())return;try{v=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
   if(v.at&&Date.now()-v.at<GUN)return show();
   v.n=(v.at&&!expired())?(v.n||0)+1:1;v.best=Math.max(v.best||0,v.n);v.at=Date.now();save();cheer();toast(v.n+' günlük seri! Yarın yine bas.');show()}
- function show(){var n=expired()?0:(v.n||0),left=v.at?v.at+GUN-Date.now():0,p=g('stPress');
+ function show(){if(window.eaStreakShow&&window.eaStreakShow())return;var n=expired()?0:(v.n||0),left=v.at?v.at+GUN-Date.now():0,p=g('stPress');
   g('stTxt').innerHTML='<svg class=ic><use href=#i-flame></use></svg> Seri: '+n+' gün (en iyi: '+(v.best||0)+')';p.disabled=left>0;p.style.opacity=left>0?.6:1;
   p.innerHTML=left>0?'Yeni hak: '+Math.floor(Math.ceil(left/6e4)/60)+' sa '+Math.ceil(left/6e4)%60+' dk':'<svg class=ic><use href=#i-flame></use></svg> Seriye bas';
   g('stBtn').hidden='Notification' in window&&Notification.permission=='granted'}
@@ -4831,7 +4831,7 @@ input[aria-invalid=true]{border-color:#ef4444!important}
   return swReady().then(function(r){if(!r||!r.pushManager)throw new Error('nopush');return r.pushManager.getSubscription().then(function(s){var want=b64u(VAPID),mk=function(){return r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:want}).then(function(n){try{localStorage.setItem('ea_vapid_sub',VAPID)}catch(e){}return n})};if(!s)return mk();var k=s.options&&s.options.applicationServerKey,same;if(k){k=new Uint8Array(k);same=k.length==want.length&&k.every(function(v,i){return v===want[i]})}else{try{same=localStorage.getItem('ea_vapid_sub')===VAPID}catch(e){same=false}}if(same)return s;var old=s.endpoint;return s.unsubscribe().catch(function(){}).then(function(){try{Promise.resolve(EA_SB.rpc('drop_push',{p_endpoint:old})).catch(function(){})}catch(e){}return mk()})})})
    .then(function(s){var j=s.toJSON();return EA_SB.rpc('save_push',{p_endpoint:j.endpoint,p_p256dh:j.keys.p256dh,p_auth:j.keys.auth}).then(function(r){if(r.error)throw r.error;if(test)return EA_SB.functions.invoke('push',{body:{action:'test'}}).then(function(x){return !x.error});return true})})}
  window.eaEnableNotif=function(){if(!('Notification' in window)){T('Bu tarayıcı bildirimleri desteklemiyor.');return Promise.resolve(false)}
-  return Notification.requestPermission().then(function(p){if(p!='granted'){T('Bildirim izni verilmedi. Telefon ayarlarından Enesler Akademi için bildirimleri aç.');notifCard();return false}
+  return Notification.requestPermission().then(function(p){if(p!='granted'){if(window.eaNotifHelp)window.eaNotifHelp();else T('Bildirim izni verilmedi.');notifCard();return false}
    return subscribe(true).then(function(ok){T(ok?'Cihaz bildirimleri açıldı. Bir test bildirimi gönderdik.':'Bildirim izni verildi. Uygulama açıkken bildirim alırsın.');notifCard();return true},function(){T('Bildirim izni verildi. Uygulama açıkken bildirim alırsın.');notifCard();return true})})};
  window.eaResub=function(){return subscribe(false)};
  /* eski "bildirimleri aç" düğmelerini yeni akışa bağla */
@@ -6274,7 +6274,7 @@ function fd(d){try{return new Date(d).toLocaleDateString('tr-TR',{day:'numeric',
 var FREE_TH=['varsayilan','beyaz'],PRO_G=['cark','tabu'];
 var PL={pro:false,exempt:false,until:null,seen:true,bonus_today:true,bonus_pts:0,known:false};
 try{var c=JSON.parse(localStorage.getItem('ea_plan_cache')||'null');if(c&&c.u===localStorage.getItem('enesler_current_user')){PL.pro=!!c.pro;PL.exempt=!!c.exempt;PL.bonus_pts=+c.b||0}}catch(e){}
-window.EA_BONUS=PL.bonus_pts;
+window.EA_BONUS=PL.bonus_pts+(window.EA_SBONUS||0);
 function isPro(){return !!PL.pro}
 window.EA_IS_PRO=isPro;
 var LOCK='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>';
@@ -6313,7 +6313,7 @@ function deco(){var p=isPro();
  document.querySelectorAll('.thdot[data-th]').forEach(function(b){var l=!p&&FREE_TH.indexOf(b.dataset.th)<0,t=b.querySelector('.pp-tag');if(l&&!t)b.insertAdjacentHTML('beforeend','<span class="pp-tag">'+LOCK+'PRO</span>');if(!l&&t)t.remove()});
  PRO_G.forEach(function(g){document.querySelectorAll('[data-g="'+g+'"]').forEach(function(b){if(b.closest('#page-'+g))return;var t=b.parentNode.querySelector('.pp-tag.g');if(!p&&!t){b.insertAdjacentHTML('afterend','<span class="pp-tag g">'+LOCK+'PRO</span>')}if(p&&t)t.remove()})});
  var f=$('akFrame');try{if(f&&f.contentWindow)f.contentWindow.postMessage({pro:p?1:0},'*')}catch(e){}}
-function apply(){window.EA_BONUS=PL.bonus_pts||0;
+function apply(){window.EA_BONUS=(PL.bonus_pts||0)+(window.EA_SBONUS||0);
  try{localStorage.setItem('ea_plan_cache',JSON.stringify({u:localStorage.getItem('enesler_current_user'),pro:PL.pro?1:0,exempt:PL.exempt?1:0,b:PL.bonus_pts||0}))}catch(e){}
  if(!isPro()&&window.ENT&&FREE_TH.indexOf(ENT.cur())<0&&oApply)oApply('varsayilan');
  deco();card()}
@@ -6782,7 +6782,7 @@ document.addEventListener('click',function(e){var g=document.getElementById('v3G
 #kvCard .kv-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 </style>
 <script id="eaGuideJs">(function(){
-var N=11,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
+var N=12,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
 function $(i){return document.getElementById(i)}
 function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
 var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp'+VV+'">';
@@ -8684,4 +8684,48 @@ function up(){if(!d)return;var n=N();d=null;if(!mv)return;n.classList.remove('ea
 addEventListener('pointerup',up,true);addEventListener('pointercancel',up,true);
 addEventListener('click',function(e){if(sup&&inN(e.target)){sup=0;e.stopImmediatePropagation();e.preventDefault()}},true);
 addEventListener('resize',apply);setInterval(apply,800);setTimeout(apply,300);
-})();</script></body></html>
+})();</script><style id="eaNHCss">
+#eaNH{position:fixed;inset:0;z-index:2147483200;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,9,12,.72);backdrop-filter:blur(4px)}
+#eaNH.on{display:flex}
+#eaNH .nh-b{width:min(440px,100%);background:var(--panel,#14181b);color:var(--ink,#e8ecee);border:1px solid var(--line,#2a3136);border-radius:18px;padding:22px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+#eaNH .nh-k{font-size:.66rem;letter-spacing:1.8px;text-transform:uppercase;color:color-mix(in srgb,#c9a24a 75%,var(--ink,#fff));margin:0 0 6px}
+#eaNH h4{font-family:Georgia,serif;font-size:1.25rem;margin:0 0 8px;font-weight:600}
+#eaNH p{margin:0 0 12px;color:var(--muted,#9aa5ab);font-size:.9rem;line-height:1.55}
+#eaNH ol{margin:0 0 16px;padding-left:20px;font-size:.92rem;line-height:1.7}
+#eaNH ol b{color:var(--ink,#fff)}
+#eaNH .nh-a{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+#eaNH .nh-a button{height:36px;padding:0 16px;border-radius:999px;font-size:.85rem;cursor:pointer;border:1px solid var(--line,#2a3136);background:transparent;color:var(--ink,#e8ecee)}
+#eaNH .nh-a button.pri{background:color-mix(in srgb,var(--c4,#8b1a1a) 22%,transparent);border-color:color-mix(in srgb,var(--c4,#8b1a1a) 60%,transparent)}
+html[data-tema=beyaz] #eaNH .nh-b{background:#fff;color:#1c2428;border-color:#e3e6e8}html[data-tema=beyaz] #eaNH ol b{color:#1c2428}
+</style>
+<script id="eaStreakSrv">(function(){
+var ST=null,busy=0;
+function g(i){return document.getElementById(i)}
+function T(m){try{if(typeof window.toast=='function')window.toast(m);else alert(m)}catch(e){}}
+function bonus(p){var o=window.EA_SBONUS||0;window.EA_SBONUS=+p||0;window.EA_BONUS=(window.EA_BONUS||0)-o+window.EA_SBONUS}
+function local(){var me=localStorage.getItem('enesler_current_user');try{return JSON.parse(localStorage.getItem('enesler_streak_'+me)||'{}')}catch(e){return {}}}
+function show(){var p=g('stPress'),t=g('stTxt');if(!p||!t||!ST)return false;
+t.innerHTML='<svg class=ic><use href=#i-flame></use></svg> Seri: '+(ST.n||0)+' gün (en iyi: '+(ST.best||0)+')';
+p.disabled=!!ST.done;p.style.opacity=ST.done?.6:1;
+p.innerHTML=ST.done?'Bugün tamam · yarın yine gel':'<svg class=ic><use href=#i-flame></use></svg> Seriye bas (+20 puan)';
+var b=g('stBtn');if(b)b.hidden=('Notification' in window)&&Notification.permission=='granted';return true}
+function load(){if(!window.EA_SB||!window.EA_ME)return setTimeout(load,1500);
+Promise.resolve(EA_SB.rpc('streak_state')).then(function(r){if(!r||r.error||!r.data)return;ST=r.data;bonus(ST.bonus_pts);show()},function(){})}
+window.eaStreakShow=show;
+window.eaStreakPress=function(){if(!ST||!window.EA_SB)return false;if(ST.done||busy)return true;busy=1;
+var v=local(),prev=(v.at&&Date.now()-v.at<48*3600*1000)?(v.n||0):0;
+Promise.resolve(EA_SB.rpc('streak_press',{p_prev:prev,p_best:v.best||0})).then(function(r){busy=0;if(!r||r.error||!r.data){T('Seri kaydedilemedi, biraz sonra tekrar dene.');return}
+ST=r.data;bonus(ST.bonus_pts);show();if(ST.gained)T('+20 puan! '+ST.n+' günlük seri. Yarın yine gel.')},function(){busy=0;T('Bağlantı kurulamadı, tekrar dene.')});return true};
+function plat(){var u=navigator.userAgent||'',app=(document.referrer||'').indexOf('android-app://')==0||(/Android/i.test(u)&&window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
+if(app)return 'app';if(/iPhone|iPad|iPod/i.test(u))return 'ios';if(/Android/i.test(u))return 'and';return 'pc'}
+var STEPS={
+app:['Telefonun <b>Ayarlar</b> uygulamasını aç.','<b>Uygulamalar</b> bölümünden <b>Enesler Akademi</b>\'yi seç.','<b>Bildirimler</b>\'e gir ve <b>izin ver</b>.','Uygulamaya dönüp <b>Yeniden dene</b>\'ye bas.'],
+and:['Adres çubuğunun solundaki <b>ayar simgesine</b> dokun.','<b>İzinler</b> → <b>Bildirimler</b>\'i seç ve <b>İzin ver</b>.','Sayfayı yenile ve <b>Yeniden dene</b>\'ye bas.'],
+ios:['Siteyi Safari\'de <b>Paylaş</b> → <b>Ana Ekrana Ekle</b> ile ekle ve oradan aç.','iPhone <b>Ayarlar</b> → <b>Bildirimler</b> → <b>Enesler Akademi</b>\'yi aç.','Uygulamaya dönüp <b>Yeniden dene</b>\'ye bas.'],
+pc:['Adres çubuğunun solundaki <b>site ayarları simgesine</b> tıkla.','<b>Bildirimler</b> seçeneğini <b>İzin ver</b> yap.','Sayfayı yenile (F5) ve <b>Yeniden dene</b>\'ye bas.']};
+window.eaNotifHelp=function(){var d=g('eaNH');if(!d){d=document.createElement('div');d.id='eaNH';document.body.appendChild(d);d.addEventListener('click',function(e){if(e.target===d||e.target.closest('[data-nh=x]'))d.classList.remove('on');if(e.target.closest('[data-nh=r]')){d.classList.remove('on');if(window.eaEnableNotif)setTimeout(window.eaEnableNotif,50)}})}
+var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div class="nh-k">Bildirim izni</div><h4>Bildirimler bu cihazda kapalı</h4><p>Bildirimler bu cihazda daha önce engellenmiş. Bu durumda tarayıcı izni bir daha sormaz; izni ayarlardan açman gerekir:</p><ol>'+STEPS[k].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol><div class="nh-a"><button type="button" data-nh="x">Kapat</button><button type="button" class="pri" data-nh="r">Yeniden dene</button></div></div>';
+d.classList.add('on')};
+load();setInterval(load,10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden)load()});
+})();</script>
+</body></html>

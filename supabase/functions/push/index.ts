@@ -23,6 +23,45 @@ function text(n: any) {
   return { title: "Enesler Akademi", body: "Yeni bildirimin var." };
 }
 
+async function streak(admin: any) {
+  const tr = new Date(Date.now() + 3 * 3600 * 1000);
+  const day = tr.toISOString().slice(0, 10), h = tr.getUTCHours();
+  if (h < 9 || h > 22) return { ok: true, skip: "hour" };
+  const slot = h < 16 ? 1 : 2;
+  const yd = new Date(tr.getTime() - 86400000).toISOString().slice(0, 10);
+  const { data: subs } = await admin.from("push_subs").select("id,user_id,endpoint,p256dh,auth").limit(10000);
+  const users = [...new Set((subs || []).map((s: any) => s.user_id))];
+  if (!users.length) return { ok: true, sent: 0 };
+  const st: Record<string, any> = {};
+  for (let i = 0; i < users.length; i += 500) {
+    const { data } = await admin.from("ea_streak").select("user_id,n,last_day").in("user_id", users.slice(i, i + 500));
+    for (const r of data || []) st[r.user_id] = r;
+  }
+  const due = users.filter((u) => !(st[u] && st[u].last_day === day));
+  let sent = 0, people = 0;
+  for (let i = 0; i < due.length; i += 500) {
+    const rows = due.slice(i, i + 500).map((u) => ({ user_id: u, day, slot }));
+    const { data: fresh } = await admin.from("ea_remind").upsert(rows, { onConflict: "user_id,day,slot", ignoreDuplicates: true }).select("user_id");
+    for (const f of fresh || []) {
+      const r = st[f.user_id], n = r && r.last_day === yd ? r.n : 0;
+      const title = slot === 1 ? "Serini unutma" : "G\u00fcn bitmeden serine bas";
+      const body = n > 0 ? n + " g\u00fcnl\u00fck serin seni bekliyor. Bug\u00fcn de bas, +20 puan kazan." : "Bug\u00fcn seriye bas, +20 puan kazan.";
+      const payload = JSON.stringify({ title, body, tag: "streak-" + day, url: "./#dashboard" });
+      people++;
+      for (const s of (subs || []).filter((x: any) => x.user_id === f.user_id)) {
+        try {
+          await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, payload, { TTL: 6 * 3600, urgency: "normal" });
+          sent++;
+        } catch (e: any) {
+          const c = e?.statusCode;
+          if (c === 400 || c === 403 || c === 404 || c === 410) await admin.from("push_subs").delete().eq("id", s.id);
+        }
+      }
+    }
+  }
+  return { ok: true, slot, people, sent };
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   try {
@@ -31,11 +70,12 @@ Deno.serve(async (req) => {
     if (!pub || !priv) return json({ error: "VAPID keys missing" }, 500);
     webpush.setVapidDetails("mailto:noreply@enesler-akademi.app", pub, priv);
     const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
+    const body = await req.json().catch(() => ({}));
+    if (body.action === "streak") return json(await streak(admin));
     const jwt = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
     const { data: ud, error: ue } = await admin.auth.getUser(jwt);
     if (ue || !ud?.user) return json({ error: "unauthorized" }, 401);
     const me = ud.user.id;
-    const body = await req.json().catch(() => ({}));
 
     let list: any[] = [];
     if (body.action === "test") {
