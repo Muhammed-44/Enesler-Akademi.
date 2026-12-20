@@ -8733,7 +8733,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261220140633';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261220141135';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8809,4 +8809,15 @@ html:has(#eaIntro),html:has(#eaIntro) body{overflow:hidden!important;overscroll-
 #eaIntro .ei-p{font-size:clamp(14px,4.1vw,15.5px)!important;max-width:100%!important;overflow-wrap:break-word}
 #eaIntro .ei-ic{width:clamp(88px,26vw,112px)!important;height:clamp(88px,26vw,112px)!important;margin-bottom:22px!important}
 html.ea-ios input,html.ea-ios select,html.ea-ios textarea{font-size:max(16px,1em)}
-</style></body></html>
+</style><style id="eaFormFit">
+input,select,textarea{box-sizing:border-box;max-width:100%;min-width:0}
+input[type=date],input[type=time],input[type=datetime-local],input[type=month],input[type=week]{-webkit-appearance:none;appearance:none;display:block;width:100%;max-width:100%;min-width:0;text-align:left;line-height:1.3;min-height:0;color-scheme:dark}
+.ea-dfit{box-sizing:border-box}
+html[data-tema=beyaz] input[type=date],html[data-tema=beyaz] input[type=time],html[data-tema=beyaz] input[type=datetime-local]{color-scheme:light}
+input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and-time-value,input[type=datetime-local]::-webkit-date-and-time-value{text-align:left;margin:0;min-height:1.3em}
+input[type=date]::-webkit-datetime-edit,input[type=time]::-webkit-datetime-edit,input[type=datetime-local]::-webkit-datetime-edit{padding:0;line-height:1.3}
+input[type=date]::-webkit-datetime-edit-fields-wrapper,input[type=time]::-webkit-datetime-edit-fields-wrapper{padding:0}
+input[type=date]::-webkit-calendar-picker-indicator,input[type=time]::-webkit-calendar-picker-indicator{margin:0;padding:0;height:1.1em}
+input[type=date]::-webkit-calendar-picker-indicator,input[type=time]::-webkit-calendar-picker-indicator,input[type=datetime-local]::-webkit-calendar-picker-indicator{opacity:.7;cursor:pointer}
+.stack>*,.mz-card>*,.card>input,.card>select,.card>textarea{min-width:0}
+</style><script id="eaDateFit">(function(){function fit(){document.querySelectorAll('input[type=date],input[type=time],input[type=datetime-local]').forEach(function(d){if(!d.offsetParent)return;var c=d.parentElement,t=null,n=0;while(c&&n<3&&!t){t=c.querySelector('input[type=text],input:not([type]),input[type=search],input[type=number]');c=c.parentElement;n++}if(!t||!t.offsetHeight)return;var h=t.offsetHeight+'px';if(d.style.height!==h){d.style.height=h;d.classList.add('ea-dfit')}})}var q=0;function later(){if(q)return;q=1;setTimeout(function(){q=0;fit()},120)}addEventListener('load',later);addEventListener('resize',later);document.addEventListener('click',later,true);setTimeout(later,1500)})();</script></body></html>
