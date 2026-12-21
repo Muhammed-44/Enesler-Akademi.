@@ -172,3 +172,4 @@ battery, less storage.
 - Elif Ba ses v7: benzetilmis sedde yeniden (scratch syn/build3.py): elif unlusu + harfin unlu oncesi kismi (sizici harfler uzatildi; m n l v icin harf adinin son sessizi) + hece, arada unlu yok. Patlayicilarda 130 ms kapanma.
 - Elif Ba ses v8: sedde tamamen tek hoca (alnawrania): se..zi = n10 cezm "aX" + n4 r3 "Xa" (scratch sd4.py); elif,gayin..ye = n4 hemze unlusu + harfin unlu oncesi kismi + n4 hece (sd5.py). n4 hizli bolum sirasi: t d t s(ص) s(س) z zi(ظ) zel se fe be mim vav (seslilik ile dogrulandi).
 - Elif Ba ses v9: 15 sedde harfi (elif dal ra sin dad ti ayn gayn fe lam mim nun vav he ye) scratch sd6.py: unlu -> tek uzun sessiz (atempo) -> unlu, capraz gecisli; patlayicilarda 130 ms kapanma. Heceler sessizligin basindan bolunur.
+- Elif Ba sedde (v10): kartlar EXSD haritasiyla Kur'an kelimesi calar (wbu, hafiz); gayin ve elif icin Kur'an'da seddeli ornek yok, sd_01/sd_19 birlestirilmis ses kalir.
