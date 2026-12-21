@@ -146,31 +146,31 @@ Kaynaklar: **N** = noorani-master (sounds/chapterNN), **A** = Arabic-Alphabet-ma
 | Cezm | و | cz_26.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | ه | cz_27.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
 | Cezm | ي | cz_29.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Şedde | ا | sd_01.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ا | sd_01.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
 | Şedde | ب | sd_02.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page25-1, 25-5, 25-9 (her birinin son kelimesi) |
 | Şedde | ت | sd_03.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page25-19, 25-23, 25-27 (son kelime) |
-| Şedde | ث | sd_04.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ث | sd_04.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
 | Şedde | ج | sd_05.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page26-25, 26-29, 26-33 (son kelime) |
-| Şedde | ح | sd_06.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | خ | sd_07.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | د | sd_08.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ذ | sd_09.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ر | sd_10.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ز | sd_11.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | س | sd_12.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ش | sd_13.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ص | sd_14.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ض | sd_15.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ط | sd_16.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ظ | sd_17.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ع | sd_18.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | غ | sd_19.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ف | sd_20.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ق | sd_21.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ك | sd_22.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ل | sd_23.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | م | sd_24.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ن | sd_25.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | و | sd_26.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ه | sd_27.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
-| Şedde | ي | sd_29.m4a | Benzetilmiş: elif hecesi + bekleme/sessiz + harekeli hece |
+| Şedde | ح | sd_06.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | خ | sd_07.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | د | sd_08.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ذ | sd_09.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ر | sd_10.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ز | sd_11.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | س | sd_12.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ش | sd_13.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ص | sd_14.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ض | sd_15.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ط | sd_16.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ظ | sd_17.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ع | sd_18.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | غ | sd_19.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ف | sd_20.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ق | sd_21.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ك | sd_22.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ل | sd_23.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | م | sd_24.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ن | sd_25.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | و | sd_26.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ه | sd_27.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ي | sd_29.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
