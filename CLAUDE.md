@@ -169,3 +169,4 @@ battery, less storage.
 - Elif Ba tn/md eksik harfler alnawrania n5/n8 gercek kayitlari (SYN listeleri bos). Cezm: b..zı (16 harf) alnawrania n10 gercek kayit (her harfin 5. ifadesi = "ab ib ub" tekrari); elif ve ayn..ye benzetilmis (n10 zi ile bitiyor, n11 icerigi dogrulanamadi). Sedde tamamen benzetilmis: n12 hece listesi degil, kesintisiz anlatim. ElevenLabs STT kotasi bitti.
 
 - Elif Ba ses v6: cz_18 (ayn) noorani ch10 Page20-21 sonu; sd_02/03/05 (b,t,c) noorani ch12 son kelimeler (ث icin Page26-7 ses dosyasi yok); tn_01 elif n5 286.1-287.6. Kalan benzetilmis: cz elif+gayn..ye, sd elif+se+ha..ye. n11 = 11. ders (cezm devami degil). ElevenLabs STT kotasi bitti.
+- Elif Ba ses v7: benzetilmis sedde yeniden (scratch syn/build3.py): elif unlusu + harfin unlu oncesi kismi (sizici harfler uzatildi; m n l v icin harf adinin son sessizi) + hece, arada unlu yok. Patlayicilarda 130 ms kapanma.
