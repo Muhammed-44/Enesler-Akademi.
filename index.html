@@ -822,19 +822,9 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
   </div>
  </section>
  <!-- STORY -->
- <section class="page" id="page-hikaye">
-  <div class="page-head"><div><div class="eyebrow">ARAPÇA AKADEMİSİ · OKUMA ATÖLYESİ</div><h1>Diyaloglar ve Metinler</h1><p class="sub">92 Arapça diyalog, seviyene göre: oku, dinle, kelimeye dokunup anlamını gör, “Metnin anlamına bak” ile Türkçesini aç.</p></div><button class="btn" onclick="akGo('lib')">Akademi kütüphanesi</button></div>
-  <div class="card" id="storyCard"><div class="row" style="gap:8px"><input id="stSearch" placeholder="Başlık veya konu ara..." style="max-width:240px;background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:9px;border-radius:8px"></div><div id="stLvChips"></div><div class="stack" id="storyLib" style="margin-top:10px"></div></div>
-  <div class="card"><div class="row"><h3>Hikâye okuyucu</h3><span class="pill">A1 · Örnek metin</span></div><div class="reader-text" id="storyWords"><span class="reader-word" data-word="ذَهَبَ">ذَهَبَ</span> <span class="reader-word" data-word="أَحْمَدُ">أَحْمَدُ</span> <span class="reader-word" data-word="إِلَى">إِلَى</span> <span class="reader-word" data-word="الْمَكْتَبَةِ">الْمَكْتَبَةِ</span> . <span class="reader-word" data-word="قَرَأَ">قَرَأَ</span> <span class="reader-word" data-word="كِتَابًا">كِتَابًا</span> <span class="reader-word" data-word="مُمْتِعًا">مُمْتِعًا</span> .</div><div class="word-detail" id="storyExplain" style="margin-top:12px">Bir kelime seçerek anlam, kök, tür ve cümledeki görevini gör.</div><div class="actions"><button class="btn" onclick="speakArabicText('ذَهَبَ أَحْمَدُ إِلَى الْمَكْتَبَةِ. قَرَأَ كِتَابًا مُمْتِعًا.')"><svg class=ic><use href=#i-play></use></svg> Dinle</button><button class="btn light" onclick="logActivity('Arapça','Güzel Kütüphane hikâyesi','Okundu')">Hikâyeyi tamamladım</button><button class="btn light" onclick="showPage('arapca');arabicTab('practice')">Alıştırmalara geç</button></div></div>
-  <div class="grid g2" style="margin-top:15px"><div class="card"><h3>Okuma sonrası anlama</h3><p>أَيْنَ ذَهَبَ أَحْمَدُ؟</p><div class="stack" id="storyQuiz"><button class="quiz-option" onclick="storyAnswer(this,false)">إِلَى الْمَدْرَسَةِ</button><button class="quiz-option" onclick="storyAnswer(this,true)">إِلَى الْمَكْتَبَةِ</button><button class="quiz-option" onclick="storyAnswer(this,false)">إِلَى الْبَيْتِ</button></div><div id="storyFeedback" class="muted" style="font-size:11px"></div></div><div class="card"><h3>Okuma stratejisi</h3><div class="list"><div class="list-item"><span>1. Önce başlığı tahmin et</span><b>Ön okuma</b></div><div class="list-item"><span>2. Bilmediğin kelimeleri işaretle</span><b>Kelime farkındalığı</b></div><div class="list-item"><span>3. Cümlelerin ana fikrini bul</span><b>Anlama</b></div><div class="list-item"><span>4. Metni kendi cümlenle özetle</span><b>Üretim</b></div></div></div></div>
- </section>
+ 
  <!-- GRAMMAR -->
- <section class="page" id="page-gramer">
-  <div class="page-head"><div><div class="eyebrow">ARAPÇA AKADEMİSİ · 03</div><h1>Sarf ve Nahiv Atölyesi</h1><p class="sub">Kelimenin yapısını (sarf) ve cümledeki görevini (nahiv) ayrı ayrı incele.</p></div></div>
-  <div class="grid g2"><div class="card"><h3>Sarf: kelime yapısı</h3><div class="wordline">كَتَبَ · كَاتِبٌ · مَكْتُوبٌ · مَكْتَبَةٌ</div><p>ك-ت-ب kökünden örnek türevler: كَتَبَ (yazdı), كَاتِب (yazar), مَكْتُوب (yazılmış), مَكْتَبَة (kütüphane).</p><div class="actions"><button class="btn small" onclick="logActivity('Arapça','Sarf: ك-ت-ب kökü','Çalışıldı')">Konuyu çalıştım</button></div></div>
-  <div class="card"><h3>Nahiv: cümle çözümleme</h3><div class="wordline">قَرَأَ الطَّالِبُ الْكِتَابَ</div><div class="list"><div class="list-item"><span>قَرَأَ</span><b>Fiil · okudu</b></div><div class="list-item"><span>الطَّالِبُ</span><b>Fail · öğrenci</b></div><div class="list-item"><span>الْكِتَابَ</span><b>Mef'ul · kitabı</b></div></div><button class="btn small" style="margin-top:10px" onclick="logActivity('Arapça','Nahiv: fiil cümlesi','Çalışıldı')">Konuyu çalıştım</button></div></div>
-  <div class="card" style="margin-top:15px"><h3>Kendi cümlemi çözümle</h3><div class="field"><label>Arapça cümlen</label><input id="grammarSentence" placeholder="Örn. الطَّالِبُ مُجْتَهِدٌ"></div><div class="field" style="margin-top:10px"><label>Çözümleme notun</label><textarea id="grammarNote" placeholder="Kelime türleri ve cümledeki görevleri..."></textarea></div><button class="btn" style="margin-top:10px" onclick="saveGrammar()">Çözümlemeyi portfolyoma kaydet</button></div>
- </section>
+ 
  <!-- VOCAB -->
  <section class="page" id="page-kelimebankasi">
   <div class="page-head"><div><div class="eyebrow">ARAPÇA AKADEMİSİ · 04</div><h1>Kelime Bankam</h1><p class="sub">Öğrendiğin Arapça kelimeleri kendi örneklerinle kaydet ve tekrar et.</p></div></div>
@@ -1156,7 +1146,7 @@ if(location.hash){let id=location.hash.replace('#','');if(titles[id])showPage(id
 })();
 </script>
 
-<footer class="site-foot"><span><b>Enesler Akademi</b> · Fen ve Teknoloji AİHL</span><span>Yapımcılar: <b>Taha Karaca</b> · <b>Muhammed Anıl Kaya</b> · <b>Serkan Kurt</b></span><button type="button" onclick="openAbout()">Hakkında, gizlilik ve KVKK</button></footer>
+
 <div class="modal" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="abT"><div class="box"><h3 id="abT">Hakkında ve gizlilik</h3>
 <p><b>Enesler Akademi</b>, Fen ve Teknoloji Anadolu İmam Hatip Lisesi öğrencileri için Kur'an, Arapça ve bilim çalışmalarını bir araya getiren öğrenme platformudur.</p>
 <p><b>Yapımcılar:</b> Taha Karaca, Muhammed Anıl Kaya ve Serkan Kurt.</p>
@@ -1697,7 +1687,7 @@ rec.salt=rs(16);rec.ph=hp(pw,rec.salt);r[k]=rec;
   if(inputId&&$(inputId))$(inputId).addEventListener('input',f);
   return f}
  var f1=mk('arabicLibrary','arLvChips','arLibrarySearch');window.filterArabicLibrary=function(){if(f1)f1()};
- mk('storyLib','stLvChips','stSearch');
+ 
 })();
 </script>
 <script>
@@ -8747,7 +8737,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261221014034';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261221014407';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
