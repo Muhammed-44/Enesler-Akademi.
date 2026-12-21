@@ -172,3 +172,10 @@ battery, less storage.
 - Elif Ba ses v7: benzetilmis sedde yeniden (scratch syn/build3.py): elif unlusu + harfin unlu oncesi kismi (sizici harfler uzatildi; m n l v icin harf adinin son sessizi) + hece, arada unlu yok. Patlayicilarda 130 ms kapanma.
 - Elif Ba ses v8: sedde tamamen tek hoca (alnawrania): se..zi = n10 cezm "aX" + n4 r3 "Xa" (scratch sd4.py); elif,gayin..ye = n4 hemze unlusu + harfin unlu oncesi kismi + n4 hece (sd5.py). n4 hizli bolum sirasi: t d t s(ص) s(س) z zi(ظ) zel se fe be mim vav (seslilik ile dogrulandi).
 - Elif Ba ses v9: 15 sedde harfi (elif dal ra sin dad ti ayn gayn fe lam mim nun vav he ye) scratch sd6.py: unlu -> tek uzun sessiz (atempo) -> unlu, capraz gecisli; patlayicilarda 130 ms kapanma. Heceler sessizligin basindan bolunur.
+
+## Performans turu (2026-12-21)
+- Akademi iframe içeriği (eski `const B64`) artık `ak.bin` (gzip) dosyasında; `load()` onu `fetch('ak.bin?v=<md5>')` ile ister. İçerik değişirse ak.bin'i yeniden yaz ve v= değerini güncelle.
+- Çift gömülü logolar `logo.jpg` ve `logo_s.jpg` dosyalarına taşındı. index.html 6,05 MB → 3,4 MB.
+- `<script id="eaIvGov">` (head başı): 250–3000 ms arası "düzeltici" setInterval'ları sekme gizliyken durdurur; kullanıcı/DOM boştayken en çok 6 sn'de bir çalıştırır. Sayaç/oyun/ses/ağ zamanlayıcıları (kaynakta `--`, Date.now, poll, audio… geçenler) dokunulmadan çalışır. Yeni bir zamanlayıcı her saniye doğru çalışmalıysa bu kelimelerden birini içermeli.
+- Çökme kaydı 700 ms yerine 5 sn'de bir yazıyor; iki belge çapında MutationObserver gecikmeli (150/200 ms); bkBtn label() artık aynı yazıyı tekrar yazmıyor.
+- `eaRedMo`: cihazda "animasyonları azalt" açıksa tüm animasyonlar kapanır.
