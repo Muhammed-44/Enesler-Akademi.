@@ -547,7 +547,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
   <a href="#tabu" data-page="tabu"><span><svg class=ic><use href=#i-cards></use></svg></span>Tabu Oyunu</a>
     <a href="#profil" data-page="profil"><span><svg class=ic><use href=#i-gear></use></svg></span>Profil ve Ayarlar</a>
  </nav>
- <div class="userbox"><span class="avatar" id="sbAv">Ö</span><div><b id="sbName">Öğrenci</b><small>Oturum açık</small></div></div><div class="sidebtns"><button class="btn light small" onclick="logout()">Çıkış yap / kullanıcı değiştir</button><button class="btn light small" onclick="openAbout()">Hakkında ve gizlilik</button></div>
+ <div class="userbox"><span class="avatar" id="sbAv">Ö</span><div><b id="sbName">Öğrenci</b><small>Oturum açık</small></div></div><div class="sidebtns"></div>
  <div class="yapim"><small>Yapımcılar</small>Taha Karaca<br>Muhammed Anıl Kaya<br>Serkan Kurt</div>
  <div class="side-bottom">BİLİM VE İRFAN<br>Öğren · Uygula · Gelişimini takip et</div>
 </aside>
@@ -7822,7 +7822,7 @@ html[data-tema=beyaz] #thPop .thdot,.tema-acik #thPop .thdot{background:transpar
 html[data-tema=beyaz] #thPop .thdot.on,.tema-acik #thPop .thdot.on{background:#f8fafc!important;border-color:#d4a24c88!important}
 html[data-tema=beyaz] #thPop #fxSnd,html[data-tema=beyaz] #thPop #fxAnim{background:transparent!important;border-top-color:#e5e7eb!important}
 </style>
-<style id="eaAbtMove">.sidebar .sidebtns>button:not(#eaJoinSide){display:none!important}
+<style id="eaAbtMove">
 #abCard{display:flex;align-items:center;gap:14px;margin-top:16px}#abCard .abI{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#ffffff0a;border:1px solid #ffffff14;color:#c9a24a}#abCard .abT{flex:1;min-width:0}#abCard .abT b{display:block;font-size:15px}#abCard .abT small{display:block;opacity:.7;font-size:12.5px;margin-top:2px}
 html[data-tema=beyaz] #abCard .abI{background:#f8fafc;border-color:#e5e7eb}</style>
 <script id="eaAbtMoveJs">(function(){function go(){var pg=document.getElementById('page-profil');if(!pg||document.getElementById('abCard'))return;var c=document.createElement('div');c.className='card';c.id='abCard';c.innerHTML='<span class="abI"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M12 11v5M12 8h.01"/></svg></span><span class="abT"><b>Hakkında ve gizlilik</b><small>Uygulama, yapımcılar, gizlilik ve KVKK bilgileri</small></span><button type="button" class="btn light small">Aç</button>';c.querySelector('button').onclick=function(){if(window.openAbout)openAbout()};pg.appendChild(c)}setInterval(go,1000);go()})();</script>
@@ -8747,7 +8747,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261221013429';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261221014034';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
