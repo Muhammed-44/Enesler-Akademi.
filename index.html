@@ -583,7 +583,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
    <div class="card"><div class="row"><h3>Son etkinliklerim</h3><button class="btn light small" onclick="showPage('portfolio')">Tümünü gör</button></div><div class="list" id="dashActivity"></div></div>
   </div>
   <div class="card dt-card" id="dtCard" style="margin-top:15px"></div>
- <div class="quran-banner"><div><div class="eyebrow">KUR'AN AKADEMİSİ</div><h2>Kur'an Okuma</h2><p>Kısa sureleri ayet ayet oku, dinle ve kelimelerin anlamına bak. Okuduğun sureler ilerlemene ve puanına eklenir.</p><div class="actions"><button class="btn gold" onclick="akGo('kr')">Okumaya başla</button><button class="btn light" onclick="showPage('mushaf')">Okuma alanını aç</button></div><div class="qprog">Okunan sure: <b class="qDoneN">0</b> / 18</div></div><div class="qbasmala" aria-hidden="true">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div></div>
+ 
 </section>
  <!-- PORTFOLIO -->
  <section class="page" id="page-portfolio">
@@ -826,11 +826,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
  <!-- GRAMMAR -->
  
  <!-- VOCAB -->
- <section class="page" id="page-kelimebankasi">
-  <div class="page-head"><div><div class="eyebrow">ARAPÇA AKADEMİSİ · 04</div><h1>Kelime Bankam</h1><p class="sub">Öğrendiğin Arapça kelimeleri kendi örneklerinle kaydet ve tekrar et.</p></div></div>
-  <div class="grid g2"><div class="card"><h3>Yeni kelime ekle</h3><div class="stack"><div class="field"><label>Arapça kelime</label><input id="vArabic" placeholder="كِتَابٌ"></div><div class="field"><label>Türkçe anlamı</label><input id="vMeaning" placeholder="Kitap"></div><div class="field"><label>Kök / not (isteğe bağlı)</label><input id="vRoot" placeholder="ك-ت-ب"></div><button class="btn" onclick="addVocabFromForm()">Kelimeyi kaydet</button></div></div><div class="card"><h3>Kelime tekrar modu</h3><div class="metric" id="vocabCount">0</div><div class="metric-label">Kayıtlı kelime</div><button class="btn light" style="margin-top:14px" onclick="reviewVocab()">Rastgele kelime getir</button><div id="reviewCard" class="explain" style="margin-top:12px">Tekrar başlatmak için butona bas.</div></div></div>
-  <div class="card" style="margin-top:15px"><div class="row"><h3>Kayıtlı kelimeler</h3><input id="vocabSearch" placeholder="Kelime ara..." style="max-width:220px;border:1px solid var(--line);padding:8px;border-radius:7px" oninput="renderVocab()"></div><div id="vocabList" class="list"></div></div>
- </section>
+ 
  <!-- QUIZ -->
  <section class="page" id="page-sinav">
   <div class="page-head"><div><div class="eyebrow">ÖLÇME VE DEĞERLENDİRME</div><h1>Sınav ve Yarışmalar</h1><p class="sub">Kur'an, Arapça ve genel kültür sorularıyla bilgini pekiştir. Sonuçlar portfolyona kaydedilir.</p></div></div>
@@ -2754,10 +2750,10 @@ var sp2=window.showPage;if(typeof sp2=='function')window.showPage=function(id){v
  var nav=document.querySelector('.nav a[data-page=profil]');
  if(nav){var l=document.createElement('a');l.href='#profil';l.innerHTML='<span>'+star+'</span>Puan ve Çerçeveler<em>Yeni</em>';l.addEventListener('click',function(e){e.preventDefault();showPage('profil')});nav.parentNode.insertBefore(l,nav)}
  var dh=document.querySelector('#page-dashboard .page-head'),dc=document.createElement('div');dc.className='card';dc.id='ptDash';
- if(dh)dh.insertAdjacentElement('afterend',dc);else{var pd=document.getElementById('page-dashboard');if(pd)pd.prepend(dc)}
+
  function upd(){var P=total(),nx=window.__PRODUCER?undefined:FR.filter(function(x){return x[2]>P})[0];var PS=window.__PRODUCER?'\u221e':P;chip.innerHTML=star+'<span>'+PS+'<span class="pl"> puan</span></span>';
   var _ph='';try{_ph=(JSON.parse(localStorage.getItem('enesler_users')||'{}')[CUR]||{}).photo||''}catch(e){}
-  dc.innerHTML='<span class="avatar fr fr-'+sel()+(_ph?' ph':'')+'"'+(_ph?' style="background-image:url('+_ph+')"':'')+'>'+(NAME||'Ö').charAt(0).toUpperCase()+'</span><div style="flex:1;min-width:150px"><div class="dashNf">'+(window.nfName?window.nfName({id:CUR,n:NAME}):'')+'</div><div class="big">'+PS+' <small style="font-size:14px;font-weight:600">puan</small></div><div class="muted" style="font-size:12.5px;margin-top:4px">'+(nx?'Sıradaki çerçeve: <b>'+nx[1]+'</b> · '+(nx[2]-P)+' puan kaldı':'Tüm çerçeveler açıldı')+'</div></div><button class="btn small" type="button" onclick="showPage(\'profil\')">Çerçevelerim</button>'}
+  if(dc.isConnected)dc.innerHTML='<span class="avatar fr fr-'+sel()+(_ph?' ph':'')+'"'+(_ph?' style="background-image:url('+_ph+')"':'')+'>'+(NAME||'Ö').charAt(0).toUpperCase()+'</span><div style="flex:1;min-width:150px"><div class="dashNf">'+(window.nfName?window.nfName({id:CUR,n:NAME}):'')+'</div><div class="big">'+PS+' <small style="font-size:14px;font-weight:600">puan</small></div><div class="muted" style="font-size:12.5px;margin-top:4px">'+(nx?'Sıradaki çerçeve: <b>'+nx[1]+'</b> · '+(nx[2]-P)+' puan kaldı':'Tüm çerçeveler açıldı')+'</div></div><button class="btn small" type="button" onclick="showPage(\'profil\')">Çerçevelerim</button>'}
  upd();setInterval(upd,6000);
 })();
 })();
@@ -3665,7 +3661,7 @@ document.addEventListener('visibilitychange',function(){if(document.hidden)save(
 var dash=$('page-dashboard');
 if(dash&&!$('page-masa'))dash.insertAdjacentHTML('afterend',"<section class=\"page\" id=\"page-masa\"><div class=\"page-head\"><div><div class=\"eyebrow\">ÇALIŞMA MASASI</div><h1 id=\"mzGreet\">Bugün ne çalışacaksın?</h1><p class=\"sub\" id=\"mzSub\"></p></div></div><div class=\"mz-tabs\" role=\"tablist\"><button type=\"button\" class=\"mz-tab on\" data-mzt=\"masa\" role=\"tab\">Çalışma Masası</button><button type=\"button\" class=\"mz-tab\" data-mzt=\"odak\" role=\"tab\">Odak Oturumu</button></div><div id=\"mzRoot\"></div><div id=\"mzOdak\" hidden></div></section>");
 var qb=document.querySelector('#page-dashboard .quran-banner');
-if(qb&&!$('mzDash'))qb.insertAdjacentHTML('beforebegin','<div class="mz-dash" id="mzDash"><div class="mz-ring" id="mzDRing"></div><div class="tx"><h3 id="mzDT">Bugünkü çalışman</h3><p id="mzDP"></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="mz-btn sm" data-go="masa">Çalışma masasına git</button><button class="mz-btn ghost sm" data-focus="1">25 dk odak başlat</button></div></div></div>');
+if(false&&qb)qb.insertAdjacentHTML('beforebegin','<div class="mz-dash" id="mzDash"><div class="mz-ring" id="mzDRing"></div><div class="tx"><h3 id="mzDT">Bugünkü çalışman</h3><p id="mzDP"></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="mz-btn sm" data-go="masa">Çalışma masasına git</button><button class="mz-btn ghost sm" data-focus="1">25 dk odak başlat</button></div></div></div>');
 var nav=document.querySelector('.nav a[data-page="dashboard"]');
 if(nav&&!document.querySelector('.nav a[data-page="masa"]')){var a=document.createElement('a');a.href='#masa';a.dataset.page='masa';a.innerHTML='<span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 1.8M9.5 2.5h5"/></svg></span>Çalışma Masası <em style="font-size:11px;opacity:.8;margin-left:4px">Yeni</em>';a.addEventListener('click',function(ev){ev.preventDefault();showPage('masa')});nav.insertAdjacentElement('afterend',a)} window.mzTab=mzTab;function mzTab(t){var r=$('mzRoot'),o=$('mzOdak');if(!r||!o)return;r.hidden=t=='odak';o.hidden=t!='odak';document.querySelectorAll('.mz-tab').forEach(function(x){x.classList.toggle('on',x.dataset.mzt==t)})} document.addEventListener('click',function(e){var b=e.target.closest('.mz-tab');if(b)mzTab(b.dataset.mzt)});
 try{titles.masa='Çalışma Masası'}catch(e){}
@@ -3892,7 +3888,7 @@ function build(){
   document.getElementById('mvOdev').onclick=function(){go('sosyal')};
  }
  var dp=document.getElementById('page-dashboard');
- if(dp&&!document.getElementById('mvAk')){
+ if(false&&dp){
   var c=document.createElement('div');c.id='mvAk';c.className='card';c.style.margin='0 0 16px';
   c.innerHTML='<div class="row"><h3>Akademi Ana Sayfa</h3><button type="button" class="btn small" id="mvAkBtn">Aç</button></div><p style="margin:6px 0 0">Kur\'an ve Arapça akademisinin ana sayfasına buradan ulaş.</p>';
   var w=dp.querySelector('.welcome');if(w)w.after(c);else dp.prepend(c);
@@ -8737,7 +8733,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261221014407';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261221014719';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
