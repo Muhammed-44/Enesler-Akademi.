@@ -202,3 +202,5 @@ Kodla ilgili kısmı (D) Claude yapar; panel adımlarında yol gösterir.
 ## Ad değişikliği (2026-12-22)
 - Uygulamanın adı artık **Enesler Dil Akademisi** (büyük harf: ENESLER DİL AKADEMİSİ). Ek alırken: Akademisi'ne, Akademisi'nin, Akademisi'ni, Akademisi'nde. Depo/URL yolu (Enesler-Akademi.) ve localStorage anahtarları (enesler_*) DEĞİŞMEDİ.
 - logo.jpg artık yalnız amblem (yazısı kesildi; orijinali git geçmişinde). Ad, HTML yazısı olarak altında: açılışta .fx-ad, girişte h1. logo_s.jpg ve icon-192.png zaten yazısız. Kapak stili: `eaKapak`; tanıtım listesi gerçek menüyle aynı olmalı.
+- Kullanıcı kuralı (2026-12-22): uygulamada öncelik ARAPÇA. Her yerde Arapça önce, Kur'an sonra yazılır. Bölüm adları: **Arapça Dil Akademisi** ve **Kur'an Akademisi**. Menü kodu başlığı `indexOf('ARAPÇA')` ile buluyor (Oyunlar düğmesini oraya taşır); başlık adını değiştirirken kontrol et.
+- Giriş ekranında hiçbir alan doldurulmamışsa yeni sürüm hemen yüklenir (surum.txt denetimi, `ilk`); giriş yapmış kullanıcıda eskisi gibi arka planda.
