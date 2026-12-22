@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Enesler Akademi - Tahta testi</title>
+<style>body{font:22px/1.5 sans-serif;background:#fff;color:#111;margin:30px}h1{font-size:30px}li{margin:8px 0}.ok{color:#087f23;font-weight:bold}.no{color:#b00020;font-weight:bold}code{background:#eee;padding:2px 6px;font-size:18px}</style></head>
+<body><h1>Enesler Akademi – Tahta testi</h1>
+<p>Bu sayfayı görüyorsanız site okul ağında açılıyor.</p>
+<ul id="L"><li class="no" id="js">JavaScript çalışmıyor</li></ul>
+<p>Bu ekranın fotoğrafını çekip gönderin.</p>
+<script>
+var L=document.getElementById('L');document.getElementById('js').className='ok';document.getElementById('js').innerHTML='JavaScript çalışıyor';
+function add(t,ok){var li=document.createElement('li');li.className=ok?'ok':'no';li.innerHTML=t;L.appendChild(li)}
+add('Tarayıcı: <code>'+navigator.userAgent.replace(/</g,'')+'</code>',true);
+add('Ekran: '+screen.width+'×'+screen.height,true);
+var f=!!window.fetch,p=!!window.Promise;add('fetch: '+(f?'var':'YOK'),f);add('Promise: '+(p?'var':'YOK'),p);
+var ok18=true;try{new Function('var o={a:1};var b={...o};return b.a')()}catch(e){ok18=false}add('Yeni JavaScript (ES2018): '+(ok18?'destekleniyor':'DESTEKLENMİYOR'),ok18);
+var cv=!!(window.CSS&&CSS.supports&&CSS.supports('--a','0'));add('CSS değişkenleri: '+(cv?'var':'YOK'),cv);
+var ls=true;try{localStorage.setItem('t','1');localStorage.removeItem('t')}catch(e){ls=false}add('Yerel kayıt (localStorage): '+(ls?'var':'YOK'),ls);
+function chk(name,url){if(!f){add(name+': denenemedi',false);return}var t=Date.now();fetch(url,{cache:'no-store'}).then(function(r){add(name+': ulaşıldı ('+r.status+', '+(Date.now()-t)+' ms)',r.status<500)})['catch'](function(e){add(name+': ULAŞILAMIYOR ('+e+')',false)})}
+chk('Uygulama dosyası','index.html?t='+Date.now());
+chk('Sunucu (Supabase)','https://obmaexhbhkcvcndxbmzt.supabase.co/auth/v1/health');
+</script></body></html>
