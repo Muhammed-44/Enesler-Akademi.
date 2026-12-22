@@ -1,4 +1,4 @@
-# Enesler Akademi – Android uygulaması
+# Enesler Dil Akademisi – Android uygulaması
 
 Siteyi (https://muhammed-44.github.io/Enesler-Akademi./) telefondaki Chrome motoruyla tam ekran açan Trusted Web Activity uygulaması.
 

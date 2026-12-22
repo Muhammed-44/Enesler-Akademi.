@@ -198,3 +198,7 @@ Kodla ilgili kısmı (D) Claude yapar; panel adımlarında yol gösterir.
 - `html.ea-board`: body zoom 1.3, backdrop-filter kapalı, animasyonlar tek tur (pause DEĞİL; pause giriş animasyonlu içeriği görünmez bırakıyordu). Anahtar: tema penceresinde #fxBoard, Alt+T; localStorage `ea_board`. Erken uygulama eaCompat içinde.
 - Eski `#toast` öğesi ve CSS'i silindi; bildirimler `eaTs` (window.toast) ile gösteriliyor.
 - Uzun oturum ölçümü (sahte girişle, 5 dk): bellek/öğe/zamanlayıcı birikmesi yok; boşta işlemci ~%2,5.
+
+## Ad değişikliği (2026-12-22)
+- Uygulamanın adı artık **Enesler Dil Akademisi** (büyük harf: ENESLER DİL AKADEMİSİ). Ek alırken: Akademisi'ne, Akademisi'nin, Akademisi'ni, Akademisi'nde. Depo/URL yolu (Enesler-Akademi.) ve localStorage anahtarları (enesler_*) DEĞİŞMEDİ.
+- Logo resimlerinin (logo.jpg, logo_s.jpg, ikonlar) içindeki "ENESLER AKADEMİ" yazısı hâlâ eski; yeni logo gelirse değiştir.

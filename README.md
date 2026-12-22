@@ -1,4 +1,4 @@
-# Enesler Akademi
+# Enesler Dil Akademisi
 
 ENESLER Fen ve Teknoloji AİHL için Arapça ve Kur'an öğrenme platformu.
 
