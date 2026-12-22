@@ -225,3 +225,5 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - **Açık tema:** `eaBeyazCizgi` stili --line'ı görünür yapar (#d0d9d5), kartlar düz beyaz, ana düğmeler yeşil #2a7d57 + beyaz yazı. Eskiden --line zeminle aynıydı. Tabu'nun ana düğmesi Koyu ve Açık'ta aynı stildeki ayrı kuralla kırmızı; o kural silinirse düğme saydam kalır.
 - `seker` temasının adı artık **Mor** (ton 276); kimlik `seker` kaldı ki kayıtlı seçimler bozulmasın.
 - index.html/ak.html üzerinde `[^{}]*...[^{}]*` türü regex çalıştırma (dakikalarca takılır); str.find kullan.
+- **Kur'an mealleri:** ana kaynak api.alquran.cloud, yedek jsDelivr `fawazahmed0/quran-api` (YED eşlemesi). Mealsiz gelen sure asla kalıcı kaydedilmez; meal ayarı kapalıysa sure başlığında "Türkçe meali göster" düğmesi çıkar.
+- Üst çubuktaki palet düğmesinin rengi yalnız CSS'te (`eaPaletMeal`); JS ile satır içi renk yazma (tema değişince eski renkte kalıyordu).

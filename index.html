@@ -6676,7 +6676,7 @@ setInterval(go,800);go()})();</script>
 <script id="eaThProJs">(function(){function fix(){var P=document.getElementById('thPop');if(!P)return;['fxSnd','fxAnim'].forEach(function(id){var b=document.getElementById(id);if(!b)return;var sp=b.querySelector('span');if(sp&&/:\s*(Açık|Kapalı)$/.test(sp.textContent))sp.textContent=sp.textContent.replace(/:\s*(Açık|Kapalı)$/,'')});var cur='';try{cur=document.documentElement.dataset.ic||''}catch(e){}}
 setInterval(fix,700)})();</script>
 <script id="eaNuriReset">(function(){try{if(localStorage.getItem('ea_nuri_reset2'))return;localStorage.removeItem('enesler_nuri_pos');localStorage.setItem('ea_nuri_reset2','1')}catch(e){}function go(){var n=document.getElementById('nuri');if(!n)return setTimeout(go,500);n.style.left='';n.style.top='';n.style.right='';n.style.bottom=''}go()})();</script>
-<script id="eaThBtnAv">(function(){function go(){var b=document.getElementById('thBtn'),c=document.getElementById('ptChip');if(b&&c&&c.offsetParent){var k=getComputedStyle(c);b.style.setProperty('background-color',k.backgroundColor,'important');b.style.setProperty('background-image',k.backgroundImage,'important');b.style.setProperty('border',k.borderTopWidth+' solid '+k.borderTopColor,'important');b.style.setProperty('color',k.color,'important')}
+<script id="eaThBtnAv">(function(){function go(){
 var a=document.getElementById('avatar');if(a){var bi=a.classList.contains('ph')?a.style.backgroundImage:'';document.querySelectorAll('.fri .avatar').forEach(function(e){if(e.__bi===bi)return;e.__bi=bi;e.style.backgroundImage=bi||'';e.classList.toggle('ph',!!bi)})}}
 setInterval(go,1000);go()})();</script>
 <style id="eaChatListFull">
@@ -7786,7 +7786,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261222234312';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261222234712';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8558,9 +8558,11 @@ var MEM={};
 function getJ(u,n){return fetch(u).then(function(r){if(!r.ok)throw r.status;return r.json()}).catch(function(e){if((n||0)<2)return new Promise(function(ok){setTimeout(ok,700*((n||0)+1))}).then(function(){return getJ(u,(n||0)+1)});throw e})}
 function strip(a,n){if(n===1||n===9)return a;var w=a.split(' ');if(w.length>4&&w[0].replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g,'')==='بسم')return w.slice(4).join(' ');return a}
 function cacheKeys(){var k=[];for(var i=0;i<localStorage.length;i++){var x=localStorage.key(i);if(x&&x.indexOf('eaQR_')===0)k.push(x)}return k}
-function load(n){var ED=ST.ed||'tr.diyanet',K=n+'_'+ED;if(MEM[K])return Promise.resolve(MEM[K]);var c=null;try{c=JSON.parse(LS('eaQR_'+K)||'null')}catch(e){}if(c&&c.a&&c.a.length===SR[n-1][3]){MEM[K]=c;return Promise.resolve(c)}
+var YED={'tr.diyanet':'tur-diyanetisleri','tr.vakfi':'tur-diyanetvakfi','tr.yazir':'tur-elmalilihamdiya','tr.bulac':'tur-alibulac','tr.ates':'tur-suleymanates','tr.golpinarli':'tur-abdulbakigolpin'};
+function yedekMeal(n,ED){return getJ('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/'+YED[ED]+'/'+n+'.json',1).then(function(j){var c=j.chapter;return c&&c.length===SR[n-1][3]?c:null}).catch(function(){return null})}
+function load(n){var ED=ST.ed||'tr.diyanet',K=n+'_'+ED;if(MEM[K])return Promise.resolve(MEM[K]);var c=null;try{c=JSON.parse(LS('eaQR_'+K)||'null')}catch(e){}if(c&&c.a&&c.a.length===SR[n-1][3]&&c.a.some(function(x){return x[1]})){MEM[K]=c;return Promise.resolve(c)}
  var B='https://api.alquran.cloud/v1/surah/'+n+'/';
- return getJ(B+'editions/quran-uthmani,'+ED+',tr.transliteration').then(function(j){var d=j.data;if(!d||!d[0])throw 0;return [d[0].ayahs,d[1]&&d[1].ayahs,d[2]&&d[2].ayahs]}).catch(function(){return Promise.all([getJ(B+'quran-uthmani').then(function(j){return j.data.ayahs}),getJ(B+ED).then(function(j){return j.data.ayahs}).catch(function(){return null}),getJ(B+'tr.transliteration').then(function(j){return j.data.ayahs}).catch(function(){return null})])}).then(function(r){var A=r[0];if(!A||!A.length)throw 0;var o={a:A.map(function(x,i){return [i===0?strip(x.text,n):x.text,r[1]&&r[1][i]?r[1][i].text:'',r[2]&&r[2][i]?r[2][i].text:'',x.juz||0,x.page||0]})};MEM[K]=o;
+ return getJ(B+'editions/quran-uthmani,'+ED+',tr.transliteration').then(function(j){var d=j.data;if(!d||!d[0])throw 0;var g=function(id){for(var i=0;i<d.length;i++)if(d[i]&&d[i].edition&&d[i].edition.identifier===id)return d[i].ayahs;return null};if(!g('quran-uthmani'))throw 0;return [g('quran-uthmani'),g(ED),g('tr.transliteration')]}).catch(function(){return Promise.all([getJ(B+'quran-uthmani').then(function(j){return j.data.ayahs}),getJ(B+ED).then(function(j){return j.data.ayahs}).catch(function(){return null}),getJ(B+'tr.transliteration').then(function(j){return j.data.ayahs}).catch(function(){return null})])}).then(function(r){if(r[1]&&r[1].length)return r;return yedekMeal(n,ED).then(function(m){return [r[0],m,r[2]]})}).then(function(r){var A=r[0];if(!A||!A.length)throw 0;var o={a:A.map(function(x,i){return [i===0?strip(x.text,n):x.text,r[1]&&r[1][i]?r[1][i].text:'',r[2]&&r[2][i]?r[2][i].text:'',x.juz||0,x.page||0]})};if(!o.a.some(function(x){return x[1]}))return o;MEM[K]=o;
  try{var ks=cacheKeys();if(ks.length>24)ks.slice(0,ks.length-24).forEach(function(k){LS(k,null)});LS('eaQR_'+K,JSON.stringify(o))}catch(e){}return o})}
 var WMEM={};
 var KM={},KP={};
@@ -8622,14 +8624,14 @@ function open(s,a){s=+s;a=+a||0;if(!SR[s-1])return;stop();VIEW.s=s;var one=a&&VI
  var S=SR[s-1];
  r.innerHTML='<div class="qr-bar"><button class="qr-back" data-list="1">'+ico('back')+'<span>Sureler</span></button><div class="qr-tools"><button id="qrPlayAll" class="qr-btn">'+ico('play')+'<span>Dinle</span></button><button class="qr-btn qr-ic" data-fs="-1" title="Yazıyı küçült">'+ico('minus')+'</button><button class="qr-btn qr-ic" data-fs="1" title="Yazıyı büyüt">'+ico('plus')+'</button><button class="qr-btn qr-ic" id="qrSetB" title="Görünüm">'+ico('set')+'</button></div></div>'+
  '<div class="qr-set" id="qrSet" hidden><label class="qr-rate">Meal <select id="qrEd">'+EDS.map(function(e){return '<option value="'+e[0]+'"'+(ST.ed===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label><input type="checkbox" data-st="meal"'+(ST.meal?' checked':'')+'> Türkçe meali göster</label><label><input type="checkbox" data-st="wbw"'+(ST.wbw?' checked':'')+'> Kelime kelime anlam</label><label><input type="checkbox" data-st="tl"'+(ST.tl?' checked':'')+'> Okunuş (Latin harfleriyle)</label><label class="qr-rate">Okuyan <select id="qrRc">'+RCT.map(function(e){return '<option value="'+e[0]+'"'+(ST.rc===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label class="qr-rate">Okuma hızı <select id="qrRate"><option value="0.75">0,75×</option><option value="1">1×</option><option value="1.25">1,25×</option></select></label><label class="qr-rate qr-vs">Kelime sesi '+(window.eaVoiceSel?eaVoiceSel():'')+'</label></div>'+
- '<div class="qr-info"><div class="qr-har" lang="ar" dir="rtl">سُورَةُ '+S[2]+'</div><div class="qr-inf"><h2>'+s+'. '+esc(S[1])+' Suresi</h2><p>'+esc(MEAN[s-1])+' · '+S[3]+' ayet · '+(MED[s]?'Medenî':'Mekkî')+'<span id="qrJuz"></span></p></div><div class="qr-seg qr-mode"><button data-mode="a" class="'+(ST.mode!=='r'?'on':'')+'">Ayet ayet</button><button data-mode="r" class="'+(ST.mode==='r'?'on':'')+'">Okuma</button></div><p class="qr-meal">Meal: '+esc(edName(ST.ed))+' · Bir kelimeye dokununca anlamı, okunuşu ve kökü açılır.</p></div>'+
+ '<div class="qr-info"><div class="qr-har" lang="ar" dir="rtl">سُورَةُ '+S[2]+'</div><div class="qr-inf"><h2>'+s+'. '+esc(S[1])+' Suresi</h2><p>'+esc(MEAN[s-1])+' · '+S[3]+' ayet · '+(MED[s]?'Medenî':'Mekkî')+'<span id="qrJuz"></span></p></div><div class="qr-seg qr-mode"><button data-mode="a" class="'+(ST.mode!=='r'?'on':'')+'">Ayet ayet</button><button data-mode="r" class="'+(ST.mode==='r'?'on':'')+'">Okuma</button></div><p class="qr-meal">Meal: '+esc(edName(ST.ed))+' · Bir kelimeye dokununca anlamı, okunuşu ve kökü açılır.</p><button type="button" class="qr-btn qr-mon" data-mealon="1">Türkçe meali göster</button></div>'+
  (s!==1&&s!==9?'<div class="qr-besm" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>':'')+
  '<div id="qrAys"><p class="qr-empty">Sure yükleniyor… İlk açılışta internet gerekir, sonra bu cihazda saklanır.</p></div>';
  var rs=$('qrRate');if(rs)rs.value=String(ST.rate||1);
  cls();window.scrollTo(0,0);
  load(s).then(function(o){if(VIEW.s!==s)return;var box=$('qrAys');if(!box)return;
   var jz=$('qrJuz');if(jz&&o.a[0]&&o.a[0][3])jz.textContent=' · '+o.a[0][3]+'. cüz';
-  box.innerHTML=(ST.mode==='r'?readHTML(s,o):o.a.map(function(x,i){return ayHTML(s,i,x)}).join(''))+
+  box.innerHTML=(o.a.some(function(x){return x[1]})?'':'<p class="qr-empty">Meal şu an yüklenemedi. <button class="qr-btn" data-open="'+s+'">Tekrar dene</button></p>')+(ST.mode==='r'?readHTML(s,o):o.a.map(function(x,i){return ayHTML(s,i,x)}).join(''))+
   '<div class="qr-foot"><button class="qr-btn'+(READ[s]?' on':'')+'" id="qrDone">'+ico('check')+'<span>'+(READ[s]?'Okundu':'Okudum olarak işaretle')+'</span></button><div class="qr-nav">'+(s>1?'<button class="qr-btn" data-open="'+(s-1)+'">'+ico('back')+'<span>'+esc(name(s-1))+'</span></button>':'<span></span>')+(s<114?'<button class="qr-btn" data-open="'+(s+1)+'"><span>'+esc(name(s+1))+'</span>'+ico('next')+'</button>':'')+'</div></div>';
   if(ST.wbw&&ST.mode!=='r')lazyWords();side(s);if(one){ST.mode=om;oneMode(s,one)}
   if(a){var e=$('qa-'+s+'-'+a);if(e){e.classList.add('hl');setTimeout(function(){var r=e.getBoundingClientRect();window.scrollTo({top:scrollY+r.top-100,behavior:'smooth'})},60);setTimeout(function(){e.classList.remove('hl')},2600)}}
@@ -8675,6 +8677,7 @@ document.addEventListener('click',function(ev){var r=root();if(!r||!r.contains(e
  if(d.ma){LS('ea_qr_last',JSON.stringify({s:VIEW.s,a:+d.ma}));document.querySelectorAll('#qrAys .qr-ay.bm').forEach(function(x){x.classList.remove('bm')});t.closest('.qr-ay').classList.add('bm');toast('Kaldığın yer kaydedildi: '+name(VIEW.s)+' '+d.ma);return}
  if(t.id==='qrDone'){if(READ[VIEW.s])delete READ[VIEW.s];else READ[VIEW.s]=1;LS('ea_qr_read',JSON.stringify(READ));t.classList.toggle('on',!!READ[VIEW.s]);t.querySelector('span').textContent=READ[VIEW.s]?'Okundu':'Okudum olarak işaretle';updDone();return}
 },false);
+document.addEventListener('click',function(ev){if(!ev.target.closest||!ev.target.closest('[data-mealon]'))return;ST.meal=1;saveST();cls();var c=document.querySelector('#qrSet [data-st=meal]');if(c)c.checked=true});
 document.addEventListener('change',function(ev){var t=ev.target;if(!t.closest||!t.closest('#qrRoot'))return;if(t.dataset.st){ST[t.dataset.st]=t.checked?1:0;saveST();cls();if(t.dataset.st==='wbw'&&ST.wbw)lazyWords()}if(t.id==='qrRc'){ST.rc=t.value;saveST();var pa=PL.a,al=PL.all;if(pa&&!AU.paused)play(VIEW.s,pa,al);return}if(t.id==='qrEd'){ST.ed=t.value;saveST();open(VIEW.s,0);return}if(t.id==='qrRate'){ST.rate=+t.value;saveST();AU.playbackRate=ST.rate}});
 document.addEventListener('input',function(ev){if(ev.target.id!=='qrQ')return;VIEW.q=ev.target.value;var pos=ev.target.selectionStart;showList();var i=$('qrQ');if(i){i.focus();try{i.setSelectionRange(pos,pos)}catch(e){}}});
 /* ---------- fihrist ---------- */
@@ -9164,5 +9167,10 @@ html[data-tema=beyaz] body .page:not(#page-tabu):not(#_x) .btn:not(.light):not(.
 html:is([data-tema=beyaz],[data-tema=varsayilan]) body .page#page-tabu #tbRoot .tb-btns .btn:not(.light){background:linear-gradient(180deg,#e0242b,#a80f15)!important}
 html[data-tema=beyaz] body .page .mz-tab.on,html[data-tema=beyaz] body .page .ds-tabs button.on{background:#2a7d57!important;color:#fff!important}
 html[data-tema=beyaz] body .page .mz-btn:not(.ghost){color:#7a520c;border-color:#c9a45c}
+</style>
+<style id="eaPaletMeal">
+html body .topbar #thBtn#thBtn{background:transparent!important;border:1px solid color-mix(in srgb,var(--ink) 16%,transparent)!important;color:var(--ink)!important}
+html body .topbar #thBtn#thBtn:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)!important}
+.qr-mon{display:none!important}#qrRoot.no-meal .qr-mon{display:inline-flex!important;grid-column:1/-1;justify-self:center;margin-top:8px}
 </style>
 </body></html>
