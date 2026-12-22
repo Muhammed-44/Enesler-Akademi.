@@ -222,6 +222,6 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - **Hafifletme (2026-12-23, "3"):** index.html 3,3 MB -> 1,65 MB. Ayrı dosyalar: `js/supabase.js` (kütüphane), `js/tabu.js` (Tabu verisi+kodu), `cerceve/*.webp` (12 avatar çerçevesi). Bunlardan birini değiştirirsen index.html'deki `?v=` değerini md5'in ilk 8 hanesiyle güncelle. mavi/mor/ates/elektrik temaları, sesleri, efektleri ve korkutma modülü TAMAMEN silindi (fr-ates/fr-elektrik avatar çerçevesidir, tema değil; silme). Efekt döngüsü kapalıyken durur (`kick()` başlatır).
 - Zamanlayıcı uyutucu: DOM'a childList değişikliği yazan kod bütün zamanlayıcıları 3 sn uyandırır; periyodik kodda innerHTML/textContent'i yalnız değer değişince yaz (ör. ptsInfo `__h`).
 - Gün Batımı teması turuncu (ton 17, vurgu 38).
-- **Açık tema:** `eaBeyazCizgi` stili --line'ı görünür yapar (#d0d9d5), kartlar düz beyaz, ana düğmeler yeşil #2a7d57 + beyaz yazı. Eskiden --line zeminle aynıydı. Koyu ve Açık'ta da --ea-a1/--ea-a2 tanımlı olmalı (yoksa Tabu düğmesi saydam kalır).
+- **Açık tema:** `eaBeyazCizgi` stili --line'ı görünür yapar (#d0d9d5), kartlar düz beyaz, ana düğmeler yeşil #2a7d57 + beyaz yazı. Eskiden --line zeminle aynıydı. Tabu'nun ana düğmesi Koyu ve Açık'ta aynı stildeki ayrı kuralla kırmızı; o kural silinirse düğme saydam kalır.
 - `seker` temasının adı artık **Mor** (ton 276); kimlik `seker` kaldı ki kayıtlı seçimler bozulmasın.
 - index.html/ak.html üzerinde `[^{}]*...[^{}]*` türü regex çalıştırma (dakikalarca takılır); str.find kullan.
