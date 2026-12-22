@@ -201,4 +201,4 @@ Kodla ilgili kısmı (D) Claude yapar; panel adımlarında yol gösterir.
 
 ## Ad değişikliği (2026-12-22)
 - Uygulamanın adı artık **Enesler Dil Akademisi** (büyük harf: ENESLER DİL AKADEMİSİ). Ek alırken: Akademisi'ne, Akademisi'nin, Akademisi'ni, Akademisi'nde. Depo/URL yolu (Enesler-Akademi.) ve localStorage anahtarları (enesler_*) DEĞİŞMEDİ.
-- Logo resimlerinin (logo.jpg, logo_s.jpg, ikonlar) içindeki "ENESLER AKADEMİ" yazısı hâlâ eski; yeni logo gelirse değiştir.
+- logo.jpg artık yalnız amblem (yazısı kesildi; orijinali git geçmişinde). Ad, HTML yazısı olarak altında: açılışta .fx-ad, girişte h1. logo_s.jpg ve icon-192.png zaten yazısız. Kapak stili: `eaKapak`; tanıtım listesi gerçek menüyle aynı olmalı.
