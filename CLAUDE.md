@@ -217,3 +217,4 @@ Kodla ilgili kısmı (D) Claude yapar; panel adımlarında yol gösterir.
 Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütüphanesi (seviyeli diyaloglar), kelime bankası, oyunlar. Menüde sıra: Arapça Dil Akademisi, Kur'an Akademisi, sonra İngilizce. Kodu ayrı dosyada tut, yalnız açılınca yüklensin.
 - İsim çerçeveleri 2026-12-22'de kullanıcı isteğiyle TAMAMEN kaldırıldı (kod, stil, 360 KB resim). Geri ekleme. Yalnız avatar çerçeveleri (.fr, yeniCerceve) var. Sunucudaki nframe sütunu boş duruyor; set_my_look nf:null ile çağrılır.
 - Giriş/kayıt/silme kodu e-postaya **8 haneli** gelir (Supabase ayarı). Giriş sekmeleri: "E-posta ile" / "Şifre ile".
+- Okul PROJE okuludur: adı "Fen ve Teknoloji Proje Anadolu İmam Hatip Lisesi", kısası "Fen ve Teknoloji Proje AİHL". "Proje" sözcüğünü atlama.

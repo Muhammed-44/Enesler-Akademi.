@@ -1,6 +1,6 @@
 # Enesler Dil Akademisi
 
-ENESLER Fen ve Teknoloji AİHL için Arapça ve Kur'an öğrenme platformu.
+ENESLER Fen ve Teknoloji Proje AİHL için Arapça ve Kur'an öğrenme platformu.
 
 - 92 seviyeli diyalog (A0–C1): Türkiye ve Türk cumhuriyetleri/özerk bölgeleri temalı, tam harekeli metinler ve Türkçe tercümeleri
 - Her metin için kitapla uyumlu alıştırmalar: Eşleştirme, Soru–Cevap, Doğru/Yanlış, Boşluk Doldurma ve 9 soruluk Dinleme Çalışması
