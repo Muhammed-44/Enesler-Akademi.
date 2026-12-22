@@ -179,3 +179,9 @@ battery, less storage.
 - `<script id="eaIvGov">` (head başı): 250–3000 ms arası "düzeltici" setInterval'ları sekme gizliyken durdurur; kullanıcı/DOM boştayken en çok 6 sn'de bir çalıştırır. Sayaç/oyun/ses/ağ zamanlayıcıları (kaynakta `--`, Date.now, poll, audio… geçenler) dokunulmadan çalışır. Yeni bir zamanlayıcı her saniye doğru çalışmalıysa bu kelimelerden birini içermeli.
 - Çökme kaydı 700 ms yerine 5 sn'de bir yazıyor; iki belge çapında MutationObserver gecikmeli (150/200 ms); bkBtn label() artık aynı yazıyı tekrar yazmıyor.
 - `eaRedMo`: cihazda "animasyonları azalt" açıksa tüm animasyonlar kapanır.
+
+## Eski tarayıcı uyumu (Pardus akıllı tahta, 2026-12-22)
+- ES2018'den yeni sözdizimi içeren iki script (ana uygulama scripti ve supabase-js) esbuild ile es2017'ye indirildi. Yeni kod yazarken `?.`, `??`, `??=`, `||=`, `#özel` alan KULLANMA; kontrol: acorn ile ecmaVersion 2018 parse.
+- Akademi içeriği artık düz `ak.html` (GitHub Pages zaten gzip'li gönderir); DecompressionStream kaldırıldı. İçerik değişirse `fetch('ak.html?v=<md5>')` değerini güncelle.
+- `<script id="eaCompat">`: globalThis ve structuredClone yedeği; çok eski tarayıcıda kırmızı uyarı şeridi.
+- `:has()` içeren karışık seçici listeleri ikiye bölündü (eski Firefox tüm kuralı atmasın diye).
