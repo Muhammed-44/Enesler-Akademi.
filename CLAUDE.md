@@ -185,3 +185,11 @@ battery, less storage.
 - Akademi içeriği artık düz `ak.html` (GitHub Pages zaten gzip'li gönderir); DecompressionStream kaldırıldı. İçerik değişirse `fetch('ak.html?v=<md5>')` değerini güncelle.
 - `<script id="eaCompat">`: globalThis ve structuredClone yedeği; çok eski tarayıcıda kırmızı uyarı şeridi.
 - `:has()` içeren karışık seçici listeleri ikiye bölündü (eski Firefox tüm kuralı atmasın diye).
+
+## Kısa komut: "A B C D" = alan adına taşıma rehberi
+Kullanıcı "A B C D" yazınca: kendi alan adına (domain) geçişi adım adım, çok detaylı ve sade Türkçe anlat. Sıra:
+A) Alan adı almak ve GitHub Pages'e bağlamak (custom domain, DNS kayıtları, HTTPS).
+B) Supabase: Authentication → URL Configuration → Site URL + Redirect URLs'e yeni adres. Anahtarlar yeniden girilmez.
+C) Google ile giriş: Google Cloud Console OAuth istemcisinde yeni adresi "Authorized JavaScript origins"e ekleme.
+D) Kod ve APK: index.html'deki 2 eski adres, android/app/build.gradle launchUrl ve assetlinks, assetlinks.json'ın yeni alan adında /.well-known/ altına konması, APK'nın yeniden derlenmesi. Kullanıcılar bir kez yeniden giriş yapar; cihazdaki tema/anahtar/bildirim izni yeniden ayarlanır.
+Kodla ilgili kısmı (D) Claude yapar; panel adımlarında yol gösterir.
