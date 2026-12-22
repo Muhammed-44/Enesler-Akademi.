@@ -205,3 +205,13 @@ Kodla ilgili kısmı (D) Claude yapar; panel adımlarında yol gösterir.
 - Kullanıcı kuralı (2026-12-22): uygulamada öncelik ARAPÇA. Her yerde Arapça önce, Kur'an sonra yazılır. Bölüm adları: **Arapça Dil Akademisi** ve **Kur'an Akademisi**. Menü kodu başlığı `indexOf('ARAPÇA')` ile buluyor (Oyunlar düğmesini oraya taşır); başlık adını değiştirirken kontrol et.
 - Giriş ekranında hiçbir alan doldurulmamışsa yeni sürüm hemen yüklenir (surum.txt denetimi, `ilk`); giriş yapmış kullanıcıda eskisi gibi arka planda.
 - Giriş kapağında "İngilizce Dil Akademisi – Yakında" duyurusu var (li.lg-yk, telefonda .lg-yk2). Bölüm henüz yapılmadı; açılınca etiketi kaldır.
+
+## Kısa komutlar: 1, 2, 3 (2026-12-22, kullanıcı tanımladı)
+- **1** = yapılan işi PC, Android, iPhone, Pardus (akıllı tahta, eski tarayıcı) ve APK'nın hepsi için yap ve kontrol et. Kullanıcı bunun HER işte geçerli olmasını istedi; "1" yazmasa da uygula. (iPhone: Safari/WebKit; `-webkit-` önekleri, güvenli alan boşlukları, 16px'ten küçük input'ta yakınlaşma, sesin dokunuşla başlaması. Pardus: ES2018'den yeni sözdizimi yok.)
+- **2** = "pro tema yap" (sade, ağırbaşlı, akademik görünüm).
+- **3** = arka planda gereksiz kod, kasılma, fazlalık, tekrar eden şeyleri bul ve kaldır.
+- Birlikte yazılabilir ("1 2 3" veya "2 3"). "1,2,3,4,5" AYRI bir komuttur: Pro üyelik sistemi. "A B C D" = alan adı rehberi.
+- Karışmasın diye kullanıcıya seçenek sunarken 1/2/3 veya A/B/C/D ile numaralama; seçenekleri adıyla yaz.
+
+## İngilizce Dil Akademisi (planlandı, yapılmadı)
+Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütüphanesi (seviyeli diyaloglar), kelime bankası, oyunlar. Menüde sıra: Arapça Dil Akademisi, Kur'an Akademisi, sonra İngilizce. Kodu ayrı dosyada tut, yalnız açılınca yüklensin.
