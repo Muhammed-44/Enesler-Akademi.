@@ -215,4 +215,5 @@ Kodla ilgili kısmı (D) Claude yapar; panel adımlarında yol gösterir.
 
 ## İngilizce Dil Akademisi (planlandı, yapılmadı)
 Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütüphanesi (seviyeli diyaloglar), kelime bankası, oyunlar. Menüde sıra: Arapça Dil Akademisi, Kur'an Akademisi, sonra İngilizce. Kodu ayrı dosyada tut, yalnız açılınca yüklensin.
-- İsim çerçevesi: `nfPaint()` çerçeveyi #sbName (gizli; sunucuya kayıt buradan okunur), #topName (yalnız >1240px) ve `#psHero .ps-n` öğelerine boyar; stil `eaNfShow`.
+- İsim çerçeveleri 2026-12-22'de kullanıcı isteğiyle TAMAMEN kaldırıldı (kod, stil, 360 KB resim). Geri ekleme. Yalnız avatar çerçeveleri (.fr, yeniCerceve) var. Sunucudaki nframe sütunu boş duruyor; set_my_look nf:null ile çağrılır.
+- Giriş/kayıt/silme kodu e-postaya **8 haneli** gelir (Supabase ayarı). Giriş sekmeleri: "E-posta ile" / "Şifre ile".
