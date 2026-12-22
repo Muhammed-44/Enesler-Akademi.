@@ -7786,7 +7786,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261222235341';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261222235923';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8578,7 +8578,7 @@ function spaced(a){return String(a||'').split('').join(' ')}
 /* ---------- ses ---------- */
 var AU=new Audio();AU.preload='none';var PL={s:0,a:0,all:0};
 function stop(){try{AU.pause()}catch(e){}PL.all=0;PL.a=0;mark(0);var b=$('qrPlayAll');if(b)b.innerHTML=ico('play')+'<span>Dinle</span>'}
-function mark(a){document.querySelectorAll('#qrRoot .qr-ay.play,#qrRoot .qr-ma.play').forEach(function(e){e.classList.remove('play')});if(!a)return;var e=document.getElementById('qa-'+PL.s+'-'+a);if(e){e.classList.add('play');var r=e.getBoundingClientRect();if(r.top<80||r.bottom>innerHeight-40)window.scrollTo({top:scrollY+r.top-110,behavior:'smooth'})}}
+function mark(a){document.querySelectorAll('#qrRoot .qr-ay.play,#qrRoot .qr-ma.play').forEach(function(e){e.classList.remove('play')});if(!a)return;var e=document.getElementById('qa-'+PL.s+'-'+a);if(e){e.classList.add('play');if(e.closest('.qr-mar')){paneTo(e);return}var r=e.getBoundingClientRect();if(r.top<80||r.bottom>innerHeight-40)window.scrollTo({top:scrollY+r.top-110,behavior:'smooth'})}}
 function play(s,a,all){PL.s=s;PL.a=a;PL.all=all?1:0;AU.src='https://everyayah.com/data/'+(ST.rc||RCT[0][0])+'/'+pad(s)+pad(a)+'.mp3';AU.playbackRate=ST.rate||1;AU.play().catch(function(){toast('Ses çalınamadı. İnternet bağlantını kontrol et.');stop()});mark(a);var b=$('qrPlayAll');if(b&&all)b.innerHTML=ico('pause')+'<span>Durdur</span>'}
 AU.addEventListener('ended',function(){if(PL.all&&PL.a<SR[PL.s-1][3])play(PL.s,PL.a+1,1);else{if(PL.all){READ[PL.s]=1;LS('ea_qr_read',JSON.stringify(READ));updDone()}stop()}});
 function toast(t){if(window.toast)try{window.toast(t);return}catch(e){}}
@@ -8633,9 +8633,20 @@ function open(s,a){s=+s;a=+a||0;if(!SR[s-1])return;stop();VIEW.s=s;var one=a&&VI
   var jz=$('qrJuz');if(jz&&o.a[0]&&o.a[0][3])jz.textContent=' · '+o.a[0][3]+'. cüz';
   box.innerHTML=(o.a.some(function(x){return x[1]})?'':'<p class="qr-empty">Meal şu an yüklenemedi. <button class="qr-btn" data-open="'+s+'">Tekrar dene</button></p>')+(ST.mode==='r'?readHTML(s,o):o.a.map(function(x,i){return ayHTML(s,i,x)}).join(''))+
   '<div class="qr-foot"><button class="qr-btn'+(READ[s]?' on':'')+'" id="qrDone">'+ico('check')+'<span>'+(READ[s]?'Okundu':'Okudum olarak işaretle')+'</span></button><div class="qr-nav">'+(s>1?'<button class="qr-btn" data-open="'+(s-1)+'">'+ico('back')+'<span>'+esc(name(s-1))+'</span></button>':'<span></span>')+(s<114?'<button class="qr-btn" data-open="'+(s+1)+'"><span>'+esc(name(s+1))+'</span>'+ico('next')+'</button>':'')+'</div></div>';
-  if(ST.wbw&&ST.mode!=='r')lazyWords();side(s);if(one){ST.mode=om;oneMode(s,one)}
-  if(a){var e=$('qa-'+s+'-'+a);if(e){e.classList.add('hl');setTimeout(function(){var r=e.getBoundingClientRect();window.scrollTo({top:scrollY+r.top-100,behavior:'smooth'})},60);setTimeout(function(){e.classList.remove('hl')},2600)}}
+  if(ST.wbw&&ST.mode!=='r')lazyWords();side(s);esle();if(one){ST.mode=om;oneMode(s,one)}
+  if(a){var e=$('qa-'+s+'-'+a);if(e){e.classList.add('hl');setTimeout(function(){if(e.closest('.qr-mar')){paneTo(e);return}var r=e.getBoundingClientRect();window.scrollTo({top:scrollY+r.top-100,behavior:'smooth'})},60);setTimeout(function(){e.classList.remove('hl')},2600)}}
  }).catch(function(){var box=$('qrAys');if(box)box.innerHTML='<p class="qr-empty">Sure yüklenemedi. İnternet bağlantını kontrol edip <button class="qr-btn" data-open="'+s+'">tekrar dene</button>.</p>'})}
+/* Okuma: Arapca ve meal tek ekranlik iki pencere, ayete gore es zamanli kayar */
+var ESW=0;
+function paneTo(e){var P=e.closest('.qr-mar'),z=P.getBoundingClientRect().height/P.offsetHeight||1,q=e.getClientRects()[0];if(!q)return;var t=(q.top-P.getBoundingClientRect().top)/z;if(t<30||t>P.clientHeight*.7)P.scrollTop+=t-40}
+function esBoy(){var M=document.querySelector('#qrRoot .qr-mus'),b=document.querySelector('#qrRoot .qr-bar');if(!M||!b)return;ESW=innerWidth;var z=M.offsetHeight?M.getBoundingClientRect().height/M.offsetHeight:1,tp=(parseFloat(getComputedStyle(b).top)||0)*z,h=(innerHeight-tp-b.getBoundingClientRect().height-26)/z;M.style.setProperty('--qr-h',Math.max(320,Math.round(h))+'px');M.__ust=tp+b.getBoundingClientRect().height+10}
+function esle(){var M=document.querySelector('#qrRoot .qr-mus');if(!M)return;var A=M.querySelector('.qr-mar'),B=M.querySelector('.qr-mtr');if(!A||!B)return;esBoy();
+ function olc(P){var k=P.scrollHeight+'/'+P.clientWidth+'/'+P.clientHeight;if(P.__k===k)return P.__y;var R=P.getBoundingClientRect(),z=R.height/P.offsetHeight||1,y=[0],W=R.width;P.querySelectorAll(P===A?'.qr-ma':'li').forEach(function(e,i){if(!i)return;var q=e.getClientRects()[0],v=0;if(q){v=(q.top-R.top)/z+P.scrollTop;if(P===A)v+=q.height/z*Math.max(0,(R.right-q.right)/W)}y.push(Math.max(v,y[y.length-1]+.01))});y.push(Math.max(P.scrollHeight,y[y.length-1]+.01));P.__k=k;return P.__y=y}
+ function git(P,Q){if(!Q.offsetHeight)return;var m=P.scrollHeight-P.clientHeight;if(m<1)return;var o=Math.min(1,Math.max(0,P.scrollTop/m)),r=P.scrollTop+o*P.clientHeight,a=olc(P),b=olc(Q);if(a.length!==b.length)return;var lo=0,hi=a.length-1;while(hi-lo>1){var c=(lo+hi)>>1;if(a[c]<=r)lo=c;else hi=c}
+  Q.scrollTop=b[lo]+(b[hi]-b[lo])*(r-a[lo])/(a[hi]-a[lo])-o*Q.clientHeight;Q.__e=Q.scrollTop}
+ var hz=0;function hiza(){if(hz)return;var r=M.getBoundingClientRect();if(r.bottom<=innerHeight+8&&r.top>=(M.__ust||0)-12)return;hz=1;window.scrollTo({top:scrollY+r.top-(M.__ust||0),behavior:'smooth'});setTimeout(function(){hz=0},800)}
+ [[A,B],[B,A]].forEach(function(x){var P=x[0],Q=x[1],f=0;P.tabIndex=0;P.addEventListener('scroll',function(){if(P.__e!=null&&Math.abs(P.scrollTop-P.__e)<2)return;P.__e=null;if(f)return;f=1;requestAnimationFrame(function(){f=0;git(P,Q);hiza()})},{passive:true})})}
+addEventListener('resize',function(){if(innerWidth!==ESW||innerWidth>900)esBoy()});
 function side(s){var r=root();if(!r)return;var sd=$('qrSide');if(!sd){sd=document.createElement('aside');sd.id='qrSide';sd.className='qr-side';r.appendChild(sd)}
  sd.innerHTML='<div class="qr-sdh">Sureler</div>'+SR.map(function(x){return '<button data-open="'+x[0]+'" class="'+(x[0]===s?'on':'')+'"><i>'+x[0]+'</i>'+esc(x[1])+'</button>'}).join('');var on=sd.querySelector('.on');if(on)sd.scrollTop=on.offsetTop-120}
 /* ---------- kelime penceresi ---------- */
@@ -9205,5 +9216,13 @@ html body .content>.page.active:not(#page-sohbet):not(#page-asistan):not(#page-a
 html body.sbhide .content>.page.active:not(#page-sohbet):not(#page-asistan):not(#page-akademi){max-width:1520px!important}
 html body .page :is(.ebx,#qrRoot,#qfRoot,#qrRoot.qr-read){max-width:none!important}
 }
+</style>
+<style id="eaOkumaEs">
+html body #qrRoot .qr-mus{display:grid;gap:12px;align-items:stretch}
+html body #qrRoot .qr-mus>.qr-mar,html body #qrRoot .qr-mus>.qr-mtr{overflow-y:auto;overflow-x:hidden;height:auto!important;scroll-behavior:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 30%,transparent) transparent;outline-offset:-2px;box-sizing:border-box}
+html body #qrRoot .qr-mus>.qr-mar{max-height:calc(var(--qr-h,75vh)*.56)}
+html body #qrRoot .qr-mus>.qr-mtr{max-height:calc(var(--qr-h,75vh)*.44 - 12px)}
+html body #qrRoot.no-meal .qr-mus>.qr-mar{max-height:var(--qr-h,75vh);grid-column:1/-1}
+@media(min-width:900px){html body #qrRoot .qr-mus>.qr-mar,html body #qrRoot .qr-mus>.qr-mtr{max-height:var(--qr-h,75vh)}}
 </style>
 </body></html>
