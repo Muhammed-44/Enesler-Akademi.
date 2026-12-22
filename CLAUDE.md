@@ -227,3 +227,5 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - index.html/ak.html üzerinde `[^{}]*...[^{}]*` türü regex çalıştırma (dakikalarca takılır); str.find kullan.
 - **Kur'an mealleri:** ana kaynak api.alquran.cloud, yedek jsDelivr `fawazahmed0/quran-api` (YED eşlemesi). Mealsiz gelen sure asla kalıcı kaydedilmez; meal ayarı kapalıysa sure başlığında "Türkçe meali göster" düğmesi çıkar.
 - Üst çubuktaki palet düğmesinin rengi yalnız CSS'te (`eaPaletMeal`); JS ile satır içi renk yazma (tema değişince eski renkte kalıyordu).
+- **Yan panel (`eaPanel`, 2026-12-23):** panel ve üst çubuk zemini `--pz` (sayfadan koyu; Açık'ta hafif yeşil-gri), ESKİ "hepsi aynı renk" kuralının yerine geçti (kullanıcı ayrışmasını istedi). Satırlar sırayla iki ton: `data-ton` 0/1 (eaNavReorg atar, gizli satırları saymaz), renkler `--ta/--tb`. Üçüncü renk ekleme. Logo yazısı altın serif, ana başlıklar 12px/800.
+- Geniş ekranda sayfalar ortada: en çok 1400px, panel kapalıyken (`body.sbhide`) 1520px.

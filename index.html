@@ -7018,7 +7018,7 @@ html body .sidebar .navlabel.ea-kesif,html body .sidebar nav.nav.ea-kesif{displa
 html body .sidebar .navlabel.ea-ar{color:#e11d2a!important;letter-spacing:.14em}
 html body .sidebar .nav a[data-page="profil"],html body .sidebar .nav a[data-page="profil"]+.ns-sub{display:none!important}
 </style>
-<script id="eaNavReorg">(function(){function run(){try{var sb=document.getElementById('sidebar');if(!sb)return;var L=sb.querySelectorAll('.navlabel'),ar=null,ke=null;L.forEach(function(l){var t=(l.textContent||'').trim().toLocaleUpperCase('tr');if(t.indexOf('ARAPÇA')===0)ar=l;if(t.indexOf('KEŞİF')===0)ke=l});if(ar){ar.classList.add('ea-ar');var an=ar.nextElementSibling;var g=sb.querySelector('.nav a[data-page="oyunlar"]');if(an&&an.tagName=='NAV'&&g&&g.parentNode!==an){var sub=g.nextElementSibling&&g.nextElementSibling.classList.contains('ns-sub')?g.nextElementSibling:null;an.appendChild(g);if(sub)an.appendChild(sub)}}if(ke){ke.classList.add('ea-kesif');var kn=ke.nextElementSibling;if(kn&&kn.tagName=='NAV')kn.classList.add('ea-kesif')}}catch(e){}}run();document.addEventListener('DOMContentLoaded',run);setInterval(run,1500)})();</script>
+<script id="eaNavReorg">(function(){function run(){try{var sb=document.getElementById('sidebar');if(!sb)return;var L=sb.querySelectorAll('.navlabel'),ar=null,ke=null;L.forEach(function(l){var t=(l.textContent||'').trim().toLocaleUpperCase('tr');if(t.indexOf('ARAPÇA')===0)ar=l;if(t.indexOf('KEŞİF')===0)ke=l});if(ar){ar.classList.add('ea-ar');var an=ar.nextElementSibling;var g=sb.querySelector('.nav a[data-page="oyunlar"]');if(an&&an.tagName=='NAV'&&g&&g.parentNode!==an){var sub=g.nextElementSibling&&g.nextElementSibling.classList.contains('ns-sub')?g.nextElementSibling:null;an.appendChild(g);if(sub)an.appendChild(sub)}}if(ke){ke.classList.add('ea-kesif');var kn=ke.nextElementSibling;if(kn&&kn.tagName=='NAV')kn.classList.add('ea-kesif')}var k=0;sb.querySelectorAll('.nav>a').forEach(function(a){if(a.closest('nav.ea-kesif')||getComputedStyle(a).display==='none')return;var c=k++%2?'1':'0';if(a.getAttribute('data-ton')!==c)a.setAttribute('data-ton',c)})}catch(e){}}run();document.addEventListener('DOMContentLoaded',run);setInterval(run,1500)})();</script>
 <style id="eaSwipeCss">@media(max-width:760px){html body .sidebar{z-index:10100!important;touch-action:pan-y}html body .sidebar.open~.scrim,html body .scrim{z-index:10090!important}}</style><script id="eaSwipeMenu">(function(){var sb,sx=0,sy=0,mode=0,w=0,dx=0,lock=0,t0=0;function mob(){return innerWidth<=760}
 function op(){return sb.classList.contains('open')}
 document.addEventListener('touchstart',function(e){if(!mob()||e.touches.length!==1)return;sb=document.getElementById('sidebar');if(!sb)return;var t=e.touches[0];sx=t.clientX;sy=t.clientY;dx=0;lock=0;t0=Date.now();w=sb.offsetWidth||270;if(!op()&&sx<=30)mode=1;else if(op()&&(sb.contains(e.target)||sx>w))mode=2;else mode=0},{passive:true});
@@ -7676,7 +7676,7 @@ html.ea-bilge-full body #page-asistan:has(#chHist[style*="block"]) .ai-box{paddi
 <script id="noEaEyebrow">(function(){function run(){document.querySelectorAll('.eyebrow').forEach(function(e){if((e.textContent||'').trim().toLocaleUpperCase('tr')==='ENESLER DİL AKADEMİSİ'){var h=e.closest('.page-head');e.remove();if(h&&!(h.textContent||'').trim()&&!h.querySelector('img,svg,button,input'))h.style.display='none'}})}run();setInterval(run,1500)})();</script>
 <style id="dashAcad">
 html body #page-dashboard{--da-k:color-mix(in srgb,#c9a24a 70%,var(--ink));--da-acc:var(--c4,#8b1a1a)}
-@media(min-width:1000px){html body #page-dashboard.active{display:grid!important;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch;max-width:1120px}
+@media(min-width:1000px){html body #page-dashboard.active{display:grid!important;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
 html body #page-dashboard>:is(#dtCardA,#dtCard,#kdCard,#eaPkCardD){height:auto!important;display:flex!important;flex-direction:column}
 html body #page-dashboard>#dtCardA .dt-act,html body #page-dashboard>#dtCard .dt-act{margin-top:auto}
 html body #page-dashboard>#kdCard .kd-sl{flex:1}
@@ -7786,7 +7786,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261222234712';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261222235341';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9172,5 +9172,38 @@ html[data-tema=beyaz] body .page .mz-btn:not(.ghost){color:#7a520c;border-color:
 html body .topbar #thBtn#thBtn{background:transparent!important;border:1px solid color-mix(in srgb,var(--ink) 16%,transparent)!important;color:var(--ink)!important}
 html body .topbar #thBtn#thBtn:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)!important}
 .qr-mon{display:none!important}#qrRoot.no-meal .qr-mon{display:inline-flex!important;grid-column:1/-1;justify-self:center;margin-top:8px}
+</style>
+<style id="eaPanel">
+/* panel ve ust cubuk: sayfadan ayri, sakin zemin */
+html{--pz:color-mix(in srgb,var(--c0) 58%,#08090b);--ta:#e0605a;--tb:#d9b15a}
+html[data-tema=zumrut]{--ta:#5fd38d;--tb:#e3c169}
+html[data-tema=turkuaz]{--ta:#4fd1c5;--tb:#e6c36a}
+html[data-tema=gunbatimi]{--ta:#fb8c3c;--tb:#f0d9a8}
+html[data-tema=seker]{--ta:#b98af5;--tb:#e6c36a}
+html[data-tema=beyaz]{--pz:#eaf0ed;--ta:#2a7d57;--tb:#a87418}
+html[data-tema] body #sidebar#sidebar.sidebar{background:var(--pz)!important;border-right:1px solid color-mix(in srgb,var(--ink) 12%,transparent)!important;box-shadow:4px 0 18px -10px #0007!important}
+html[data-tema] body .main .topbar.topbar.topbar{background-color:var(--pz)!important;background-image:none!important;border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)!important;box-shadow:0 4px 18px -12px #0007!important}
+html[data-tema=beyaz] body #sidebar#sidebar.sidebar{box-shadow:none!important}
+html[data-tema=beyaz] body .main .topbar.topbar.topbar{box-shadow:none!important}
+/* logo yazisi */
+html body #sidebar#sidebar .brand b{font-family:Georgia,"Times New Roman",serif!important;font-size:15px!important;letter-spacing:.07em!important;line-height:1.25;color:#ecc873!important}
+html[data-tema=beyaz] body #sidebar#sidebar .brand b{color:#8a5d0c!important}
+/* ana basliklar */
+html body #sidebar#sidebar.sidebar .navlabel.navlabel{display:flex;align-items:center;gap:9px;font-size:12px!important;font-weight:800!important;letter-spacing:.07em!important;opacity:1!important;color:var(--ink)!important;margin:22px 8px 9px!important;white-space:nowrap}
+html body #sidebar#sidebar.sidebar .navlabel.navlabel:after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--ink) 20%,transparent)}
+/* satirlar: sirayla iki ton */
+html body #sidebar#sidebar .nav>a[data-ton]{--tn:var(--ta);background:color-mix(in srgb,var(--tn) 11%,transparent)!important;border:1px solid color-mix(in srgb,var(--tn) 20%,transparent)!important;color:var(--ink)!important;margin:0 0 5px!important;padding:0 9px 0 7px!important;gap:10px!important}
+html body #sidebar#sidebar .nav>a[data-ton="1"]{--tn:var(--tb)}
+html body #sidebar#sidebar .nav>a[data-ton]>span:first-child{width:28px!important;height:28px;align-items:center;border-radius:8px;opacity:1!important;background:color-mix(in srgb,var(--tn) 20%,transparent);color:var(--tn)}
+html body #sidebar#sidebar .nav>a[data-ton]:hover{background:color-mix(in srgb,var(--tn) 20%,transparent)!important}
+html body #sidebar#sidebar .nav>a[data-ton].active{background:color-mix(in srgb,var(--tn) 30%,transparent)!important;border-color:var(--tn)!important;font-weight:700!important}
+html body #sidebar#sidebar .nav>a[data-ton].active:before{background:var(--tn)!important}
+html body #sidebar#sidebar .nav>a.featured[data-ton]>em{background:var(--tn)!important;color:var(--tn)!important}
+/* genis ekran: icerik ortada */
+@media(min-width:1000px){
+html body .content>.page.active:not(#page-sohbet):not(#page-asistan):not(#page-akademi){max-width:1400px!important;margin-left:auto!important;margin-right:auto!important}
+html body.sbhide .content>.page.active:not(#page-sohbet):not(#page-asistan):not(#page-akademi){max-width:1520px!important}
+html body .page :is(.ebx,#qrRoot,#qfRoot,#qrRoot.qr-read){max-width:none!important}
+}
 </style>
 </body></html>
