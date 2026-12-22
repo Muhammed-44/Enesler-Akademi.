@@ -4187,7 +4187,7 @@ ${m2}`}var $=class extends Error{constructor({message:e2,code:t2,cause:n2,name:r
   old.style.display='none';
   var c=document.createElement('div');c.className='login-card';c.id='eaAuth';
   c.innerHTML='<div class="lgtabs"><button type="button" id="eaTabIn" class="on">Giriş yap</button><button type="button" id="eaTabUp">Hesap oluştur</button></div>'+
-  '<div id="eaIn"><h2>Giriş yap</h2><p class="sub" id="eaInSub">E-posta adresini yaz, sana 8 haneli bir giriş kodu gönderelim. Şifre gerekmez.</p>'+
+  '<div id="eaIn"><h2>Giriş yap</h2><p class="sub" id="eaInSub">Lütfen e-posta adresinizi giriniz. Giriş için 8 haneli doğrulama kodu adresinize gönderilecektir.</p>'+
    '<div class="ea-mode" role="tablist"><button type="button" data-em="code" class="on">E-posta ile</button><button type="button" data-em="pw">Şifre ile</button></div>'+
    '<div class="field"><label for="eaInMail">E-posta adresi</label><input id="eaInMail" type="email" maxlength="80" placeholder="ornek@gmail.com" autocomplete="email" autocapitalize="none"></div>'+
    '<div class="field" id="eaPwF" hidden><label for="eaInPw">Şifre</label><input id="eaInPw" type="password" maxlength="64" placeholder="Şifren" autocomplete="current-password"><button type="button" class="ea-fg" id="eaFg" hidden>Şifremi unuttum</button></div>'+
@@ -4230,7 +4230,7 @@ ${m2}`}var $=class extends Error{constructor({message:e2,code:t2,cause:n2,name:r
   $('eaInGo').onclick=function(){var b=this,m=($('eaInMail').value||'').trim().toLowerCase();if(!okMail(m))return $('eaInErr').textContent='Geçerli bir e-posta adresi yaz.';
    busy(b,true,'Gönderiliyor…');
    sb.auth.signInWithOtp({email:m,options:{shouldCreateUser:false}}).then(function(r){busy(b,false);if(r.error)return $('eaInErr').textContent=emsg(r.error);
-    V={mail:m,type:'email'};$('eaVMsg').innerHTML='<b>'+esc(m)+'</b> adresine 8 haneli bir kod gönderdik. Gelen kodu aşağıya yaz.';$('eaVCode').value='';view('v');$('eaVCode').focus()})};
+    V={mail:m,type:'email'};$('eaVMsg').innerHTML='<b>'+esc(m)+'</b> adresine 8 haneli doğrulama kodu gönderilmiştir. Lütfen kodu aşağıya giriniz.';$('eaVCode').value='';view('v');$('eaVCode').focus()})};
   $('eaUpGo').onclick=async function(){var b=this,e=$('eaUpErr');e.textContent='';
    var u=$('eaUser').value.trim(),n=$('eaName').value.trim().replace(/\s+/g,' '),m=($('eaMail').value||'').trim().toLowerCase(),p1=$('eaP1').value,p2=$('eaP2').value,role=$('eaRole').value;
    if(!/^[A-Za-z0-9._]{3,20}$/.test(u))return e.textContent='Kullanıcı adı 3–20 karakter olmalı (harf, rakam, nokta, alt çizgi).';
@@ -4261,7 +4261,7 @@ ${m2}`}var $=class extends Error{constructor({message:e2,code:t2,cause:n2,name:r
    (V.type=='signup'?sb.auth.resend({type:'signup',email:V.mail}):sb.auth.signInWithOtp({email:V.mail,options:{shouldCreateUser:false}})).then(function(r){busy(b,false);$('eaVErr').textContent=r.error?emsg(r.error):'';if(!r.error)say('Yeni kod gönderildi')})};
   $('eaVBack').onclick=function(){view(V.type=='signup'?'up':'in')};
   var EM='code',codeGo=$('eaInGo').onclick;
-  function setEM(m){EM=m;c.querySelectorAll('[data-em]').forEach(function(x){x.classList.toggle('on',x.dataset.em==m)});$('eaPwF').hidden=m!='pw';$('eaFg').hidden=m!='pw';$('eaInGo').textContent=m=='pw'?'Giriş yap':'Kod gönder';$('eaInSub').textContent=m=='pw'?'E-posta adresin ve şifrenle gir. Şifreni unuttuysan e-postana gelen kodla yenileyebilirsin.':'E-posta adresini yaz, sana 8 haneli bir giriş kodu gönderelim. Şifre gerekmez.';$('eaInErr').textContent='';if(m=='pw')setTimeout(function(){try{($('eaInMail').value?$('eaInPw'):$('eaInMail')).focus()}catch(e){}},50)}
+  function setEM(m){EM=m;c.querySelectorAll('[data-em]').forEach(function(x){x.classList.toggle('on',x.dataset.em==m)});$('eaPwF').hidden=m!='pw';$('eaFg').hidden=m!='pw';$('eaInGo').textContent=m=='pw'?'Giriş yap':'Kod gönder';$('eaInSub').textContent=m=='pw'?'Lütfen e-posta adresinizi ve şifrenizi giriniz. Şifrenizi unuttuysanız e-posta adresinize gönderilen kodla yenileyebilirsiniz.':'Lütfen e-posta adresinizi giriniz. Giriş için 8 haneli doğrulama kodu adresinize gönderilecektir.';$('eaInErr').textContent='';if(m=='pw')setTimeout(function(){try{($('eaInMail').value?$('eaInPw'):$('eaInMail')).focus()}catch(e){}},50)}
   c.querySelectorAll('[data-em]').forEach(function(x){x.onclick=function(){setEM(x.dataset.em)}});
   $('eaInGo').onclick=function(){if(EM!='pw')return codeGo.call(this);var b=this,e=$('eaInErr'),m=($('eaInMail').value||'').trim().toLowerCase(),pw=$('eaInPw').value||'';e.textContent='';
    if(!okMail(m))return e.textContent='Geçerli bir e-posta adresi yaz.';if(!pw)return e.textContent='Şifreni yaz.';
@@ -4270,7 +4270,7 @@ ${m2}`}var $=class extends Error{constructor({message:e2,code:t2,cause:n2,name:r
   $('eaInPw').addEventListener('keydown',function(ev){if(ev.key=='Enter')$('eaInGo').click()});
   $('eaFg').onclick=function(){var b=this,e=$('eaInErr'),m=($('eaInMail').value||'').trim().toLowerCase();e.textContent='';if(!okMail(m)){e.textContent='Önce e-posta adresini yaz, sonra "Şifremi unuttum"a dokun.';try{$('eaInMail').focus()}catch(x){}return}
    b.disabled=true;sb.auth.signInWithOtp({email:m,options:{shouldCreateUser:false}}).then(function(r){b.disabled=false;if(r.error)return e.textContent=/signups not allowed|not found|otp_disabled/i.test(String(r.error.message||''))?'Bu e-posta ile kayıtlı bir hesap bulunamadı.':emsg(r.error);
-    V={mail:m,type:'email',reset:true};$('eaVMsg').innerHTML='Şifreni yenilemek için <b>'+esc(m)+'</b> adresine 8 haneli bir kod gönderdik. Gelen kodu aşağıya yaz.';$('eaVCode').value='';view('v');$('eaVCode').focus()})};
+    V={mail:m,type:'email',reset:true};$('eaVMsg').innerHTML='Şifreni yenilemek için <b>'+esc(m)+'</b> adresine 8 haneli doğrulama kodu gönderilmiştir. Lütfen kodu aşağıya giriniz.';$('eaVCode').value='';view('v');$('eaVCode').focus()})};
   function newPw(se){return new Promise(function(res,rej){$('eaV').hidden=true;$('eaNp').hidden=false;$('eaNpErr').textContent='';$('eaNp1').value='';$('eaNp2').value='';setTimeout(function(){try{$('eaNp1').focus()}catch(e){}},50);
    $('eaNpGo').onclick=function(){var b=this,e=$('eaNpErr'),a=$('eaNp1').value,d=$('eaNp2').value;e.textContent='';if(a.length<6)return e.textContent='Şifre en az 6 karakter olmalı.';if(a!==d)return e.textContent='Şifreler aynı değil.';
     busy(b,true,'Kaydediliyor…');sb.auth.updateUser({password:a}).then(function(r){if(r.error){busy(b,false);var x=String(r.error.message||'');e.textContent=/different from the old|same/i.test(x)?'Yeni şifre eskisiyle aynı olamaz.':/weak|short|least/i.test(x)?'Şifre çok zayıf, daha uzun bir şifre seç.':emsg(r.error);return}
@@ -8518,7 +8518,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261222213203';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261222215440';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}

@@ -6,7 +6,7 @@ const tarih=new Date().toLocaleDateString('tr-TR',{day:'numeric',month:'long',ye
 const html=fs.readFileSync(path.join(D,'kilavuz.html'),'utf8').replace('__TARIH__',tarih);
 await p.setContent(html,{waitUntil:'load'});
 await p.pdf({path:PDF,format:'A4',printBackground:true,displayHeaderFooter:true,headerTemplate:'<span></span>',
-footerTemplate:'<div style="width:100%;font-size:8px;color:#666;padding:0 15mm;display:flex;justify-content:space-between;font-family:Arial"><span>Enesler Akademi · Kapsamlı Uygulama Kılavuzu</span><span>Sayfa <span class="pageNumber"></span> / <span class="totalPages"></span></span></div>',
+footerTemplate:'<div style="width:100%;font-size:8px;color:#666;padding:0 15mm;display:flex;justify-content:space-between;font-family:Arial"><span>Enesler Dil Akademisi · Kapsamlı Uygulama Kılavuzu</span><span>Sayfa <span class="pageNumber"></span> / <span class="totalPages"></span></span></div>',
 margin:{top:'16mm',bottom:'18mm',left:'15mm',right:'15mm'}});await b.close();
 for(const f of fs.readdirSync(D))if(/^s\d+\.webp$/.test(f))fs.unlinkSync(path.join(D,f));
 const tmp=fs.mkdtempSync('/tmp/kv-');execFileSync('pdftoppm',['-r','130','-png',PDF,path.join(tmp,'p')]);
