@@ -1,0 +1,141 @@
+#9.1
+1|Biyoloji neyi inceler?|Canlıları|Yıldızları|Kayaçları|Sayıları
+1|Canlıların en küçük yapı ve işlev birimi hangisidir?|Hücre|Doku|Organ|Atom
+1|Vücutta en çok bulunan inorganik bileşik hangisidir?|Su|Protein|Yağ|Glikoz
+1|Canlıların iç dengesini korumasına ne denir?|Homeostazi|Adaptasyon|Varyasyon|Üreme
+2|Kan şekeri olarak bilinen monosakkarit hangisidir?|Glikoz|Sükroz|Laktoz|Nişasta
+2|Proteinlerin yapı birimi hangisidir?|Amino asit|Glikoz|Yağ asidi|Nükleotit
+2|Bitkilerde glikozun depo şekli hangisidir?|Nişasta|Glikojen|Selüloz|Kitin
+2|İnsanda glikozun depo şekli hangisidir?|Glikojen|Nişasta|Selüloz|Maltoz
+2|Eksikliğinde kansızlık (anemi) görülen mineral hangisidir?|Demir|İyot|Flor|Kalsiyum
+2|C vitamini eksikliğinde görülen hastalık hangisidir?|Skorbüt|Raşitizm|Gece körlüğü|Guatr
+3|Enzimler hangi organik molekül yapısındadır?|Protein|Karbohidrat|Yağ|Vitamin
+3|Çay şekeri (sükroz) hangi iki monosakkaritten oluşur?|Glikoz ve fruktoz|Glikoz ve galaktoz|İki glikoz|Riboz ve glikoz
+2?|Canlıların yaşadığı ortama uyum sağlayan kalıtsal özelliklerine ne denir?|adaptasyon
+2=|Vitaminleri eksiklik hastalıklarıyla eşleştir.|A:Gece körlüğü|C:Skorbüt|D:Raşitizm
+2=|Şekerleri türleriyle eşleştir.|Glikoz:Monosakkarit|Laktoz:Disakkarit|Nişasta:Polisakkarit
+1!|Virüsler hücresel yapıya sahiptir.|Y|Virüslerin hücre yapısı yoktur, ancak canlı hücrede çoğalırlar.
+3>|Bilimsel araştırma basamaklarını sırala.|Gözlem|Hipotez kurma|Deney|Sonuç çıkarma
+#9.2
+1|Hücrenin enerji santrali olarak bilinen organel hangisidir?|Mitokondri|Ribozom|Lizozom|Koful
+1|Protein sentezi hangi organelde yapılır?|Ribozom|Mitokondri|Golgi|Lizozom
+1|Fotosentez hangi organelde gerçekleşir?|Kloroplast|Mitokondri|Sentrozom|Ribozom
+1|Çekirdeği olmayan hücre tipine ne denir?|Prokaryot|Ökaryot|Bitki hücresi|Hayvan hücresi
+2|Suyun yarı geçirgen zardan geçişine ne denir?|Ozmoz|Aktif taşıma|Endositoz|Ekzositoz
+2|Az yoğun ortamdan çok yoğun ortama ATP harcanarak yapılan taşıma hangisidir?|Aktif taşıma|Basit difüzyon|Ozmoz|Kolaylaştırılmış difüzyon
+2|İkili adlandırmayı geliştiren bilim insanı kimdir?|Linne|Mendel|Darwin|Pasteur
+2|Canlıların bilimsel adındaki ilk kelime neyi belirtir?|Cinsi|Türü|Familyayı|Takımı
+2|Büyük moleküllerin hücreye alınmasına ne denir?|Endositoz|Ekzositoz|Difüzyon|Ozmoz
+2|Bitki hücresinde bulunup hayvan hücresinde bulunmayan yapı hangisidir?|Hücre çeperi|Hücre zarı|Çekirdek|Mitokondri
+3|Tuzlu suya konan hücre su kaybedip büzülür. Bu olaya ne denir?|Plazmoliz|Deplazmoliz|Hemoliz|Turgor
+3|Üç üst âlem (domain) hangileridir?|Bakteriler, Arkeler, Ökaryotlar|Bitkiler, Hayvanlar, Mantarlar|Bakteriler, Virüsler, Bitkiler|Mantarlar, Arkeler, Hayvanlar
+2?|Hücre içi sindirimi yapan organelin adı nedir?|lizozom
+2?|Mantarların hücre çeperinde bulunan polisakkarit hangisidir?|kitin
+2=|Organelleri görevleriyle eşleştir.|Ribozom:Protein sentezi|Mitokondri:Enerji üretimi|Golgi:Salgı paketleme
+1!|Bakteriler prokaryot canlılardır.|D|Zarla çevrili çekirdekleri yoktur.
+3>|Sınıflandırma birimlerini dardan genişe sırala.|Tür|Cins|Familya|Takım
+#10.1
+1|Hücrede enerji taşıyan molekül hangisidir?|ATP|DNA|Su|Selüloz
+1|Fotosentez sonucu açığa çıkan gaz hangisidir?|Oksijen|Karbon dioksit|Azot|Hidrojen
+1|Bitkilere yeşil rengi veren pigment hangisidir?|Klorofil|Karoten|Hemoglobin|Melanin
+1|Besinlerin en çok emildiği organ hangisidir?|İnce bağırsak|Mide|Kalın bağırsak|Yemek borusu
+2|Protein sindirimi insanda ilk nerede başlar?|Mide|Ağız|İnce bağırsak|Kalın bağırsak
+2|Nişasta sindirimi insanda ilk nerede başlar?|Ağız|Mide|İnce bağırsak|Karaciğer
+2|Safra hangi organda üretilir?|Karaciğer|Safra kesesi|Pankreas|Mide
+2|Işık olmadan, kimyasal enerjiyle besin üretmeye ne denir?|Kemosentez|Fotosentez|Fermantasyon|Solunum
+2|Glikoliz hücrenin neresinde gerçekleşir?|Sitoplazma|Mitokondri|Kloroplast|Çekirdek
+2|Fotosentezde kullanılan gaz hangisidir?|Karbon dioksit|Oksijen|Azot|Metan
+3|Fotosentezin ışığa bağlı tepkimeleri kloroplastın neresinde gerçekleşir?|Granum|Stroma|Dış zar|Ribozom
+3|Oksijenli solunumda en çok ATP hangi aşamada üretilir?|Elektron taşıma sistemi|Glikoliz|Sitrik asit döngüsü|Fermantasyon
+2?|Oksijen kullanılmadan besinden enerji elde edilmesine (yoğurt yapımındaki gibi) ne denir?|fermantasyon/mayalanma
+2=|Besinleri sindirimin son ürünüyle eşleştir.|Protein:Amino asit|Nişasta:Glikoz|Yağ:Yağ asidi ve gliserol
+1!|Bitkiler hem fotosentez hem solunum yapar.|D|Solunum gece gündüz sürer.
+2>|Besinin sindirim kanalındaki yolunu sırala.|Ağız|Yemek borusu|Mide|İnce bağırsak
+#10.2
+1|Bir bölgede yaşayan aynı türden canlılar topluluğuna ne denir?|Popülasyon|Komünite|Ekosistem|Biyosfer
+1|Besin zincirinin ilk halkasında hangi canlılar bulunur?|Üreticiler|Tüketiciler|Ayrıştırıcılar|Yırtıcılar
+1|Aşağıdakilerden hangisi ekosistemin cansız bileşenidir?|Işık|Mantar|Ot|Solucan
+1|Ölü organizmaları parçalayan canlılara ne denir?|Ayrıştırıcı|Üretici|Otçul|Etçil
+2|İki türün de yarar gördüğü birliktelik hangisidir?|Mutualizm|Parazitlik|Kommensalizm|Rekabet
+2|Biri yarar görürken diğerinin zarar gördüğü birliktelik hangisidir?|Parazitlik|Mutualizm|Kommensalizm|Göç
+2|Bir alandaki komünitelerin zamanla sırayla değişmesine ne denir?|Süksesyon|Göç|Adaptasyon|Mutasyon
+2|Havadaki azotu toprağa bağlayan canlılar hangileridir?|Bakteriler|Kuşlar|Böcekler|Balıklar
+2|Besin zincirinde zehirli maddenin üst basamaklarda birikmesine ne denir?|Biyolojik birikim|Fotosentez|Süksesyon|Ozmoz
+2|Yalnız belli bir bölgede yaşayan türlere ne denir?|Endemik tür|İstilacı tür|Kozmopolit tür|Evcil tür
+3|Besin zincirinde bir basamaktan diğerine enerjinin yaklaşık yüzde kaçı aktarılır?|10|50|90|100
+3|Üreticilerin biyokütlesi 1000 kg ise birincil tüketicilerin yaklaşık kaç kg olması beklenir?|100|1000|500|10
+2?|Bir türün doğal olarak yaşadığı yere ne denir?|habitat/yaşam alanı
+2=|Birliktelikleri örnekleriyle eşleştir.|Mutualizm:Arı ve çiçek|Parazitlik:Kene ve köpek|Rekabet:Aynı avı kovalayan aslanlar
+1!|Enerji ekosistemde bir döngü hâlinde sürekli yeniden kullanılır.|Y|Madde döngü yapar; enerji ise tek yönlü akar ve ısı olarak kaybolur.
+3>|Besin zincirini üreticiden başlayarak sırala.|Ot|Çekirge|Kurbağa|Yılan
+#11.1
+1|Sinir sisteminin temel hücresi hangisidir?|Nöron|Eritrosit|Miyosit|Epitel
+1|İki nöronun bağlantı bölgesine ne denir?|Sinaps|Akson|Dendrit|Miyelin
+1|Bitkinin ışığa yönelmesine ne denir?|Fototropizma|Geotropizma|Nasti|Hidrotropizma
+1|Görme duyusunun reseptörleri gözün neresindedir?|Retina|Kornea|Mercek|İris
+2|Denge ve kas koordinasyonundan sorumlu beyin bölümü hangisidir?|Beyincik|Omurilik soğanı|Hipotalamus|Beyin kabuğu
+2|Diz kapağı refleksi nereden yönetilir?|Omurilik|Beyin|Beyincik|Hipofiz
+2|Solunum ve kalp atışı gibi hayati olayları düzenleyen bölüm hangisidir?|Omurilik soğanı|Beyincik|Talamus|Beyin kabuğu
+2|Küstüm otunun dokununca yapraklarını kapatması hangi tepkidir?|Nasti|Tropizma|Refleks|Göç
+2|Meyvelerin olgunlaşmasını hızlandıran bitkisel hormon hangisidir?|Etilen|Oksin|Giberellin|Sitokinin
+2|İstemli çalışan kas türü hangisidir?|Çizgili (iskelet) kas|Düz kas|Kalp kası|Mide kası
+3|Nöronda uyartı dinlenme hâlinden aksiyona geçerken hücreye giren iyon hangisidir?|Sodyum|Potasyum|Klor|Magnezyum
+3|Kas kasılmasında sarkoplazmik retikulumdan salınan iyon hangisidir?|Kalsiyum|Demir|İyot|Flor
+2?|Bitkilerde boyca uzamayı sağlayan, ışığa yönelmede de rol oynayan hormon hangisidir?|oksin
+2=|Duyu organlarını reseptör yerleriyle eşleştir.|Göz:Retina|Kulak:Koklea (salyangoz)|Dil:Tat tomurcuğu
+2=|Eklemleri örnekleriyle eşleştir.|Oynar:Diz|Yarı oynar:Omurlar arası|Oynamaz:Kafatası
+1!|Kemikler yalnız destek sağlar, kan hücresi üretmez.|Y|Kırmızı kemik iliğinde kan hücreleri üretilir.
+3>|Refleks yayını sırala.|Reseptör|Duyu nöronu|Ara nöron|Motor nöron
+#11.2
+1|Kan şekerini düşüren hormon hangisidir?|İnsülin|Glukagon|Adrenalin|Tiroksin
+1|Kanda oksijeni taşıyan hücreler hangileridir?|Alyuvarlar|Akyuvarlar|Trombositler|Nöronlar
+1|Böbreğin süzme birimi hangisidir?|Nefron|Alveol|Nöron|Villus
+1|Akciğerlerde gaz alışverişi nerede olur?|Alveol|Bronş|Soluk borusu|Gırtlak
+2|Kanın pıhtılaşmasında görev alan hücre parçaları hangileridir?|Trombositler|Alyuvarlar|Akyuvarlar|Antikorlar
+2|Kalpten vücuda temiz kan taşıyan en büyük damar hangisidir?|Aort|Üst ana toplardamar|Akciğer atardamarı|Akciğer toplardamarı
+2|İnsülin hangi organdan salgılanır?|Pankreas|Karaciğer|Böbrek|Tiroit
+2|Suyun böbreklerden geri emilimini artıran hormon hangisidir?|ADH|İnsülin|Tiroksin|Kalsitonin
+2|Korku ve heyecan anında artan hormon hangisidir?|Adrenalin|İnsülin|Melatonin|Prolaktin
+2|Diabetes mellitus hastalığının halk arasındaki adı nedir?|Şeker hastalığı|Yüksek tansiyon|Guatr|Kansızlık
+3|Vücut sıcaklığı artınca terlemenin başlayıp sıcaklığı düşürmesi neye örnektir?|Negatif geri bildirim|Pozitif geri bildirim|Refleks|Nasti
+3|Kan kalsiyumunu yükselten hormon hangisidir?|Parathormon|Kalsitonin|İnsülin|ADH
+2?|Hormon salgılayan bezlerin oluşturduğu sisteme ne denir?|endokrin sistem/endokrin
+2?|Alyuvarlarda oksijen taşıyan proteinin adı nedir?|hemoglobin
+2=|Hormonları bezleriyle eşleştir.|İnsülin:Pankreas|Tiroksin:Tiroit|Adrenalin:Böbrek üstü bezi
+1!|Akciğer atardamarı kirli kan taşır.|D|Kirli kanı temizlenmesi için akciğere götürür.
+#12.1
+1|Vücut hücrelerinin çoğalmasını sağlayan bölünme hangisidir?|Mitoz|Mayoz|Döllenme|Sporlanma
+1|İnsanın vücut hücresinde kaç kromozom vardır?|46|23|48|92
+1|İnsanın sperm ve yumurtasında kaç kromozom vardır?|23|46|22|44
+1|Sperm ile yumurtanın birleşmesine ne denir?|Döllenme|Mitoz|Tomurcuklanma|Ovulasyon
+2|Bakteriler nasıl çoğalır?|İkiye bölünme|Tomurcuklanma|Sporla|Vejetatif
+2|Bira mayası hangi yolla çoğalır?|Tomurcuklanma|İkiye bölünme|Rejenerasyon|Çelikle
+2|Çelikle üretilen gül hangi üreme türüne örnektir?|Vejetatif üreme|Sporla üreme|Eşeyli üreme|Partenogenez
+2|Kromozom takımının yarıya indiği bölünme hangisidir?|Mayoz|Mitoz|Amitoz|İkiye bölünme
+2|DNA eşlenmesi hücre döngüsünün hangi evresinde olur?|İnterfaz|Profaz|Metafaz|Anafaz
+2|Kromozomların hücrenin ortasına dizildiği evre hangisidir?|Metafaz|Profaz|Anafaz|Telofaz
+3|Bir hücre art arda 4 mitoz geçirirse kaç hücre oluşur?|16|8|4|32
+3|Arılarda erkek bireylerin döllenmemiş yumurtadan oluşmasına ne denir?|Partenogenez|Rejenerasyon|Konjugasyon|Tomurcuklanma
+2?|Yumurtanın yumurtalıktan atılmasına ne denir?|ovulasyon/yumurtlama
+2?|Mayozda homolog kromozomlar arasında gen alışverişine ne denir?|krossing over/crossing over/krosing over/parça değişimi
+2=|Üreme çeşitlerini canlılarla eşleştir.|Sporla:Eğrelti otu|Tomurcuklanma:Hidra|İkiye bölünme:Bakteri
+1!|Mitoz sonucu oluşan hücreler ana hücreyle aynı kalıtsal bilgiyi taşır.|D|Mutasyon olmadıkça genetik yapı korunur.
+3>|Mitoz evrelerini sırala.|Profaz|Metafaz|Anafaz|Telofaz
+#12.2
+1|Kalıtsal bilgiyi taşıyan molekül hangisidir?|DNA|ATP|Glikoz|Nişasta
+1|DNA'da adeninin karşısına hangi baz gelir?|Timin|Guanin|Sitozin|Urasil
+1|RNA'da bulunup DNA'da bulunmayan baz hangisidir?|Urasil|Timin|Adenin|Guanin
+1|Kalıtım biliminin kurucusu sayılan bilim insanı kimdir?|Gregor Mendel|Louis Pasteur|Robert Hooke|Linne
+2|DNA'dan mRNA sentezlenmesine ne denir?|Transkripsiyon|Translasyon|Replikasyon|Mutasyon
+2|mRNA'daki şifreye göre protein sentezine ne denir?|Translasyon|Transkripsiyon|Replikasyon|Hidroliz
+2|Aa × Aa çaprazlamasında aa olma olasılığı kaçtır?|1/4|1/2|3/4|1
+2|AB kan grubunda A ve B alellerinin ikisinin de etkisini göstermesine ne denir?|Eş baskınlık|Tam baskınlık|Çekiniklik|Eşeye bağlılık
+2|Kırmızı-yeşil renk körlüğü hangi kromozomla taşınır?|X|Y|21. kromozom|1. kromozom
+2|DNA'nın kalıcı değişimine ne denir?|Mutasyon|Replikasyon|Modifikasyon|Translasyon
+3|DNA'nın bir zinciri ATGC ise karşı zinciri hangisidir?|TACG|ATGC|UACG|GCAT
+3|AaBb genotipli birey kaç çeşit gamet oluşturur?|4|2|8|1
+2?|DNA'nın kendini eşlemesine ne denir?|replikasyon/eşlenme/dna replikasyonu
+2=|RNA türlerini görevleriyle eşleştir.|mRNA:Şifreyi taşır|tRNA:Amino asit taşır|rRNA:Ribozomu oluşturur
+2=|Genotipleri adlarıyla eşleştir.|AA:Homozigot baskın|Aa:Heterozigot|aa:Homozigot çekinik
+1!|Renk körlüğü erkeklerde kadınlardan daha sık görülür.|D|Erkekte tek X olduğundan tek çekinik gen yeterlidir.
+3>|Genetik yapıları küçükten büyüğe sırala.|Nükleotit|Gen|Kromozom|Genom

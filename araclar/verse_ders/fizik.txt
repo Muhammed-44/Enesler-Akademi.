@@ -1,0 +1,140 @@
+#9.1
+1|Kuvvetin SI birimi hangisidir?|Newton|Joule|Watt|Pascal
+1|Aşağıdakilerden hangisi temel büyüklüktür?|Kütle|Hız|Kuvvet|Basınç
+1|Aşağıdakilerden hangisi vektörel büyüklüktür?|Yer değiştirme|Sıcaklık|Zaman|Enerji
+1|Işık olaylarını inceleyen fizik alt dalı hangisidir?|Optik|Termodinamik|Mekanik|Nükleer fizik
+1|Isı ve sıcaklık ilişkilerini inceleyen fizik alt dalı hangisidir?|Termodinamik|Optik|Atom fiziği|Mekanik
+2|Aynı yönlü 3 N ve 4 N büyüklüğündeki iki kuvvetin bileşkesi kaç N'dur?|7|1|5|12
+2|Birbirine dik 3 N ve 4 N büyüklüğündeki iki kuvvetin bileşkesi kaç N'dur?|5|7|1|12
+2|Çekirdekteki proton ve nötronları bir arada tutan temel kuvvet hangisidir?|Güçlü nükleer kuvvet|Zayıf nükleer kuvvet|Kütle çekim kuvveti|Elektromanyetik kuvvet
+2|Menzili sonsuz olan ve yalnız çekici olarak etki eden temel kuvvet hangisidir?|Kütle çekim kuvveti|Güçlü nükleer kuvvet|Zayıf nükleer kuvvet|Elektromanyetik kuvvet
+2|Göz ameliyatlarında kullanılan lazer en çok hangi alt dalla ilgilidir?|Optik|Mekanik|Termodinamik|Yüksek enerji fiziği
+3|Bir koşucu 400 m'lik dairesel pistte tam bir tur atıyor. Yer değiştirmesi kaç metredir?|0|400|200|800
+3|Dönme dolapta oturan bir kişinin yaptığı hareket hangi türdendir?|Dönme hareketi|Öteleme hareketi|Titreşim hareketi|Serbest düşme
+2?|Uzunluğun SI birimi nedir?|metre/m
+2=|Büyüklükleri SI birimleriyle eşleştir.|Kütle:kilogram|Zaman:saniye|Akım:amper
+2=|Fizik alt dallarını konularıyla eşleştir.|Mekanik:Kuvvet ve hareket|Optik:Işık|Termodinamik:Isı ve sıcaklık
+1!|Hız skaler bir büyüklüktür.|Y|Hızın yönü vardır, bu yüzden vektöreldir. Sürat ise skalerdir.
+3>|Temel kuvvetleri şiddeti en büyükten en küçüğe sırala.|Güçlü nükleer|Elektromanyetik|Zayıf nükleer|Kütle çekim
+#9.2
+1|Basıncın SI birimi hangisidir?|Pascal|Newton|Joule|Kelvin
+1|Açık hava basıncını ölçen alet hangisidir?|Barometre|Termometre|Dinamometre|Kalorimetre
+1|Sıcaklığın SI birimi hangisidir?|Kelvin|Celsius|Joule|Kalori
+1|Isının bir enerji olarak SI birimi hangisidir?|Joule|Kelvin|Watt|Pascal
+1|Güneş'in ısısı Dünya'ya hangi yolla ulaşır?|Işıma|İletim|Konveksiyon|Temas
+2|Durgun bir sıvıda derinlik artarsa sıvı basıncı nasıl değişir?|Artar|Azalır|Değişmez|Önce artar sonra azalır
+2|Deniz seviyesinden yukarı çıkıldıkça açık hava basıncı nasıl değişir?|Azalır|Artar|Değişmez|Sıfır olur
+2|Uçak kanadının havada tutunmasında rol oynayan ilke hangisidir?|Bernoulli ilkesi|Pascal ilkesi|Eylemsizlik ilkesi|Ohm yasası
+2|Aynı kuvvet daha küçük bir yüzeye uygulanırsa basınç nasıl değişir?|Artar|Azalır|Değişmez|Sıfır olur
+2|Buz erirken sıcaklığı nasıl değişir?|Değişmez|Artar|Azalır|Önce azalır sonra artar
+3|2 kg suyun sıcaklığını 10 °C artırmak için kaç kalori gerekir? (c = 1 cal/g·°C)|20 000|2 000|200|20
+3|Suda yüzen bir cisme etki eden kaldırma kuvveti ile ağırlığı arasındaki ilişki nedir?|Birbirine eşittir|Kaldırma kuvveti büyüktür|Ağırlık büyüktür|Kaldırma kuvveti sıfırdır
+2?|Isının madde içinde taneciklerin çarpışmasıyla aktarılmasına ne denir?|iletim/ısı iletimi/iletim yolu
+2?|Sıvıların içine batırılan cisimlere yukarı yönde uyguladığı kuvvete ne denir?|kaldırma kuvveti/kaldırma
+2=|Hâl değişimlerini eşleştir.|Erime:Katıdan sıvıya|Yoğuşma:Gazdan sıvıya|Süblimleşme:Katıdan gaza
+1!|Isı, sıcaklığı yüksek olan maddeden düşük olana akar.|D|Isı akışı ısıl denge sağlanana kadar sürer.
+3>|Suyu en soğuk hâlinden en sıcağa doğru sırala.|0 °C'nin altında buz|0 °C'de buz-su karışımı|25 °C'de su|100 °C'nin üstünde buhar
+#10.1
+1|Sabit hızlı harekette ivme kaçtır?|0|1|9,8|Hıza eşittir
+1|İşin SI birimi hangisidir?|Joule|Newton|Watt|Pascal
+1|Gücün SI birimi hangisidir?|Watt|Joule|Newton|Volt
+1|Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?|Rüzgâr|Kömür|Doğal gaz|Petrol
+2|72 km/h kaç m/s'dir?|20|72|36|10
+2|Durgun hâlden 2 m/s² ivmeyle hızlanan bir araç 5 s sonra kaç m/s hıza ulaşır?|10|7|2,5|25
+2|20 m/s sabit hızla giden bir araç 10 saniyede kaç metre yol alır?|200|2|30|100
+2|Hız-zaman grafiğinin altında kalan alan neyi verir?|Yer değiştirmeyi|İvmeyi|Kuvveti|Gücü
+2|Hız-zaman grafiğinin eğimi neyi verir?|İvmeyi|Yer değiştirmeyi|Konumu|Enerjiyi
+2|Kütlesi 2 kg, hızı 3 m/s olan cismin kinetik enerjisi kaç J'dür?|9|6|18|3
+3|Bir cismin hızı 2 katına çıkarsa kinetik enerjisi kaç katına çıkar?|4|2|8|Değişmez
+3|Durgun hâlden 4 m/s² ivmeyle hızlanan araç ilk 3 saniyede kaç metre yol alır?|18|12|36|6
+2?|Birim zamanda yapılan işe ne denir?|güç
+3?|10 N'luk kuvvet cismi kuvvet yönünde 5 m götürürse yapılan iş kaç joule olur?|50/50 J/50 joule/elli
+2=|Enerji türlerini örnekleriyle eşleştir.|Kinetik:Giden araba|Yer çekimi potansiyeli:Raftaki kitap|Esneklik potansiyeli:Sıkışmış yay
+1!|Kinetik ve potansiyel enerjinin toplamına mekanik enerji denir.|D|Sürtünme yoksa mekanik enerji korunur.
+3>|Hızları küçükten büyüğe sırala.|1 m/s|18 km/h|10 m/s|72 km/h
+#10.2
+1|Elektrik akımının birimi hangisidir?|Amper|Volt|Ohm|Watt
+1|Direncin birimi hangisidir?|Ohm|Amper|Volt|Joule
+1|Potansiyel farkı ölçen alet hangisidir?|Voltmetre|Ampermetre|Barometre|Termometre
+1|Frekansın SI birimi hangisidir?|Hertz|Saniye|Metre|Newton
+2|12 V'luk üretece bağlı 4 Ω'luk dirençten kaç A akım geçer?|3|48|8|16
+2|2 Ω ve 3 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω olur?|5|1,2|6|1
+2|Periyodu 0,5 s olan bir dalganın frekansı kaç Hz'dir?|2|0,5|5|1
+2|Ampermetre devreye nasıl bağlanır?|Seri|Paralel|Hem seri hem paralel|Bağlanmaz
+2|Ses dalgası hangi tür dalgadır?|Boyuna mekanik dalga|Enine mekanik dalga|Elektromanyetik dalga|Yüzey dalgası
+2|Boşlukta yayılabilen dalga hangisidir?|Işık|Ses|Su dalgası|Deprem dalgası
+3|6 Ω ve 3 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω olur?|2|9|18|4,5
+3|Dalga boyu 2 m, frekansı 5 Hz olan dalganın sürati kaç m/s'dir?|10|2,5|7|0,4
+2?|Bir cismin doğal frekansıyla zorlanınca genliğinin çok artması olayına ne denir?|rezonans
+2?|Elektrik kaçağında akımın toprağa aktarılmasını sağlayan önleme ne denir?|topraklama
+2=|Büyüklükleri sembolleriyle eşleştir.|Akım:I|Potansiyel fark:V|Direnç:R
+1!|Dalgalar enerji taşır, maddeyi taşımaz.|D|Ortamın tanecikleri yalnız titreşir.
+3>|12 V'luk üretece bağlanan dirençleri, geçen akımı en büyük olandan en küçüğe sırala.|1 Ω|2 Ω|4 Ω|12 Ω
+#11.1
+1|Net kuvvet ile ivme arasındaki ilişki F = m·a hangi yasadır?|Newton'ın 2. yasası|Newton'ın 1. yasası|Newton'ın 3. yasası|Coulomb yasası
+1|Eylemsizlik yasası olarak bilinen yasa hangisidir?|Newton'ın 1. yasası|Newton'ın 2. yasası|Newton'ın 3. yasası|Ohm yasası
+1|Hava direnci ihmal edilirse serbest düşen cismin ivmesi neye eşittir?|Yer çekimi ivmesine|Kütlesine|Sıfıra|Ağırlığına
+2|Durgun hâlden serbest bırakılan cisim 3 s sonra kaç m/s hıza ulaşır? (g = 10 m/s²)|30|10|45|90
+2|5 kg kütleli cisme 20 N net kuvvet etki ederse ivmesi kaç m/s² olur?|4|100|15|25
+2|Yatay atılan bir cismin yatay hızı, hava direnci ihmal edilirse nasıl değişir?|Değişmez|Artar|Azalır|Sıfırlanır
+2|Eğik atılan cismin en üst noktadaki düşey hızı kaçtır?|0|10 m/s|En büyük değerdedir|Yatay hıza eşittir
+2|Düzgün çembersel harekette merkezcil ivmenin yönü nasıldır?|Merkeze doğru|Merkezden dışa|Harekete zıt|Hız yönünde
+2|Sürtünme kuvveti aşağıdakilerden hangisine bağlı değildir?|Temas yüzeyinin alanına|Yüzeyin cinsine|Yüzeyin dik tepkisine|Sürtünme katsayısına
+3|20 m yükseklikten serbest bırakılan cisim kaç saniyede yere düşer? (g = 10 m/s²)|2|4|1|10
+3|Çembersel harekette sürat 2 katına çıkarsa merkezcil ivme kaç katına çıkar? (Yarıçap sabit)|4|2|8|Yarıya iner
+3|Limit hıza ulaşan paraşütçüye etki eden net kuvvet kaçtır?|0|Ağırlığı kadar|Ağırlığının 2 katı|Hava direnci kadar
+2?|Düşen cismin hava direnci ağırlığına eşit olunca ulaştığı sabit hıza ne denir?|limit hız/terminal hız
+2=|Newton yasalarını örnekleriyle eşleştir.|1. yasa:Otobüs durunca öne savrulma|2. yasa:Dolu arabanın zor hızlanması|3. yasa:Roketin gazı itip yükselmesi
+2=|Hareketleri ivmeleriyle eşleştir.|Sabit hızlı hareket:İvme sıfır|Serbest düşme:İvme g kadar|Çembersel hareket:İvme merkeze doğru
+1!|Etki ve tepki kuvvetleri aynı cisme uygulanır.|Y|İki ayrı cisme uygulanır; bu yüzden birbirini dengelemez.
+#11.2
+1|Manyetik alanın SI birimi hangisidir?|Tesla|Volt|Weber|Amper
+1|Aydınlanma şiddetinin birimi hangisidir?|Lüks|Lümen|Kandela|Watt
+1|Işık akısının birimi hangisidir?|Lümen|Lüks|Kandela|Joule
+1|Cep telefonu şarjında gerilimi düşüren aygıt hangisidir?|Transformatör|Ampermetre|Reosta|Sigorta
+2|İki yük arasındaki uzaklık 2 katına çıkarsa elektriksel kuvvet nasıl değişir?|Dörtte birine iner|Yarıya iner|2 katına çıkar|4 katına çıkar
+2|Düzlem aynada görüntü nasıldır?|Sanal ve cisimle aynı boyda|Gerçek ve ters|Sanal ve küçük|Gerçek ve büyük
+2|Araçların yan dikiz aynasında hangi ayna kullanılır?|Tümsek ayna|Çukur ayna|Düzlem ayna|Parabolik mercek
+2|Işık az yoğun ortamdan çok yoğun ortama eğik geçerken nasıl kırılır?|Normale yaklaşır|Normalden uzaklaşır|Hiç kırılmaz|Geri döner
+2|Fiber optik kablolar hangi olayla çalışır?|Tam yansıma|Kırınım|Girişim|Soğurma
+2|Miyop göz kusuru hangi mercekle düzeltilir?|Kalın kenarlı (ıraksak)|İnce kenarlı (yakınsak)|Silindirik|Düz cam
+3|Beyaz ışık prizmadan geçince en çok kırılan renk hangisidir?|Mor|Kırmızı|Sarı|Yeşil
+3|Primeri 200, sekonderi 50 sarımlı transformatöre 220 V uygulanırsa çıkış kaç V olur?|55|880|110|44
+2?|Değişen manyetik akının oluşturduğu akıma ne denir?|indüksiyon akımı/indüksiyon/indüklenen akım
+2=|Büyüklükleri birimleriyle eşleştir.|Işık şiddeti:Kandela|Işık akısı:Lümen|Aydınlanma:Lüks
+1!|Havuzdaki balık, yukarıdan bakana olduğundan daha yakın görünür.|D|Işık kırıldığı için görünür derinlik gerçek derinlikten azdır.
+3>|Beyaz ışığın renklerini az kırılandan çok kırılana sırala.|Kırmızı|Sarı|Yeşil|Mor
+#12.1
+1|Torkun birimi hangisidir?|N·m|N/m|kg·m/s|J/s
+1|Momentumun birimi hangisidir?|kg·m/s|N·m|kg/s|m/s²
+1|Yay sabitinin birimi hangisidir?|N/m|N·m|J|kg/m
+2|10 N'luk kuvvet dönme eksenine 2 m uzaktan dik uygulanırsa tork kaç N·m olur?|20|5|12|8
+2|Kütlesi 4 kg, hızı 5 m/s olan cismin momentumu kaç kg·m/s'dir?|20|9|50|1,25
+2|İtme (impuls) neye eşittir?|Momentum değişimine|Enerjiye|Torka|İvmeye
+2|Dönen patenci kollarını kapatınca açısal hızı nasıl değişir?|Artar|Azalır|Değişmez|Sıfır olur
+2|100 J enerji alıp 80 J yararlı iş yapan makinenin verimi yüzde kaçtır?|80|20|125|8
+3|Yay sabiti 200 N/m olan yay 0,1 m sıkışırsa esneklik enerjisi kaç J olur?|1|2|10|20
+3|Yayın sıkışma miktarı 2 katına çıkarsa depoladığı enerji kaç katına çıkar?|4|2|8|Değişmez
+3|2 kg'lık cisim 6 m/s hızla gelip durgun 4 kg'lık cisme yapışırsa ortak hız kaç m/s olur?|2|3|6|4
+2|Dengedeki bir cisim için hangisi doğrudur?|Net kuvvet ve net tork sıfırdır|Yalnız net kuvvet sıfırdır|Yalnız net tork sıfırdır|İvmesi sabittir
+2?|Kuvvetin döndürme etkisine ne denir?|tork/moment/kuvvet momenti
+2?|Bir cismin dönmeye karşı gösterdiği dirence ne denir?|eylemsizlik momenti/atalet momenti
+2=|Korunum yasalarını örnekleriyle eşleştir.|Momentum:Silahın geri tepmesi|Açısal momentum:Kolunu kapatan patenci|Enerji:Salınan sarkaç
+1!|Sürtünme kuvveti mekanik enerjiyi ısıya dönüştürebilir.|D|Bu yüzden sürtünmeli yolda mekanik enerji azalır.
+#12.2
+1|Fotoelektrik olayda ışık metalden hangi taneciği koparır?|Elektron|Proton|Nötron|Pozitron
+1|Aşağıdakilerden hangisi elektromanyetik dalgadır?|Mikrodalga|Ses|Su dalgası|Deprem dalgası
+1|Güneş'in enerjisi hangi olaydan kaynaklanır?|Füzyon|Fisyon|Yanma|Fotosentez
+1|Nükleer santrallerde enerji hangi olayla elde edilir?|Fisyon|Füzyon|Buharlaşma|Elektroliz
+2|Işığın dar bir aralıktan geçerken bükülerek yayılmasına ne denir?|Kırınım|Yansıma|Kırılma|Soğurma
+2|Fotoelektrik olayı açıklayarak Nobel Ödülü alan bilim insanı kimdir?|Albert Einstein|Isaac Newton|Marie Curie|Niels Bohr
+2|Çok düşük sıcaklıkta direnci sıfıra inen maddelere ne denir?|Süper iletken|Yarı iletken|Yalıtkan|Diyot
+2|Aşağıdakilerden hangisi yarı iletkendir?|Silisyum|Bakır|Cam|Gümüş
+2|Işığın ana renkleri hangileridir?|Kırmızı, yeşil, mavi|Kırmızı, sarı, mavi|Mor, sarı, yeşil|Turuncu, yeşil, mor
+2|Radar cihazları hangi dalgaları kullanır?|Radyo dalgaları|Ses dalgaları|X ışınları|Gama ışınları
+3|Fotoelektrik olayda ışığın frekansı artarsa kopan elektronların en büyük kinetik enerjisi nasıl değişir?|Artar|Azalır|Değişmez|Sıfır olur
+3|Standart Model'e göre proton hangi taneciklerden oluşur?|Kuarklar|Leptonlar|Fotonlar|Nötrinolar
+2?|Işık enerjisini taşıyan paketçiklere ne denir?|foton/fotonlar
+2=|Dalgaları kullanım alanlarıyla eşleştir.|X ışını:Kemik görüntüleme|Kızılötesi:Televizyon kumandası|Mikrodalga:Yemek ısıtma
+1!|Kırmızı ve yeşil ışık üst üste düşünce sarı görünür.|D|Işıkta ana renkler toplanarak ara renkleri oluşturur.
+3>|Elektromanyetik dalgaları enerjisi az olandan çok olana sırala.|Radyo dalgası|Görünür ışık|X ışını|Gama ışını

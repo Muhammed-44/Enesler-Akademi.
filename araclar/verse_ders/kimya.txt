@@ -1,0 +1,139 @@
+#9.1
+1|Atomun çekirdeğinde hangi tanecikler bulunur?|Proton ve nötron|Proton ve elektron|Elektron ve nötron|Yalnız elektron
+1|Negatif yüklü atom altı tanecik hangisidir?|Elektron|Proton|Nötron|Çekirdek
+1|Bir elementin atom numarası neye eşittir?|Proton sayısına|Nötron sayısına|Kütle numarasına|Katman sayısına
+1|Sodyum elementinin sembolü nedir?|Na|S|So|N
+1|Canlılardaki kimyasal olayları inceleyen alt disiplin hangisidir?|Biyokimya|Analitik kimya|Fizikokimya|Polimer kimyası
+2|Atom numarası 11, kütle numarası 23 olan atomda kaç nötron vardır?|12|11|23|34
+2|Periyodik tabloda aynı periyotta soldan sağa gidildikçe atom yarıçapı genellikle nasıl değişir?|Azalır|Artar|Değişmez|Önce artar sonra azalır
+2|Elektronegatifliği en yüksek element hangisidir?|Flor|Oksijen|Klor|Sodyum
+2|Gaz hâlindeki atomdan elektron koparmak için gereken enerjiye ne denir?|İyonlaşma enerjisi|Bağ enerjisi|Kafes enerjisi|Aktivasyon enerjisi
+2|p orbitalleri en çok kaç elektron alabilir?|6|2|10|14
+3|Atom numarası 17 olan klorun değerlik elektron sayısı kaçtır?|7|5|1|17
+3|Eş enerjili orbitallere elektronların önce birer birer yerleşmesi hangi kuraldır?|Hund kuralı|Aufbau ilkesi|Pauli ilkesi|Oktet kuralı
+2?|Periyodik tablodaki düşey sütunlara ne denir?|grup/gruplar
+2=|Elementleri sembolleriyle eşleştir.|Demir:Fe|Potasyum:K|Gümüş:Ag
+2=|Orbital türlerini en çok alabileceği elektron sayısıyla eşleştir.|s:2|p:6|d:10
+1!|Asitle suyu karıştırırken suyun üzerine asit eklenir.|D|Tersi yapılırsa ani ısınma ve sıçrama olur.
+3>|Orbitalleri enerjisi düşükten yükseğe sırala.|1s|2s|2p|3s
+#9.2
+1|Sofra tuzundaki (NaCl) bağ türü hangisidir?|İyonik bağ|Kovalent bağ|Metalik bağ|Hidrojen bağı
+1|Su molekülünde atomlar arasındaki bağ türü hangisidir?|Kovalent bağ|İyonik bağ|Metalik bağ|Dipol bağ
+1|Bakır telde atomları bir arada tutan bağ hangisidir?|Metalik bağ|İyonik bağ|Kovalent bağ|Hidrojen bağı
+1|Aşağıdakilerden hangisi ağır metaldir?|Cıva|Sodyum|Magnezyum|Lityum
+2|CO₂ bileşiğinin adı nedir?|Karbon dioksit|Karbon monoksit|Dikarbon oksit|Karbonat
+2|CaCl₂ bileşiğinin adı nedir?|Kalsiyum klorür|Kalsiyum diklorat|Karbon klorür|Kalsiyum klorat
+2|Suyun kaynama noktasının beklenenden yüksek olmasının sebebi hangisidir?|Hidrojen bağları|İyonik bağlar|Metalik bağlar|Küçük kütlesi
+2|Aşağıdakilerden hangisi amorf katıdır?|Cam|Tuz|Elmas|Buz
+2|Sıvıların akmaya karşı gösterdiği dirence ne denir?|Viskozite|Yüzey gerilimi|Buhar basıncı|Kohezyon
+2|Nanoparçacıkların boyutu yaklaşık hangi aralıktadır?|1-100 nanometre|1-100 mikrometre|1-100 milimetre|1-100 santimetre
+3|Aşağıdaki moleküllerden hangisi apolardır?|CO₂|H₂O|NH₃|HCl
+3|Suyun cam yüzeye tutunmasını sağlayan kuvvet hangisidir?|Adezyon|Kohezyon|İyonik bağ|Kütle çekimi
+2?|Aynı cins moleküllerin birbirini çekmesine ne denir?|kohezyon/kohezyon kuvveti
+2?|H₂O formülüyle gösterilen maddenin günlük adı nedir?|su
+2=|Bileşikleri formülleriyle eşleştir.|Amonyak:NH₃|Sofra tuzu:NaCl|Metan:CH₄
+1!|Yeşil kimyada atığı temizlemek, atık oluşmasını önlemekten önce gelir.|Y|Yeşil kimyanın ilk ilkesi atığı baştan önlemektir.
+#10.1
+1|1 mol kaç tane tanecik içerir?|6,02×10²³|3,01×10²³|22,4|100
+1|Aşağıdakilerden hangisi kimyasal değişimdir?|Demirin paslanması|Buzun erimesi|Camın kırılması|Şekerin suda çözünmesi
+1|Asit ile bazın tepkimesinden genellikle ne oluşur?|Tuz ve su|Yalnız gaz|Yalnız metal|Oksijen
+2|Suyun mol kütlesi kaç g/mol'dür? (H: 1, O: 16)|18|17|16|20
+2|36 g su kaç moldür? (H₂O: 18 g/mol)|2|1|18|0,5
+2|Normal koşullarda 1 mol ideal gaz kaç litredir?|22,4|24,5|11,2|1
+2|Sabit sıcaklıkta gazın hacmi yarıya inerse basıncı nasıl değişir?|2 katına çıkar|Yarıya iner|Değişmez|4 katına çıkar
+2|Sabit basınçta ısıtılan ideal gazın hacmi nasıl değişir?|Artar|Azalır|Değişmez|Sıfır olur
+2|Çözeltide katı oluşmasıyla gerçekleşen tepkime türü hangisidir?|Çökelme|Yanma|Nötralleşme|Sentez
+2|CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesi hangi türdendir?|Yanma|Çökelme|Nötralleşme|Analiz
+3|N₂ + H₂ → NH₃ denklemi denkleştirilince H₂'nin katsayısı kaç olur?|3|1|2|6
+3|Aynı koşullarda en hızlı yayılan gaz hangisidir? (H: 1, He: 4, O: 16)|H₂|He|O₂|CO₂
+2?|Gazların küçük bir delikten boşluğa çıkmasına ne denir?|efüzyon
+2?|İdeal gaz denkleminde P·V neye eşittir? (Harflerle yaz)|nRT/n.R.T/n·R·T/n R T
+2=|Gaz yasalarını sabit tutulan büyüklükle eşleştir.|Boyle:Sıcaklık|Charles:Basınç|Gay-Lussac:Hacim
+1!|Kimyasal tepkimelerde toplam kütle korunur.|D|Atomlar yok olmaz, yalnız yeniden düzenlenir.
+3>|Mol sayısı en azdan en çoğa sırala. (H₂O: 18 g/mol)|9 g su|18 g su|36 g su|54 g su
+#10.2
+1|Çözeltide miktarı genellikle çok olan bileşene ne denir?|Çözücü|Çözünen|Katalizör|İndikatör
+1|Tuzlu suda çözünen madde hangisidir?|Tuz|Su|Hava|Buhar
+1|Kışın yollara tuz dökülmesinin amacı nedir?|Suyun donma noktasını düşürmek|Suyun donma noktasını yükseltmek|Yolu temizlemek|Asfaltı ısıtmak
+1|Küresel ısınmaya en çok yol açan gaz hangisidir?|Karbon dioksit|Azot|Argon|Helyum
+2|2 mol tuz içeren 4 litre çözeltinin derişimi kaç mol/L'dir?|0,5|2|8|6
+2|Gazların sudaki çözünürlüğü sıcaklık artınca nasıl değişir?|Azalır|Artar|Değişmez|Önce azalır sonra artar
+2|Gazların sudaki çözünürlüğü basınç artınca nasıl değişir?|Artar|Azalır|Değişmez|Sıfır olur
+2|Benzer benzeri çözer kuralına göre yağ en iyi hangisinde çözünür?|Benzin|Su|Tuzlu su|Sirke
+2|Asit yağmurlarına yol açan gazlar hangileridir?|SO₂ ve NO₂|O₂ ve N₂|He ve Ne|H₂ ve Ar
+2|Ozon tabakasına zarar veren maddeler hangileridir?|Kloroflorokarbonlar|Soy gazlar|Karbonatlar|Nitratlar
+3|1 kg suda 5 mg kurşun varsa derişim yaklaşık kaç ppm'dir?|5|0,5|50|5000
+3|Çözebileceğinden fazla madde içeren kararsız çözeltiye ne denir?|Aşırı doymuş|Doymamış|Doymuş|Seyreltik
+2?|1 litre çözeltide çözünen maddenin mol sayısına ne denir?|molarite/molar derişim/derişim
+2=|Çözeltileri örnekleriyle eşleştir.|Katı-katı:Çelik|Sıvı-sıvı:Kolonya|Gaz-gaz:Hava
+2=|Çevre sorunlarını sebepleriyle eşleştir.|Asit yağmuru:Kükürt dioksit|Sera etkisi:Karbon dioksit|Ozon incelmesi:Kloroflorokarbon
+1!|Tuzlu su, saf sudan daha yüksek sıcaklıkta kaynar.|D|Çözünen tanecikler kaynama noktasını yükseltir.
+#11.1
+1|Dışarıya ısı veren tepkimelere ne denir?|Ekzotermik|Endotermik|İzotermik|Tersinir
+1|Tepkimeyi hızlandırıp kendisi harcanmayan madde hangisidir?|Katalizör|İnhibitör|İndikatör|Çözücü
+1|Aşağıdakilerden hangisi endotermik olaydır?|Buzun erimesi|Kömürün yanması|Suyun donması|Buharın yoğuşması
+2|Ekzotermik tepkimede ΔH'nin işareti nedir?|Negatif|Pozitif|Sıfır|Belirsiz
+2|Tepkimenin başlaması için gereken en düşük enerjiye ne denir?|Aktivasyon enerjisi|İyonlaşma enerjisi|Kafes enerjisi|Isı kapasitesi
+2|Sıcaklık artınca tepkime hızı genellikle nasıl değişir?|Artar|Azalır|Değişmez|Sıfır olur
+2|Katı tepkenin toz hâline getirilmesi hızı neden artırır?|Temas yüzeyi arttığı için|Kütlesi arttığı için|Aktivasyon enerjisi arttığı için|Sıcaklığı düştüğü için
+2|Elementlerin en kararlı hâllerinin standart oluşum entalpisi kaçtır?|0|1|100|-1
+2|Katalizör tepkimede neyi düşürür?|Aktivasyon enerjisini|Tepkime entalpisini|Ürün miktarını|Kütleyi
+3|Derişimi 10 saniyede 0,5 M azalan maddenin ortalama harcanma hızı kaç M/s'dir?|0,05|5|0,5|0,005
+3|Bağ kırılması ve bağ oluşması enerji açısından nasıldır?|Kırılma enerji alır, oluşma verir|Kırılma enerji verir, oluşma alır|İkisi de enerji alır|İkisi de enerji verir
+3|Hız denklemi r = k[A]² olan tepkimede [A] 3 katına çıkarsa hız kaç katına çıkar?|9|3|6|27
+2?|Isı alarak gerçekleşen tepkimelere ne denir?|endotermik/endotermik tepkime
+2=|Hızı değiştiren etkenleri örnekle eşleştir.|Sıcaklık:Yemeği buzdolabına koymak|Temas yüzeyi:Odunu talaş yapmak|Katalizör:Enzim eklemek
+2=|Olayları ısı alışverişiyle eşleştir.|Doğal gazın yanması:Isı verir|Suyun buharlaşması:Isı alır|Isıca yalıtılmış kap:Isı alışverişi yok
+1!|Her çarpışma tepkimeyle sonuçlanır.|Y|Yeterli enerji ve uygun geometri gerekir.
+#11.2
+1|25 °C'de saf suyun pH değeri kaçtır?|7|0|14|1
+1|pH değeri 3 olan çözelti nasıldır?|Asidik|Bazik|Nötr|Tuzlu
+1|Mavi turnusol kâğıdını kırmızıya çeviren hangisidir?|Asit|Baz|Tuz|Saf su
+1|Aşağıdakilerden hangisi kuvvetli bazdır?|NaOH|NH₃|HCl|CH₃COOH
+2|Denge anında ileri ve geri tepkime hızları nasıldır?|Birbirine eşittir|İkisi de sıfırdır|İleri hız büyüktür|Geri hız büyüktür
+2|Dengedeki sisteme katalizör eklenirse denge nasıl etkilenir?|Yeri değişmez|Ürünlere kayar|Tepkenlere kayar|Bozulur ve durur
+2|Dengedeki bir etkiye sistemin onu azaltacak yönde tepki vermesi hangi ilkedir?|Le Chatelier ilkesi|Hess yasası|Avogadro yasası|Aufbau ilkesi
+2|0,01 M HCl çözeltisinin pH değeri kaçtır?|2|1|12|7
+2|25 °C'de pH + pOH toplamı kaçtır?|14|7|10|1
+2|Fermantasyonla elde edilen hidrojen hangi renkle anılan enerji türüne örnektir?|Yeşil|Gri|Kara|Kahverengi
+3|N₂ + 3H₂ ⇌ 2NH₃ dengesinde basınç artırılırsa denge hangi yöne kayar?|Ürünlere|Tepkenlere|Kaymaz|Önce ürünlere sonra tepkenlere
+3|pH'ı 3 olan çözelti pH'ı 5 olandan kaç kat asidiktir?|100|2|20|10
+2?|Asit ile bazın birbirini yok ederek tuz ve su oluşturmasına ne denir?|nötralleşme/nötrleşme
+2=|Maddeleri türleriyle eşleştir.|Sirke:Zayıf asit|Mide asidi (HCl):Kuvvetli asit|Sabunlu su:Baz
+1!|5 milimetreden küçük plastik parçalara mikroplastik denir.|D|Besin zincirine karışarak canlılara zarar verebilir.
+3>|Çözeltileri asitten baza doğru sırala.|Limon suyu|Domates suyu|Saf su|Çamaşır suyu
+#12.1
+1|Elektron verme olayına ne denir?|Yükseltgenme|İndirgenme|Nötralleşme|Çözünme
+1|Elektrokimyasal hücrede yükseltgenmenin olduğu elektrot hangisidir?|Anot|Katot|Tuz köprüsü|Elektrolit
+1|Demirin paslanması hangi olaya örnektir?|Korozyon|Elektroliz|Süblimleşme|Polimerleşme
+1|Pil, hangi enerjiyi elektrik enerjisine çevirir?|Kimyasal|Nükleer|Isı|Ses
+2|Zn + Cu²⁺ → Zn²⁺ + Cu tepkimesinde yükseltgenen madde hangisidir?|Zn|Cu²⁺|Cu|Zn²⁺
+2|Standart hidrojen elektrodunun potansiyeli kaç volttur?|0|1|-1|0,76
+2|Bir metalin yüzeyini elektrolizle başka metalle örtmeye ne denir?|Kaplama|Alaşım|Damıtma|Titrasyon
+2|Suyun elektrolizinde katotta hangi gaz çıkar?|Hidrojen|Oksijen|Azot|Klor
+2|H₂SO₄ bileşiğinde kükürdün yükseltgenme basamağı kaçtır?|+6|+4|-2|+2
+2|Gemilerin gövdesine çinko bağlanmasının amacı nedir?|Korozyonu önlemek|Hızı artırmak|Ağırlığı azaltmak|Suyu temizlemek
+3|Anodu -0,76 V, katodu +0,34 V olan pilin (indirgenme potansiyelleri) gerilimi kaç V'tur?|1,10|0,42|-1,10|-0,42
+3|Aşağıdaki metallerden hangisi en aktiftir?|Potasyum|Bakır|Gümüş|Altın
+2?|İndirgenmenin gerçekleştiği elektroda ne denir?|katot
+2?|Elektrik enerjisiyle bileşiği ayrıştırma işlemine ne denir?|elektroliz
+2=|Hücreleri özellikleriyle eşleştir.|Galvanik hücre:Kendiliğinden elektrik üretir|Elektrolitik hücre:Dışarıdan elektrik ister|Tuz köprüsü:Yük dengesini sağlar
+1!|Redoks tepkimesinde verilen elektron sayısı alınana eşittir.|D|Yük ve elektron sayısı korunur.
+#12.2
+1|Organik bileşiklerin temel elementi hangisidir?|Karbon|Azot|Demir|Helyum
+1|En basit alkan hangisidir?|Metan|Etan|Propan|Etilen
+1|Alkollerin fonksiyonel grubu hangisidir?|-OH|-COOH|-CHO|-NH₂
+2|Alkanların genel formülü hangisidir?|CₙH₂ₙ₊₂|CₙH₂ₙ|CₙH₂ₙ₋₂|CₙHₙ
+2|Aromatik hidrokarbonların en bilineni hangisidir?|Benzen|Bütan|Asetilen|Eten
+2|Metan molekülünün geometrisi nasıldır?|Düzgün dörtyüzlü|Doğrusal|Açısal|Üçgen düzlem
+2|İkili bağda kaç sigma ve kaç pi bağı vardır?|1 sigma, 1 pi|2 sigma|2 pi|1 sigma, 2 pi
+2|Sirkede bulunan organik asit hangisidir?|Asetik asit|Sitrik asit|Formik asit|Laktik asit
+2|Doğada mikroorganizmalarca parçalanabilen plastiklere ne denir?|Biyobozunur polimer|Termoset|Amorf katı|Kompozit metal
+3|Molekül formülü aynı, yapısı farklı bileşiklere ne denir?|İzomer|İzotop|Allotrop|Polimer
+3|CH₃-CH₂-CH₃ bileşiğinin adı nedir?|Propan|Etan|Bütan|Propen
+3|Üçlü bağ yapan karbonun hibritleşmesi hangisidir?|sp|sp²|sp³|s
+2?|Yapısında yalnız karbon ve hidrojen bulunan bileşiklere ne denir?|hidrokarbon/hidrokarbonlar
+2=|Hidrokarbonları bağ türleriyle eşleştir.|Alkan:Tekli bağ|Alken:İkili bağ|Alkin:Üçlü bağ
+2=|Fonksiyonel grupları bileşik sınıflarıyla eşleştir.|-OH:Alkol|-COOH:Karboksilik asit|-NH₂:Amin
+1!|Boyaya duyarlı güneş pilleri fotosentezden esinlenir.|D|Boya, klorofil gibi ışığı soğurur.
+3>|Alkanları karbon sayısı azdan çoğa sırala.|Metan|Etan|Propan|Bütan

@@ -1,0 +1,143 @@
+#9.1
+1|2³ kaçtır?|8|6|9|5
+1|√49 kaçtır?|7|9|24,5|14
+1|Aşağıdakilerden hangisi irrasyonel sayıdır?|√2|0,5|3/4|-7
+1|2x + 3 = 11 ise x kaçtır?|4|7|3|5
+1|Bir üçgenin iç açılarının toplamı kaç derecedir?|180|360|90|270
+2|2⁵ · 2³ işleminin sonucu hangisidir?|2⁸|2¹⁵|4⁸|2²
+2|√50 aşağıdakilerden hangisine eşittir?|5√2|2√5|25√2|10√5
+2|f(x) = 3x - 2 ise f(4) kaçtır?|10|12|14|5
+2|∣x∣ = 5 denkleminin çözüm kümesi hangisidir?|{-5, 5}|{5}|{-5}|{0, 5}
+2|(-2)⁰ kaçtır?|1|0|-2|-1
+2|y = 2x + 5 doğrusunun eğimi kaçtır?|2|5|-2|7
+3|3x - 5 < 7 eşitsizliğini sağlayan en büyük tam sayı kaçtır?|3|4|5|2
+3|∣x - 2∣ = 6 denkleminin köklerinin toplamı kaçtır?|4|8|12|0
+2?|5² + 12² işleminin sonucunun karekökü kaçtır?|13
+2=|Üslü ifadeleri değerleriyle eşleştir.|2⁴:16|3³:27|5²:25
+1!|Her tam sayı aynı zamanda bir rasyonel sayıdır.|D|Örneğin 5 = 5/1 biçiminde yazılır.
+3>|Küçükten büyüğe sırala.|-√9|0|√5|3
+#9.2
+1|Dik kenarları 3 ve 4 olan dik üçgenin hipotenüsü kaçtır?|5|7|6|12
+1|Bir zar atıldığında 6 gelme olasılığı kaçtır?|1/6|1/2|1/3|6
+1|2, 4, 6, 8 sayılarının ortalaması kaçtır?|5|4|6|20
+1|Hilesiz para atıldığında tura gelme olasılığı kaçtır?|1/2|1/4|1|1/3
+2|3, 5, 5, 7, 9 veri grubunun tepe değeri (modu) kaçtır?|5|7|9|3
+2|2, 9, 4, 7, 5 veri grubunun ortancası (medyanı) kaçtır?|5|4|7|9
+2|Benzerlik oranı 2 olan iki üçgenin alanları oranı kaçtır?|4|2|8|1/2
+2|A(2, 3) noktası x ekseni boyunca 4 birim sağa ötelenirse hangi nokta olur?|(6, 3)|(2, 7)|(-2, 3)|(6, 7)
+2|"p ve q" önermesi ne zaman doğrudur?|İkisi de doğruyken|En az biri doğruyken|İkisi de yanlışken|Yalnız p doğruyken
+2|Bir zarda çift sayı gelme olasılığı kaçtır?|1/2|1/3|1/6|2/3
+3|Öklid teoreminde yüksekliğin ayırdığı parçalar 4 ve 9 ise yükseklik kaçtır?|6|13|36|5
+3|(5, 2) noktasının y eksenine göre yansıması hangisidir?|(-5, 2)|(5, -2)|(-5, -2)|(2, 5)
+2?|Dik kenarları 6 ve 8 olan dik üçgenin hipotenüsü kaçtır?|10
+2=|Kavramları anlamlarıyla eşleştir.|Ortanca:Sıralı verinin ortası|Tepe değer:En çok tekrar eden|Açıklık:En büyük ile en küçük farkı
+2=|Mantık bağlaçlarını sembolleriyle eşleştir.|ve:∧|veya:∨|ise:⇒
+1!|Eş iki üçgen aynı zamanda benzerdir.|D|Benzerlik oranı 1'dir.
+3>|Olasılığı en azdan en çoğa sırala.|Zarda 7 gelmesi|Zarda 1 gelmesi|Paranın tura gelmesi|Zarda 7'den küçük gelmesi
+#10.1
+1|sin 30° kaçtır?|1/2|√3/2|1|√2/2
+1|tan 45° kaçtır?|1|0|√3|1/2
+1|12 ve 18'in en büyük ortak böleni kaçtır?|6|3|36|2
+1|4 ve 6'nın en küçük ortak katı kaçtır?|12|24|2|6
+1|Aşağıdakilerden hangisi asal sayıdır?|29|21|27|33
+2|sin²x + cos²x ifadesi kaça eşittir?|1|0|2|tan x
+2|Tabanı 10, yüksekliği 6 olan üçgenin alanı kaçtır?|30|60|16|15
+2|36 sayısının kaç pozitif böleni vardır?|9|6|8|12
+2|Üçgende köşeyi karşı kenarın orta noktasına birleştiren doğru parçası hangisidir?|Kenarortay|Açıortay|Yükseklik|Orta dikme
+2|Aşağıdakilerden hangisi 9 ile tam bölünür?|738|524|701|632
+3|İki kenarı 6 ve 8, aralarındaki açı 30° olan üçgenin alanı kaçtır?|12|24|48|6
+3|Kenarları 5 ve 8, aralarındaki açı 60° olan üçgenin üçüncü kenarı kaçtır?|7|13|√89|9
+2?|cos 60° değerini ondalık yaz.|0,5/0.5/1/2/yarım
+2?|24 sayısını bölen en büyük asal sayı kaçtır?|3/üç
+2=|Trigonometrik değerleri eşleştir.|sin 60°:√3/2|cos 0°:1|sin 0°:0
+1!|Üçgenin ağırlık merkezi kenarortayların kesim noktasıdır.|D|Kenarortayı köşeden 2'ye 1 oranında böler.
+3>|Küçükten büyüğe sırala.|sin 0°|sin 30°|sin 45°|sin 90°
+#10.2
+1|f(x) = x² ise f(-3) kaçtır?|9|-9|6|-6
+1|5 farklı kitap bir rafa kaç farklı şekilde dizilir?|120|25|60|5
+1|Orijinin koordinatları hangisidir?|(0, 0)|(1, 1)|(0, 1)|(1, 0)
+2|x² - 5x + 6 = 0 denkleminin kökleri hangileridir?|2 ve 3|-2 ve -3|1 ve 6|5 ve 6
+2|A(1, 2) ve B(4, 6) noktaları arası uzaklık kaçtır?|5|7|3|25
+2|A(2, 4) ve B(6, 8)'in orta noktası hangisidir?|(4, 6)|(8, 12)|(2, 2)|(3, 4)
+2|f(x) = 2x + 6 fonksiyonunun tersi hangisidir?|(x - 6)/2|2x - 6|(x + 6)/2|6x + 2
+2|3 gömlek ve 4 pantolonla kaç farklı kıyafet yapılır?|12|7|24|64
+2|5 kişiden 2 kişi kaç farklı şekilde seçilir?|10|20|25|7
+2|f(x) = √(x - 3) fonksiyonunun en geniş tanım kümesi hangisidir?|x ≥ 3|x > 0|x ≤ 3|Bütün gerçek sayılar
+3|y = x² - 4x + 7 parabolünün tepe noktasının ordinatı kaçtır?|3|7|2|4
+3|(1, 3) ve (3, 9) noktalarından geçen doğrunun eğimi kaçtır?|3|6|2|1/3
+2?|4! işleminin sonucu kaçtır?|24
+2=|Fonksiyonları grafik biçimleriyle eşleştir.|y = 2x:Doğru|y = x²:Parabol|y = ∣x∣:V harfi biçimi
+2=|Doğruları eğimleriyle eşleştir.|y = 3x + 1:3|y = -x:-1|y = 5:0
+1!|Paralel doğruların eğimleri birbirine eşittir.|D|Dik doğruların eğimleri çarpımı ise -1'dir.
+3>|Sonucu küçükten büyüğe sırala.|2!|3!|4!|5!
+#11.1
+1|Bir dörtgenin iç açılarının toplamı kaç derecedir?|360|180|540|720
+1|Bütün kenarları ve açıları eşit dörtgen hangisidir?|Kare|Eşkenar dörtgen|Dikdörtgen|Yamuk
+1|π radyan kaç derecedir?|180|360|90|57
+2|Beşgenin iç açılarının toplamı kaç derecedir?|540|360|720|450
+2|Düzgün altıgenin bir dış açısı kaç derecedir?|60|120|45|72
+2|Köşegenleri 6 ve 8 olan eşkenar dörtgenin alanı kaçtır?|24|48|14|28
+2|sin x fonksiyonunun periyodu kaçtır?|2π|π|π/2|4π
+2|cos x fonksiyonunun en büyük değeri kaçtır?|1|0|2|-1
+2|Biri artarken diğeri de artan iki değişken arasında nasıl ilişki vardır?|Pozitif|Negatif|İlişki yok|Ters
+2|Tabanları 6 ve 10, yüksekliği 4 olan yamuğun alanı kaçtır?|32|64|40|24
+3|Sekizgenin köşegen sayısı kaçtır?|20|8|40|28
+3|sin x = 1 denkleminin [0, 2π) aralığındaki çözümü hangisidir?|π/2|π|0|3π/2
+2?|Düzgün altıgenin bir iç açısı kaç derecedir?|120/120 derece/120°
+2?|Yalnız iki kenarı paralel olan dörtgene ne denir?|yamuk
+2=|Radyanları derecelerle eşleştir.|π/6:30°|π/4:45°|π/2:90°
+1!|Her kare aynı zamanda bir dikdörtgendir.|D|Kare, bütün kenarları eşit olan dikdörtgendir.
+3>|Çokgenleri iç açıları toplamı azdan çoğa sırala.|Üçgen|Dörtgen|Beşgen|Altıgen
+#11.2
+1|log₁₀ 100 kaçtır?|2|10|1|100
+1|2ˣ = 8 ise x kaçtır?|3|4|2|6
+1|log₂ 1 kaçtır?|0|1|2|1/2
+2|log₂ 32 kaçtır?|5|4|6|16
+2|log a + log b ifadesi hangisine eşittir?|log (a·b)|log (a + b)|log (a/b)|log a · log b
+2|f(x) = x + 1 ve g(x) = 2x ise (f∘g)(3) kaçtır?|7|8|6|9
+2|f(x) = x + 1 ve g(x) = 2x ise (g∘f)(3) kaçtır?|8|7|6|9
+2|Üstel fonksiyonun ters fonksiyonu hangisidir?|Logaritma fonksiyonu|Karesel fonksiyon|Sinüs fonksiyonu|Mutlak değer fonksiyonu
+2|Doğal logaritmanın (ln) tabanı hangisidir?|e|10|2|π
+2|3ˣ⁺¹ = 81 ise x kaçtır?|3|4|2|27
+3|log₂ x + log₂ 4 = 5 ise x kaçtır?|8|16|32|3
+3|Her saat ikiye bölünen 100 bakteri 5 saat sonra kaç olur?|3200|1000|500|1600
+2?|log₃ 81 kaçtır?|4/dört
+2=|Logaritmaları değerleriyle eşleştir.|log 1000:3|log₂ 16:4|log₅ 5:1
+2=|f(x) = x², g(x) = x + 2 için değerleri eşleştir.|(f + g)(1):4|(f · g)(1):3|(f∘g)(1):9
+1!|Negatif sayıların gerçek sayılarda logaritması yoktur.|D|Logaritmanın içi sıfırdan büyük olmalıdır.
+3>|Küçükten büyüğe sırala.|log 1|log 10|log 100|log 1000
+#12.1
+1|2, 5, 8, 11, … dizisinin ortak farkı kaçtır?|3|2|5|11
+1|3, 6, 12, 24, … dizisinin ortak çarpanı kaçtır?|2|3|6|4
+1|Çemberin en uzun kirişine ne denir?|Çap|Yarıçap|Teğet|Yay
+2|İlk terimi 4, ortak farkı 3 olan aritmetik dizinin 10. terimi kaçtır?|31|34|40|30
+2|P(x) = x³ - 2x + 1 polinomunun derecesi kaçtır?|3|1|2|4
+2|P(x) = x² + 3x - 4 ise P(1) kaçtır?|0|8|1|-4
+2|Yarıçapı 5 olan dairenin alanı kaçtır?|25π|10π|5π|50π
+2|80° merkez açının gördüğü yayı gören çevre açı kaç derecedir?|40|80|160|20
+2|Teğet ile değme noktasındaki yarıçap arasındaki açı kaç derecedir?|90|45|180|60
+2|Çapı gören çevre açı kaç derecedir?|90|180|45|60
+3|P(x) = x² + ax + 6 polinomu x - 2 ile tam bölünüyorsa a kaçtır?|-5|5|-1|3
+3|1 + 2 + 3 + … + 20 toplamı kaçtır?|210|200|190|400
+2?|Yarıçapı 6 olan çemberin 10 birim uzağındaki noktadan çizilen teğet parçası kaç birimdir?|8
+2=|Dizileri türleriyle eşleştir.|3, 7, 11, 15:Aritmetik|2, 6, 18, 54:Geometrik|1, 4, 9, 16:Kareler dizisi
+2=|Çember terimlerini eşleştir.|Kiriş:Çember üzerinde iki noktayı birleştirir|Teğet:Tek noktada değer|Yarıçap:Merkezi çembere birleştirir
+1!|Merkez açı, aynı yayı gören çevre açının yarısıdır.|Y|Tam tersi: Merkez açı, çevre açının iki katıdır.
+#12.2
+1|f(x) = x² fonksiyonunun türevi hangisidir?|2x|x|x²|2
+1|Sabit fonksiyonun türevi kaçtır?|0|1|Kendisi|x
+1|x, 3'e yaklaşırken x + 2'nin limiti kaçtır?|5|3|2|6
+1|Ayrıtı 3 olan küpün hacmi kaçtır?|27|9|54|18
+2|f(x) = x³ ise f'(2) kaçtır?|12|8|6|3
+2|Yarıçapı 3, yüksekliği 5 olan silindirin hacmi kaçtır?|45π|15π|30π|75π
+2|Yarıçapı 3 olan kürenin hacmi kaçtır?|36π|27π|12π|108π
+2|Taban yarıçapı 3, yüksekliği 4 olan koninin hacmi kaçtır?|12π|36π|24π|16π
+2|Türevin bir noktadaki değeri geometrik olarak neyi verir?|Teğetin eğimini|Alanı|Hacmi|Uzunluğu
+2|f'(x) > 0 olan aralıkta fonksiyon nasıldır?|Artandır|Azalandır|Sabittir|Tanımsızdır
+3|x, 2'ye yaklaşırken (x² - 4)/(x - 2) ifadesinin limiti kaçtır?|4|0|2|Yoktur
+3|f(x) = x² - 6x + 5 fonksiyonunun en küçük değeri kaçtır?|-4|5|3|-9
+2?|f(x) = 5x + 3 fonksiyonunun türevi kaçtır?|5
+2=|Fonksiyonları türevleriyle eşleştir.|x²:2x|x³:3x²|4x:4
+2=|Cisimleri hacim formülleriyle eşleştir.|Silindir:πr²h|Koni:πr²h/3|Küre:4πr³/3
+1!|Bir fonksiyon türevlenebildiği noktada süreklidir.|D|Tersi her zaman doğru değildir.
+3>|Yarıçapı ve yüksekliği r olan cisimleri hacmi küçükten büyüğe sırala.|Koni|Yarım küre|Silindir|Küre
