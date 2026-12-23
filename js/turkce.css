@@ -157,3 +157,21 @@ html.tk-ac #nuri{visibility:hidden!important}
 .tk-orn span{min-width:0;flex:1}.tk-orn span>*{display:block}.tk-orn b{font-size:18px}.tk-orn small{color:var(--muted);font-size:15px}
 .tk-son>b{display:block;margin-bottom:4px;color:var(--ac)}
 .tk .tk-dil{text-overflow:ellipsis}.tk-yon+.sr,.tk-yon+.tk-s{margin-top:12px}
+html.tk-ac #eaEdBtn{visibility:hidden!important}
+/* edebiyat rafi, tema kapagi */
+.tk-kps{display:block;width:100%;height:100%}.tk-raf .tk-cb{margin:8px 12px 0}
+.tk-raf small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tk-kapak .kp{flex:none;width:250px;aspect-ratio:16/10;border-radius:12px;overflow:hidden}
+.tk-mb{margin-bottom:12px}.tk-mb h3{margin:12px 0 0;font-size:21px}.tk-mb small{display:block;font-weight:400;color:var(--muted);font-size:15px}
+.tk-met.krt{padding:0;border:0;background:none}
+.tk-met.siir .t{font-size:calc(19px*var(--pt,1))}
+#tkPro{position:fixed;inset:0;z-index:9500;max-width:none;margin:0;padding:16px;display:grid;place-items:center;background:#0009}
+#tkPro form{width:min(430px,100%);padding:19px;border-radius:18px;border:1px solid var(--cz);background:var(--panel);color:var(--ink);box-shadow:0 18px 50px #0008}
+#tkPro h3{margin-bottom:8px}#tkPro p{margin-bottom:8px}#tkPro small{color:var(--muted);font-size:14px}
+#tkPro input{width:100%;padding:11px 13px;margin-top:4px;border-radius:12px;border:1px solid var(--cz);background:var(--kt);color:inherit;font:inherit}
+@media(max-width:600px){.tk-kapak .kp{display:block;width:100%;margin-bottom:11px}}
+.tk .tk-met.krt p,.tk-met.krt .t{hyphens:none;text-align:start!important}.krt .tk-st{position:relative}.krt .tk-st .u:has(.k:empty){position:absolute;right:10px;top:8px;margin:0}.krt .tk-st:has(.k:empty) .t{padding-right:42px}
+@media(max-width:600px){#page-edebiyat .tk-lv button{font-size:12.5px}#page-edebiyat .tk-lv button:nth-child(2){flex-grow:1.55}}
+.tk-met.krt .tk-c .t{text-align:start!important}.tk-met.krt .u:has(.k:empty){float:right;margin:0 0 4px 10px}
+#tkPro input{background:var(--kt)!important;color:var(--ink)!important}
+@media(max-width:420px){#page-edebiyat .tk-lv button{font-size:12px;padding:7px 1px}#page-edebiyat .tk-lv button:nth-child(2){flex-grow:1.7}}

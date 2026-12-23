@@ -171,59 +171,6 @@
    }
   }
  ],
- "seviyeler": [
-  {
-   "k": "A0",
-   "ad": "İlk adım",
-   "hazir": true,
-   "metin": [
-    "o1",
-    "o2",
-    "o3",
-    "o4",
-    "d1",
-    "d2"
-   ]
-  },
-  {
-   "k": "A1",
-   "ad": "Başlangıç",
-   "hazir": true,
-   "metin": [
-    "o1",
-    "o2",
-    "o3",
-    "o4",
-    "d1",
-    "d2"
-   ]
-  },
-  {
-   "k": "A2",
-   "ad": "Temel",
-   "hazir": false
-  },
-  {
-   "k": "B1",
-   "ad": "Orta altı",
-   "hazir": false
-  },
-  {
-   "k": "B2",
-   "ad": "Orta üstü",
-   "hazir": false
-  },
-  {
-   "k": "C1",
-   "ad": "İleri",
-   "hazir": false
-  },
-  {
-   "k": "C2",
-   "ad": "Ustalık",
-   "hazir": false
-  }
- ],
  "siniflar": [
   {
    "k": "hazirlik",
@@ -690,9 +637,236 @@
  "not": "Buradaki konu anlatımları, metinler ve sorular bu uygulama için özgün olarak yazıldı; ders kitabından alıntı değildir. Yalnızca telif süresi dolmuş klasik eserlerden (şairi ya da eseri belirtilen) kısa bölümler kullanıldı.",
  "sozluk": [
   "a0",
-  "a1"
+  "a1",
+  "k-a0"
  ],
  "kural": [
   "a0"
+ ],
+ "metinler": [
+  [
+   "hazirlik",
+   0,
+   0,
+   "Defterin İlk Sayfası",
+   "Şiir",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   0,
+   1,
+   "Ustanın Kalemi",
+   "Anı",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   0,
+   2,
+   "Kelimelerle Resim Yapmak",
+   "Söyleşi",
+   "dinleme"
+  ],
+  [
+   "hazirlik",
+   1,
+   0,
+   "Yarım Kalan Cümle",
+   "Tiyatro",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   1,
+   1,
+   "Taşın Hatırladığı Şehir",
+   "Gezi yazısı",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   1,
+   2,
+   "Bir Söz Söyle",
+   "Şiir",
+   "dinleme"
+  ],
+  [
+   "hazirlik",
+   2,
+   0,
+   "Çantadaki Şemsiye",
+   "Hikâye",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   2,
+   1,
+   "Kitabın Kenarına Yazmak",
+   "Deneme",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   2,
+   2,
+   "Okur",
+   "Ara metin: Şiir",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   2,
+   3,
+   "Kâğıdın Yolculuğu",
+   "Belgesel",
+   "dinleme"
+  ],
+  [
+   "hazirlik",
+   3,
+   0,
+   "Saatçinin Çırağı – Birinci Bölüm",
+   "Roman bölümü",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   3,
+   1,
+   "Sıradaki Lütfen",
+   "Fıkra (köşe yazısı)",
+   "okuma"
+  ],
+  [
+   "hazirlik",
+   3,
+   2,
+   "2073'teki Arkadaşıma",
+   "Mektup",
+   "dinleme"
+  ],
+  [
+   "9",
+   0,
+   0,
+   "Pencere",
+   "Şiir",
+   "okuma"
+  ],
+  [
+   "9",
+   0,
+   1,
+   "Kelimenin Ağırlığı",
+   "Deneme",
+   "okuma"
+  ],
+  [
+   "9",
+   0,
+   2,
+   "Bir Şairle On Dakika",
+   "Mülakat",
+   "dinleme"
+  ],
+  [
+   "9",
+   1,
+   0,
+   "Terazi",
+   "Hikâye",
+   "okuma"
+  ],
+  [
+   "9",
+   1,
+   1,
+   "Sınıfın En Kısa Konuşması",
+   "Anı",
+   "okuma"
+  ],
+  [
+   "9",
+   1,
+   2,
+   "İstiklal Marşı (ilk iki kıta) – Mehmet Âkif Ersoy",
+   "Ara metin: Şiir",
+   "okuma"
+  ],
+  [
+   "9",
+   1,
+   3,
+   "Aradığım",
+   "Şiir",
+   "dinleme"
+  ],
+  [
+   "9",
+   2,
+   0,
+   "Taş Köprü",
+   "Hikâye",
+   "okuma"
+  ],
+  [
+   "9",
+   2,
+   1,
+   "Suyun Kıyısında Bir Şehir: Amasya",
+   "Gezi yazısı",
+   "okuma"
+  ],
+  [
+   "9",
+   2,
+   2,
+   "Bana Seni Gerek Seni (ilk iki dörtlük) – Yunus Emre",
+   "Ara metin: Şiir",
+   "okuma"
+  ],
+  [
+   "9",
+   2,
+   3,
+   "İlmek İlmek Anadolu",
+   "Belgesel",
+   "dinleme"
+  ],
+  [
+   "9",
+   3,
+   0,
+   "Rüzgârın Defteri – Üçüncü Bölüm",
+   "Roman bölümü",
+   "okuma"
+  ],
+  [
+   "9",
+   3,
+   1,
+   "Peron",
+   "Ara metin: Tiyatro",
+   "okuma"
+  ],
+  [
+   "9",
+   3,
+   2,
+   "“Rüzgârın Defteri”nde Söyleyiş",
+   "Eleştiri",
+   "okuma"
+  ],
+  [
+   "9",
+   3,
+   3,
+   "Kendi Sesimle",
+   "Otobiyografi",
+   "dinleme"
+  ]
  ]
 }
