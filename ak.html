@@ -1799,7 +1799,7 @@ if(c('#ka'))return kplay(0,1);
 if(c('#kd')){const i=S.kr.indexOf(sr.n);i<0?S.kr.push(sr.n):S.kr.splice(i,1);sv();return $('#kd').textContent=i<0?'✓ Okudum':'Okudum olarak işaretle'}
 if(x=c('[data-f]')){S.kf=Math.min(3.4,Math.max(1.3,(S.kf||2.4)+ +x.dataset.f));M.style.setProperty('--kf',S.kf+'rem');return sv()}
 
-if(x=c('.w'))return sheet(x.textContent,+c('.ln').id.slice(1),[...c('.ln').querySelectorAll('.w')].indexOf(x));
+if(x=c('.w'))return sheet(x.textContent,+c('.ln').id.slice(1));
 if(x=c('[data-lv]')){F.lv=x.dataset.lv;document.querySelectorAll('[data-lv]').forEach(b=>b.classList.toggle('on',b==x));return ls()}
 if(x=c('[data-go]'))return go(x.dataset.go,x.dataset.a);
 
@@ -2611,21 +2611,20 @@ var lastV=null;setInterval(function(){var x=document.querySelector('.trx[data-pr
 #tx .w{cursor:pointer}
 #sh .ash{margin:8px 0 2px;color:var(--mu);line-height:1.7}#sh .ash .ar{font-size:1.45rem;color:var(--tx);vertical-align:-3px}
 </style><script id=wSoz>(function(){
-/* sozluk (soz.json): l = asil hal/anlam/tur, m+a = her metinde her kelimenin O CUMLEDEKI anlami. Yuklenmezse eski look() calisir */
+/* asil anlam sozlugu (soz.json): metindeki her bicim -> asil hali, asil anlami, turu. Yuklenmezse eski look() calisir */
 let Z=null,YK=null;const H=/[\u064B-\u0652\u0670\u0640]/g,TM=/[،؟.!?,:؛«»"“”()…]/g;
 const sr=w=>w.replace(/[\u064B-\u0652]+/g,m=>[...m].sort((a,b)=>(a=='\u0651'?-1:b=='\u0651'?1:a<b?-1:1)).join(''));
-const yk=()=>YK||(YK=fetch('soz.json?v=b4d0ce98').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{const f=new Map(),a=d.l.split('\n').map((x,i)=>{const q=x.split('|');q[3].split(' ').forEach(b=>b&&f.set(b,i));return[q[1],d.t[q[2]],q[0]]});Z={a,f,h:d.h,c:d.a.split('\n'),m:d.m}}).catch(()=>{YK=null}));
+const yk=()=>YK||(YK=fetch('soz.json?v=49c7660f').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{const f=new Map(),a=d.l.split('\n').map((x,i)=>{const q=x.split('|');q[3].split(' ').forEach(b=>b&&f.set(b,i));return[q[1],d.t[q[2]],q[0]]});Z={a,f,h:d.h}}).catch(()=>{YK=null}));
 const bul=w=>{if(!Z)return null;const t=w.replace(TM,'').replace(/ٱ/g,'ا').replace(/ـ/g,''),b=t.replace(H,'');let i=Z.h[sr(t)];if(i===undefined)i=Z.f.get(b);return i===undefined?null:Z.a[i]};
-/* i. satir n. kelime: cumledeki anlam */
-const bs=(d,w,i,n)=>{const x=bul(w);if(!x||!(n>=0))return x;const m=d&&Z.m[d.id];if(!m)return x;const q=(m.split(';')[i]||'').split(',')[n],a=q&&Z.c[parseInt(q,36)];return a?[a,x[1],x[2]]:x};
 const bk=x=>x[2].replace(H,'');
-const tw0=tWords;tWords=function(d){if(!Z)return tw0(d);const g=new Set(),r=[];d.L.forEach((l,i)=>l[1].split(/\s+/).filter(Boolean).forEach((w,n)=>{const c=cl(w),x=c&&bs(d,w,i,n);if(!x||g.has(x[2]+x[0]))return;g.add(x[2]+x[0]);r.push({w:c,tr:x[0],tp:x[1],key:bk(x),i,b:x[2]})}));return r};
+const tw0=tWords;tWords=function(d){if(!Z)return tw0(d);const g=new Set(),r=[];d.L.forEach((l,i)=>l[1].split(/\s+/).forEach(w=>{const c=cl(w),x=c&&bul(w);if(!x||g.has(x[2]+x[0]))return;g.add(x[2]+x[0]);r.push({w:c,tr:x[0],tp:x[1],key:bk(x),i,b:x[2]})}));return r};
 const tp0=tTop;tTop=function(d){const r=tp0(d);r.forEach(w=>{if(w.b)w.raw=w.b});return r};
-const sh0=sheet;sheet=function(w,i,n){const x=bs(cur,w,i,n);if(!x){if(Z)return sh0(w,i);const c=cur,am=autoMean;autoMean=()=>new Promise(()=>{});sh0(w,i);autoMean=am;const m=W;yk().then(()=>{if(cur!==c||W!==m||!$('#sh').classList.contains('on'))return;if(bul(w))sheet(w,i,n);else sh0(w,i)});return}
- sh0(w,i);W.k=bk(x);W.g=[x[0],x[1],W.k];W.b=x[2];
+const sh0=sheet;sheet=function(w,i){const x=bul(w);if(!x){if(Z)return sh0(w,i);const c=cur,am=autoMean;autoMean=()=>new Promise(()=>{});sh0(w,i);autoMean=am;const m=W;yk().then(()=>{if(cur!==c||W!==m||!$('#sh').classList.contains('on'))return;if(bul(w))sheet(w,i);else sh0(w,i)});return}
+ const e=look(w),ow=x[1]=='özel ad'||/zamir|edat|bağlaç|soru/.test(x[1]);sh0(w,i);W.k=bk(x);W.g=[x[0],x[1],W.k];W.b=x[2];
  const s=$('#sh'),h=s.querySelector('h3');h.id='';h.className='';h.textContent=x[0];let t=s.querySelector('.tp');if(!t){t=document.createElement('span');t.className='tp';h.after(t)}t.textContent=x[1];
  const ay=x[2].replace(H,'')==w.replace(TM,'').replace(H,'');let m='';
  if(!ay&&x[1]!='özel ad')m+='<div>Asıl hâli: <b class=ar dir=rtl lang=ar>'+x[2]+'</b></div>';
+ const sz=v=>v.toLowerCase().split(/[ ,]+/).sort().join();if(e&&!ow&&!ay&&!sz(e[0]).split(',').every(v=>sz(x[0]).split(',').includes(v)))m+='<div>Bu metinde: '+e[0]+'</div>';
  if(m)t.insertAdjacentHTML('afterend','<div class=ash>'+m+'</div>');
  const b=s.querySelector('#ad');if(b)b.hidden=false};
 /* Kelime Bankasi'na eskiden otomatik ceviriyle kaydedilen kelimeleri asil anlamla duzelt */
