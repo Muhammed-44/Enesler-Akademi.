@@ -1,0 +1,138 @@
+#A0
+ev|içinde yaşadığımız yapı|Bizim ev iki katlı.||oda,çatı,kapı,aile
+su|içtiğimiz renksiz sıvı|Bir bardak su içtim.||içmek,bardak,deniz,sıvı
+kitap|okunan, sayfalardan oluşan eser|Bu kitap çok güzel.||okumak,sayfa,yazar,kütüphane
+okul|ders gördüğümüz yer|Okul sabah sekizde açılır.||öğrenci,öğretmen,ders,sınıf
+anne|çocuğu olan kadın|Annem yemek yapıyor.||baba,kadın,çocuk,aile
+ekmek|undan yapılan, fırında pişen yiyecek|Fırından sıcak ekmek aldık.||fırın,un,buğday,dilim
+kapı|girip çıktığımız, açılıp kapanan yer|Lütfen kapıyı kapat.||açmak,kapatmak,anahtar,giriş
+kedi|miyavlayan küçük ev hayvanı|Kedi koltukta uyuyor.||miyav,fare,hayvan,köpek
+masa|üzerinde yemek yenen ya da ders çalışılan eşya|Kalem masanın üstünde.||sandalye,yemek,tahta,ders
+kalem|yazı yazmaya yarayan araç|Kalemim çantamda.||yazmak,silgi,defter,kurşun
+elma|kırmızı, yeşil ya da sarı renkli meyve|Her gün bir elma yerim.||meyve,kırmızı,ağaç,armut
+süt|inekten elde edilen beyaz içecek|Çocuk süt içiyor.||inek,beyaz,peynir,içmek
+gün|yirmi dört saatlik süre|Bugün güzel bir gün.||saat,hafta,gece,takvim
+gece|güneşin batmasından doğmasına kadar geçen süre|Gece yıldızlar görünür.||karanlık,uyku,ay,gündüz
+sıcak|ısısı yüksek olan|Çay çok sıcak.||soğuk,ateş,yaz,yanmak
+büyük|boyutu çok olan, küçük olmayan|Büyük bir bahçemiz var.||küçük,kocaman,boy,dev
+arkadaş|birlikte vakit geçirilen, sevilen kişi|Arkadaşım bize geldi.||dost,oyun,sevmek,sınıf
+çanta|içinde eşya taşınan araç|Çantam çok ağır.||okul,taşımak,sırt,eşya
+yemek|karın doyurmak için yenen şey|Yemek hazır, buyurun.||tabak,kaşık,aç,mutfak
+güneş|dünyayı ısıtan ve aydınlatan yıldız|Güneş doğudan doğar.||sıcak,ışık,gökyüzü,yıldız
+araba|yolda giden dört tekerlekli taşıt|Babam arabayı yıkıyor.||teker,yol,sürmek,benzin
+çiçek|bitkilerin renkli ve güzel kokulu bölümü|Anneme çiçek aldım.||koku,gül,bahçe,vazo
+#A1
+komşu|yakın evlerde oturan kişi|Komşumuz bize börek getirdi.||apartman,yan,ev,kapı
+hastane|hastaların tedavi edildiği yer|Dedem hastanede yatıyor.||doktor,hasta,hemşire,ilaç
+bilet|yolculuk ya da gösteri için alınan kâğıt|Otobüs bileti aldık.||sinema,otobüs,yolculuk,almak
+kahvaltı|sabah yenen öğün|Kahvaltıda zeytin yedik.||sabah,çay,peynir,yumurta
+pazar|sebze ve meyvenin açıkta satıldığı yer|Pazardan domates aldım.||satmak,meyve,sebze,tezgâh
+yağmur|buluttan düşen su damlaları|Yağmur yağınca ıslandık.||bulut,şemsiye,ıslak,damla
+kütüphane|kitapların okunduğu ve ödünç alındığı yer|Kütüphanede sessiz olalım.||kitap,okumak,raf,sessiz
+doktor|hastaları iyileştiren kişi|Doktor ilaç yazdı.||hasta,ilaç,hastane,muayene
+mevsim|yılın dört bölümünden her biri|En sevdiğim mevsim ilkbahar.||yaz,kış,bahar,dört
+köprü|suyun ya da yolun iki yanını birleştiren yapı|Köprüden denize baktık.||deniz,geçmek,ırmak,boğaz
+misafir|ziyarete gelen kişi|Akşam misafir gelecek.||ev,ziyaret,ikram,konuk
+hediye|birine sevgiyle verilen şey|Kardeşime hediye aldım.||doğum günü,paket,vermek,armağan
+yorgun|çok çalışınca dinlenmeye ihtiyaç duyan|Bugün çok yorgunum.||dinlenmek,uyku,çalışmak,bitkin
+ucuz|fiyatı az olan|Bu ayakkabı daha ucuz.||pahalı,para,fiyat,indirim
+temiz|kiri olmayan|Ellerin temiz mi?||kirli,yıkamak,sabun,su
+sokak|evlerin arasındaki dar yol|Çocuklar sokakta oynuyor.||cadde,yol,ev,mahalle
+şemsiye|yağmurdan korunmak için açılan eşya|Şemsiyeni unutma.||yağmur,ıslanmak,açmak,güneş
+aşçı|işi yemek pişirmek olan kişi|Aşçı güzel bir çorba yaptı.||yemek,mutfak,pişirmek,lokanta
+bahçe|çiçek ve ağaç yetiştirilen yer|Bahçede güller açtı.||çiçek,ağaç,ev,toprak
+mektup|birine yazıp gönderilen yazı|Dedeme mektup yazdım.||zarf,pul,postacı,yazmak
+anahtar|kilidi açan küçük araç|Anahtarı kapıda unuttum.||kilit,kapı,açmak,çilingir
+sessiz|gürültü yapmayan|Kütüphane çok sessiz.||gürültü,ses,konuşmak,sakin
+#A2
+alışkanlık|sürekli yapa yapa edinilen davranış|Erken kalkmak iyi bir alışkanlıktır.||her gün,davranış,tekrar,sigara
+randevu|önceden belirlenen buluşma zamanı|Dişçiden randevu aldım.||doktor,saat,buluşmak,berber
+tarif|bir şeyin nasıl yapıldığını anlatma|Bana kek tarifini verir misin?||yemek,anlatmak,yol,malzeme
+gurur|kendisiyle ya da başkasıyla övünme duygusu|Öğretmenimiz bizimle gurur duydu.||övünmek,duygu,başarı,kibir
+sabırlı|beklemeyi ve dayanmayı bilen|Öğretmen çok sabırlı biriydi.||beklemek,dayanmak,acele,sakin
+tasarruf|gereksiz harcamadan kaçınma|Su tasarrufu yapmalıyız.||para,biriktirmek,harcamak,israf
+gelenek|kuşaktan kuşağa aktarılan âdet|Bayramda el öpmek bir gelenektir.||âdet,eski,kuşak,bayram
+çözüm|bir sorunu ortadan kaldıran yol|Birlikte bir çözüm bulduk.||sorun,problem,bulmak,soru
+deneyim|yaşayarak kazanılan bilgi|Bu işte on yıllık deneyimi var.||tecrübe,yaşamak,bilgi,iş
+kalabalık|çok sayıda insanın bir arada olması|Meydan çok kalabalıktı.||insan,çok,meydan,tenha
+cömert|elindekini paylaşmayı seven|Dedem çok cömert bir insandı.||cimri,vermek,paylaşmak,para
+manzara|bakınca göze hoş gelen görünüm|Tepeden manzara harikaydı.||görmek,deniz,fotoğraf,bakmak
+geri dönüşüm|atıkların yeniden kullanılır hâle getirilmesi|Cam şişeyi geri dönüşüm kutusuna attım.||çöp,atık,plastik,kutu
+gönüllü|karşılık beklemeden iş yapan|Gönüllüler ağaç dikti.||yardım,karşılık,para,istemek
+tartışma|farklı görüşleri karşılıklı savunma|Sınıfta güzel bir tartışma oldu.||kavga,görüş,konuşmak,fikir
+özür|yapılan hata için bağışlanma dileme|Geç kaldığı için özür diledi.||hata,dilemek,affetmek,pişman
+merak|bir şeyi öğrenme isteği|Merakı onu bilim insanı yaptı.||öğrenmek,soru,istek,bilmek
+fırsat|bir işi yapmak için uygun zaman|Bu iyi bir fırsat, kaçırma.||kaçırmak,şans,uygun,indirim
+dayanışma|insanların birbirine destek olması|Depremde büyük bir dayanışma gördük.||yardım,birlik,destek,beraber
+üretmek|emekle yeni bir şey ortaya çıkarmak|Çiftçiler buğday üretir.||yapmak,fabrika,tüketmek,çiftçi
+kararsız|ne yapacağına bir türlü karar veremeyen|İki renk arasında kararsız kaldım.||seçmek,karar,ikilem,emin
+hatıra|geçmişten akılda kalan olay|Köydeki hatıralarımı yazdım.||anı,geçmiş,hatırlamak,fotoğraf
+#B1
+önyargı|bir şeyi tanımadan verilen olumsuz hüküm|Onu tanıyınca önyargım kayboldu.||tanımak,karar,peşin,olumsuz
+empati|kendini başkasının yerine koyabilme|Empati kurmak kavgaları azaltır.||yerine koymak,anlamak,duygu,başkası
+verimli|emeğin karşılığını bol veren|Bugün verimli bir çalışma yaptık.||toprak,ürün,çalışmak,bol
+sürdürülebilir|gelecekte de devam edebilecek nitelikte|Sürdürülebilir tarım toprağı korur.||devam,gelecek,çevre,kalıcı
+iletişim|duygu ve düşüncenin karşılıklı aktarılması|İyi iletişim dinlemekle başlar.||konuşmak,telefon,mesaj,dinlemek
+sorumluluk|üstlenilen işin sonucunu kabul etme|Kendi hatasının sorumluluğunu aldı.||görev,üstlenmek,ödev,hesap
+kanıt|bir şeyin doğruluğunu gösteren belge|İddiasını kanıtla destekledi.||delil,ispat,mahkeme,belge
+özgün|benzeri olmayan, kendine has|Ressamın özgün bir tarzı var.||orijinal,taklit,benzersiz,farklı
+ihmal|gereken ilgiyi göstermeme|Dişlerini ihmal etme.||ilgi,unutmak,önemsemek,bakmak
+hoşgörü|farklı olanı anlayışla karşılama|Mevlânâ hoşgörüyü öğütler.||anlayış,saygı,affetmek,farklı
+çaba|bir amaca ulaşmak için harcanan emek|Bu başarı büyük çaba istedi.||emek,uğraşmak,çalışmak,gayret
+eleştiri|bir eserin iyi ve kötü yanlarını değerlendirme|Yapıcı eleştiri insanı geliştirir.||yorum,kötü,değerlendirmek,film
+kuraklık|uzun süre yağış olmaması|Kuraklık yüzünden ürün az oldu.||yağmur,su,çöl,toprak
+esinlenmek|bir şeyden etkilenip yeni fikir bulmak|Şair doğadan esinlendi.||ilham,etkilenmek,şair,fikir
+alçakgönüllü|büyüklük taslamayan|Ünlü olsa da alçakgönüllü kaldı.||kibir,mütevazı,övünmek,büyüklük
+istikrar|kararlı biçimde aynı düzende sürme|Başarının sırrı istikrardır.||düzen,devam,kararlı,denge
+ayrıcalık|başkalarına tanınmayan özel hak|Hiç kimseye ayrıcalık tanınmadı.||hak,özel,eşit,fark
+görenek|görülüp yapılagelen toplum alışkanlığı|Köyün göreneklerine uyduk.||gelenek,âdet,toplum,eski
+şüphe|bir şeyin doğruluğundan emin olamama|Sözlerinden şüphe ettim.||emin,kuşku,inanmak,polis
+yankı|sesin çarpıp geri dönmesi|Mağarada sesimiz yankı yaptı.||ses,dağ,mağara,tekrar
+uzlaşmak|karşılıklı ödün vererek anlaşmak|İki taraf sonunda uzlaştı.||anlaşmak,barış,ödün,kavga
+birikim|zamanla toplanan bilgi ya da para|Kültür birikimi çok geniş.||para,toplamak,bilgi,banka
+#B2
+çelişki|birbirini tutmayan iki durum|İfadelerinde bir çelişki vardı.||zıt,tutarsız,karşıt,yalan
+öngörü|olacakları önceden sezebilme|Öngörüsü sayesinde kriz atlatıldı.||tahmin,gelecek,önceden,sezmek
+somut|duyularla algılanabilen|Bize somut bir örnek ver.||soyut,dokunmak,görmek,madde
+tutarlı|sözleri ve davranışları birbirine uyan|Tutarlı bir açıklama yaptı.||çelişki,uymak,mantık,söz
+kavramak|bir konuyu tam olarak anlamak|Konuyu sonunda kavradım.||anlamak,tutmak,öğrenmek,el
+ayrıntı|bir bütünün küçük parçası, detay|Ayrıntılara dikkat eden bir ressamdı.||detay,küçük,dikkat,bütün
+sezgi|akıl yürütmeden, içten gelen kavrayış|Sezgilerine güvendi.||his,altıncı,duygu,içgüdü
+irade|karar verip uygulama gücü|İradesi sayesinde sigarayı bıraktı.||güç,karar,istemek,bırakmak
+adanmışlık|kendini bütünüyle bir işe verme|Öğretmenliği adanmışlıkla yaptı.||fedakârlık,iş,bağlılık,kendini vermek
+kısır döngü|sonuç vermeden sürekli başa dönen durum|Borç bir kısır döngüye dönüştü.||tekrar,sonuç,başa dönmek,çıkmaz
+eşik|bir şeyin başladığı sınır|Yeni bir çağın eşiğindeyiz.||kapı,sınır,giriş,basamak
+çağrışım|bir şeyin akla başka bir şeyi getirmesi|Bu koku çocukluğumu çağrıştırıyor.||akla gelmek,hatırlatmak,kelime,koku
+yozlaşmak|özündeki iyi nitelikleri yitirmek|Dilin yozlaşması herkesi üzer.||bozulmak,kötü,değer,kültür
+tahammül|zor bir duruma katlanma|Gürültüye tahammülüm kalmadı.||sabır,dayanmak,katlanmak,zor
+nesnel|kişisel duygulara bağlı olmayan|Gazeteci nesnel olmalıdır.||öznel,tarafsız,duygu,kişisel
+dönüm noktası|gidişi değiştiren önemli an|Bu burs hayatının dönüm noktasıydı.||değişmek,önemli,hayat,an
+vurgu|bir sözü daha güçlü söyleyerek öne çıkarma|Konuşmasında eğitime vurgu yaptı.||ses,önem,hece,söylemek
+yetkin|işinde üst düzey bilgi ve beceri sahibi|Alanında yetkin bir mühendis.||usta,uzman,bilgi,beceri
+özveri|başkası için kendi çıkarından vazgeçme|Annelerin özverisi ölçülemez.||fedakâr,çıkar,vazgeçmek,anne
+belirsizlik|sonucun açıkça bilinmemesi|Belirsizlik insanı kaygılandırır.||net,bilmek,açık,gelecek
+ivme|hızın artması, hareketlenme|Çalışmalar son ayda ivme kazandı.||hız,artmak,fizik,kazanmak
+kuşatmak|çevresini sarmak|Ordu kaleyi kuşattı.||kale,sarmak,ordu,çevre
+#C1
+münzevi|toplumdan uzak, tek başına yaşayan|Yaşlı yazar münzevi bir hayat sürdü.||yalnız,inziva,toplum,uzak
+müphem|açık ve kesin olmayan, belirsiz|Cevabı müphem kaldı.||belirsiz,açık,net,kapalı
+ihtiyat|ileriyi düşünerek ölçülü davranma|Bu habere ihtiyatla yaklaştım.||tedbir,önlem,dikkat,yedek
+hasbihâl|dostça karşılıklı konuşma|Eski dostlarla hasbihâl ettik.||sohbet,konuşmak,dost,dertleşmek
+tezat|birbirine karşıt olma|Sözüyle işi tezat içindeydi.||zıt,karşıt,çelişki,sanat
+mütereddit|karar vermekte duraksayan|Mütereddit adımlarla ilerledi.||kararsız,duraksamak,şüphe,emin
+feraset|çabuk ve doğru kavrama yeteneği|Ferasetiyle tehlikeyi sezdi.||anlayış,sezmek,zekâ,kavramak
+kadirşinas|iyiliğin değerini bilen|Kadirşinas öğrencisi onu unutmadı.||değer,iyilik,vefa,bilmek
+nüans|ince fark|İki kelime arasında bir nüans var.||fark,ince,ayrıntı,renk
+yadsımak|bir gerçeği inkâr etmek|Emeğini kimse yadsıyamaz.||inkâr,reddetmek,kabul,gerçek
+meziyet|kişiyi değerli kılan üstün özellik|En büyük meziyeti dürüstlüğüydü.||özellik,üstün,yetenek,değer
+telkin|bir düşünceyi aşılama|Annesi ona hep umut telkin etti.||aşılamak,öğüt,düşünce,söylemek
+imtina|bir işi yapmaktan çekinme|Yorum yapmaktan imtina etti.||kaçınmak,çekinmek,yapmak,istemek
+vakur|ağırbaşlı ve saygın duruşlu|Haberi vakur bir tavırla karşıladı.||ağırbaşlı,ciddi,onur,saygı
+mukayese|iki şeyi karşılaştırma|İki eseri mukayese etti.||karşılaştırmak,benzer,fark,ölçmek
+teferruat|ayrıntılar bütünü|Teferruatta boğulmayalım.||ayrıntı,detay,boğulmak,küçük
+kifayetsiz|yeterli olmayan|Kelimeler kifayetsiz kaldı.||yeterli,az,kelime,eksik
+müsamaha|kusurları hoş görme|Bu hataya müsamaha gösterilmez.||hoşgörü,affetmek,göz yummak,hata
+tahayyül|zihinde canlandırma|Geleceği tahayyül etmek zordu.||hayal,zihin,canlandırmak,düşünmek
+içselleştirmek|bir değeri kendine mal edip benimsemek|Kuralları içselleştirdi.||benimsemek,değer,kabul,kural
+basiret|gerçekleri derinden görebilme|Basiretli yöneticiler acele etmez.||görmek,sezgi,ileri,akıl
+şiar|kendine ilke edinilen söz ya da tutum|Dürüstlüğü şiar edindi.||ilke,slogan,edinmek,kural

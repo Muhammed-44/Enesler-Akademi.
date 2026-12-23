@@ -1,0 +1,126 @@
+#A0
+house|ev|This is my house.|Bu benim evim.|oda,çatı,aile,kapı
+water|su|I drink water.|Su içerim.|içmek,bardak,deniz,sıvı
+book|kitap|The book is on the table.|Kitap masanın üstünde.|okumak,sayfa,yazar,kütüphane
+school|okul|We go to school.|Okula gideriz.|ders,öğrenci,öğretmen,sınıf
+mother|anne|My mother is a teacher.|Annem öğretmendir.|baba,kadın,çocuk,aile
+bread|ekmek|I eat bread and cheese.|Ekmek ve peynir yerim.|fırın,un,buğday,dilim
+door|kapı|Please open the door.|Lütfen kapıyı aç.|açmak,anahtar,giriş,kilit
+cat|kedi|The cat is white.|Kedi beyazdır.|miyav,fare,köpek,hayvan
+apple|elma|This apple is red.|Bu elma kırmızı.|meyve,kırmızı,ağaç,armut
+milk|süt|The baby drinks milk.|Bebek süt içer.|inek,beyaz,peynir,içmek
+friend|arkadaş|Ali is my friend.|Ali benim arkadaşım.|dost,oyun,sevmek,kardeş
+night|gece|Good night, father.|İyi geceler baba.|karanlık,uyku,ay,gündüz
+sun|güneş|The sun is hot.|Güneş sıcaktır.|sıcak,ışık,yıldız,gökyüzü
+car|araba|My father has a car.|Babamın arabası var.|teker,yol,sürmek,benzin
+flower|çiçek|She likes flowers.|O, çiçekleri sever.|koku,gül,bahçe,vazo
+bird|kuş|The bird can fly.|Kuş uçabilir.|uçmak,kanat,yuva,ötmek
+pen|tükenmez kalem|I write with a pen.|Kalemle yazarım.|yazmak,defter,mürekkep,silgi
+big|büyük|We have a big garden.|Büyük bir bahçemiz var.|küçük,kocaman,boy,dev
+cold|soğuk|The water is cold.|Su soğuk.|sıcak,kış,buz,üşümek
+table|masa|The table is new.|Masa yeni.|sandalye,yemek,tahta,ders
+#A1
+kitchen|mutfak|She is cooking in the kitchen.|O, mutfakta yemek pişiriyor.|yemek,pişirmek,ocak,buzdolabı
+breakfast|kahvaltı|We have breakfast at eight.|Saat sekizde kahvaltı yaparız.|sabah,çay,peynir,yumurta
+weather|hava durumu|The weather is nice today.|Bugün hava güzel.|yağmur,güneş,bulut,sıcak
+neighbour|komşu|Our neighbour is very kind.|Komşumuz çok nazik.|apartman,ev,yan,kapı
+hospital|hastane|The hospital is near the station.|Hastane istasyona yakın.|doktor,hasta,ilaç,hemşire
+ticket|bilet|I bought two tickets.|İki bilet aldım.|sinema,otobüs,yolculuk,para
+tired|yorgun|He is tired after work.|İşten sonra yorgundur.|uyku,dinlenmek,çalışmak,enerji
+cheap|ucuz|These shoes are cheap.|Bu ayakkabılar ucuz.|pahalı,para,fiyat,indirim
+bridge|köprü|We walked across the bridge.|Köprüden yürüyerek geçtik.|deniz,ırmak,geçmek,boğaz
+umbrella|şemsiye|Take your umbrella.|Şemsiyeni al.|yağmur,ıslanmak,açmak,güneş
+letter|mektup|She wrote a letter to her friend.|Arkadaşına mektup yazdı.|zarf,pul,postacı,yazmak
+garden|bahçe|There are roses in the garden.|Bahçede güller var.|çiçek,ağaç,ev,toprak
+market|pazar yeri|They sell fruit at the market.|Pazarda meyve satarlar.|satmak,meyve,sebze,alışveriş
+holiday|tatil|We went to the sea on holiday.|Tatilde denize gittik.|deniz,otel,yaz,dinlenmek
+clean|temiz|My room is clean.|Odam temiz.|kirli,yıkamak,sabun,su
+early|erken|I get up early.|Erken kalkarım.|geç,sabah,saat,kalkmak
+hungry|aç, karnı acıkmış|The children are hungry.|Çocuklar aç.|yemek,tok,karın,mide
+doctor|doktor|The doctor helped my grandfather.|Doktor dedeme yardım etti.|hasta,ilaç,hastane,muayene
+season|mevsim|Spring is my favourite season.|En sevdiğim mevsim ilkbahardır.|yaz,kış,bahar,dört
+gift|hediye|This gift is for you.|Bu hediye senin için.|paket,doğum günü,vermek,armağan
+#A2
+journey|yolculuk|The journey took five hours.|Yolculuk beş saat sürdü.|gitmek,bilet,araba,gezi
+habit|alışkanlık|Reading is a good habit.|Okumak iyi bir alışkanlıktır.|her gün,tekrar,davranış,sigara
+appointment|randevu|I have an appointment with the dentist.|Dişçiyle randevum var.|doktor,saat,buluşmak,berber
+recipe|yemek tarifi|This is my grandmother's recipe.|Bu, büyükannemin tarifi.|yemek,malzeme,pişirmek,mutfak
+crowded|kalabalık|The bus was crowded.|Otobüs kalabalıktı.|insan,çok,dolu,boş
+borrow|ödünç almak|Can I borrow your pen?|Kalemini ödünç alabilir miyim?|vermek,geri,kütüphane,para
+explain|açıklamak|The teacher explained the lesson.|Öğretmen dersi açıkladı.|anlatmak,öğretmen,söylemek,anlamak
+forget|unutmak|Don't forget your keys.|Anahtarlarını unutma.|hatırlamak,akıl,anahtar,hafıza
+patient|sabırlı|Be patient, please.|Lütfen sabırlı ol.|beklemek,acele,dayanmak,sakin
+dangerous|tehlikeli|This road is dangerous.|Bu yol tehlikeli.|güvenli,kaza,dikkat,korkmak
+generous|cömert|My uncle is a generous man.|Amcam cömert bir adamdır.|cimri,vermek,paylaşmak,para
+village|köy|They live in a small village.|Küçük bir köyde yaşıyorlar.|şehir,tarla,inek,küçük
+health|sağlık|Sport is good for your health.|Spor sağlığın için iyidir.|hasta,doktor,spor,beden
+decide|karar vermek|We decided to stay.|Kalmaya karar verdik.|seçmek,düşünmek,kararsız,hâkim
+invite|davet etmek|She invited us to dinner.|Bizi akşam yemeğine davet etti.|çağırmak,düğün,misafir,parti
+quiet|sessiz|The library is quiet.|Kütüphane sessizdir.|gürültü,ses,konuşmak,kütüphane
+solve|çözmek|He solved the problem.|Problemi çözdü.|problem,soru,cevap,matematik
+weight|ağırlık|What is the weight of this box?|Bu kutunun ağırlığı ne kadar?|kilo,tartı,hafif,taşımak
+narrow|dar|The street is very narrow.|Sokak çok dar.|geniş,sokak,sıkışmak,ince
+promise|söz vermek|He promised to help.|Yardım etmeye söz verdi.|tutmak,yemin,söylemek,güven
+#B1
+environment|çevre|We must protect the environment.|Çevreyi korumalıyız.|doğa,kirlilik,korumak,çöp
+responsibility|sorumluluk|It is my responsibility.|Bu benim sorumluluğum.|görev,üstlenmek,ödev,iş
+achieve|başarmak|She achieved her goal.|Hedefine ulaştı.|başarı,hedef,kazanmak,sınav
+avoid|kaçınmak|Avoid making noise.|Gürültü yapmaktan kaçın.|uzak,durmak,yapmak,kaçmak
+opportunity|fırsat|This is a great opportunity.|Bu harika bir fırsat.|şans,kaçırmak,uygun,iş
+improve|geliştirmek|I want to improve my English.|İngilizcemi geliştirmek istiyorum.|ilerlemek,iyi,artırmak,öğrenmek
+evidence|kanıt|There is no evidence.|Hiçbir kanıt yok.|delil,ispat,mahkeme,suç
+tradition|gelenek|It is an old tradition.|Bu eski bir gelenektir.|âdet,eski,bayram,kültür
+curious|meraklı|Children are curious.|Çocuklar meraklıdır.|öğrenmek,soru,bilmek,ilgi
+reduce|azaltmak|We should reduce waste.|İsrafı azaltmalıyız.|az,artırmak,eksiltmek,çok
+reliable|güvenilir|He is a reliable friend.|O, güvenilir bir arkadaştır.|güven,dürüst,emin,sır
+experience|deneyim|She has ten years of experience.|On yıllık deneyimi var.|tecrübe,yaşamak,iş,bilgi
+suggest|önermek|I suggest taking the train.|Trene binmeyi öneririm.|tavsiye,fikir,söylemek,teklif
+influence|etki|Books have a big influence on us.|Kitapların üzerimizde büyük etkisi vardır.|değiştirmek,güç,iz,sonuç
+challenge|zorlu görev|Climbing the mountain was a challenge.|Dağa tırmanmak zorlu bir görevdi.|zor,mücadele,kolay,yarış
+confident|kendine güvenen|She is confident on the stage.|Sahnede kendine güveniyor.|öz güven,çekingen,emin,utanmak
+drought|kuraklık|The drought lasted two years.|Kuraklık iki yıl sürdü.|yağmur,su,çöl,toprak
+volunteer|gönüllü|Volunteers planted trees.|Gönüllüler ağaç dikti.|yardım,para,karşılık,istemek
+compare|karşılaştırmak|Compare the two pictures.|İki resmi karşılaştır.|benzer,fark,iki,kıyas
+honest|dürüst|An honest person tells the truth.|Dürüst insan doğruyu söyler.|yalan,doğru,güven,hile
+#B2
+awareness|farkındalık|The campaign raised awareness.|Kampanya farkındalık oluşturdu.|bilinç,fark etmek,bilmek,dikkat
+sustainable|sürdürülebilir|We need sustainable energy.|Sürdürülebilir enerjiye ihtiyacımız var.|devam,çevre,gelecek,kalıcı
+consequence|sonuç|Every choice has a consequence.|Her seçimin bir sonucu vardır.|neden,sebep,etki,son
+reluctant|isteksiz|He was reluctant to speak.|Konuşmakta isteksizdi.|istemek,gönüllü,heves,zorla
+emphasize|vurgulamak|She emphasized the importance of sleep.|Uykunun önemini vurguladı.|önem,altını çizmek,belirtmek,ses
+prejudice|önyargı|Prejudice comes from ignorance.|Önyargı bilgisizlikten doğar.|tanımak,peşin,karar,olumsuz
+abundant|bol|Fish are abundant in this lake.|Bu gölde balık boldur.|çok,az,bereket,kıt
+conceal|gizlemek|He could not conceal his joy.|Sevincini gizleyemedi.|saklamak,sır,göstermek,örtmek
+thorough|titiz, eksiksiz|They made a thorough search.|Titiz bir arama yaptılar.|dikkat,ayrıntı,tam,özen
+adapt|uyum sağlamak|Animals adapt to their environment.|Hayvanlar çevrelerine uyum sağlar.|alışmak,değişmek,çevre,ayak uydurmak
+contradict|çelişmek|His words contradict his actions.|Sözleri davranışlarıyla çelişiyor.|zıt,karşıt,uymak,tutarsız
+endure|katlanmak|They endured a hard winter.|Zor bir kışa katlandılar.|sabır,dayanmak,zor,acı
+genuine|gerçek, içten|Her smile was genuine.|Gülümsemesi içtendi.|sahte,samimi,taklit,doğru
+hesitate|duraksamak|Don't hesitate to ask.|Sormaktan çekinme.|karar,çekinmek,beklemek,emin
+inevitable|kaçınılmaz|Change is inevitable.|Değişim kaçınılmazdır.|kaçmak,mutlaka,kesin,engel
+obstacle|engel|Fear was the only obstacle.|Tek engel korkuydu.|aşmak,önünde,zorluk,koşu
+persuade|ikna etmek|She persuaded him to stay.|Onu kalmaya ikna etti.|kandırmak,razı,inandırmak,konuşmak
+resilient|dayanıklı, çabuk toparlanan|Children are often resilient.|Çocuklar çoğu zaman çabuk toparlanır.|güçlü,kırılmak,sağlam,zor
+scarce|kıt|Water is scarce in the desert.|Çölde su kıttır.|bol,az,çöl,bulmak
+vivid|canlı, parlak|I have vivid memories of that day.|O güne dair canlı anılarım var.|renk,soluk,net,hatıra
+#C1
+ambiguous|belirsiz, iki anlamlı|His answer was ambiguous.|Cevabı belirsizdi.|açık,net,anlam,kesin
+meticulous|çok titiz|She is meticulous about details.|Ayrıntılar konusunda çok titizdir.|dikkat,özen,ayrıntı,dağınık
+profound|derin|The book had a profound effect.|Kitabın derin bir etkisi oldu.|yüzeysel,dip,deniz,etki
+eloquent|güzel ve etkili konuşan|He gave an eloquent speech.|Etkileyici bir konuşma yaptı.|konuşmak,söz,hatip,dil
+alleviate|hafifletmek|The medicine alleviated the pain.|İlaç acıyı hafifletti.|acı,azaltmak,ilaç,ağır
+ubiquitous|her yerde bulunan|Phones are ubiquitous today.|Telefonlar bugün her yerde.|yaygın,nadir,her taraf,bulmak
+candid|açık sözlü|Let me be candid with you.|Sana karşı açık sözlü olayım.|dürüst,samimi,gizlemek,söylemek
+detrimental|zararlı|Smoking is detrimental to health.|Sigara sağlığa zararlıdır.|yarar,kötü,sigara,sağlık
+exacerbate|kötüleştirmek|Stress exacerbates the illness.|Stres hastalığı kötüleştirir.|beter,iyileşmek,artırmak,hasta
+frugal|tutumlu|They live a frugal life.|Tutumlu bir hayat yaşıyorlar.|para,israf,harcamak,biriktirmek
+integrity|dürüstlük, doğruluk|He is a man of integrity.|O, dürüstlük sahibi bir adamdır.|yalan,ahlak,güven,ilke
+novel|yeni, alışılmadık|It was a novel idea.|Bu alışılmadık bir fikirdi.|roman,eski,farklı,fikir
+paradox|görünüşte çelişen gerçek|It is a paradox of modern life.|Bu, modern hayatın bir paradoksudur.|çelişki,mantık,zıt,ters
+scrutinize|dikkatle incelemek|They scrutinized every page.|Her sayfayı dikkatle incelediler.|bakmak,araştırmak,göz,kontrol
+tenacious|azimli, vazgeçmeyen|She is a tenacious lawyer.|O, azimli bir avukattır.|inat,bırakmak,kararlı,pes
+transient|geçici|Fame is often transient.|Şöhret çoğu zaman geçicidir.|kalıcı,kısa,süre,bitmek
+undermine|zayıflatmak, baltalamak|Lies undermine trust.|Yalanlar güveni zedeler.|güç,yıkmak,zarar,altını oymak
+versatile|çok yönlü|He is a versatile artist.|O, çok yönlü bir sanatçıdır.|yetenek,her iş,farklı,sanatçı
+whimsical|kaprisli, tuhaf ve hoş|The story has a whimsical style.|Öykünün hoş ve tuhaf bir üslubu var.|hayal,garip,masal,ciddi
+zealous|çok hevesli|She is a zealous supporter.|O, çok hevesli bir destekçidir.|istek,coşku,tutku,isteksiz

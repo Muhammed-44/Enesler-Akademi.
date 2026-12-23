@@ -1,0 +1,105 @@
+#Hazırlık
+şiir|duyguları ahenkli dizelerle anlatan tür|||dize,şair,kafiye,duygu
+dize|şiirin her bir satırı|||satır,şiir,mısra,kafiye
+dörtlük|dört dizeden oluşan şiir birimi|||dört,dize,şiir,koşma
+kafiye|dize sonlarındaki ses benzerliği|||uyak,ses,dize,şiir
+redif|dize sonunda aynen tekrarlanan ek ya da kelime|||tekrar,kafiye,ek,dize
+hikâye|kısa, kurmaca olay anlatımı|||öykü,roman,olay,kısa
+anı|kişinin yaşadıklarını sonradan anlattığı tür|||hatıra,geçmiş,yaşamak,günlük
+gezi yazısı|görülen yerleri anlatan tür|||seyahat,yer,görmek,şehir
+tiyatro|sahnede oynanmak için yazılan tür|||sahne,oyuncu,perde,dekor
+fabl|kahramanları hayvan olan, ders veren kısa anlatı|||hayvan,ders,La Fontaine,masal
+masal|olağanüstü olayların anlatıldığı halk ürünü|||evvel,dev,peri,çocuk
+kahraman|olayları yaşayan kişi|||kişi,olay,karakter,hikâye
+olay|eserde yaşananların tümü|||hikâye,yaşamak,kahraman,akış
+mekân|olayın geçtiği yer|||yer,zaman,ev,çevre
+tema|eserde işlenen temel duygu ya da kavram|||konu,duygu,ana fikir,işlemek
+konu|yazıda üzerinde durulan şey|||tema,anlatmak,ders,yazı
+benzetme|zayıf olanı güçlü olanla karşılaştırma sanatı|||gibi,teşbih,sanat,güçlü
+kişileştirme|insan özelliğini başka varlığa verme sanatı|||insan,teşhis,varlık,sanat
+deneme|yazarın bir konudaki düşüncesini kesin yargıya varmadan anlattığı tür|||Montaigne,düşünce,yazar,ben
+fıkra|güncel bir konuda yazılan kısa köşe yazısı|||gazete,köşe,güldürmek,güncel
+#9. sınıf
+edebiyat|duygu ve düşünceyi dille güzel anlatma sanatı|||sanat,dil,yazar,ders
+imge|zihinde yaratılan özgün görüntü|||hayal,zihin,şiir,resim
+ahenk|şiirde ses uyumu|||ses,uyum,müzik,ölçü
+ölçü|dizelerdeki hece ya da ses düzeni|||hece,aruz,vezin,dize
+hece ölçüsü|dizelerde hece sayısının eşitliğine dayanan düzen|||sayı,halk,parmak,yedi
+aruz ölçüsü|hecelerin uzun ve kısalığına dayanan düzen|||divan,uzun,kısa,kalıp
+serbest şiir|ölçü ve kafiyeye bağlı olmayan şiir|||ölçü,kafiye,özgür,Garip
+olay hikâyesi|merak öğesi güçlü, olay merkezli hikâye|||Maupassant,Ömer Seyfettin,merak,düğüm
+durum hikâyesi|hayattan bir kesit sunan hikâye|||Çehov,Sait Faik,kesit,Memduh Şevket
+anlatıcı|olayları okura aktaran ses|||yazar,ses,bakış,aktarmak
+bakış açısı|olayların kimin gözünden anlatıldığı|||göz,anlatıcı,ilahi,kahraman
+çatışma|kişilerin ya da değerlerin karşı karşıya gelmesi|||karşı,kavga,düğüm,zıt
+biyografi|bir kişinin hayatının başkası tarafından yazılması|||yaşam öyküsü,hayat,başkası,ünlü
+otobiyografi|kişinin kendi hayatını yazması|||kendi,öz yaşam,hayat,biyografi
+günlük|olayların günü gününe yazıldığı tür|||gün,tarih,defter,anı
+mektup|bir kişiye haber ya da duygu iletmek için yazılan tür|||zarf,pul,haber,postacı
+makale|bir görüşü kanıtlarla savunan yazı|||kanıt,bilimsel,görüş,savunmak
+eleştiri|bir eseri iyi ve kötü yanlarıyla değerlendiren yazı|||tenkit,eser,değerlendirmek,kötü
+paragraf|bir düşünceyi işleyen cümleler bütünü|||cümle,yazı,düşünce,satır
+zamir|ismin yerini tutan kelime|||isim,yerine,ben,sen
+#10. sınıf
+destan|bir milletin kahramanlıklarını olağanüstü olaylarla anlatan uzun şiir|||kahraman,Oğuz,millet,uzun
+koşuk|İslamiyet öncesi aşk ve doğa şiiri|||sığır,şölen,kopuz,aşk
+sagu|İslamiyet öncesi ölüm ardından söylenen şiir|||yuğ,ölüm,ağıt,Alp Er Tunga
+sav|İslamiyet öncesi atasözü|||atasözü,öğüt,söz,kısa
+kopuz|ozanların çaldığı eski Türk sazı|||saz,ozan,çalmak,tel
+Göktürk Yazıtları|Türk adının geçtiği ilk Türkçe yazılı belge|||Orhun,Bilge Kağan,taş,Yolluğ Tigin
+Kutadgu Bilig|Yusuf Has Hacib'in ideal devlet yönetimini anlatan eseri|||mutluluk,mesnevi,Yusuf,Karahanlı
+Dîvânu Lugâti't-Türk|Kaşgarlı Mahmud'un Türkçe-Arapça sözlüğü|||sözlük,Kaşgarlı,Arap,kelime
+Atabetü'l-Hakayık|Edip Ahmet Yükneki'nin öğüt kitabı|||öğüt,Yükneki,ahlak,gerçek
+Dîvân-ı Hikmet|Ahmet Yesevî'nin tasavvufi şiirleri|||Yesevi,tasavvuf,şiir,dörtlük
+Dede Korkut|on iki Oğuz hikâyesinin anlatıcısı bilge ozan|||Oğuz,Boğaç,hikâye,ozan
+koşma|âşık edebiyatında on birli heceyle söylenen şiir|||âşık,on bir,dörtlük,Karacaoğlan
+semai|sekizli heceyle, özel ezgiyle söylenen halk şiiri|||sekiz,ezgi,koşma,âşık
+ilahi|Allah sevgisini anlatan tekke şiiri|||Yunus,Allah,tekke,ezgi
+gazel|divan edebiyatında aşk ve güzellik konulu nazım biçimi|||beyit,divan,aşk,Fuzuli
+kaside|bir büyüğü övmek için yazılan divan şiiri|||övgü,beyit,padişah,Nef'i
+mesnevi|her beyti kendi içinde kafiyeli uzun divan anlatısı|||beyit,Mevlana,Leyla,uzun
+beyit|iki dizeden oluşan nazım birimi|||iki,dize,divan,gazel
+mani|genellikle yedili heceyle söylenen tek dörtlük|||yedi,dörtlük,halk,Ramazan
+ninni|çocukları uyutmak için söylenen ezgili söz|||uyku,bebek,anne,beşik
+#11. sınıf
+Tanzimat|1839'da ilan edilen yenileşme dönemi|||ferman,1839,Şinasi,Batı
+Şair Evlenmesi|Şinasi'nin yazdığı ilk yerli tiyatro|||Şinasi,evlilik,ilk,tiyatro
+İntibah|Namık Kemal'in ilk edebî romanımız sayılan eseri|||Namık Kemal,Ali Bey,roman,uyanış
+Araba Sevdası|Recaizade'nin Bihruz Bey'i anlattığı roman|||Bihruz,Recaizade,Batı,yanlış
+Servetifünun|Tevfik Fikret ve Halit Ziya'nın öncülük ettiği topluluk|||dergi,Fikret,Halit Ziya,1896
+Mai ve Siyah|Halit Ziya'nın Ahmet Cemil'i anlattığı romanı|||Halit Ziya,Ahmet Cemil,renk,hayal
+Fecriati|1909'da bildiri yayımlayan ilk edebî topluluk|||bildiri,1909,Ahmet Haşim,şafak
+sembolizm|gerçeği simgelerle sezdirmeyi amaçlayan akım|||simge,sezgi,Haşim,akım
+realizm|hayatı olduğu gibi yansıtan akım|||gerçek,gözlem,Balzac,ayna
+romantizm|duygu ve hayali öne çıkaran akım|||duygu,hayal,Hugo,aşk
+Millî Edebiyat|sade dili ve yurt gerçeklerini savunan dönem|||Genç Kalemler,sade,1911,Türkçü
+Ömer Seyfettin|"Kaşağı" ve "Forsa"nın yazarı|||Kaşağı,hikâye,Forsa,Genç Kalemler
+Yeni Lisan|1911'de sadeleşmeyi savunan hareket|||Genç Kalemler,dil,sade,makale
+Mehmet Akif Ersoy|İstiklal Marşı'nın şairi|||marş,Safahat,Çanakkale,şair
+Safahat|Mehmet Akif'in yedi kitaplık şiir külliyatı|||Akif,şiir,Asım,yedi
+Beş Hececiler|hece ölçüsünü benimseyen beş şairlik topluluk|||beş,hece,Faruk Nafiz,memleket
+manzume|düzyazıyla da anlatılabilecek, ölçülü ve uyaklı metin|||ölçü,şiir,düzyazı,olay
+sohbet|okurla konuşur gibi yazılan yazı|||söyleşi,konuşmak,samimi,okur
+röportaj|bir konuyu yerinde araştırıp görsellerle sunan yazı|||gazete,soru,yerinde,fotoğraf
+Çalıkuşu|Reşat Nuri'nin öğretmen Feride'yi anlattığı roman|||Feride,Reşat Nuri,öğretmen,Kâmran
+#12. sınıf
+Garip akımı|şiirde ölçü ve süsü reddeden topluluk|||Orhan Veli,Oktay Rifat,sade,ölçü
+İkinci Yeni|kapalı anlatımı ve alışılmamış imgeleri seçen şiir hareketi|||imge,kapalı,Cemal Süreya,Turgut Uyar
+öz şiir|yalnızca güzelliği amaçlayan şiir anlayışı|||saf,Yahya Kemal,güzellik,ses
+toplumcu şiir|toplum sorunlarını işleyen şiir anlayışı|||Nazım Hikmet,halk,sorun,işçi
+postmodernizm|üstkurmaca ve metinlerarasılığı kullanan anlayış|||oyun,Orhan Pamuk,üstkurmaca,modern
+üstkurmaca|eserin yazılışının eserin içinde konu edilmesi|||yazmak,oyun,postmodern,kurgu
+metinlerarasılık|bir metnin başka metinlere göndermede bulunması|||gönderme,metin,alıntı,başka
+bilinç akışı|zihinden geçenleri düzensizce aktarma tekniği|||zihin,düşünce,karışık,Oğuz Atay
+iç monolog|kahramanın kendi içinden konuşması|||iç,konuşmak,kendi,düşünce
+Tutunamayanlar|Oğuz Atay'ın Selim Işık'ı anlatan romanı|||Oğuz Atay,Selim,Turgut,aydın
+Saatleri Ayarlama Enstitüsü|Tanpınar'ın Hayri İrdal'ı anlatan romanı|||Tanpınar,Hayri,zaman,saat
+İnce Memed|Yaşar Kemal'in Çukurova'da geçen romanı|||Yaşar Kemal,eşkıya,ağa,Çukurova
+Kürk Mantolu Madonna|Sabahattin Ali'nin Raif Efendi'yi anlatan romanı|||Raif,Maria,Sabahattin Ali,Berlin
+Keşanlı Ali Destanı|Haldun Taner'in epik tiyatrosu|||Haldun Taner,epik,Sineklidağ,tiyatro
+küçürek öykü|çok az kelimeyle yazılan yoğun hikâye|||kısa,minimal,Ferit Edgü,az
+nutuk|topluluğa coşkulu sesleniş|||söylev,Atatürk,konuşma,topluluk
+absürt tiyatro|hayatın anlamsızlığını alışılmadık biçimde işleyen tiyatro|||saçma,Beckett,Godot,anlamsız
+Beş Şehir|Tanpınar'ın Ankara, Erzurum, Konya, Bursa ve İstanbul'u anlattığı denemesi|||Tanpınar,Bursa,İstanbul,şehir
+Memleketimden İnsan Manzaraları|Nazım Hikmet'in geniş soluklu eseri|||Nazım Hikmet,tren,insan,destan
+Kaldırımlar|Necip Fazıl'ın yalnızlığı işleyen şiiri|||Necip Fazıl,sokak,yalnız,gece
