@@ -7783,7 +7783,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223143921';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223153255';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9361,4 +9361,11 @@ html body #page-mushaf #qrRoot .qr-sdt input#qrSq::placeholder{color:var(--muted
 html body #qrRoot #qrSide button[hidden]{display:none!important}
 .qr-sdy{margin:4px 10px 10px;font-size:13px;color:var(--muted)}
 </style>
-<style id="eaAkSh">@media(max-width:700px){html body.ak-sh #nuri{visibility:hidden!important;pointer-events:none!important}}</style><style id="eaSeriOk">html body #streak #stPress#stPress:disabled{opacity:1!important;filter:none!important;color:var(--ink)!important}</style></body></html>
+<style id="eaAkSh">@media(max-width:700px){html body.ak-sh #nuri{visibility:hidden!important;pointer-events:none!important}}</style><style id="eaSeriOk">html body #streak #stPress#stPress:disabled{opacity:1!important;filter:none!important;color:var(--ink)!important}</style><script id="eaVerse">(function(){
+/* ENESLER VERSE karti: sunucu kurulumu (supabase/v36a-b-c.sql) calistiysa Oyunlar sayfasinda gorunur */
+var ok=0;function bak(){var g=document.querySelector('#page-oyunlar .grid');if(ok||!g||!window.EA_SB)return;ok=1;EA_SB.rpc('qv_ping').then(function(r){if(r.error||r.data!==1){ok=0;return}
+g.insertAdjacentHTML('afterbegin','<div class="card" id="eaVs"><h3>ENESLER VERSE <em class="ea-new">Yeni</em></h3><p>Canlı bilgi yarışması: sorular büyük ekranda, cevaplar telefonda. 4–75 oyuncu, bireysel ya da takım.</p><button class="btn small" type="button">Oyna</button></div>');
+document.querySelector('#eaVs button').onclick=function(){location.href='verse.html'}},function(){ok=0})}
+var p=document.getElementById('page-oyunlar');if(!p)return;new MutationObserver(function(){if(p.classList.contains('active'))bak()}).observe(p,{attributes:true,attributeFilter:['class']});
+if(location.hash==='#oyunlar')setTimeout(bak,1500)})();</script>
+</body></html>

@@ -251,3 +251,10 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Telefonda (≤700px) kelime penceresi `#sh` küçük alt kart: kelime solda, anlam yanında, en çok %46 yükseklik; dokunulan satır kartın üstüne kayar. Açıkken üst sayfada `body.ak-sh` ile Bilge düğmesi gizlenir. PC/tahtada sağ sütun aynen durur.
 - `ea-jf` (iki yana yaslama) kapsayıcıya verilince `text-align-last:left` Arapçaya da miras kalıyordu; `.ea-jf [dir=rtl]{text-align-last:auto}` ile Arapçanın son satırı sağdan başlar. Kaldırma.
 - Seri hatırlatması (v35.sql, pg_cron UTC): hafta içi 14:00+20:00, hafta sonu 09:00+19:00 (TR). push işlevindeki slot (h<16) bu saatlere uyar, değişmedi. O gün seriye basana gitmez. Kullanıcı v35.sql'i Supabase SQL Editor'da çalıştırmalı.
+
+## ENESLER VERSE (canlı yarışma, `verse.html`)
+- Ad her yerde ENESLER VERSE (QUIZVERSE değil), yalnız Oyunlar bölümünde. Oyunlar kartı `#eaVs` ancak `qv_ping` çalışırsa çıkar; kullanıcı `supabase/v36a.sql`, `v36b.sql`, `v36c.sql` dosyalarını sırayla çalıştırmalı.
+- `js/verse.js` bütün ekranlar (ES5), `js/verse-tema.js` 8 sahne (SVG; hareket soru sırasında durur), `verse/*.json` kaynak. Bu dosyalar değişince `python3 araclar/verse_surum.py`; diyalog/sözlük değişince `python3 araclar/verse_havuz.py` ve `havuz()` içindeki `?v=` artır.
+- Arapça sorular tarayıcıda `kurucu()` ile seçilen 3-5 diyalogdan kurulur; kimlik `kavram:biçim`. Zorluk `ZR` (kullanıcı: öğrenciler 13-15 yaş, A0 çok kolay olmalı): cümle uzunluğu, kelime sıklığı, izinli biçimler. Uzun paragraf sorusu ekleme.
+- Telefonda soru/cevap metni ASLA gösterilmez, yalnız dört renk. Puan, süre, doğru cevap yalnız sunucuda.
+- Henüz yok: süreli ödev yarışması, turnuva.
