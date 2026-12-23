@@ -257,4 +257,5 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - `js/verse.js` bütün ekranlar (ES5), `js/verse-tema.js` 8 sahne (SVG; hareket soru sırasında durur), `verse/*.json` kaynak. Bu dosyalar değişince `python3 araclar/verse_surum.py`; diyalog/sözlük değişince `python3 araclar/verse_havuz.py` ve `havuz()` içindeki `?v=` artır.
 - Arapça sorular tarayıcıda `kurucu()` ile seçilen 3-5 diyalogdan kurulur; kimlik `kavram:biçim`. Zorluk `ZR` (kullanıcı: öğrenciler 13-15 yaş, A0 çok kolay olmalı): cümle uzunluğu, kelime sıklığı, izinli biçimler. Uzun paragraf sorusu ekleme.
 - Telefonda soru/cevap metni ASLA gösterilmez, yalnız dört renk. Puan, süre, doğru cevap yalnız sunucuda.
+- v37.sql: yöneticiler (`ea_any_admin_id`) 1 oyuncuyla başlatabilir ve kendi odasına girebilir; 4'ten az kişilik oyun liderlik tablosuna sayılmaz. v36b/v36c yeniden çalıştırılırsa v37 de tekrar çalıştırılmalı.
 - Henüz yok: süreli ödev yarışması, turnuva.
