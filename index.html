@@ -1030,7 +1030,7 @@ titles.dilbilgisi='Arapça Dil Bilgisi';
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();f.onload=()=>send(pending,pa);
-  fetch('ak.html?v=6f04d2de').then(r=>r.text()).then(t=>{f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME}))});
+  fetch('ak.html?v=d7bd631a').then(r=>r.text()).then(t=>{f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME}))});
  }
  window.akGo=function(v,a){
   pending=v||'hm';pa=a;
@@ -7783,7 +7783,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223132944';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223134048';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8815,7 +8815,7 @@ html body #sidebar .nav a,html body #sidebar .nav a.featured{padding:0 8px 0 11p
 html body #sidebar .nav a em,html body #sidebar .nav a:hover em,html body #sidebar .nav a.active em{margin-left:6px!important}
 html body #sidebar .nav a .ns-chev{margin-left:6px!important;margin-right:2px}
 html body #sidebar .nav a .ns-chev{display:none!important}
-html body #sidebar{will-change:transform;backface-visibility:hidden;-webkit-backface-visibility:hidden;contain:paint}
+html body #sidebar{contain:paint}
 html body #sidebar .nav a,html body #sidebar .nav a.featured{transition:background-color .15s,color .15s!important}
 </style><script id="eaNavWrap">(function(){function w(){document.querySelectorAll('#sidebar .nav a').forEach(function(a){var em=a.querySelector('em');if(em&&!a.title)a.title=em.textContent;if(a.querySelector('.nl'))return;[].slice.call(a.childNodes).forEach(function(n){if(n.nodeType===3&&n.textContent.trim()){var sp=document.createElement('span');sp.className='nl';sp.textContent=n.textContent.trim();a.replaceChild(sp,n)}})})}function fit(){document.querySelectorAll('#sidebar .nl').forEach(function(n){n.style.fontSize='';var f=13.5,i=0;while(n.scrollWidth>n.clientWidth+1&&i<6){f-=.4;n.style.setProperty('font-size',f+'px','important');i++}})}var lw=innerWidth,ft=0;addEventListener('resize',function(){if(innerWidth===lw)return;lw=innerWidth;clearTimeout(ft);ft=setTimeout(fit,300)});document.addEventListener('click',function(ev){if(ev.target.closest('.menu-btn,#menuBtn,.hamb,[data-nav-open]'))setTimeout(fit,350)});setTimeout(fit,600);setTimeout(fit,2500);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',w);else w();setTimeout(w,1500)})();</script><script id="eaNavIcons">(function(){var M={"Yönetim Paneli": "i-n-shield", "Öğretmen Paneli": "i-n-board", "Çalışma Masası": "i-n-desk", "Sınıf Sohbeti": "i-n-chat", "Arapça–Türkçe Çeviri": "i-n-lang", "Okuma Kütüphanesi": "i-n-lib", "Kelime Bankası": "i-n-wbank", "Oyunlar": "i-n-game", "Kur'an Okuma": "i-quran", "Fihrist": "i-n-index", "Elif Ba": "i-n-alif", "Tecvid": "i-n-tecvid"};function run(){document.querySelectorAll('#sidebar .nav a').forEach(function(a){var t=(a.querySelector('.nl')||a).textContent.replace(/(Yeni|Oku|Diyalog)\s*$/,'').trim();var id=M[t];if(!id)return;var u=a.querySelector('svg use');if(u){if(u.getAttribute('href')!=='#'+id)u.setAttribute('href','#'+id)}else{var sv=a.querySelector('svg');if(sv)sv.outerHTML='<svg class="ic"><use href="#'+id+'"></use></svg>'}})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();setTimeout(run,800);setTimeout(run,2500);setTimeout(run,6000)})();</script><style id="eaTopSolid">html body .topbar,html[data-tema] body .topbar{background-color:var(--bg)!important;background-image:linear-gradient(var(--c84),var(--c84))!important}html[data-tema=varsayilan] body .topbar{background-color:#000!important;background-image:none!important}</style><style id="eaHeadPro">
 html body .page:not(#page-masa):not(#page-dashboard)>.page-head .sub,html body .page:not(#page-masa):not(#page-dashboard)>.page-head>div>.sub{display:none!important}
@@ -9220,13 +9220,13 @@ html body #sidebar#sidebar .brand b{font-family:Georgia,"Times New Roman",serif!
 html[data-tema=beyaz] body #sidebar#sidebar .brand b{color:#8a5d0c!important}
 /* ana basliklar */
 html body #sidebar#sidebar.sidebar .navlabel.navlabel{display:flex;align-items:center;gap:9px;font-size:12px!important;font-weight:800!important;letter-spacing:.07em!important;opacity:1!important;color:var(--hb)!important;margin:22px 8px 9px!important;white-space:nowrap}
-html body #sidebar#sidebar.sidebar .navlabel.navlabel:after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--hb) 32%,transparent)}
+html body #sidebar#sidebar.sidebar .navlabel.navlabel:after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--hb) 32%,var(--pz))}
 /* satirlar: sirayla iki ton */
-html body #sidebar#sidebar .nav>a[data-ton]{--tn:var(--ta);background:color-mix(in srgb,var(--tn) 6%,transparent)!important;border:1px solid color-mix(in srgb,var(--tn) 5%,transparent)!important;color:var(--ink)!important;margin:0 0 5px!important;padding:0 9px 0 7px!important;gap:10px!important}
+html body #sidebar#sidebar .nav>a[data-ton]{--tn:var(--ta);background:color-mix(in srgb,var(--tn) 6%,var(--pz))!important;border:1px solid color-mix(in srgb,var(--tn) 11%,var(--pz))!important;color:var(--ink)!important;margin:0 0 5px!important;padding:0 9px 0 7px!important;gap:10px!important}
 html body #sidebar#sidebar .nav>a[data-ton="1"]{--tn:var(--tb)}
-html body #sidebar#sidebar .nav>a[data-ton]>span:first-child{width:28px!important;height:28px;align-items:center;border-radius:8px;opacity:1!important;background:color-mix(in srgb,var(--tn) 9%,transparent);color:var(--tn)}
-html body #sidebar#sidebar .nav>a[data-ton]:hover{background:color-mix(in srgb,var(--tn) 10%,transparent)!important}
-html body #sidebar#sidebar .nav>a[data-ton].active{background:color-mix(in srgb,var(--tn) 17%,transparent)!important;border-color:color-mix(in srgb,var(--tn) 14%,transparent)!important;font-weight:700!important}
+html body #sidebar#sidebar .nav>a[data-ton]>span:first-child{width:28px!important;height:28px;align-items:center;border-radius:8px;opacity:1!important;background:color-mix(in srgb,var(--tn) 15%,var(--pz));color:var(--tn)}
+html body #sidebar#sidebar .nav>a[data-ton]:hover{background:color-mix(in srgb,var(--tn) 10%,var(--pz))!important}
+html body #sidebar#sidebar .nav>a[data-ton].active{background:color-mix(in srgb,var(--tn) 17%,var(--pz))!important;border-color:color-mix(in srgb,var(--tn) 28%,var(--pz))!important;font-weight:700!important}
 html body #sidebar#sidebar .nav>a[data-ton].active:before{background:var(--tn)!important}
 html body #sidebar#sidebar .nav>a.featured[data-ton]>em{background:var(--tn)!important;color:var(--tn)!important}
 /* genis ekran: icerik ortada */
@@ -9236,10 +9236,13 @@ html body.sbhide .content>.page.active:not(#page-sohbet):not(#page-asistan):not(
 html body .page :is(.ebx,#qrRoot,#qfRoot,#qrRoot.qr-read){max-width:none!important}
 }
 /* seri kutusu ve ustundeki ayirma cizgisi */
-html body #sidebar#sidebar #streak #stPress:not(:disabled){background:color-mix(in srgb,var(--tb) 30%,transparent)!important;border-color:color-mix(in srgb,var(--tb) 60%,transparent)!important;font-weight:700!important}
+html body #sidebar#sidebar #streak #stPress:not(:disabled){background:color-mix(in srgb,var(--tb) 30%,var(--pz))!important;border-color:color-mix(in srgb,var(--tb) 60%,var(--pz))!important;font-weight:700!important}
 html body #sidebar#sidebar #streak #stTxt{color:var(--ink)!important;font-weight:700!important;opacity:1!important}
-html body #sidebar#sidebar #streak{position:relative;margin-top:31px!important;border:1px solid color-mix(in srgb,var(--tb) 42%,transparent)!important;background:color-mix(in srgb,var(--tb) 13%,transparent)!important;color:var(--ink)!important;font-weight:700!important;overflow:visible!important}
-html body #sidebar#sidebar #streak:before{content:"";position:absolute;left:-1px;right:-1px;top:-17px;height:1px;background:color-mix(in srgb,var(--ink) 16%,transparent)}
+html body #sidebar#sidebar #streak{position:relative;margin-top:31px!important;border:1px solid color-mix(in srgb,var(--tb) 42%,var(--pz))!important;background:color-mix(in srgb,var(--tb) 13%,var(--pz))!important;color:var(--ink)!important;font-weight:700!important;overflow:visible!important}
+html body #sidebar#sidebar #streak:before{content:"";position:absolute;left:-1px;right:-1px;top:-17px;height:1px;background:color-mix(in srgb,var(--ink) 16%,var(--pz))}
+html body #sidebar#sidebar .nav>a[data-ton],html body #sidebar#sidebar .nav>a[data-ton] *{transition:none!important;animation:none!important}
+html body #sidebar#sidebar .nav>a[data-ton].active>span:first-child{background:color-mix(in srgb,var(--tn) 26%,var(--pz))}
+@media(hover:none){html body #sidebar#sidebar .nav>a[data-ton]:not(.active):hover{background:color-mix(in srgb,var(--tn) 6%,var(--pz))!important}}
 </style>
 <style id="eaOkumaEs">
 html body #qrRoot .qr-mus{display:grid;gap:12px;align-items:stretch}
