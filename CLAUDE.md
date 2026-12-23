@@ -274,6 +274,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - index.html'de yalnız `<script id="eaEdebiyatKur">` var (`EDV` sürümü). Arayüz `js/edebiyat.js` (ES5) + `js/edebiyat.css`. Bunlar ya da `edebiyat/**` değişince `python3 araclar/edebiyat_surum.py`.
 - Veri: `edebiyat/index.json` (`siniflar`, `kaynakca`, `not`, `metinler`; `hazir:true` olan tema açılır) ve `edebiyat/<sinif>-<tema>.json`. Yeni tema eklenince `metinler` listesini de doldur. Doğru şık veride ilk sırada, arayüz karıştırır.
 - Zor kelimeler: `araclar/edebiyat_sozluk.txt` → `python3 araclar/edebiyat_sozluk.py`.
+- BEKLEMEDE: kullanıcı "Edebiyat" diyene kadar 10, 11, 12. sınıf içeriğine başlama, önerme.
 - Dolu: Hazırlık ve 9. Eksik: 10, 11, 12. İçerikler özgün; kitaptan alıntı yok. Temalar 2026 TDE programından (mufredat.meb.gov.tr).
 - İlerleme `ea_tr_<kullanıcı>`; ses `sesAta` (kadın/erkek/yaşlı), anahtar varsa ElevenLabs (`enesler_el_key`), önbellek `ea-tr-ses`.
 - Kullanıcı kuralı: kaydırınca üstte kalıp içeriği örten şerit OLMAZ; yalnız `.topbar` sabittir. Telefonda metinler sola yaslı.
@@ -287,4 +288,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - ENESLER VERSE soru bankası: `araclar/verse_ders/<ders>.txt` → `python3 araclar/verse_havuz_ders.py` → `verse/d/<ders>.json`. Bölümler `#9.1`…`#12.2` (sınıf.dönem), dillerde `#A0`…`#C1`. `k|Kavram|Tanım` satırından her oyunda beş ayrı soru biçimi kurulur (`kavP`); aynı bölümde kavram ve tanım tekrar etmemeli, tanımlar başka kavrama da uymamalı.
 - `js/verse-uret.js` (matematik, fizik, kimya, biyoloji sayı soruları) ve `js/verse-dil.js` (Türkçe, İngilizce, Arapça dil bilgisi) kurala göre soru üretir, yalnız gerekince yüklenir. Arapçada soruların %40'ı dil bilgisi, kalanı seçilen diyaloglardan. Bunlar, `oyun/*.json` ya da `js/verse*.js` değişince `python3 araclar/verse_surum.py`.
 - Soru türleri `kd`: yok=çoktan seçmeli, `dy`, `es`, `si`, `ac`. Süre zorlukla artar, asla azalmaz (`diz`).
-- `supabase/v40.sql` yeni soru türleri için; çalıştırılana kadar canlı oyunda yalnız çoktan seçmeli gelir (`qv_ver`<40), tek başına oyunda hepsi var.
+- `supabase/v40.sql` yeni soru türleri için (kullanıcı çalıştırdı, 23 Aralık 2026: `v40_kurulum_tamam`); v36b/v36c yeniden çalışırsa v37–v40 da tekrar çalıştırılmalı. Çalışmadığı sunucuda canlı oyunda yalnız çoktan seçmeli gelir (`qv_ver`<40), tek başına oyunda hepsi var.
