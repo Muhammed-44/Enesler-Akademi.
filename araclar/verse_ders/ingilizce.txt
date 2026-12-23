@@ -1,0 +1,142 @@
+#A0
+1|I ___ a student.|am|is|are|be
+1|She ___ my sister.|is|am|are|be
+1|They ___ at school.|are|is|am|be
+1|This is ___ apple.|an|a|two|some of
+1|___ is your name?|What|Who|Where|How
+1|___ are you from?|Where|What|Who|When
+1|I have got two ___.|cats|cat|a cat|cat's
+1|“That” ne zaman kullanılır?|Uzaktaki tek şey için|Yakındaki tek şey için|Uzaktaki çok şey için|Yakındaki çok şey için
+1|___ books are here. (yakın, çoğul)|These|This|That|It
+2|___ name is Ali. (Onun, erkek)|His|Her|He|Him
+2|Is she a doctor? – Yes, she ___.|is|does|are|has
+2|There ___ three chairs in the room.|are|is|am|be
+2|The cat is ___ the table. (altında)|under|on|in|next
+2|My birthday is ___ May.|in|on|at|to
+2|I get up ___ seven o'clock.|at|in|on|of
+1!|“He are happy.” cümlesi doğrudur.|Y|Doğrusu: He is happy.
+1!|“I am not tired.” cümlesi doğrudur.|D|am not olumsuz biçimdir.
+2=|Zamirleri eşleştir.|he:o (erkek)|she:o (kadın)|they:onlar
+2=|İyelik sözcüklerini eşleştir.|my:benim|your:senin|our:bizim
+2>|Haftanın günlerini sırala.|Monday|Tuesday|Wednesday|Thursday
+2>|Sayıları küçükten büyüğe sırala.|twelve|fifteen|twenty|fifty
+3?|“child” kelimesinin çoğulunu yaz.|children
+3?|“is not” ifadesinin kısaltmasını yaz.|isn't
+#A1
+1|He ___ to school every day.|goes|go|going|gone
+1|I ___ coffee. (olumsuz)|don't like|doesn't like|not like|isn't like
+1|___ she speak English?|Does|Do|Is|Are
+1|Look! The baby ___.|is sleeping|sleeps|sleep|slept
+1|We ___ TV yesterday.|watched|watch|watches|are watching
+2|There isn't ___ milk in the fridge.|any|some|many|a
+2|How ___ apples do you want?|many|much|long|old
+2|How ___ water do you drink?|much|many|often|far
+2|She can ___ very well.|swim|swims|swimming|to swim
+2|You ___ smoke here. It is forbidden.|mustn't|must|can|should
+2|I usually ___ breakfast at 8.|have|has|am having|had
+2|Where ___ you last night?|were|was|are|did
+2|He ___ his car every Sunday.|washes|wash|washs|washing
+2|My brother is good ___ maths.|at|in|on|for
+2|These shoes are ___. (benim)|mine|my|me|I
+2|Did you ___ him yesterday?|see|saw|seen|seeing
+2|Sıklık zarfının yeri hangisinde doğrudur?|She always eats lunch.|She eats always lunch.|Always she lunch eats.|She eats lunch at always.
+2!|“She don't work here.” cümlesi doğrudur.|Y|Doğrusu: She doesn't work here.
+2!|Şimdiki zamanda fiile -ing eklenir.|D|I am reading.
+2=|Sıklık zarflarını eşleştir.|always:her zaman|sometimes:bazen|never:asla
+2>|Azdan çoğa sırala.|never|sometimes|usually|always
+3?|“study” fiilinin he/she/it ile geniş zaman biçimini yaz.|studies
+3?|“write” fiilinin -ing hâlini yaz.|writing
+#A2
+1|She is ___ than her sister.|taller|tall|tallest|more tall
+1|This is the ___ book of all.|best|good|better|goodest
+1|I ___ visit my aunt tomorrow. (plan)|am going to|going to|will to|am go to
+2|Have you ever ___ to London?|been|went|go|be
+2|I have lived here ___ 2010.|since|for|in|from
+2|We have known him ___ five years.|for|since|at|during
+2|She has ___ finished her homework. (az önce)|just|yet|ever|ago
+2|I haven't seen the film ___.|yet|already|just|ever
+2|I was reading when the phone ___.|rang|rings|was ringing|ring
+2|If it ___, we will stay at home.|rains|will rain|rained|raining
+2|You ___ see a doctor. (tavsiye)|should|would|may|can
+2|This bag is ___ expensive as that one.|as|so|than|more
+2|He drives very ___.|carefully|careful|care|carefuller
+2|You don't ___ wear a uniform. (zorunlu değil)|have to|must|should|has to
+2|The man ___ lives next door is a teacher.|who|which|where|whose
+2|I enjoy ___ books.|reading|read|to read|reads
+2|She wants ___ a doctor.|to be|be|being|been
+2|They left two hours ___.|ago|before|since|for
+2!|“more easier” doğru bir karşılaştırmadır.|Y|Doğrusu: easier.
+2!|“Will” o anda verilen kararlar için kullanılır.|D|I'll help you.
+2=|Sıfatların üstünlük biçimini eşleştir.|good:the best|bad:the worst|far:the farthest
+3?|“happy” sıfatının karşılaştırma (-er) biçimini yaz.|happier
+3?|“good” sıfatının zarf biçimini yaz.|well
+#B1
+2|The letter ___ yesterday.|was sent|is sent|sent|was sending
+2|If I ___ rich, I would travel the world.|were|am|will be|have been
+2|He said he ___ tired.|was|is|be|has
+2|I used to ___ football.|play|playing|played|plays
+2|This is the house ___ I was born.|where|which|who|when
+2|She asked me where I ___.|lived|do live|did live|living
+2|By the time we arrived, the train ___.|had left|has left|leaves|was leaving
+2|I ___ for you for an hour! Where were you?|have been waiting|am waiting|wait|will wait
+2|English ___ all over the world.|is spoken|speaks|is speaking|spoke
+2|He is too young ___ a car.|to drive|driving|drive|for drive
+2|The soup is not hot ___.|enough|too|very|so
+2|She must ___ at home; the lights are on.|be|being|to be|been
+2|I'm looking forward to ___ you.|seeing|see|saw|seen
+2|Although it was cold, ___.|he went out|but he went out|he go out|so he went out
+2|He doesn't like tea, ___?|does he|doesn't he|is he|do he
+2|You are Turkish, ___?|aren't you|are you|don't you|isn't you
+2|She stopped ___ last year. (bıraktı)|smoking|to smoke|smoke|smoked
+2|Neither Ali ___ Veli came.|nor|or|and|but
+2!|“I have seen him yesterday.” cümlesi doğrudur.|Y|Geçmiş zaman belirtilince: I saw him yesterday.
+2=|Bağlaçları eşleştir.|because:çünkü|although:-e rağmen|therefore:bu yüzden
+2=|Koşul cümlelerini eşleştir.|If it rains, I'll stay:gerçek olasılık|If I were you, I'd go:hayalî durum|If you heat ice, it melts:genel gerçek
+3?|“They built the bridge.” cümlesinin edilgenini tamamla: The bridge ___ built.|was
+3?|“can” kipinin geçmiş biçimini yaz.|could
+#B2
+2|If I had known, I ___ you.|would have told|would tell|had told|will tell
+2|I wish I ___ harder last year.|had studied|studied|study|would study
+2|He is said ___ very rich.|to be|being|be|that he is
+2|I had my hair ___.|cut|to cut|cutting|cutted
+2|___ having a headache, she went to work.|Despite|Although|However|Because
+2|She ___ have left already; her coat is gone.|must|can't|should|needn't
+2|You ___ have bought milk; we have plenty.|needn't|must|can't|would
+2|By 2030 they ___ the project.|will have finished|will finish|finish|have finished
+2|He denied ___ the window.|breaking|to break|break|broke
+2|She suggested ___ a taxi.|taking|to take|take|took
+2|I would rather you ___ now.|left|leave|to leave|leaving
+2|It's time we ___ home.|went|go|gone|going
+2|The more you practise, ___ you get.|the better|better|the best|best
+2|My brother, ___ is a pilot, lives in Ankara.|who|that|which|whom
+2|He speaks as if he ___ everything.|knew|knowing|know|will know
+2|She got used to ___ early.|getting up|get up|got up|gets up
+3|“The police are investigating the case.” cümlesinin edilgeni hangisidir?|The case is being investigated.|The case is investigated.|The case has investigated.|The case was being investigated.
+3|“Don't be late,” he told me. Aktarılmış biçimi hangisidir?|He told me not to be late.|He told me don't be late.|He said me not be late.|He told to me not late.
+2!|“who” ile kurulan, virgüllü ara cümlede “that” kullanılamaz.|D|My brother, who…
+2=|Fiil öbeklerini eşleştir.|give up:vazgeçmek|look after:bakmak, ilgilenmek|put off:ertelemek
+2=|Fiil öbeklerini anlamlarıyla eşleştir.|run out of:tükenmek|turn down:reddetmek|find out:öğrenmek
+3?|“provided that” bağlacına yakın anlamlı iki harfli bağlacı yaz.|if
+#C1
+2|Hardly ___ the door when the phone rang.|had I opened|I had opened|I opened|did I open
+2|Not only ___ late, but he also forgot the book.|was he|he was|he is|did he
+2|Had I known, I ___ earlier.|would have come|came|will come|would come had
+2|Never ___ such a beautiful view.|have I seen|I have seen|I saw|did I saw
+2|It is essential that he ___ on time.|be|is|was|will be
+2|What I need ___ a good rest.|is|are|be|being
+2|___ it rain, the match will be cancelled.|Should|If|Would|Were
+2|Were I ___ the president, I would change the law.|to become|become|became|becoming
+2|She is on the verge ___ resigning.|of|to|for|in
+2|The proposal was rejected ___ of its cost.|on account|in spite|by means|in case
+2|He succeeded, ___ with some difficulty.|albeit|despite|whereas|unless
+2|So ___ that nobody could sleep.|loud was the noise|the noise was loud|was loud the noise|loud the noise was
+2|“Ubiquitous” kelimesinin anlamı hangisidir?|Her yerde bulunan|Çok nadir|Belirsiz|Geçici
+2|“To take something for granted” ne demektir?|Kıymetini bilmeden olağan saymak|Bağış olarak almak|İzin istemek|Ciddiye almak
+2|“Mitigate” kelimesinin anlamı hangisidir?|Hafifletmek|Artırmak|Taklit etmek|Ertelemek
+2|“Once in a blue moon” ne demektir?|Çok seyrek|Her gece|Aniden|Sürekli
+3|Devrik yapı hangisinde doğrudur?|Rarely does she complain.|Rarely she complains does.|Rarely does she complains.|Rarely she does complain.
+3|“cleft” (vurgulu) cümle hangisidir?|It was Ali who broke the glass.|Ali broke the glass.|The glass was broken.|Did Ali break the glass?
+2!|“Under no circumstances you should leave.” cümlesi doğrudur.|Y|Devriklik gerekir: should you leave.
+2=|Deyimleri eşleştir.|a piece of cake:çok kolay iş|break the ice:havayı yumuşatmak|hit the books:ders çalışmak
+2=|Bağlayıcıları eşleştir.|nevertheless:yine de|whereas:oysa|hence:bu nedenle
+3?|“No sooner had he left ___ it started to rain.” Boşluğa gelen kelimeyi yaz.|than

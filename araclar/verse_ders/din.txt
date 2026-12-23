@@ -1,0 +1,345 @@
+#9.1
+1|İslam’ın beş şartından ilki hangisidir?|Kelime-i şehadet|Namaz|Oruç|Zekât
+1|İmanın şartı kaçtır?|6|5|4|7
+1|Ramazan ayında tutulan oruç hangi hükümdedir?|Farz|Vacip|Sünnet|Mekruh
+1|Zekât kimlere farzdır?|Dinen zengin sayılan Müslümanlara|Bütün insanlara|Yalnız yöneticilere|Yalnız yaşlılara
+1|Meleklere iman hangisinin içindedir?|İmanın şartları|İslam’ın şartları|Haccın farzları|Abdestin farzları
+2|Vahiy getirmekle görevli melek hangisidir?|Cebrail|Mikail|İsrafil|Azrail
+2|İbadetin kabulünde en önemli unsur hangisidir?|Niyet ve ihlas|Gösteriş|Kalabalık|Pahalı giysi
+2|Hac ibadeti hangi şehirde yapılır?|Mekke|Medine|Kudüs|Şam
+2|Aklın ve iradenin insana yüklediği şey hangisidir?|Sorumluluk|Ayrıcalık|Kusursuzluk|Ölümsüzlük
+2|Günde beş vakit namazın farz rekât sayısı toplam kaçtır?|17|20|13|40
+2?|Zebur hangi peygambere verilmiştir? (Hz. ...)|Davud/Davut/Hz Davud/Hz Davut
+2?|İslam’a göre insanın yaratılışından getirdiği temiz öze ne denir?|fıtrat
+2=|Kitapları peygamberleriyle eşleştir.|Tevrat:Hz. Musa|İncil:Hz. İsa|Kur’an:Hz. Muhammed
+2=|Melekleri görevleriyle eşleştir.|Cebrail:Vahiy getirmek|Mikail:Tabiat olayları|İsrafil:Sura üflemek
+1!|Tevhit, Allah’ın birliğine inanmaktır.|D|İhlas suresi tevhit inancını özetler.
+3>|Namaz vakitlerini sabahtan başlayarak sırala.|Sabah|Öğle|İkindi|Akşam
+k|Tevhit|Allah’ın varlığına ve birliğine inanma
+k|Fıtrat|İnsanın yaratılıştan getirdiği temiz öz
+k|Mümin|İslam’ın inanç esaslarına gönülden inanan kişi
+k|Münafık|İnanmadığı hâlde inanmış görünen kişi
+k|Müşrik|Allah’a ortak koşan kişi
+k|Kâfir|İslam’ın inanç esaslarını inkâr eden kişi
+k|Farz|Dinen yapılması kesin olarak istenen
+k|Haram|Dinen yapılması kesin olarak yasaklanan
+k|Mübah|Yapılıp yapılmaması serbest bırakılan
+k|Mekruh|Dinen hoş görülmeyen
+k|Ahiret|Ölümden sonraki sonsuz hayat
+k|İhlas|İbadeti yalnız Allah rızası için yapma
+k|Salih amel|Allah rızasına uygun iyi iş
+#9.2
+1|Hz. Muhammed hangi yılda doğmuştur?|571|610|622|632
+1|Hz. Muhammed’in annesinin adı nedir?|Âmine|Halime|Hatice|Fatıma
+1|Hz. Muhammed’e güvenilirliği sebebiyle verilen lakap hangisidir?|el-Emin|el-Faruk|es-Sıddık|el-Murtaza
+1|İlk vahiy nerede gelmiştir?|Hira Mağarası|Sevr Mağarası|Kâbe|Uhud Dağı
+1|Aşağıdakilerden hangisi ahlaki bir erdemdir?|Dürüstlük|Kibir|Haset|Gıybet
+2|Birinin arkasından hoşlanmayacağı sözleri söylemeye ne denir?|Gıybet|İftira|Nasihat|Tebliğ
+2|Hz. Muhammed’in “Ben ... tamamlamak için gönderildim.” hadisinde boşluğa ne gelir?|Güzel ahlakı|Zenginliği|Ticareti|Şiiri
+2|Hz. Muhammed’i büyüten amcası kimdir?|Ebu Talib|Ebu Leheb|Hz. Hamza|Hz. Abbas
+2|Mekkeli gençlerin haksızlığa karşı kurduğu ve Peygamberimizin de katıldığı birlik hangisidir?|Hilfu’l-fudul|Akabe Biatı|Darünnedve|Suffe
+2|Hz. Muhammed’in son haccında yaptığı konuşmaya ne denir?|Veda Hutbesi|Medine Sözleşmesi|Hudeybiye|Cuma hutbesi
+2?|Hz. Muhammed’in ilk eşinin adı nedir? (Hz. ...)|Hatice/Hz Hatice
+2?|Hz. Muhammed’in kabri hangi şehirdedir?|Medine
+2=|Erdemleri zıtlarıyla eşleştir.|Cömertlik:Cimrilik|Tevazu:Kibir|Doğruluk:Yalan
+2=|Kişileri yakınlığıyla eşleştir.|Hz. Fatıma:Kızı|Abdülmuttalib:Dedesi|Halime:Sütannesi
+1!|Hz. Muhammed’in sözlerine hadis denir.|D|Söz, davranış ve onaylarının tamamına sünnet de denir.
+3>|Olayları oluş sırasına göre diz.|Hz. Muhammed’in doğumu|İlk vahiy|Hicret|Mekke’nin fethi
+k|Ahlak|İnsanın iyi ya da kötü davranışlarının kaynağı olan huylar
+k|Sünnet|Hz. Muhammed’in söz, davranış ve onayları
+k|Tevazu|Alçak gönüllülük
+k|İffet|Haramlardan ve ahlaka aykırı işlerden korunma
+k|Kanaat|Elindekiyle yetinme
+k|Haset|Başkasındaki nimeti kıskanma
+k|İftira|Birine işlemediği suçu yükleme
+k|Gıybet|Birinin arkasından hoşlanmayacağı şeyi söyleme
+k|İsar|Başkasını kendine tercih etme
+k|Üsve-i hasene|Güzel örnek; Peygamberimiz için kullanılan ifade
+k|Emanet|Korunması için bırakılan ve sahip çıkılması gereken şey
+k|İsraf|Gereksiz yere, ölçüsüz harcama
+#10.1
+1|“Allah’ın her şeyi bilmesi” hangi sıfattır?|İlim|Kudret|Semi|Basar
+1|“Allah’ın her şeyi işitmesi” hangi sıfattır?|Semi|Basar|İlim|Kelam
+1|Allah’ın “başlangıcının olmaması” hangi sıfattır?|Kıdem|Beka|Vücud|İrade
+1|İslam’a göre bilginin kaynaklarından biri hangisidir?|Vahiy|Fal|Rüya tabiri|Batıl inanç
+2|İslam düşüncesinde bilginin kaynakları nelerdir?|Selim akıl, salim duyular, sadık haber|Rüya, ilham, sezgi|Gelenek, merak, tahmin|Deney, fal, söylenti
+2|“Allah’ın dilediğini seçip yapması” hangi sıfattır?|İrade|Hayat|Beka|Vahdaniyet
+2|Allah’ın “sonunun olmaması” hangi sıfattır?|Beka|Kıdem|Tekvin|Kelam
+2|“Hakkı olana hakkını vermek” hangi kavramın tanımıdır?|Adalet|Merhamet|Sabır|Şükür
+2|Tevhit inancını en özlü anlatan sure hangisidir?|İhlas|Fil|Kureyş|Asr
+2|İslam kelimesinin kök anlamlarından biri hangisidir?|Barış ve esenlik|Savaş|Zenginlik|Yolculuk
+2?|Allah’ın yaratma sıfatına ne denir?|tekvin
+2?|Allah’ın her şeyi görmesi sıfatına ne denir?|basar
+2=|Sıfatları anlamlarıyla eşleştir.|Kudret:Gücü her şeye yeten|Hayat:Diri olan|Kelam:Konuşan
+2=|İsimleri anlamlarıyla eşleştir.|Rahman:Çok merhametli|Rezzak:Rızık veren|Gafur:Çok bağışlayan
+1!|Kudret, Allah’ın gücünün her şeye yetmesidir.|D|Sübuti sıfatlardandır.
+3>|Zerreden evrene doğru sırala.|Atom|İnsan|Dünya|Güneş sistemi
+k|Vücud|Allah’ın var olması
+k|Kıdem|Allah’ın başlangıcının olmaması
+k|Beka|Allah’ın sonunun olmaması
+k|Vahdaniyet|Allah’ın bir olması
+k|Muhalefetün li’l-havadis|Allah’ın yaratılanlara benzememesi
+k|Kıyam bi-nefsihi|Allah’ın varlığı için hiçbir şeye muhtaç olmaması
+k|Tekvin|Allah’ın yaratması
+k|İrade|Allah’ın dilemesi
+k|Kudret|Allah’ın gücünün her şeye yetmesi
+k|Sadık haber|Vahiy ve yalan üzerinde birleşilemeyecek haber
+k|Esma-i hüsna|Allah’ın en güzel isimleri
+k|Hikmet|Bilgiyi doğru yerde, isabetli kullanma
+#10.2
+1|Çevreyi korumak İslam’a göre nedir?|Bir sorumluluk|Yasak bir iş|Yalnız devletin görevi|Gereksiz bir uğraş
+1|İslam’da yaratılmışlara karşı temel tutum hangisidir?|Merhamet|İlgisizlik|Üstünlük|Korku
+1|Hanefi mezhebinin kurucusu kimdir?|Ebu Hanife|İmam Şafii|İmam Malik|Ahmed b. Hanbel
+2|Hanefilerin çoğunluğunun inanç konularında bağlı olduğu mezhep hangisidir?|Maturidilik|Eşarilik|Mutezile|Cebriye
+2|Eşarilik mezhebi hangi alandaki bir mezheptir?|İnanç (itikat)|Fıkıh|Tasavvuf|Siyaset
+2|Aşağıdakilerden hangisi fıkhi (ameli) mezheptir?|Şafiilik|Maturidilik|Eşarilik|Mutezile
+2|Sosyal medyada bir haberi paylaşmadan önce yapılması gereken nedir?|Doğruluğunu araştırmak|Hemen yaymak|Kaynağını gizlemek|Başlığını değiştirmek
+2|İzinsiz yazılım ve eser kopyalamak hangi hakkın ihlalidir?|Kul hakkı (telif)|Seyahat hakkı|Miras hakkı|Seçme hakkı
+2|Şia’nın en büyük kolu hangisidir?|İmamiyye (Caferilik)|Hanbelilik|Eşarilik|Malikilik
+2?|Şafii mezhebinin kurucusunun adı nedir? (İmam ...)|Şafii/İmam Şafii
+2?|Allah’ın verdiği nimetleri ölçüsüz harcamaya ne denir?|israf
+2=|Mezhepleri kurucularıyla eşleştir.|Malikilik:Malik b. Enes|Hanbelilik:Ahmed b. Hanbel|Şafiilik:Muhammed b. İdris
+2=|Mezhepleri alanlarıyla eşleştir.|Maturidilik:İnanç|Hanefilik:Fıkıh|Hariciler:Siyasi kökenli
+1!|Mezhepler ayrı birer dindir.|Y|Mezhepler dinin kendisi değil, dinî yorumlardır.
+3>|Mezhep imamlarını doğum sırasına göre diz.|Ebu Hanife|İmam Malik|İmam Şafii|Ahmed b. Hanbel
+k|Mezhep|Dinî konularda bir âlimin görüşleri çevresinde oluşan yorum ekolü
+k|İtikadi mezhep|İnanç konularındaki yorum ekolü
+k|Fıkhi mezhep|İbadet ve günlük hayat konularındaki yorum ekolü
+k|Mahremiyet|Kişinin özel hayatının gizliliği
+k|Kul hakkı|Başka bir insanın hakkına girme
+k|Mizan|Evrendeki ölçü ve denge; ahirette amellerin tartılması
+k|Halife|Yeryüzünü korumakla sorumlu tutulan insan
+k|İçtihat|Âlimin dinî bir konuda hüküm çıkarma çabası
+k|Müçtehit|Dinî kaynaklardan hüküm çıkarabilen âlim
+k|Caferilik|İmam Cafer es-Sadık’a dayanan mezhep
+#11.1
+1|İnsanın elinden geleni yapıp sonucu Allah’a bırakmasına ne denir?|Tevekkül|Tembellik|Kaza|Riya
+1|İnsanın kendi seçimiyle davranabilmesine ne denir?|İrade|Ecel|Rızık|Fıtrat
+1|“Kanun fi’t-Tıb” ile tanınan İslam bilgini kimdir?|İbni Sina|Gazali|Farabi|İbn Haldun
+2|Farabi’ye verilen unvan hangisidir?|Muallim-i Sani|Hüccetü’l-İslam|Şeyhülislam|Sultanü’l-ulema
+2|“Mukaddime” adlı eserin yazarı kimdir?|İbn Haldun|İbni Rüşd|Gazali|Kindi
+2|Cebir biliminin kurucusu sayılan bilgin kimdir?|Harezmî|Birunî|Uluğ Bey|Ali Kuşçu
+2|Din–bilim ilişkisinde İslam’ın tutumu hangisidir?|Araştırmayı ve düşünmeyi teşvik eder|Bilimi yasaklar|Bilimle ilgilenmez|Yalnız tıbba izin verir
+2|İslam sanatında güzel yazı sanatına ne denir?|Hat|Ebru|Tezhip|Minyatür
+2|Su üzerine boyayla desen yapma sanatına ne denir?|Ebru|Hat|Tezhip|Çini
+2|Semerkant’ta gözlemevi kuran hükümdar bilgin kimdir?|Uluğ Bey|Ali Kuşçu|Birunî|Takiyüddin
+2?|İnsanın hayatının sona ereceği belirlenmiş vakte ne denir?|ecel
+2?|Allah’ın olacak her şeyi önceden bilip takdir etmesine ne denir?|kader
+2=|Sanatları tanımlarıyla eşleştir.|Hat:Güzel yazı|Tezhip:Altınla süsleme|Ebru:Su üstünde boya
+2=|Bilginleri alanlarıyla eşleştir.|Cabir b. Hayyan:Kimya|İbnü’l-Heysem:Optik|İbn Haldun:Sosyoloji
+1!|Tevekkül, hiçbir şey yapmadan beklemektir.|Y|Önce gereken yapılır, sonra sonuç Allah’a bırakılır.
+3>|Tevekkül eden bir öğrencinin yapacaklarını sırala.|Hedef belirler|Çalışır|Sınava girer|Sonucu Allah’a bırakır
+k|Kader|Allah’ın olacak her şeyi ezelden bilip takdir etmesi
+k|Kaza|Takdir edilenin zamanı gelince gerçekleşmesi
+k|Tevekkül|Gerekeni yaptıktan sonra sonucu Allah’a bırakma
+k|Ecel|Hayatın sona ereceği belirlenmiş vakit
+k|Rızık|Allah’ın canlılara verdiği yiyecek ve nimetler
+k|Cüzi irade|İnsana verilen sınırlı seçme gücü
+k|Külli irade|Allah’ın sınırsız iradesi
+k|Sünnetullah|Allah’ın evrene koyduğu değişmez yasalar
+k|Rasathane|Gök cisimlerinin gözlendiği yer
+k|Tezhip|Yazma eserleri altın ve boyayla süsleme sanatı
+k|Minyatür|Kitaplara yapılan küçük, ayrıntılı resim
+k|Külliye|Cami çevresindeki medrese, imaret ve şifahane bütünü
+#11.2
+1|Allah’ın varlığını reddeden görüş hangisidir?|Ateizm|Deizm|Teizm|Monoteizm
+1|Yahudilerin ibadet yeri hangisidir?|Sinagog|Kilise|Pagoda|Cami
+1|Hristiyanların ibadet yeri hangisidir?|Kilise|Sinagog|Havra|Pagoda
+1|Yahudilikte kutsal gün hangisidir?|Cumartesi (Şabat)|Pazar|Cuma|Pazartesi
+2|Tanrı evreni yarattı ama ona karışmıyor diyen görüş hangisidir?|Deizm|Teizm|Ateizm|Panteizm
+2|Tanrı’nın var olup olmadığı bilinemez diyen görüş hangisidir?|Agnostisizm|Deizm|Politeizm|Teizm
+2|Hristiyanlığa girişte yapılan suyla arınma töreni hangisidir?|Vaftiz|Ayin|Paskalya|Aforoz
+2|Hristiyanlıkta Hz. İsa’nın doğumu hangi günle anılır?|Noel|Paskalya|Hamursuz|Şabat
+2|Hristiyanlığın üç büyük mezhebi hangileridir?|Katolik, Ortodoks, Protestan|Hanefi, Şafii, Maliki|Hinayana, Mahayana, Zen|Eşari, Maturidi, Mutezile
+2|Katoliklerin dinî lideri kimdir?|Papa|Patrik|Haham|Lama
+2?|Yahudi din adamına ne denir?|haham
+2?|Hz. Musa’ya verilen kutsal kitabın adı nedir?|Tevrat
+2=|Görüşleri tanımlarıyla eşleştir.|Teizm:Tanrı var ve evrenle ilgilidir|Deizm:Tanrı var ama karışmaz|Ateizm:Tanrı yoktur
+2=|Dinleri sembolleriyle eşleştir.|Yahudilik:Altı köşeli yıldız|Hristiyanlık:Haç|İslam:Hilal
+1!|Teizm, evrenin yaratıcısı olan ve onu yöneten bir Tanrı’ya inanmaktır.|D|İslam, Hristiyanlık ve Yahudilik bu gruptadır.
+3>|Kutsal kitapları gönderiliş sırasına göre diz.|Tevrat|Zebur|İncil|Kur’an-ı Kerim
+k|Teizm|Evreni yaratan ve yöneten Tanrı’ya inanma
+k|Politeizm|Birden çok tanrıya inanma
+k|Monoteizm|Tek tanrıya inanma
+k|Agnostisizm|Tanrı’nın varlığının bilinemeyeceği görüşü
+k|Nihilizm|Hayatta anlam ve değer olmadığı görüşü
+k|Materyalizm|Yalnız maddenin var olduğunu savunan görüş
+k|Sekülerizm|Din dışı, dünyevi yaşam anlayışı
+k|On Emir|Hz. Musa’ya verildiğine inanılan temel buyruklar
+k|Teslis|Hristiyanlıkta Baba, Oğul ve Kutsal Ruh inancı
+k|Paskalya|Hz. İsa’nın dirildiğine inanılan günün Hristiyan bayramı
+k|Şabat|Yahudilikte dinlenme ve ibadet günü
+k|Havari|Hz. İsa’nın yakın yardımcıları
+#12.1
+1|Kur’an-ı Kerim kaç sureden oluşur?|114|120|99|144
+1|Kur’an-ı Kerim kaç cüzdür?|30|20|40|60
+1|Kur’an’ı kitap hâline getirten halife kimdir?|Hz. Ebu Bekir|Hz. Ömer|Hz. Ali|Hz. Muaviye
+1|Aile kurmanın dinî ve hukuki yolu hangisidir?|Nikâh|Nişan|Söz|Vekâlet
+2|Kur’an nüshalarını çoğaltıp şehirlere gönderen halife kimdir?|Hz. Osman|Hz. Ömer|Hz. Ebu Bekir|Hz. Ali
+2|Mushafı toplama komisyonunun başkanı kimdir?|Zeyd b. Sabit|Bilal-i Habeşi|Enes b. Malik|Ebu Hüreyre
+2|Aşağıdakilerden hangisi Kur’an’ın ana konularındandır?|İnanç|Astronomi tabloları|Harita bilgisi|Mimari ölçüler
+2|Evlilikte erkeğin kadına verdiği mala ne denir?|Mehir|Nafaka|Fitre|Fidye
+2|İslam’da organ bağışına dair Din İşleri Yüksek Kurulunun görüşü nedir?|Belirli şartlarla caizdir|Her durumda haramdır|Farzdır|Görüş bildirilmemiştir
+2|İslam’ın yasakladığı, haksız kazanç sayılan fazlalık hangisidir?|Faiz|Kâr|Ücret|Kira
+2?|İlk inen sure (ayetleri) hangisidir? (... suresi)|Alak
+2?|Kur’an yaklaşık kaç yılda indirilmiştir?|23
+2=|Kavramları anlamlarıyla eşleştir.|Ayet:Kur’an cümlesi|Sure:Kur’an bölümü|Cüz:Yirmi sayfalık kısım
+2=|Kişileri yaptıklarıyla eşleştir.|Hz. Ebu Bekir:Mushafı toplattı|Hz. Osman:Mushafı çoğalttı|Zeyd b. Sabit:Vahiy kâtibi
+1!|Hicretten sonra inen surelere Medeni sure denir.|D|Hicretten önce inenler Mekki’dir.
+3>|Küçükten büyüğe sırala.|Harf|Kelime|Ayet|Sure
+k|Mushaf|Kur’an ayetlerinin toplandığı kitap
+k|Mekki sure|Hicretten önce inen sure
+k|Medeni sure|Hicretten sonra inen sure
+k|Mehir|Evlenirken erkeğin kadına verdiği mal
+k|Nafaka|Ailenin geçimi için sağlanan harcama
+k|Fetva|Dinî bir soruya yetkili kişinin verdiği cevap
+k|Ötanazi|Hastanın yaşamına isteyerek son verilmesi
+k|Hafız|Kur’an’ın tamamını ezberleyen kişi
+k|Tilavet|Kur’an’ı usulüne uygun okuma
+k|Meal|Kur’an’ın anlamının başka dile aktarılması
+#12.2
+1|“Mesnevi” adlı eserin yazarı kimdir?|Mevlana Celaleddin-i Rumi|Yunus Emre|Hacı Bektaş Veli|Ahmet Yesevi
+1|“Makalat” kime ait bir eserdir?|Hacı Bektaş Veli|Mevlana|Hacı Bayram Veli|Yunus Emre
+1|Budizm’in kurucusu kimdir?|Siddhartha Gautama|Konfüçyüs|Lao Tzu|Guru Nanak
+1|Hinduizm en çok hangi ülkede yaygındır?|Hindistan|Japonya|Çin|Tayland
+2|Alevi-Bektaşi geleneğinde toplu ibadete ne denir?|Cem|Semah|Dergâh|Dede
+2|Cem töreninde saz eşliğinde yapılan ritüel harekete ne denir?|Semah|Sema|Zikir|Cem
+2|Mevlevilerin dönerek yaptığı törene ne denir?|Sema|Semah|Cem|Ayin-i cem
+2|Budizm’de ulaşılmak istenen kurtuluş hâli hangisidir?|Nirvana|Karma|Avatar|Dharma
+2|Taoizm’in kurucusu kabul edilen kişi kimdir?|Lao Tzu|Konfüçyüs|Buda|Mahavira
+2|“Divan-ı Hikmet” adlı eseriyle tanınan sufi kimdir?|Ahmet Yesevi|Mevlana|Hacı Bayram Veli|Yunus Emre
+2?|Alevi-Bektaşi geleneğinde cemi yöneten kişiye ne denir?|dede
+2?|Hinduizm’in en eski kutsal metinlerine ne ad verilir?|Vedalar/Veda
+2=|Dinleri kurucularıyla eşleştir.|Sihizm:Guru Nanak|Caynizm:Mahavira|Budizm:Buda
+2=|Tasavvuf yollarını önderleriyle eşleştir.|Yesevilik:Ahmet Yesevi|Kadirilik:Abdülkadir Geylani|Nakşibendilik:Bahaeddin Nakşibend
+1!|Tasavvuf, nefsi terbiye ederek güzel ahlaka ulaşmayı amaçlar.|D|Bu yola giren kişiye mürit denir.
+3>|Kişileri yaşadıkları döneme göre sırala.|Buda|Ahmet Yesevi|Yunus Emre|Hacı Bayram Veli
+k|Tasavvuf|Kalbi arındırıp Allah’a yaklaşmayı amaçlayan ahlak yolu
+k|Tarikat|Tasavvufta bir önderin izinden gidilen yol
+k|Mürşit|Tasavvufta yol gösteren öğretici
+k|Mürit|Tasavvuf yoluna giren kişi
+k|Zikir|Allah’ı anma
+k|Musahiplik|Alevilikte iki ailenin yol kardeşliği
+k|Cemevi|Alevi-Bektaşi geleneğinde cemin yapıldığı yer
+k|Karma|Yapılanların sonraki yaşamı belirlediği Hint inancı
+k|Reenkarnasyon|Ruhun yeni bir bedende doğduğu inancı
+k|Kast sistemi|Hinduizm’de toplumun doğuştan sınıflara ayrılması
+k|Nirvana|Budizm’de acı ve isteklerden kurtuluş hâli
+k|Gülbank|Alevi-Bektaşi geleneğinde toplu dua
+#9.1
+k|İman|Allah’a ve bildirdiklerine gönülden inanmak
+k|İslam|Barış ve Allah’a teslimiyet anlamına gelen son ilahi din
+k|Vahiy|Allah’ın peygamberlerine bildirdiği mesaj
+k|Cebrail|Vahiy getirmekle görevli melek
+k|Mikail|Tabiat olaylarıyla görevli melek
+k|İsrafil|Sura üflemekle görevli melek
+k|Azrail|Can almakla görevli melek
+k|Kelime-i şehadet|İslam’a girişi ifade eden tanıklık sözü
+k|Vacip|Farz kadar kesin olmayan delille emredilen iş
+k|Müstehap|Yapılması sevap, terki günah olmayan güzel iş
+k|İbadet|Allah’a kulluk ve saygı için yapılan davranış
+k|Akaid|İnanç esaslarını konu alan ilim
+k|Mükellefiyet|Dinî sorumluluk taşıma
+k|Niyet|Bir işi bilinçli olarak yapmaya karar verme
+#9.2
+k|Muhammedü’l-Emin|Hz. Muhammed’e verilen “güvenilir” lakabı
+k|Hılfü’l-Fudul|Haksızlığa karşı kurulan erdemliler topluluğu
+k|Hicret|Müslümanların Mekke’den Medine’ye göçü
+k|Veda Hutbesi|Hz. Peygamber’in insan haklarını vurguladığı son konuşması
+k|Mescid-i Nebevi|Medine’deki Peygamber Mescidi
+k|Sabır|Zorluklar karşısında metanetli olma
+k|Şükür|Nimete karşılık Allah’a teşekkür etme
+k|Adalet|Herkese hakkını verme
+k|Merhamet|Canlılara acıma ve şefkat gösterme
+k|Hoşgörü|Farklılıkları anlayışla karşılama
+k|Kibir|Kendini başkalarından üstün görme
+k|Cömertlik|Malını isteyerek paylaşma
+k|Vefa|Sözünde ve dostluğunda durma
+k|Suizan|Başkası hakkında kötü düşünme
+#10.1
+k|İlim (sıfat)|Allah’ın her şeyi bilmesi
+k|Semi|Allah’ın her şeyi işitmesi
+k|Basar|Allah’ın her şeyi görmesi
+k|Hayat (sıfat)|Allah’ın diri olması
+k|Kelam (sıfat)|Allah’ın harf ve sese muhtaç olmadan konuşması
+k|Sübuti sıfatlar|Allah’ın hayat, ilim, kudret gibi sıfatları
+k|Selim akıl|Doğru düşünen, ön yargısız akıl
+k|Salim duyular|Sağlıklı beş duyu organı
+k|Taklit|Delilini araştırmadan benimseme
+k|Rahman|Dünyada bütün varlıklara merhamet eden
+k|Rahim|Ahirette müminlere merhamet eden
+k|Gaffar|Günahları çokça bağışlayan
+k|Rezzak|Bütün canlıların rızkını veren
+#10.2
+k|Hanefilik|İmam Ebu Hanife’ye dayanan fıkıh mezhebi
+k|Şafiilik|İmam Şafii’ye dayanan fıkıh mezhebi
+k|Malikilik|Medine uygulamasına önem veren fıkıh mezhebi
+k|Hanbelilik|Ahmed b. Hanbel’e dayanan fıkıh mezhebi
+k|Maturidilik|İmam Maturidi’ye dayanan inanç mezhebi
+k|Eşarilik|Ebu’l-Hasan el-Eşari’ye dayanan inanç mezhebi
+k|Ebu Hanife|“İmam-ı Azam” olarak bilinen fıkıh bilgini
+k|Çevre ahlakı|Doğaya karşı sorumlu davranma
+k|Haya|Utanma ve edep duygusu
+k|Tesettür|Dinin belirttiği ölçülerde örtünme
+k|Emri bi’l-maruf|İyiliği öğütleme
+k|Nehyi ani’l-münker|Kötülükten sakındırma
+k|Hayâsızlık|Edep sınırlarını aşma
+#11.1
+k|İbn Sina|“Kanun fi’t-Tıb” yazarı bilgin
+k|Farabi|“Muallim-i Sani” olarak anılan filozof
+k|Harizmi|Cebir biliminin kurucusu
+k|Biruni|Astronomi ve coğrafyada eser veren bilgin
+k|İbn Heysem|Optiğin öncüsü bilgin
+k|Cezeri|Otomatik makineler tasarlayan bilgin
+k|İbn Haldun|“Mukaddime” yazarı bilgin
+k|Gazali|“İhyau Ulumi’d-Din” yazarı
+k|Hat|Arap harfleriyle güzel yazı sanatı
+k|Ebru|Su üzerine boya serpilerek yapılan sanat
+k|Çini|Sırlı, desenli seramik süsleme
+k|Fiziksel yasalar|Evrendeki düzenli işleyişi belirleyen kurallar
+k|Toplumsal yasalar|Toplumların yükseliş ve çöküşünü belirleyen kurallar
+k|Emek|Rızık için gösterilen çaba
+#11.2
+k|Ateizm|Tanrı’nın varlığını reddeden görüş
+k|Deizm|Tanrı’nın evrene karışmadığını savunan görüş
+k|Pozitivizm|Yalnız deney ve gözlemi geçerli bilgi sayan görüş
+k|Tevrat|Hz. Musa’ya indirilen kitap
+k|İncil|Hz. İsa’ya indirilen kitap
+k|Zebur|Hz. Davud’a indirilen kitap
+k|Sinagog|Yahudilerin ibadet yeri
+k|Kilise|Hristiyanların ibadet yeri
+k|Vaftiz|Hristiyanlığa giriş töreni
+k|Haham|Yahudi din adamı
+k|Papa|Katolik Kilisesi’nin başı
+k|Ortodoksluk|Doğu Hristiyanlığının ana mezhebi
+k|Protestanlık|Martin Luther’in öncülüğünde doğan mezhep
+k|Noel|Hz. İsa’nın doğumunun kutlandığı bayram
+#12.1
+k|Ayet|Kur’an’ın cümle ya da cümlecikleri
+k|Sure|Kur’an’ın ayetlerden oluşan bölümü
+k|Cüz|Kur’an’ın yirmi sayfalık bölümü
+k|Tefsir|Kur’an ayetlerini açıklama
+k|Nikâh|Evlilik sözleşmesi
+k|Sılayırahim|Akrabayla bağı sürdürme
+k|Kürtaj|Gebeliğin tıbbi yolla sonlandırılması
+k|Organ nakli|Hasta organın sağlıklı olanla değiştirilmesi
+k|Faiz|Borç karşılığında alınan haksız fazlalık
+k|Tesis|Toplum yararına kurulan kuruluş
+k|Sigorta|Olası zararı karşılamak için yapılan sözleşme
+k|Kur’an’ın cemi|Ayetlerin tek kitapta toplanması
+k|Zeyd b. Sabit|Kur’an’ı toplayan kurulun başındaki vahiy kâtibi
+#12.2
+k|Yesevilik|Ahmet Yesevi’ye dayanan tasavvuf yolu
+k|Mevlevilik|Mevlana’nın yolunu izleyen tasavvuf okulu
+k|Kadirilik|Abdülkadir Geylani’ye dayanan tarikat
+k|Nakşibendilik|Bahaeddin Nakşibend’e dayanan tarikat
+k|Semah|Cem ibadetindeki dönüş
+k|Cem|Alevi-Bektaşi geleneğinde toplu ibadet
+k|Dede|Cem ibadetini yöneten kişi
+k|On iki hizmet|Cemde yerine getirilen görevler
+k|Hacı Bektaş Veli|“Makalat” yazarı mutasavvıf
+k|Sema|Mevlevilerin dönerek yaptığı zikir
+k|Veda metinleri|Hinduizm’in en eski kutsal metinleri
+k|Taoizm|Lao Tzu’ya dayanan Çin öğretisi
+k|Sihizm|Guru Nanak’ın kurduğu Hint dini
+k|Ganj Nehri|Hinduların kutsal saydığı nehir

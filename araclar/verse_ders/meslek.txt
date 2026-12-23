@@ -1,0 +1,347 @@
+#9.1
+1|Abdestin farzı kaçtır (Hanefi mezhebine göre)?|4|3|6|12
+1|Aşağıdakilerden hangisi abdestin farzıdır?|Yüzü yıkamak|Ağza su vermek|Misvak kullanmak|Kulakları mesh etmek
+1|Su bulunamadığında temiz toprakla yapılan temizliğe ne denir?|Teyemmüm|Gusül|Mesh|İstinca
+1|Boy abdestine ne denir?|Gusül|Teyemmüm|Mesh|Niyet
+2|Guslün farzları kaçtır (Hanefi mezhebine göre)?|3|4|2|6
+2|Namazın dışındaki farzlara ne ad verilir?|Şartlar|Rükünler|Vacipler|Sünnetler
+2|Aşağıdakilerden hangisi namazın rükünlerindendir?|Rükû|Niyet|Vakit|Setr-i avret
+2|Namazda ayakta durmaya ne denir?|Kıyam|Kıraat|Rükû|Kade
+2|Namazın vaciplerinden biri unutulursa ne yapılır?|Sehiv secdesi|Tilavet secdesi|Şükür secdesi|Kefaret
+2?|Namazda alnı yere koymaya ne denir?|secde
+2?|Namazda örtülmesi gereken yerleri örtmeye ne denir? (Setr-i ...)|avret/setr-i avret
+2=|Namaz terimlerini anlamıyla eşleştir.|Kıyam:Ayakta durmak|Kıraat:Kur’an okumak|Kade:Oturmak
+2=|Temizlik türlerini açıklamasıyla eşleştir.|Gusül:Bütün bedeni yıkamak|Abdest:Belli organları yıkamak|Teyemmüm:Temiz toprakla
+1!|Uyumak abdesti bozan durumlardandır.|D|Yatarak ya da yaslanarak uyumak abdesti bozar.
+3>|Namazın bir rekâtındaki hareketleri sırala.|Kıyam|Kıraat|Rükû|Secde
+k|Setr-i avret|Namazda örtülmesi gereken yerleri örtme
+k|İstikbal-i kıble|Namazda kıbleye dönme
+k|Hadesten taharet|Abdestsizlik ve cünüplükten temizlenme
+k|Necasetten taharet|Beden, elbise ve yerdeki pislikten temizlenme
+k|İftitah tekbiri|Namaza başlarken alınan tekbir
+k|Kade-i ahire|Namazın sonundaki oturuş
+k|Sehiv secdesi|Namazda yanılma sebebiyle yapılan secde
+k|Mesh|Islak eli bir uzva sürme
+k|Rükün|İbadetin içindeki farz
+k|Şart|İbadetten önce yerine getirilmesi gereken farz
+k|Kamet|Farz namazdan hemen önce okunan çağrı
+#9.2
+1|Zekât, nisap miktarı malın genellikle kaçta kaçıdır (para ve altında)?|1/40|1/10|1/5|1/20
+1|Ramazan ayında bayramdan önce verilen sadaka hangisidir?|Fitre (sadaka-i fıtır)|Zekât|Fidye|Kefaret
+1|Hacda Arafat’ta belirli süre durmaya ne denir?|Vakfe|Tavaf|Sa’y|İhram
+1|Kâbe’nin etrafında yedi kez dönmeye ne denir?|Tavaf|Sa’y|Vakfe|Umre
+2|Safa ile Merve arasında gidip gelmeye ne denir?|Sa’y|Tavaf|Vakfe|Şavt
+2|Hasta ya da yaşlı olup oruç tutamayanın ödediği bedel nedir?|Fidye|Fitre|Zekât|Öşür
+2|Kurban ibadeti Hanefi mezhebine göre hangi hükümdedir?|Vacip|Farz|Mübah|Mekruh
+2|Zekât verilecek kimseler hangi surede sayılır?|Tevbe|Bakara|Kevser|Maun
+2|Hac için giyilen dikişsiz elbise ve yasaklar dönemine ne denir?|İhram|Kefen|Hırka|Cübbe
+2|Aşağıdakilerden hangisine zekât verilmez?|Kişinin annesi ve babası|Fakirler|Borçlular|Yolda kalmışlar
+2?|Hac mevsimi dışında yapılan Kâbe ziyaretine ne denir?|umre
+2?|Zekât verebilmek için gereken en az mal miktarına ne denir?|nisap
+2=|İbadetleri zamanıyla eşleştir.|Oruç:Ramazan|Hac:Zilhicce|Teravih:Ramazan geceleri
+2=|Ahlak kavramlarını anlamıyla eşleştir.|Riya:Gösteriş|Sıdk:Doğruluk|Hilm:Yumuşak huyluluk
+1!|Kurban, Ramazan Bayramı’nda kesilir.|Y|Kurban Bayramı günlerinde kesilir.
+3>|Kamerî ayları sırala.|Receb|Şaban|Ramazan|Şevval
+k|Nisap|Zekât için gereken en az mal miktarı
+k|Fidye|Oruç tutamayanın her gün için ödediği bedel
+k|Kefaret|Bozulan ibadet ya da yemin için yerine getirilen ceza
+k|İmsak|Oruca başlama vakti
+k|İftar|Orucu açma
+k|İtikâf|Ramazanın son günlerinde camide ibadete çekilme
+k|Vakfe|Arafat ve Müzdelife’de belirli süre durma
+k|Şavt|Kâbe çevresindeki bir tur
+k|Öşür|Toprak ürünlerinden verilen zekât
+k|Riya|İbadeti gösteriş için yapma
+k|Udhiye|Kurban Bayramı’nda kesilen kurban
+#10.1
+1|İslam’dan önceki Arap toplumunun dönemine ne ad verilir?|Cahiliye|Asr-ı Saadet|Fetret|Hulefa-i Raşidin
+1|Hz. Muhammed’e ilk iman eden kişi kimdir?|Hz. Hatice|Hz. Ömer|Hz. Osman|Hz. Hamza
+1|İlk vahiy geldiğinde Hz. Muhammed kaç yaşındaydı?|40|25|35|53
+1|Müslümanların ilk hicret ettiği ülke hangisidir?|Habeşistan|Mısır|Yemen|Şam
+2|Hz. Hatice ile Ebu Talib’in vefat ettiği yıla ne denir?|Hüzün yılı|Fil yılı|Hicret yılı|Fetih yılı
+2|Fıkıh ilminin konusu nedir?|İbadet ve hukuk hükümleri|Yıldızların hareketi|Şiir ölçüleri|Tıp bilgisi
+2|Fıkhın dört ana kaynağı hangileridir?|Kitap, sünnet, icma, kıyas|Akıl, sezgi, deney, örf|Kitap, tarih, şiir, örf|Sünnet, rüya, kıyas, ilham
+2|Hadisin, onu aktaranların adlarını içeren bölümüne ne denir?|Sened|Metin|Tahric|Şerh
+2|Kâbe hakemliğinde Hz. Muhammed hangi taşın yerine konmasını çözdü?|Hacerülesved|Makam-ı İbrahim|Safa|Merve
+2|Müslümanlara uygulanan ekonomik ve sosyal kuşatma kaç yıl sürmüştür?|3|1|7|10
+2?|Hadisi aktaran kişiye ne denir?|ravi
+2?|Hz. Muhammed’in doğduğu yıl Mekke’ye saldıran Yemen valisi kimdir?|Ebrehe
+2=|Hadis terimlerini anlamıyla eşleştir.|Sened:Aktaranlar zinciri|Metin:Hadisin sözü|Ravi:Aktaran kişi
+2=|Fıkıh kaynaklarını tanımıyla eşleştir.|İcma:Âlimlerin görüş birliği|Kıyas:Benzer olaya benzetme|Sünnet:Hz. Peygamber’in uygulaması
+1!|Habeşistan’a hicret eden Müslümanları Necaşi korumuştur.|D|Necaşi, Habeşistan hükümdarının unvanıdır.
+3>|Mekke dönemi olaylarını sırala.|İlk vahiy|Habeşistan’a hicret|Hüzün yılı|Medine’ye hicret
+3>|Hüküm çıkarırken başvurulan kaynakları sırasıyla diz.|Kitap (Kur’an)|Sünnet|İcma|Kıyas
+k|Siyer|Hz. Muhammed’in hayatını anlatan ilim
+k|Hanif|İslam’dan önce Hz. İbrahim’in tevhit dinini izleyen kişi
+k|Hicabe|Kâbe’nin anahtar ve örtü hizmeti
+k|Sikaye|Hacılara su dağıtma görevi
+k|Rifade|Hacılara yemek verme görevi
+k|İcma|Âlimlerin dinî bir konuda görüş birliği
+k|Kıyas|Hükmü bilinmeyeni benzerine göre çözme
+k|İstihsan|Daha güçlü bir sebeple kıyastan vazgeçme
+k|Örf|Toplumda yerleşmiş, dine aykırı olmayan uygulama
+k|Mükellef|Dinî sorumluluk taşıyan akıllı ve ergen kişi
+k|Sahabi|Hz. Peygamber’i mümin olarak gören kişi
+k|Tabiin|Sahabeyi gören Müslüman nesil
+#10.2
+1|Bedir Savaşı hangi yılda yapılmıştır?|624|625|627|630
+1|Mekke hangi yılda fethedilmiştir?|630|622|628|632
+1|Mekkeli göçmen Müslümanlara ne ad verilir?|Muhacir|Ensar|Tabiin|Suffe
+1|Muhacirlere yardım eden Medineli Müslümanlara ne denir?|Ensar|Muhacir|Mevali|Müellefe-i kulub
+2|Hendek kazılması fikrini veren sahabi kimdir?|Selman-ı Farisi|Hz. Ömer|Halid b. Velid|Musab b. Umeyr
+2|En güvenilir hadis kitabı kabul edilen eser hangisidir?|Sahih-i Buhari|Muvatta|Müsned|Sünen-i Tirmizi
+2|En çok hadis rivayet eden sahabi kimdir?|Ebu Hüreyre|Hz. Ali|Bilal-i Habeşi|Hz. Hamza
+2|Uydurma hadise ne ad verilir?|Mevzu|Sahih|Hasen|Mütevatir
+2|Hadislerin resmî olarak toplanmasını emreden Emevi halifesi kimdir?|Ömer b. Abdülaziz|Muaviye|Abdülmelik|Harun Reşid
+2|Alışverişte satıcının malın kusurunu gizlemesi hangi hükümdedir?|Haram|Mübah|Sünnet|Vacip
+2?|Uhud Savaşı’nda şehit olan ve “şehitlerin efendisi” denen sahabi kimdir? (Hz. ...)|Hamza/Hz Hamza
+2?|Hz. Muhammed’in Medine’de yaptırdığı mescidin adı nedir? (Mescid-i ...)|Nebevi/Nebi/Mescid-i Nebevi
+2=|Hadis türlerini tanımıyla eşleştir.|Sahih:Şartları tam|Zayıf:Şartları eksik|Mevzu:Uydurma
+2=|Savaşları yıllarıyla eşleştir.|Bedir:624|Uhud:625|Hendek:627
+1!|Hudeybiye Antlaşması Kur’an’da “apaçık fetih” olarak nitelenir.|D|Fetih suresinin ilk ayetinde geçer.
+3>|Olayları sırala.|Bedir|Uhud|Hendek|Mekke’nin fethi
+k|Muahat|Ensar ile muhacir arasında kurulan kardeşlik
+k|Medine Sözleşmesi|Medine’de Müslüman ve Yahudilerin birlikte yaşama belgesi
+k|Tedvin|Hadislerin toplanıp yazıya geçirilmesi
+k|Tasnif|Hadislerin konularına göre düzenlenmesi
+k|Kütüb-i Sitte|En güvenilir altı hadis kitabı
+k|Mütevatir hadis|Yalan üzerinde birleşemeyecek toplulukların aktardığı hadis
+k|Ahad hadis|Mütevatir derecesine ulaşmayan hadis
+k|Kutsi hadis|Anlamı Allah’a, sözü Hz. Peygamber’e ait hadis
+k|Müttefekun aleyh|Buhari ve Müslim’in birlikte aktardığı hadis
+k|Karz-ı hasen|Karşılık beklemeden verilen borç
+k|Riba|Faiz
+k|Seriyye|Hz. Peygamber’in katılmadığı askerî birlik
+k|Gazve|Hz. Peygamber’in katıldığı sefer
+#11.1
+1|Ayetlerin iniş sebebine ne ad verilir?|Esbab-ı nüzul|Nesih|İ’caz|Kıraat
+1|Kur’an’ı açıklayan ilim hangisidir?|Tefsir|Hadis|Fıkıh|Siyer
+1|Allah’ın zati sıfatları kaç tanedir?|6|8|5|12
+1|Peygamberlerin beş sıfatından “doğruluk” hangisidir?|Sıdk|Emanet|Fetanet|İsmet
+2|Allah’ın sübuti sıfatları kaç tanedir (Maturidiliğe göre)?|8|6|7|5
+2|“Hak Dini Kur’an Dili” tefsirinin yazarı kimdir?|Elmalılı Muhammed Hamdi Yazır|Ömer Nasuhi Bilmen|Taberi|Zemahşeri
+2|Rivayet tefsirinin en önemli örneği kimindir?|Taberi|Zemahşeri|Fahreddin Razi|Beyzavi
+2|Anlamı açık, yoruma ihtiyaç duymayan ayetlere ne denir?|Muhkem|Müteşabih|Mensuh|Mücmel
+2|İman ile ilgili doğru olan hangisidir?|Kalbin tasdikidir|Yalnız dille söylemektir|Yalnız bilmektir|Zorla kabul ettirilir
+2|“Allah’a, meleklerine, kitaplarına ...” diye başlayan ve iman esaslarını özetleyen metin hangisidir?|Âmentü|Sübhaneke|Kunut|Tahiyyat
+2?|Kur’an’ın ayet ayet açıklanmasında “akıl ve dil bilgisine dayanan” tefsire ne denir?|dirayet/dirayet tefsiri
+2?|İman esaslarını inceleyen ilme ne denir?|akaid/akait
+2=|Tefsirleri yazarlarıyla eşleştir.|Keşşaf:Zemahşeri|Camiu’l-Beyan:Taberi|Mefatihu’l-Gayb:Fahreddin Razi
+2=|Peygamber sıfatlarını anlamıyla eşleştir.|Fetanet:Zeki olmak|İsmet:Günahtan korunmak|Tebliğ:Vahyi ulaştırmak
+1!|Taklidî iman, delile ve araştırmaya dayanan imandır.|Y|Delile dayanan imana tahkiki iman denir.
+3>|Peygamberleri tarih sırasına göre diz.|Hz. Âdem|Hz. Nuh|Hz. İbrahim|Hz. Musa
+k|Rivayet tefsiri|Ayet, hadis ve sahabe sözlerine dayanan tefsir
+k|Dirayet tefsiri|Akıl ve dil bilgisine dayanan tefsir
+k|Müteşabih|Birden çok anlama gelebilen, yorum gerektiren ayet
+k|Nesih|Bir hükmün sonraki bir hükümle kaldırılması
+k|Garibü’l-Kur’an|Anlamı az bilinen Kur’an kelimelerini inceleyen ilim
+k|Tahkiki iman|Delile ve araştırmaya dayanan iman
+k|Taklidî iman|Çevreden görerek kabul edilen iman
+k|İcmali iman|İnanılacak şeylere kısaca, toptan inanma
+k|Tafsili iman|İnanılacak şeylere ayrıntısıyla inanma
+k|İsmet|Peygamberlerin günah işlemekten korunması
+k|Fetanet|Peygamberlerin üstün zekâ ve anlayışı
+k|Emanet (sıfat)|Peygamberlerin güvenilir olması
+#11.2
+1|Ölüm ile kıyamet arasındaki hayata ne denir?|Kabir hayatı (berzah)|Mahşer|Mizan|Sırat
+1|Ölümden sonra dirilmeye ne denir?|Ba’s|Haşr|Mizan|Berzah
+1|Kabirde soru soran melekler hangileridir?|Münker ve Nekir|Harut ve Marut|Cebrail ve Mikail|Kiramen Kâtibin
+1|İnsanın yaptıklarını yazan melekler hangileridir?|Kiramen Kâtibin|Münker ve Nekir|Hafaza ve Rıdvan|Harut ve Marut
+2|Peygamberlerin gösterdiği olağanüstü olaya ne denir?|Mucize|Keramet|İstidrac|Sihir
+2|Veli kulların gösterdiği olağanüstü hâle ne denir?|Keramet|Mucize|İrhas|Fal
+2|Hz. Musa’nın mucizelerinden biri hangisidir?|Asasının yılana dönüşmesi|Ölüleri diriltmesi|Ayı ikiye bölmesi|Rüzgâra hükmetmesi
+2|Kendisine sahife verilen peygamberlerden biri kimdir?|Hz. İbrahim|Hz. Yunus|Hz. Eyüb|Hz. Zekeriya
+2|Asr suresine göre hüsranda olmayanlar kimlerdir?|İman edip salih amel işleyenler|Zengin olanlar|Güçlü olanlar|Çok konuşanlar
+2|Peygamberlerin sonuncusu anlamındaki ifade hangisidir?|Hatemü’l-enbiya|Ulü’l-azm|Halilullah|Kelimullah
+2?|Kıyamet günü insanların toplanacağı yere ne denir?|mahşer
+2?|Cennetin kapısında görevli meleğin adı nedir?|Rıdvan
+2=|Peygamberleri unvanlarıyla eşleştir.|Hz. İbrahim:Halilullah|Hz. Musa:Kelimullah|Hz. Muhammed:Habibullah
+2=|Peygamberleri mucizeleriyle eşleştir.|Hz. Salih:Dişi deve|Hz. Musa:Asa|Hz. İsa:Ölüleri diriltme
+1!|Ulü’l-azm peygamberler beş tanedir.|D|Hz. Nuh, İbrahim, Musa, İsa ve Muhammed’dir.
+3>|Ahiret hayatının aşamalarını sırala.|Kabir hayatı|Diriliş|Mahşer|Cennet ya da cehennem
+k|Berzah|Ölümle diriliş arasındaki hayat
+k|Haşr (ahiret)|Dirilenlerin mahşerde toplanması
+k|Mizan (ahiret)|Amellerin tartılması
+k|Amel defteri|İnsanın dünyada yaptıklarının yazıldığı kayıt
+k|Şefaat|Allah’ın izniyle günahkârlar için af dileme
+k|Mucize|Peygamberlerin gösterdiği olağanüstü olay
+k|Keramet|Veli kulların gösterdiği olağanüstü hâl
+k|İrhas|Peygamberlikten önce görülen olağanüstü olay
+k|Ulü’l-azm|Büyük sıkıntılara katlanan beş peygamber
+k|Hafaza melekleri|İnsanı koruyan melekler
+k|Suhuf|Bazı peygamberlere verilen sayfalar
+#12.1
+1|İslam inançlarını akıl ve vahiyle savunan ilim hangisidir?|Kelam|Hadis|Siyer|Kıraat
+1|Maturidiliğin kurucusu kimdir?|Ebu Mansur el-Maturidi|Ebu’l-Hasan el-Eşari|Vasıl b. Ata|Ebu Hanife
+1|Eşariliğin kurucusu kimdir?|Ebu’l-Hasan el-Eşari|Ebu Mansur el-Maturidi|İmam Malik|Gazali
+2|Mutezile mezhebinin kurucusu kabul edilen kişi kimdir?|Vasıl b. Ata|Hasan-ı Basri|Cehm b. Safvan|Eşari
+2|“el-Fıkhu’l-Ekber” adlı eser kime nispet edilir?|Ebu Hanife|İmam Şafii|Maturidi|Gazali
+2|Evrendeki düzenden Allah’ın varlığına ulaşan delil hangisidir?|Nizam ve gaye delili|Hudus delili|İmkân delili|Fıtrat delili
+2|“Sonradan var olan her şeyin bir var edeni vardır.” ilkesine dayanan delil hangisidir?|Hudus delili|Nizam delili|Ahlak delili|Fıtrat delili
+2|Kelam ilminin diğer adlarından biri hangisidir?|Usulü’d-din|Usul-i fıkıh|İlmü’l-hilaf|İlm-i nücum
+2|İnsanın hiçbir seçme gücü olmadığını savunan ekol hangisidir?|Cebriye|Mutezile|Maturidilik|Kaderiye
+2|Büyük günah işleyen kişinin imanla küfür arasında olduğunu savunan ekol hangisidir?|Mutezile|Eşarilik|Maturidilik|Mürcie
+2?|Maturidi hangi şehirde yaşamıştır?|Semerkant
+2?|Mutezile’nin beş esasından ilki nedir? (Allah’ın birliği)|tevhid/tevhit
+2=|Ekolleri görüşleriyle eşleştir.|Cebriye:İnsanın iradesi yoktur|Kaderiye:İnsan fiilini kendi yaratır|Mürcie:Günah imana zarar vermez
+2=|Delilleri dayanağıyla eşleştir.|Hudus:Sonradan olma|Nizam:Düzen|İmkân:Olabilir de olmayabilir de
+1!|Maturidilik ve Eşarilik, Ehl-i sünnetin iki büyük kelam ekolüdür.|D|İkisi de iman esaslarında birleşir.
+3>|Kişileri yaşadıkları döneme göre sırala.|Ebu Hanife|Maturidi|Gazali|Fahreddin Razi
+k|Ehl-i sünnet|Hz. Peygamber’in ve sahabenin yolunu izleyen topluluk
+k|Selefiyye|Ayetleri yorumlamadan olduğu gibi kabul eden anlayış
+k|Hudus delili|Evrenin sonradan oluşundan Allah’a ulaşma
+k|İmkân delili|Evrenin var olmasının zorunlu olmayışından Allah’a ulaşma
+k|Nizam delili|Evrendeki düzenden Allah’a ulaşma
+k|Fıtrat delili|İnsanın yaratılışındaki inanma eğiliminden Allah’a ulaşma
+k|Mürcie|Büyük günah işleyenin hükmünü Allah’a bırakan ekol
+k|Hariciler|Büyük günah işleyeni kâfir sayan ekol
+k|Kesb|İnsanın fiili seçip kazanması
+k|Tenzih|Allah’ı eksikliklerden uzak tutma
+k|Mütekellim|Kelam âlimi
+#12.2
+1|Dinleri tarafsız biçimde inceleyen bilim hangisidir?|Dinler Tarihi|Kelam|Tefsir|Fıkıh
+1|Yahudiliğin kutsal metinlerinin genel adı nedir?|Tanah|Veda|Avesta|Tripitaka
+1|Konfüçyüsçülük hangi ülkede doğmuştur?|Çin|Hindistan|Japonya|İran
+2|Budizm’in kutsal metinlerinin adı nedir?|Tripitaka|Vedalar|Tanah|Avesta
+2|Zerdüştiliğin kutsal kitabı hangisidir?|Avesta|Upanişad|Talmud|Adi Granth
+2|Japonya’nın geleneksel dini hangisidir?|Şintoizm|Taoizm|Caynizm|Sihizm
+2|Hinduizm’in üç büyük tanrısı hangileridir?|Brahma, Vişnu, Şiva|Zeus, Hera, Apollon|Ra, Osiris, İsis|Yin, Yang, Tao
+2|Budizm’in iki ana kolu hangileridir?|Theravada ve Mahayana|Katolik ve Ortodoks|Sünni ve Şii|Rabbani ve Karai
+2|Reform hareketiyle ortaya çıkan Hristiyan mezhebi hangisidir?|Protestanlık|Ortodoksluk|Katoliklik|Süryanilik
+2|Yahudi sözlü geleneğinin toplandığı eser hangisidir?|Talmud|Tevrat|İncil|Zebur
+2?|Protestanlığın öncüsü Alman din adamı kimdir? (Martin ...)|Luther/Martin Luther
+2?|Hristiyanlıkta kabul edilen kanonik İncil sayısı kaçtır?|4/dört
+2=|Dinleri kutsal metinleriyle eşleştir.|Hinduizm:Vedalar|Budizm:Tripitaka|Yahudilik:Tanah
+2=|Dinleri ibadet yerleriyle eşleştir.|Yahudilik:Sinagog|Budizm:Pagoda|Sihizm:Gurdwara
+1!|Misyonerlik, bir dini yaymak için yürütülen örgütlü çalışmadır.|D|Genellikle Hristiyanlıktaki yayma faaliyetleri için kullanılır.
+3>|Dinleri ortaya çıkış sırasına göre diz.|Yahudilik|Budizm|Hristiyanlık|Sihizm
+k|Talmud|Yahudi sözlü geleneğinin toplandığı eser
+k|Bar mitzva|Yahudilikte erkek çocuğun ergenlik töreni
+k|Evharistiya|Hristiyanlıkta ekmek–şarap ayini
+k|Diaspora|Yahudilerin yurtları dışında dağınık yaşaması
+k|Yin–Yang|Çin düşüncesinde evrenin karşıt iki ilkesi
+k|Dört Yüce Hakikat|Budizm’in acı üzerine temel öğretisi
+k|Brahman|Hinduizm’de din adamları sınıfı
+k|Satanizm|Şeytanı yücelten akım
+k|Konsil|Hristiyan din adamlarının karar toplantısı
+k|Patrik|Ortodoks kilisesinin dinî lideri
+k|Misyoner|Dinini yaymak için çalışan görevli
+#9.1
+k|Fıkıh|İbadet ve insan ilişkilerinin dinî hükümlerini inceleyen ilim
+k|İlmihâl|Günlük dinî bilgileri anlatan kitap
+k|Abdest|Belirli organları yıkama ve başı mesh etme
+k|Gusül|Bütün bedeni yıkama
+k|Teyemmüm|Su yoksa temiz toprakla temizlenme
+k|Kıraat (namaz)|Namazda Kur’an okuma
+k|Kıyam|Namazda ayakta durma
+k|Rükû|Namazda eğilme
+k|Secde|Namazda alnı yere koyma
+k|Ezan|Namaz vaktini duyuran çağrı
+k|Cemaat|İmama uyarak birlikte namaz kılanlar
+k|Seferi|Yolcu sayılan kişi
+k|Kaza namazı|Vaktinde kılınamayan namazın sonradan kılınması
+k|Vitir|Yatsıdan sonra kılınan üç rekâtlık namaz
+k|Teravih|Ramazan gecelerinde kılınan namaz
+#9.2
+k|Zekât|Belirli malın kırkta birini ihtiyaç sahiplerine verme
+k|Fitre (fıtır sadakası)|Ramazan bayramından önce verilen sadaka
+k|Sadaka-i cariye|Faydası süren hayır
+k|İhram|Hac ve umrede giyilen dikişsiz örtü ve yasaklı hâl
+k|Mikat|İhrama girilen sınır noktası
+k|Tavaf|Kâbe çevresinde yedi kez dönme
+k|Say|Safa ile Merve arasında yedi kez gidip gelme
+k|Telbiye|“Lebbeyk Allahümme lebbeyk” sözü
+k|Umre|Hac mevsimi dışında da yapılabilen Kâbe ziyareti
+k|Arafat|Vakfe yapılan yer
+k|Müzdelife|Arafat’tan sonra gece geçirilen yer
+k|Mina|Şeytan taşlanan yer
+k|Sahur|Oruç için gece yenen yemek
+k|Adak|Allah için yapmaya söz verilen ibadet
+#10.1
+k|Cahiliye|İslam’dan önceki Arap toplumunun dönemi
+k|Hüzün Yılı|Hz. Hatice ile Ebu Talib’in vefat ettiği yıl
+k|Hira|İlk vahyin geldiği mağara
+k|Sevr|Hicrette saklanılan mağara
+k|Habeşistan hicreti|Müslümanların ilk hicreti
+k|Akabe biatları|Medinelilerin Hz. Peygamber’e bağlılık sözü
+k|İsra|Mescid-i Haram’dan Mescid-i Aksa’ya gece yürüyüşü
+k|Miraç|Hz. Peygamber’in göğe yükseltilmesi
+k|Fakih|Fıkıh bilgini
+k|Usul-i fıkıh|Hüküm çıkarma yöntemlerini inceleyen ilim
+k|Edille-i şeriyye|Kitap, sünnet, icma ve kıyastan oluşan dinî deliller
+k|Maslahat|Toplum yararını gözetme
+k|Zeyd b. Harise|Hz. Peygamber’in azatlısı ve ilk Müslümanlardan
+k|Boykot yılları|Müslümanların Ebu Talib mahallesinde kuşatılması
+#10.2
+k|Bedir|624’te Mekkelilere karşı kazanılan ilk büyük savaş
+k|Uhud|Okçuların yerini terk ettiği 625 savaşı
+k|Hendek|Medine çevresine çukur kazılarak yapılan savunma
+k|Hudeybiye|628’de Mekkelilerle yapılan barış antlaşması
+k|Muhacir|Mekke’den Medine’ye göç eden Müslüman
+k|Ensar|Muhacirlere yardım eden Medineli Müslüman
+k|Sened|Hadisi aktaran kişiler zinciri
+k|Metin (hadis)|Hadisin söz bölümü
+k|Sahih hadis|Bütün sağlamlık şartlarını taşıyan hadis
+k|Hasen hadis|Sahihten biraz aşağı derecede güvenilir hadis
+k|Zayıf hadis|Sahihlik şartlarından birini taşımayan hadis
+k|Mevzu hadis|Uydurma söz
+k|Buhari|“el-Camiu’s-Sahih” yazarı hadis bilgini
+k|Müslim|Sahih’iyle tanınan hadis bilgini
+k|Takriri sünnet|Hz. Peygamber’in görüp onayladığı davranış
+#11.1
+k|Sebeb-i nüzul|Ayetin iniş sebebi
+k|Muhkem|Anlamı açık ayet
+k|Müfessir|Kur’an’ı açıklayan bilgin
+k|Tevil|Ayeti olası anlamlarından biriyle yorumlama
+k|Taberi|“Camiu’l-Beyan” yazarı müfessir
+k|Zemahşeri|“el-Keşşaf” yazarı müfessir
+k|Elmalılı Hamdi Yazır|“Hak Dini Kur’an Dili” yazarı
+k|Sıdk|Peygamberlerin doğru sözlü olması
+k|Tebliğ|Peygamberlerin aldıkları vahyi iletmesi
+k|Tasdik|İmanda kalple onaylama
+k|İkrar|İmanı dille söyleme
+k|Küfür|İnanılması gerekeni inkâr
+k|Şirk|Allah’a ortak koşma
+k|Nifak|İnanmadığı hâlde inanmış görünme
+#11.2
+k|Kıyamet|Evrenin düzeninin bozulup son bulması
+k|Ba’s|Ölümden sonra dirilme
+k|Mahşer|İnsanların hesap için toplanacağı yer
+k|Sırat|Cehennem üzerindeki yol ya da köprü
+k|Münker ve Nekir|Kabirde soru soran melekler
+k|Kiramen Kâtibin|Amelleri yazan melekler
+k|Cennet|Müminlere vaat edilen mutluluk yurdu
+k|Cehennem|Ahirette ceza yeri
+k|Kevser (havuz)|Hz. Peygamber’e verilen cennet havuzu
+k|Resul|Yeni kitapla gönderilen peygamber
+k|Nebi|Önceki peygamberin kitabını sürdüren peygamber
+k|İstidrac|İnkârcının isteğine uygun olağanüstü hâl
+k|Cin|Ateşten yaratılmış, gözle görülmeyen varlık
+#12.1
+k|Kelam|İslam inançlarını akıl ve vahiyle savunan ilim
+k|İmam Maturidi|“Kitabü’t-Tevhid” yazarı kelamcı
+k|Vasıl b. Ata|Mutezile’nin kurucusu kabul edilen kişi
+k|Mutezile|Akla öncelik veren kelam ekolü
+k|Cebriye|İnsanın iradesi olmadığını savunan görüş
+k|Kaderiye|İnsanın fiilini tümüyle kendisinin yarattığını savunan görüş
+k|Beş esas|Mutezile’nin temel ilkeleri
+k|Tekfir|Bir Müslümanı dinden çıkmış sayma
+k|Teşbih (kelam)|Allah’ı yaratılmışlara benzetme
+k|Hüsün–kubuh|İyilik ve kötülük konusu
+k|Nübüvvet|Peygamberlik
+k|Sem’iyyat|Vahiyle bilinen ahiret konuları
+#12.2
+k|Fenomenoloji|Dinî olayları ön yargısız betimleme yöntemi
+k|Tanah|Yahudi kutsal metinlerinin genel adı
+k|Kaşer|Yahudilikte yenmesi uygun yiyecek
+k|Hanuka|Yahudilerin ışık bayramı
+k|Yom Kippur|Yahudilikte kefaret günü
+k|Katoliklik|Merkezi Vatikan olan Hristiyan mezhebi
+k|Matta|Dört İncil yazarından biri
+k|Tripitaka|Budizm’in kutsal metinleri
+k|Avesta|Zerdüştiliğin kutsal kitabı
+k|Konfüçyüs|Ahlak ve aileye önem veren Çinli düşünür
+k|Şintoizm|Japonların geleneksel dini
+k|Yehova Şahitleri|Teslisi reddeden Hristiyan kökenli hareket
+k|Moksha|Hinduizm’de yeniden doğuş döngüsünden kurtuluş
+k|Stupa|Budistlerin kutsal emanet yapısı

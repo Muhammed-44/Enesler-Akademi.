@@ -141,3 +141,148 @@
 2=|Cisimleri hacim formülleriyle eşleştir.|Silindir:πr²h|Koni:πr²h/3|Küre:4πr³/3
 1!|Bir fonksiyon türevlenebildiği noktada süreklidir.|D|Tersi her zaman doğru değildir.
 3>|Yarıçapı ve yüksekliği r olan cisimleri hacmi küçükten büyüğe sırala.|Koni|Yarım küre|Silindir|Küre
+#9.1
+k|İrrasyonel sayı|İki tam sayının oranı olarak yazılamayan sayı
+k|Mutlak değer|Sayının sıfıra olan uzaklığı
+k|Eğim|Doğrunun yatayla yaptığı açının tanjantı
+k|Tanım kümesi|Fonksiyonda x’in alabileceği değerler
+k|Görüntü kümesi|Fonksiyonun aldığı değerlerin kümesi
+#9.2
+k|Medyan (ortanca)|Sıralanmış verilerin ortasındaki değer
+k|Mod (tepe değer)|Veride en çok tekrar eden değer
+k|Aritmetik ortalama|Verilerin toplamının veri sayısına bölümü
+k|Örneklem uzayı|Bir deneyin bütün sonuçlarının kümesi
+k|Hipotenüs|Dik üçgende dik açının karşısındaki kenar
+#10.1
+k|Asal sayı|Yalnız 1’e ve kendisine bölünen, 1’den büyük doğal sayı
+k|Kenarortay|Köşeyi karşı kenarın ortasına birleştiren doğru parçası
+k|Açıortay|Açıyı iki eş açıya bölen ışın
+k|Yükseklik|Köşeden karşı kenara inen dikme
+k|Aralarında asal|1’den başka ortak böleni olmayan sayılar
+#10.2
+k|Permütasyon|Nesnelerin sıralı dizilişi
+k|Kombinasyon|Sıra gözetmeden yapılan seçim
+k|Faktöriyel|1’den n’ye kadar sayıların çarpımı
+k|Parabol|İkinci derece fonksiyonun grafiği
+k|Diskriminant|b² - 4ac değeri
+#11.1
+k|Paralelkenar|Karşılıklı kenarları paralel dörtgen
+k|Yamuk|Yalnız iki kenarı paralel dörtgen
+k|Eşkenar dörtgen|Bütün kenarları eşit paralelkenar
+k|Birim çember|Yarıçapı 1, merkezi orijin olan çember
+k|Periyot (matematik)|Fonksiyonun kendini yinelediği en küçük aralık
+#11.2
+k|Logaritma|Üs bulma işlemi
+k|Bileşke fonksiyon|Bir fonksiyonun sonucunun diğerine uygulanması
+k|Ters fonksiyon|Fonksiyonun yaptığını geri alan fonksiyon
+k|Üstel fonksiyon|Değişkeni üste bulunan fonksiyon
+k|Asimptot|Eğrinin yaklaştığı ama kesmediği doğru
+#12.1
+k|Aritmetik dizi|Ardışık terimlerinin farkı sabit dizi
+k|Geometrik dizi|Ardışık terimlerinin oranı sabit dizi
+k|Teğet|Çembere tek noktada değen doğru
+k|Kiriş|Çember üzerindeki iki noktayı birleştiren doğru parçası
+k|Merkez açı|Köşesi çemberin merkezinde olan açı
+#12.2
+k|Türev|Fonksiyonun anlık değişim oranı
+k|Limit|Fonksiyonun bir noktaya yaklaşırken yaklaştığı değer
+k|Süreklilik|Grafiğin o noktada kopmaması
+k|İntegral|Türevi verilen fonksiyonu bulma ya da alan hesabı
+k|Ekstremum|Fonksiyonun yerel en büyük ya da en küçük değeri
+#9.1
+k|Rasyonel sayı|İki tam sayının oranı olarak yazılabilen sayı
+k|Bilimsel gösterim|1 ile 10 arasındaki sayının 10’un kuvvetiyle çarpımı
+k|Aralık|İki gerçek sayı arasındaki sayıların kümesi
+k|Bağımsız değişken|Fonksiyonda serbestçe seçilen x değeri
+k|Doğrusal fonksiyon|Grafiği doğru olan fonksiyon
+k|Algoritma|Problemi adım adım çözen yol
+k|Eşitsizlik|<, >, ≤, ≥ ile kurulan karşılaştırma
+k|Çözüm kümesi|Denklemi sağlayan değerlerin kümesi
+k|Birleşim|İki kümenin bütün elemanlarını içeren küme
+k|Kesişim|İki kümenin ortak elemanlarının kümesi
+#9.2
+k|Açıklık|En büyük ile en küçük verinin farkı
+k|Histogram|Sürekli verilerin bitişik sütunlarla gösterimi
+k|Kesin olay|Olasılığı 1 olan olay
+k|İmkânsız olay|Olasılığı 0 olan olay
+k|Eşlik|Şekil ve boyutların aynı olması
+k|Benzerlik|Açıların eşit, kenarların orantılı olması
+k|Öteleme|Şeklin yönü değişmeden kaydırılması
+k|Yansıma|Şeklin doğruya göre simetriğinin alınması
+k|Dönme|Şeklin nokta çevresinde belli açıyla çevrilmesi
+k|Önerme|Doğru ya da yanlış kesin hüküm bildiren ifade
+k|Totoloji|Her durumda doğru olan bileşik önerme
+k|Thales teoremi|Paralel doğruların kesenlerde orantılı parçalar ayırması
+#10.1
+k|Bölen|Bir sayıyı kalansız bölen sayı
+k|Asal çarpan|Bir sayının asal olan böleni
+k|Sinüs|Dik üçgende karşı dik kenarın hipotenüse oranı
+k|Kosinüs|Dik üçgende komşu dik kenarın hipotenüse oranı
+k|Tanjant|Dik üçgende karşı kenarın komşu kenara oranı
+k|Kotanjant|Dik üçgende komşu kenarın karşı kenara oranı
+k|Ağırlık merkezi (üçgen)|Kenarortayların kesiştiği nokta
+k|Diklik merkezi|Yüksekliklerin kesiştiği nokta
+k|İç teğet çember merkezi|İç açıortayların kesiştiği nokta
+k|Kosinüs teoremi|İki kenar ve aradaki açıdan üçüncü kenarı bulan bağıntı
+k|Mod (kalan)|Bir sayının başka sayıya bölümünden kalan
+#10.2
+k|Çarpma kuralı|Art arda yapılan seçimlerin sayılarının çarpılması
+k|Toplama kuralı|Ayrı seçeneklerin sayılarının toplanması
+k|Pascal üçgeni|Binom katsayılarını veren sayı tablosu
+k|Birebir fonksiyon|Farklı elemanları farklı görüntülere eşleyen fonksiyon
+k|Örten fonksiyon|Değer kümesinde boşta eleman bırakmayan fonksiyon
+k|Sabit fonksiyon|Her x için aynı değeri alan fonksiyon
+k|Birim fonksiyon|Her elemanı kendisine eşleyen fonksiyon
+k|Çift fonksiyon|f(-x) = f(x) olan fonksiyon
+k|Tek fonksiyon|f(-x) = -f(x) olan fonksiyon
+k|Tepe noktası|Parabolün en alt ya da en üst noktası
+k|Simetri ekseni|Parabolü iki eş parçaya bölen doğru
+#11.1
+k|Deltoid|İki komşu kenar çifti eşit olan dörtgen
+k|Dikdörtgen|Bütün açıları 90° olan paralelkenar
+k|Kare|Bütün kenarları ve açıları eşit dörtgen
+k|İkizkenar yamuk|Yan kenarları eşit olan yamuk
+k|Düzgün çokgen|Bütün kenarları ve açıları eşit çokgen
+k|Köşegen|Komşu olmayan iki köşeyi birleştiren doğru parçası
+k|Dış açı|Kenarın uzantısı ile komşu kenar arasındaki açı
+k|Esas ölçü|Açının 0° ile 360° arasındaki karşılığı
+k|Korelasyon|İki değişken arasındaki ilişkinin yönü ve gücü
+k|Saçılım grafiği|İki değişkenin noktalarla gösterimi
+k|Genlik (matematik)|Sinüs grafiğinde orta çizgiden en büyük uzaklık
+#11.2
+k|Doğal logaritma|Tabanı e olan logaritma
+k|Onluk logaritma|Tabanı 10 olan logaritma
+k|e sayısı|Yaklaşık 2,718 olan irrasyonel sayı
+k|Üstel büyüme|Eşit sürelerde aynı oranda artma
+k|Yarılanma|Miktarın sabit sürede yarıya inmesi
+k|Taban değiştirme|Logaritmayı başka tabanla yazma kuralı
+k|Parçalı fonksiyon|Farklı aralıklarda farklı kuralla tanımlanan fonksiyon
+k|Artan fonksiyon|x büyüdükçe değeri büyüyen fonksiyon
+k|Azalan fonksiyon|x büyüdükçe değeri küçülen fonksiyon
+k|Bileşik faiz|Faizin ana paraya eklenerek yeniden hesaplanması
+#12.1
+k|Polinom|Değişkenin doğal sayı kuvvetlerinden oluşan ifade
+k|Derece|Polinomda değişkenin en büyük üssü
+k|Başkatsayı|En yüksek dereceli terimin katsayısı
+k|Sabit terim|Değişken içermeyen terim
+k|Kalan teoremi|P(x)’in x − a ile bölümünden kalanın P(a) olması
+k|Fibonacci dizisi|Her terimi önceki iki terimin toplamı olan dizi
+k|Çap|Merkezden geçen kiriş
+k|Çevre açı|Köşesi çember üzerinde olan açı
+k|Kesen|Çemberi iki noktada kesen doğru
+k|Yay|Çember üzerinde iki nokta arasındaki parça
+k|Daire dilimi|İki yarıçap ve yay arasında kalan bölge
+#12.2
+k|İkinci türev|Türevin türevi
+k|Büküm noktası|Eğrinin konkavlığının değiştiği nokta
+k|Yerel maksimum|Çevresindeki değerlerden büyük olan değer
+k|Yerel minimum|Çevresindeki değerlerden küçük olan değer
+k|Belirsiz integral|Ters türevlerin tümü, C sabitiyle yazılır
+k|Belirli integral|İki sınır arasındaki işaretli alan
+k|Zincir kuralı|Bileşke fonksiyonun türevini alma kuralı
+k|Çarpım kuralı|(f·g)' = f'·g + f·g'
+k|Silindir|Tabanları eş daire olan cisim
+k|Koni|Tabanı daire, tepesi nokta olan cisim
+k|Küre|Merkeze eşit uzaklıktaki noktaların oluşturduğu cisim
+k|Prizma|Tabanları eş ve paralel çokgen olan cisim
+k|Piramit|Tabanı çokgen, yan yüzleri üçgen olan cisim

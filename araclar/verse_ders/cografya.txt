@@ -1,0 +1,370 @@
+#9.1
+1|Doğal ortam ile insan arasındaki etkileşimi inceleyen bilim hangisidir?|Coğrafya|Tarih|Sosyoloji|Astronomi
+1|Yer şekillerini inceleyen fiziki coğrafya dalı hangisidir?|Jeomorfoloji|Klimatoloji|Hidrografya|Biyocoğrafya
+1|İklimleri inceleyen coğrafya dalı hangisidir?|Klimatoloji|Kartografya|Hidrografya|Jeomorfoloji
+1|Türkiye hangi yarım kürelerde yer alır?|Kuzey ve doğu|Güney ve doğu|Kuzey ve batı|Güney ve batı
+1|Başlangıç meridyeni nereden geçer?|Greenwich|Paris|Ankara|Roma
+2|İki meridyen arasındaki zaman farkı kaç dakikadır?|4|1|15|60
+2|1/500.000 ölçekli haritada 2 cm gerçekte kaç kilometredir?|10|5|25|100
+2|Ölçek büyüdükçe haritada ne artar?|Ayrıntı|Gösterilen alan|Bozulma|Küçültme oranı
+2|Yıl boyunca sıcak ve yağışlı olan iklim hangisidir?|Ekvatoral iklim|Akdeniz iklimi|Çöl iklimi|Tundra iklimi
+2|Akdeniz ikliminde yağışlar en çok hangi mevsimde düşer?|Kış|Yaz|İlkbahar|Sonbahar
+2|Türkiye’nin en doğusu ile en batısı arasındaki yerel saat farkı kaç dakikadır?|76|60|40|120
+2?|Aynı yükseltideki noktaları birleştiren eğriye ne denir?|izohips/eş yükselti eğrisi
+2?|Hava olaylarının uzun yıllar ortalamasına ne denir?|iklim
+2=|Hava olaylarını ölçen aletleri eşleştir.|Sıcaklık:Termometre|Basınç:Barometre|Rüzgâr hızı:Anemometre
+2=|İklimleri bitki örtüsüyle eşleştir.|Akdeniz:Maki|Ekvatoral:Yağmur ormanı|Karasal (yarı kurak):Bozkır
+1!|Yükseklere çıkıldıkça sıcaklık her 200 metrede yaklaşık 1 °C azalır.|D|Bu yüzden dağların etekleri zirvelerinden sıcaktır.
+3>|Paralelleri Ekvator’dan kutba doğru sırala.|Ekvator|Yengeç Dönencesi|40° Kuzey paraleli|Kuzey Kutup Dairesi
+3|21 Haziran’da en uzun gündüz nerede yaşanır?|Kuzey Yarım Küre|Güney Yarım Küre|Yalnız Ekvator|Yalnız Güney Kutbu
+#9.2
+1|Türkiye’nin en kalabalık şehri hangisidir?|İstanbul|Ankara|İzmir|Bursa
+1|Doğum oranı ile ölüm oranı arasındaki farka ne denir?|Doğal nüfus artışı|Göç|Nüfus yoğunluğu|Kentleşme
+1|Kilometrekareye düşen insan sayısına ne denir?|Nüfus yoğunluğu|Nüfus piramidi|Nüfus sayımı|Bağımlı nüfus
+1|Aşağıdakilerden hangisi doğal afettir?|Deprem|Trafik kazası|Savaş|Fabrika yangını
+2|Tabanı geniş, ucu dar nüfus piramidi neyi gösterir?|Doğum oranının yüksek olduğunu|Yaşlı nüfusun çok olduğunu|Nüfusun azaldığını|Göç olmadığını
+2|Üretim çağındaki nüfus genellikle hangi yaş aralığıdır?|15–64|0–14|65 ve üstü|18–40
+2|Tarım hangi ekonomik faaliyet grubundadır?|Birincil|İkincil|Üçüncül|Dördüncül
+2|Bir tehlikenin zarar verme olasılığına ne denir?|Risk|Afet|Önlem|Hasar
+2|Türkiye’de en büyük can kaybına yol açan afet türü hangisidir?|Deprem|Çığ|Heyelan|Kuraklık
+2|Türkiye’de heyelan en çok hangi bölgede görülür?|Karadeniz|Güneydoğu Anadolu|İç Anadolu|Ege
+2?|Türkiye kaç coğrafi bölgeye ayrılır? Sayıyla yaz.|7/yedi
+2?|Nüfusun yaş ve cinsiyete göre dağılımını gösteren grafiğe nüfus ... denir. Boşluğa ne gelir?|piramidi/piramit
+2=|Ekonomik faaliyetleri gruplarıyla eşleştir.|Tarım:Birincil|Sanayi:İkincil|Turizm:Üçüncül
+2=|Afetleri en çok görüldüğü ortamla eşleştir.|Çığ:Karla kaplı dik yamaç|Sel:Aşırı yağış alan vadi|Tsunami:Deniz kıyısı
+1!|Tehlike ile afet aynı anlama gelir.|Y|Tehlike olası bir olaydır; can ve mal kaybına yol açarsa afet olur.
+3>|Nüfusu azdan çoğa doğru sırala.|Türkiye|Endonezya|ABD|Hindistan
+3|Bölge oluşturulurken aynı ölçütü taşıyan alanlara ne denir?|Şekilsel (homojen) bölge|İşlevsel bölge|Sınır bölgesi|Tampon bölge
+#10.1
+1|Yer kabuğunun altında bulunan katman hangisidir?|Manto|Çekirdek|Atmosfer|Hidrosfer
+1|Yer içinden gelen kuvvetlere ne ad verilir?|İç kuvvetler|Dış kuvvetler|Çekim kuvvetleri|Rüzgâr kuvvetleri
+1|Aşağıdakilerden hangisi dış kuvvettir?|Akarsu|Volkanizma|Deprem|Orojenez
+1|Türkiye’de en uzun fay hattı hangisidir?|Kuzey Anadolu Fay Hattı|Doğu Anadolu Fay Hattı|Batı Anadolu Fayları|Tuz Gölü Fayı
+2|Levhaların birbirinden uzaklaştığı yerde okyanus tabanında ne oluşur?|Okyanus ortası sırt|Kıvrım dağı|Delta|Buzul vadisi
+2|Dağ oluşumuna ne ad verilir?|Orojenez|Epirojenez|Volkanizma|Erozyon
+2|Kireç taşının suyla erimesiyle oluşan şekillere ne denir?|Karstik şekiller|Volkanik şekiller|Buzul şekilleri|Rüzgâr şekilleri
+2|Pamukkale travertenleri hangi oluşuma örnektir?|Karstik birikim|Volkanik oluşum|Buzul aşındırması|Rüzgâr birikimi
+2|Aşağıdakilerden hangisi rüzgâr birikim şeklidir?|Kumul|Delta|Peribacası|Obruk
+2|Uydu görüntüleriyle yeryüzünü inceleme yöntemine ne denir?|Uzaktan algılama|Anket|Kazı|Sayım
+2?|Akarsuların denize ulaştığı yerde alüvyon biriktirmesiyle oluşan düzlüğe ne denir?|delta/delta ovası
+2?|Coğrafi verileri bilgisayarda katman katman işleyen sistemin kısaltması nedir?|CBS/coğrafi bilgi sistemi/coğrafi bilgi sistemleri
+2=|Yer şekillerini oluşturan güçle eşleştir.|Peribacası:Sel suyu ve rüzgâr|Obruk:Karstik erime|Krater:Volkanizma
+2=|Kayaçları türleriyle eşleştir.|Granit:Magmatik|Kireç taşı:Tortul|Mermer:Başkalaşım
+1!|Ağrı Dağı volkanik bir dağdır.|D|Türkiye’nin en yüksek dağıdır (5137 m).
+3>|Yerin katmanlarını dıştan içe sırala.|Yer kabuğu|Manto|Dış çekirdek|İç çekirdek
+3|Himalaya Dağları hangi levhaların çarpışmasıyla oluşmuştur?|Hindistan ve Avrasya|Afrika ve Güney Amerika|Pasifik ve Kuzey Amerika|Arabistan ve Afrika
+#10.2
+1|Kır yerleşmelerinde temel geçim kaynağı genellikle hangisidir?|Tarım ve hayvancılık|Sanayi|Bankacılık|Turizm
+1|Aşağıdakilerden hangisi geçici kır yerleşmesidir?|Yayla|Köy|Kasaba|Şehir
+1|Deprem sırasında yapılması gereken doğru hareket hangisidir?|Çök, kapan, tutun|Asansöre bin|Balkona çık|Pencereye koş
+1|Türkiye’de afet yönetiminden sorumlu kurumun kısaltması nedir?|AFAD|TÜİK|TÜBİTAK|TRT
+2|Evlerin birbirine yakın olduğu kırsal yerleşme dokusuna ne denir?|Toplu yerleşme|Dağınık yerleşme|Çizgisel yerleşme|Geçici yerleşme
+2|Türkiye’de dağınık yerleşme en çok nerede görülür?|Doğu Karadeniz|İç Anadolu|Güneydoğu Anadolu|Trakya
+2|Eğitim, sağlık ve ulaşım hangi ekonomik sektördedir?|Hizmet|Tarım|Sanayi|Madencilik
+2|Türk kültürünün ilk doğuş alanı kabul edilen bölge hangisidir?|Orta Asya|Balkanlar|Kuzey Afrika|Orta Avrupa
+2|Karadeniz kırsalında geleneksel evlerde en çok hangi malzeme kullanılır?|Ahşap|Kerpiç|Kesme taş|Çadır bezi
+2|Az gelişmiş ülkelerde çalışan nüfus en çok hangi sektördedir?|Tarım|Hizmet|Bilişim|Sanayi
+2?|Güneydoğu ve İç Anadolu'da toprak ve samanla yapılan geleneksel yapı malzemesi nedir?|kerpiç
+2?|Türkiye’de acil çağrı numarası kaçtır?|112
+2=|Yapı malzemelerini yaygın olduğu yerle eşleştir.|Ahşap:Karadeniz|Kerpiç:İç Anadolu|Taş:Akdeniz’in karstik alanları
+2=|Şehirleri öne çıkan işleviyle eşleştir.|Ankara:İdari|Zonguldak:Madencilik|Antalya:Turizm
+1!|Afet öncesinde yapılan çalışmalar can kaybını azaltır.|D|Zarar azaltma ve hazırlık, afet yönetiminin ilk adımlarıdır.
+3>|Afet yönetimi evrelerini sırala.|Zarar azaltma|Hazırlık|Müdahale|İyileştirme
+3|Türk kültür bölgesinde yer alan ve başkenti Bişkek olan ülke hangisidir?|Kırgızistan|Özbekistan|Kazakistan|Türkmenistan
+#11.1
+1|Yeryüzündeki suyun yaklaşık yüzde kaçı tuzludur?|97|50|70|30
+1|Tatlı suyun en büyük bölümü nerede bulunur?|Buzullarda|Göllerde|Akarsularda|Atmosferde
+1|Dünyanın en büyük okyanusu hangisidir?|Büyük Okyanus (Pasifik)|Atlas Okyanusu|Hint Okyanusu|Arktik Okyanusu
+1|Türkiye’nin en büyük gölü hangisidir?|Van Gölü|Tuz Gölü|Beyşehir Gölü|İznik Gölü
+2|Sınırlarımız içinde doğup denize dökülen en uzun akarsuyumuz hangisidir?|Kızılırmak|Fırat|Sakarya|Yeşilırmak
+2|Sularını denize ulaştıramayan havzaya ne denir?|Kapalı havza|Açık havza|Delta|Haliç
+2|Bir akarsuyun taşıdığı su miktarına ne denir?|Debi|Rejim|Havza|Talveg
+2|Tuz Gölü’nün oluşumu hangi türdendir?|Tektonik|Volkanik set|Buzul|Karstik
+2|Nemrut Krater Gölü’nün oluşumu hangi türdendir?|Volkanik|Karstik|Tektonik|Alüvyal set
+2|Yer altı sıcak su kaynaklarından üretilen enerji hangisidir?|Jeotermal|Rüzgâr|Biyokütle|Gelgit
+2?|Akarsuyun yıl içindeki akım değişimine ne denir?|rejim/akarsu rejimi
+2?|Van Gölü’nün suyu yıkamada köpürmesiyle bilinir. Bu suya ne denir? (tuzlu ve ...)|sodalı/soda
+2=|Gölleri oluşumlarıyla eşleştir.|Tuz Gölü:Tektonik|Nemrut Gölü:Volkanik|Sera Gölü:Heyelan set
+2=|Akarsuları döküldüğü denizle eşleştir.|Kızılırmak:Karadeniz|Gediz:Ege Denizi|Seyhan:Akdeniz
+1!|Fırat ve Dicle nehirleri Basra Körfezi’ne dökülür.|D|İki nehir Irak’ta birleşerek Şattülarap adını alır.
+3>|Okyanusları büyükten küçüğe sırala.|Büyük Okyanus|Atlas Okyanusu|Hint Okyanusu|Arktik Okyanusu
+3|Golf Stream akıntısı hangi kıyıların iklimini ılıtır?|Batı Avrupa|Doğu Afrika|Batı Avustralya|Güney Amerika’nın batısı
+#11.2
+1|Türkiye’de çay en çok nerede yetiştirilir?|Rize ve çevresi|Konya Ovası|Çukurova|Harran Ovası
+1|Fındık üretiminde dünya birincisi olan ülke hangisidir?|Türkiye|İtalya|ABD|Çin
+1|Türkiye bor rezervinde dünyada kaçıncı sıradadır?|1.|3.|5.|10.
+1|Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?|Rüzgâr|Kömür|Petrol|Doğal gaz
+2|Türkiye’de taş kömürü en çok nereden çıkarılır?|Zonguldak|Batman|Soma|Divriği
+2|Türkiye’de petrol en çok hangi bölgede çıkarılır?|Güneydoğu Anadolu|Karadeniz|Ege|Marmara
+2|GAP projesi hangi bölgenin kalkınmasını amaçlar?|Güneydoğu Anadolu|Doğu Karadeniz|Trakya|İç Ege
+2|Küresel ısınmaya en çok yol açan sera gazı hangisidir?|Karbondioksit|Oksijen|Azot|Argon
+2|Bir ürünün üretiminde kullanılan toplam su miktarına ne denir?|Su ayak izi|Debi|Karbon ayak izi|Su döngüsü
+2|Etki alanı tüm dünyayı kapsayan şehir hangisidir?|New York|Eskişehir|Bursa|Konya
+2?|Divriği’de (Sivas) çıkarılan başlıca maden nedir?|demir
+2?|Türkiye’nin en büyük barajının adı nedir?|Atatürk Barajı/Atatürk
+2=|Madenleri çıkarıldığı yerle eşleştir.|Taş kömürü:Zonguldak|Demir:Divriği|Linyit:Soma
+2=|Ürünleri en çok yetiştiği yerle eşleştir.|Çay:Rize|Fındık:Ordu ve Giresun|Antep fıstığı:Gaziantep ve Şanlıurfa
+1!|Linyitin ısı değeri taş kömüründen yüksektir.|Y|Taş kömürünün karbon oranı ve ısı değeri linyitten yüksektir.
+3>|Kömürleri ısı değeri düşükten yükseğe sırala.|Turba|Linyit|Taş kömürü|Antrasit
+3|Gezegen sınırları yaklaşımı neyi anlatır?|Dünyanın güvenle kaldırabileceği çevresel yükü|Ülkelerin siyasi sınırlarını|Gezegenlerin yörüngelerini|Kıta sahanlığını
+#12.1
+1|Karadeniz kıyılarının doğal bitki örtüsü hangisidir?|Orman|Maki|Bozkır|Tundra
+1|Akdeniz iklimine özgü, bodur ve her zaman yeşil çalılara ne denir?|Maki|Bozkır|Savan|Tayga
+1|Toprağın su ve rüzgârla taşınmasına ne denir?|Erozyon|Çözülme|Sulama|Terleme
+2|Yıkanmanın fazla olduğu soğuk nemli iklimlerde görülen toprak hangisidir?|Podzol|Çernezyom|Laterit|Terra rossa
+2|Akdeniz ikliminde kireç taşı üzerinde oluşan kırmızı toprak hangisidir?|Terra rossa|Podzol|Çernezyom|Tundra toprağı
+2|Humus bakımından zengin kara topraklara ne ad verilir?|Çernezyom|Laterit|Podzol|Terra rossa
+2|Akarsuların taşıyıp biriktirdiği verimli topraklara ne denir?|Alüvyal toprak|Litosol|Regosol|Laterit
+2|Sıcak nemli iklimlerin demirli kızıl toprağı hangisidir?|Laterit|Çernezyom|Podzol|Lös
+2|Sibirya ve Kanada’da görülen iğne yapraklı ormanlara ne denir?|Tayga|Savan|Maki|Bozkır
+2|İnsanın doğal ortamı değiştirerek oluşturduğu görünüme ne denir?|Kültürel peyzaj|Doğal peyzaj|Topografya|İklim kuşağı
+2?|Yalnız belli bir bölgede yetişen bitki türlerine ne denir?|endemik/endemik bitki/endemik tür
+2?|Tek bir konuyu gösteren haritalara ... harita denir. Boşluğa ne gelir?|tematik
+2=|Toprakları oluştuğu iklimle eşleştir.|Laterit:Sıcak nemli|Terra rossa:Akdeniz|Podzol:Soğuk nemli
+2=|Bitki topluluklarını yeriyle eşleştir.|Savan:Orta Afrika|Tayga:Sibirya|Maki:Akdeniz kıyıları
+1!|Rüzgârların taşıyıp biriktirdiği ince toprağa lös denir.|D|Lös toprakları Çin’de geniş alan kaplar.
+3>|Kıyıdan yükseğe doğru bitki kuşaklarını sırala.|Geniş yapraklı orman|Karışık orman|İğne yapraklı orman|Alpin çayır
+3|Türkiye’de çernezyom toprakları en çok nerede görülür?|Erzurum – Kars Platosu|Çukurova|Gediz Ovası|Ergene Havzası
+#12.2
+1|Asya ile Avrupa’yı bağlayan ve denizin altından geçen demiryolu tüneli hangisidir?|Marmaray|Ovit Tüneli|Zigana Tüneli|Bolu Dağı Tüneli
+1|Akdeniz ile Kızıldeniz’i bağlayan kanal hangisidir?|Süveyş Kanalı|Panama Kanalı|Korint Kanalı|Kiel Kanalı
+1|Türkiye’nin kurucu üyesi olduğu askerî olmayan örgüt hangisidir?|Birleşmiş Milletler|NAFTA|ASEAN|Mercosur
+1|Göreme ve Kapadokya hangi ilimizdedir?|Nevşehir|Konya|Mardin|Adıyaman
+2|İklim değişikliğiyle ilgili 2015 tarihli anlaşma hangisidir?|Paris Anlaşması|Montrö Sözleşmesi|Ramsar Sözleşmesi|Basel Sözleşmesi
+2|Sulak alanları koruyan uluslararası sözleşme hangisidir?|Ramsar|Kyoto|Montreal|Cenevre
+2|Ozon tabakasını korumayı amaçlayan protokol hangisidir?|Montreal|Kyoto|Ramsar|Bern
+2|UNESCO’nun merkezi hangi şehirdedir?|Paris|New York|Cenevre|Londra
+2|Petrol ihraç eden ülkeler örgütünün kısaltması nedir?|OPEC|NATO|OECD|WHO
+2|Türkiye’nin Dünya Miras Listesi’ne giren ve “tarihin sıfır noktası” denen alan hangisidir?|Göbeklitepe|Efes|Truva|Hattuşa
+2?|Atlas Okyanusu ile Büyük Okyanus’u bağlayan kanalın adı nedir?|Panama/Panama Kanalı
+2?|Türk devletlerini bir araya getiren TDT’nin açılımı nedir?|Türk Devletleri Teşkilatı
+2=|Örgütleri alanlarıyla eşleştir.|WHO:Sağlık|FAO:Gıda ve tarım|UNICEF:Çocuk hakları
+2=|Miras alanlarını illeriyle eşleştir.|Efes:İzmir|Nemrut Dağı:Adıyaman|Truva:Çanakkale
+1!|İpek Yolu Çin’den başlayıp Anadolu üzerinden Avrupa’ya uzanırdı.|D|Kervansaraylar bu yol üzerinde kurulmuştur.
+3>|Örgütleri kuruluş yılına göre eskiden yeniye sırala.|Birleşmiş Milletler|NATO|OPEC|Karadeniz Ekonomik İşbirliği
+3|Dünya ticaretinin hacim olarak en büyük bölümü hangi yolla taşınır?|Deniz yolu|Hava yolu|Kara yolu|Demir yolu
+#9.1
+k|Kartografya|Harita bilimi
+k|Hidrografya|Suları inceleyen coğrafya dalı
+k|Biyocoğrafya|Canlıların yeryüzüne dağılışını inceleyen dal
+k|Pedoloji|Toprak bilimi
+k|Mutlak konum|Bir yerin enlem ve boylam dereceleriyle belirtilen yeri
+k|Göreceli konum|Bir yerin çevresine ve ulaşım yollarına göre yeri
+k|İzobar|Aynı basınçtaki noktaları birleştiren eğri
+k|İzoterm|Aynı sıcaklıktaki noktaları birleştiren eğri
+k|Projeksiyon|Dünya’nın küresel yüzeyini düzleme aktarma yöntemi
+k|Orografik yağış|Nemli havanın dağ yamacında yükselmesiyle oluşan yağış
+k|Konveksiyonel yağış|Isınan havanın dikey yükselmesiyle oluşan yağış
+k|Muson|Yazın denizden, kışın karadan esen mevsimlik rüzgâr
+#9.2
+k|Aritmetik nüfus yoğunluğu|Nüfusun yüz ölçümüne bölünmesi
+k|Mülteci|Ülkesindeki tehlike yüzünden başka ülkeye sığınan kişi
+k|Beyin göçü|Nitelikli insanların başka ülkelere gitmesi
+k|Mevsimlik göç|Yılın belli döneminde çalışmak için yapılan göç
+k|Bağımlı nüfus|0–14 yaş ile 65 yaş ve üstündeki nüfus
+k|Heyelan|Toprak kütlesinin yamaç aşağı kayması
+k|Çığ|Kar kütlesinin yamaçtan hızla kayması
+k|Tsunami|Deniz tabanındaki depremle oluşan dev dalga
+k|Kuraklık|Yağışın uzun süre normalin altında kalması
+k|İşlevsel bölge|Bir merkeze bağlı ilişkilerle oluşan bölge
+k|Hortum|Dar alanda dönerek ilerleyen çok hızlı hava sütunu
+#10.1
+k|Epirojenez|Kıta oluşumu; geniş alanların yükselip alçalması
+k|Horst|Kırıklar arasında yüksekte kalan blok
+k|Graben|Kırıklar arasında çöken blok
+k|Obruk|Kireç taşının çökmesiyle oluşan derin çukur
+k|Peneplen|Aşınarak deniz seviyesine yaklaşmış hafif dalgalı düzlük
+k|Menderes|Akarsuyun eğimi azalınca çizdiği büklüm
+k|Moren|Buzulların taşıyıp biriktirdiği malzeme
+k|Falez|Dalgaların aşındırdığı dik kıyı
+k|Lapya|Kireç taşı üzerinde oluklar biçiminde karstik şekil
+k|Haliç|Gelgitle genişlemiş akarsu ağzı
+k|Fay|Yer kabuğundaki kırık hattı
+#10.2
+k|Kom|Hayvancılık amaçlı küçük kır yerleşmesi
+k|Mezra|Tarım amaçlı, köyden küçük yerleşme
+k|Oba|Göçebelerin çadırlardan oluşan yerleşmesi
+k|Yayla|Yazın hayvan otlatmak için çıkılan yüksek yer
+k|Megakent|Nüfusu 10 milyonu aşan şehir
+k|Kerpiç|Toprak, saman ve suyla yapılan yapı malzemesi
+k|Erken uyarı sistemi|Afet gelmeden önce haber veren düzen
+k|Toplanma alanı|Afetten sonra insanların buluştuğu güvenli yer
+k|Afet çantası|İlk 72 saat için hazırlanan ihtiyaç çantası
+k|Kültür bölgesi|Dil, inanç ve gelenekleri benzer olan alan
+#11.1
+k|Debi|Akarsuyun birim zamanda taşıdığı su miktarı
+k|Rejim|Akarsu akımının yıl içindeki değişimi
+k|Kapalı havza|Suları denize ulaşmayan havza
+k|Akifer|Yer altı suyunu depolayan geçirimli katman
+k|Artezyen|Basınçla kendiliğinden yüzeye çıkan yer altı suyu
+k|Gayzer|Belirli aralıklarla sıcak su püskürten kaynak
+k|Ria|Akarsu vadisinin deniz altında kalmasıyla oluşan kıyı
+k|Dalmaçya kıyısı|Kıyıya paralel dağların çevresinin su altında kalması
+k|Gelgit|Ay ve Güneş çekimiyle suyun alçalıp yükselmesi
+k|Tuzluluk|Bir litre suda çözünmüş tuz miktarı
+#11.2
+k|Nadas|Toprağı bir yıl dinlendirme
+k|İntansif tarım|Birim alandan yüksek verim alınan modern tarım
+k|Ekstansif tarım|Doğa şartlarına bağlı, verimi düşük tarım
+k|Karbon ayak izi|Faaliyetlerin yol açtığı toplam sera gazı miktarı
+k|Su ayak izi|Üretim ve tüketimde kullanılan toplam su
+k|Sera etkisi|Gazların ısıyı tutarak Dünya’yı ısıtması
+k|Transhümans|Hayvanlarla mevsime göre yayla–kışlak arası göç
+k|Ağır sanayi|Demir-çelik gibi büyük üretim yapan sanayi
+k|Biyokütle|Organik atıklardan elde edilen enerji
+k|Hidroelektrik|Akan suyun gücüyle üretilen elektrik
+#12.1
+k|Endemik|Yalnız belirli bir bölgede yetişen tür
+k|Relikt|Eski iklim döneminden kalmış tür
+k|Kozmopolit|Yeryüzünün büyük bölümünde görülebilen tür
+k|Savan|Uzun boylu otlar ve seyrek ağaçlardan oluşan örtü
+k|Tundra (bitki)|Kutup çevresindeki yosun, liken ve bodur çalılar
+k|Garig|Makilerin yok edildiği yerlerde yetişen bodur çalılar
+k|Humus|Çürümüş organik maddelerden oluşan verimli bölüm
+k|Zonal toprak|İklim ve bitki örtüsüne bağlı oluşan toprak
+k|Azonal toprak|Taşınmış, katmanları oluşmamış toprak
+k|Alpin çayır|Orman sınırının üstündeki dağ çayırları
+#12.2
+k|Kyoto Protokolü|Sera gazlarını azaltmayı amaçlayan 1997 tarihli belge
+k|Ramsar Sözleşmesi|Sulak alanları koruyan sözleşme
+k|CITES|Nesli tehlikedeki türlerin ticaretini düzenleyen sözleşme
+k|UNESCO|BM’nin eğitim, bilim ve kültür örgütü
+k|OPEC|Petrol ihraç eden ülkeler örgütü
+k|FAO|BM’nin gıda ve tarım örgütü
+k|İhracat|Başka ülkeye mal satma
+k|İthalat|Başka ülkeden mal alma
+k|Transit ticaret|Malın bir ülkeden geçirilerek başka ülkeye taşınması
+k|Hinterlant|Bir limanın etkilediği art bölge
+k|Ekoturizm|Doğayı koruyarak yapılan turizm
+#9.1
+k|Meteoroloji|Hava olaylarını inceleyen bilim
+k|Klimatoloji|İklimleri inceleyen bilim
+k|Jeomorfoloji|Yer şekillerini inceleyen bilim
+k|Paralel|Ekvator’a paralel uzanan hayalî çember
+k|Meridyen|Kutupları birleştiren hayalî yay
+k|Ekinoks|Gece ve gündüzün eşit olduğu 21 Mart ve 23 Eylül günleri
+k|Gündönümü (solstis)|21 Haziran ve 21 Aralık; en uzun ya da en kısa gün
+k|Geoit|Dünya’nın kutuplardan basık kendine özgü şekli
+k|Ölçek|Haritadaki uzunluğun gerçek uzunluğa oranı
+k|İzohips|Aynı yükseltideki noktaları birleştiren eğri
+k|Lejant|Haritada kullanılan işaretlerin açıklaması
+k|CBS|Coğrafi bilgileri bilgisayarda işleyen sistem
+k|Troposfer|Hava olaylarının görüldüğü en alt katman
+k|Ozon tabakası|Zararlı ultraviyole ışınları süzen katman
+k|Cephe yağışı|Farklı sıcaklıktaki hava kütlelerinin karşılaşmasıyla oluşan yağış
+k|Fön|Dağ yamacından alçalırken ısınan kuru rüzgâr
+k|Alize|Dönenceden Ekvator’a esen sürekli rüzgâr
+k|Akdeniz iklimi|Yazı sıcak kurak, kışı ılık yağışlı iklim
+#9.2
+k|Nüfus piramidi|Nüfusun yaş ve cinsiyet yapısını gösteren grafik
+k|Doğal nüfus artışı|Doğum ile ölüm sayısı arasındaki fark
+k|Nüfus sayımı|Belirli tarihte ülkedeki insanların sayılması
+k|İç göç|Ülke sınırları içinde yapılan göç
+k|Dış göç|Bir ülkeden başka ülkeye yapılan göç
+k|Mübadele|Anlaşmayla karşılıklı yapılan nüfus değişimi
+k|Fizyolojik yoğunluk|Nüfusun tarım alanına bölünmesi
+k|Demografik dönüşüm|Doğum ve ölüm oranlarının zamanla değişmesi
+k|Şekilsel bölge|Ortak özellikleri benzer olan bölge
+k|Volkan patlaması|Magmanın yeryüzüne çıkması
+k|Sel|Kısa sürede yoğun yağışla oluşan taşkın akış
+k|Erozyon|Toprağın su ve rüzgârla taşınması
+k|Richter ölçeği|Depremin büyüklüğünü ölçen ölçek
+k|Orman yangını|Ağaçlık alanların yanmasıyla oluşan afet
+#10.1
+k|Yer kabuğu|Dünya’nın en dıştaki ince katmanı
+k|Manto|Kabuk ile çekirdek arasındaki en kalın katman
+k|Levha tektoniği|Yer kabuğu parçalarının hareketini açıklayan kuram
+k|Pangea|Kıtaların bir zamanlar birleşik olduğu ana kara
+k|Orojenez|Dağ oluşumu
+k|Volkanizma|Magmanın yeryüzüne ya da yakınına çıkması
+k|Granit|Magmanın derinde yavaş soğumasıyla oluşan taş
+k|Bazalt|Lavın yüzeyde hızlı soğumasıyla oluşan taş
+k|Mermer|Kireç taşının başkalaşmasıyla oluşan taş
+k|Kalker|Kireç içeren tortul taş
+k|Kaldera|Volkan ağzının çökmesiyle oluşan geniş çukur
+k|Peribacası|Volkanik tüfün aşınmasıyla oluşan koni
+k|Delta|Akarsuyun denizde alüvyon biriktirmesiyle oluşan ova
+k|Traverten|Kalsiyum karbonatlı suların biriktirdiği basamak
+k|Dolin|Kireç taşında oval karstik çukur
+k|Barkan|Hilal biçimli kumul
+k|Fiyort|Buzul vadisinin deniz suyuyla dolduğu kıyı
+#10.2
+k|Toplu yerleşme|Evlerin birbirine yakın olduğu yerleşme
+k|Dağınık yerleşme|Evlerin birbirinden uzak olduğu yerleşme
+k|Şehirleşme|Şehirde yaşayan nüfusun oranının artması
+k|Banliyö|Şehir merkezinin dışındaki yerleşim alanı
+k|Liman şehri|Ekonomisi deniz taşımacılığına dayalı şehir
+k|Gecekondu|İzinsiz, plansız yapılmış konut
+k|Gıda kültürü|Bir toplumun beslenme alışkanlıkları
+k|Risk azaltma|Afetten önce zararı küçülten önlemler
+k|AFAD|Türkiye’de afet yönetiminden sorumlu kurum
+k|DASK|Zorunlu deprem sigortası kurumu
+k|Fırtına|Hızı çok yüksek rüzgâr olayı
+k|Su baskını|Akarsuyun yatağından taşması
+k|Çok katmanlı kültür|Farklı uygarlıkların izlerini birlikte taşıma
+k|Somut olmayan miras|Gelenek, müzik ve el sanatları gibi kültür varlığı
+#11.1
+k|Okyanus akıntısı|Büyük su kütlelerinin sürekli hareketi
+k|Gulf Stream|Batı Avrupa’yı ılıtan sıcak su akıntısı
+k|El Niño|Pasifik sularının olağan dışı ısınması
+k|Su bölümü çizgisi|İki havzayı ayıran sırt
+k|Açık havza|Sularını denize ulaştıran havza
+k|Tektonik göl|Yer kabuğu çökmesiyle oluşan göl
+k|Karstik göl|Eriyebilen kayaçların çukurunda oluşan göl
+k|Set gölü|Vadinin önü kapanınca oluşan göl
+k|Krater gölü|Volkan ağzında biriken suyla oluşan göl
+k|Tombolo|Kıyıdaki adanın karaya bağlanması
+k|Kıyı oku|Dalgaların kum biriktirerek oluşturduğu uzantı
+k|Lagün|Denizden kumla ayrılmış sığ göl
+k|Boyuna kıyı|Dağların kıyıya paralel uzandığı kıyı
+k|Enine kıyı|Dağların kıyıya dik uzandığı kıyı
+k|Sulak alan|Bataklık ve sazlık gibi suyla kaplı ekosistem
+#11.2
+k|Birincil faaliyet|Tarım, hayvancılık, madencilik gibi üretim
+k|İkincil faaliyet|Ham maddeyi işleyen sanayi
+k|Üçüncül faaliyet|Ticaret, eğitim, sağlık gibi hizmetler
+k|Mera hayvancılığı|Hayvanların otlakta beslendiği hayvancılık
+k|Besi hayvancılığı|Hayvanların ahırda yemle beslendiği hayvancılık
+k|Seracılık|Örtü altında mevsim dışı ürün yetiştirme
+k|Sulama projesi GAP|Güneydoğu Anadolu’nun kalkınma projesi
+k|Bor|Türkiye’nin dünya rezervinde ilk sırada olduğu maden
+k|Linyit|Türkiye’de yaygın, düşük kalorili kömür
+k|Taş kömürü|Zonguldak’ta çıkarılan yüksek kalorili kömür
+k|Güneş paneli|Işığı elektriğe çeviren düzenek
+k|Nükleer enerji|Uranyum çekirdeğinin bölünmesinden elde edilen enerji
+k|Geri dönüşüm|Atığın yeniden ham maddeye çevrilmesi
+k|Paris Anlaşması|Isınmayı 2 °C’nin altında tutmayı amaçlayan 2015 belgesi
+k|Karbon nötr|Salınan ve tutulan karbonun eşit olması
+#12.1
+k|Biyom|Benzer iklim ve canlılardan oluşan büyük yaşam alanı
+k|Tropikal yağmur ormanı|Ekvator çevresinde yıl boyu yeşil gür orman
+k|Tayga|Kuzeyin iğne yapraklı orman kuşağı
+k|Maki|Akdeniz’in kuraklığa dayanıklı, yeşil kalan çalıları
+k|Bozkır|İlkbaharda yeşerip yazın kuruyan ot topluluğu
+k|Antropojen bozkır|İnsanların ormanı yok etmesiyle oluşan bozkır
+k|Çernezyom|Yüksek verimli kara toprak
+k|Laterit|Sıcak ve nemli bölgenin yıkanmış kızıl toprağı
+k|Terra rossa|Akdeniz’de kireç taşı üzerinde oluşan kırmızı toprak
+k|Podzol|Soğuk nemli orman altındaki yıkanmış toprak
+k|Alüvyal toprak|Akarsuların biriktirdiği verimli toprak
+k|Lös|Rüzgârların biriktirdiği ince toprak
+k|Halofit|Tuzlu toprakta yetişen bitki
+k|Kserofit|Kuraklığa dayanıklı bitki
+k|Mercan resifi|Sıcak sığ denizlerde canlı iskeletlerinden oluşan yapı
+#12.2
+k|Avrupa Birliği (örgüt)|Ortak pazar ve ortak para kullanan ülkeler birliği
+k|Karadeniz Ekonomik İş Birliği|Merkezi İstanbul olan bölgesel örgüt
+k|Türk Devletleri Teşkilatı|Türk dili konuşan ülkelerin iş birliği örgütü
+k|ASEAN|Güneydoğu Asya ülkeleri birliği
+k|Dünya Ticaret Örgütü|Ülkeler arası ticaret kurallarını düzenleyen örgüt
+k|WHO|Dünya Sağlık Örgütü
+k|Jeopolitik konum|Ülkenin siyasi ve stratejik değerini belirleyen konum
+k|Süveyş Kanalı|Akdeniz ile Kızıldeniz’i bağlayan su yolu
+k|Panama Kanalı|Atlas ile Büyük Okyanus’u bağlayan su yolu
+k|Cebelitarık Boğazı|Akdeniz ile Atlas Okyanusu’nu bağlayan geçit
+k|Hürmüz Boğazı|Basra Körfezi’nin petrol taşımacılığı geçidi
+k|Dış ticaret açığı|İthalatın ihracattan fazla olması
+k|Kültür turizmi|Tarihî eserleri görmek için yapılan turizm
+k|Sağlık turizmi|Tedavi amacıyla yapılan seyahat
+k|Kış turizmi|Kayak merkezlerine yönelik turizm
+k|Montreal Protokolü|Ozon tabakasını koruyan sözleşme

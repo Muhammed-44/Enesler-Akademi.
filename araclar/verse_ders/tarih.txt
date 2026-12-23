@@ -1,0 +1,377 @@
+#9.1
+1|Tarihin babası sayılan Yunan yazar kimdir?|Herodot|Homeros|Sokrates|Platon
+1|Yazıyı ilk kullanan uygarlık hangisidir?|Sümerler|Hititler|Frigler|Persler
+1|Tarihteki ilk yazılı antlaşma sayılan Kadeş, hangi iki devlet arasında yapılmıştır?|Hitit – Mısır|Sümer – Akad|Lidya – Pers|Asur – Urartu
+1|Parayı ilk kullanan uygarlık hangisidir?|Lidyalılar|Frigler|Urartular|İyonlar
+1|Bir yıl hangi yüzyıldadır? 1453|15. yüzyıl|14. yüzyıl|16. yüzyıl|13. yüzyıl
+2|Göze göz, dişe diş ilkesiyle bilinen kanunlar hangisidir?|Hammurabi Kanunları|Urkagina Kanunları|Drakon Kanunları|Solon Kanunları
+2|Hititlerin başkenti neresidir?|Hattuşa|Gordion|Sardes|Tuşpa
+2|Bozkır Türklerinde hükümdara yönetme yetkisini Tanrı’nın verdiğine inanılmasına ne denir?|Kut|Töre|Toy|Balbal
+2|Bilinen ilk Türk devleti hangisidir?|Asya (Büyük) Hun Devleti|Göktürkler|Uygurlar|Avarlar
+2|Onlu ordu sistemini kuran Türk hükümdarı kimdir?|Mete Han|Bilge Kağan|Attila|Bumin Kağan
+2?|Urartuların başkenti Tuşpa bugün hangi ilimizdedir?|Van
+2?|Yazının icadından önceki döneme ne denir? (tarih öncesi anlamında, tek kelime)|prehistorya/prehistorik/prehistorik dönem
+2=|Uygarlıkları başkentleriyle eşleştir.|Hitit:Hattuşa|Frig:Gordion|Lidya:Sardes
+2=|Uygarlıkları katkılarıyla eşleştir.|Sümer:Çivi yazısı|Lidya:Para|Fenike:Alfabe
+1!|Hicri takvimin başlangıcı Hicret’tir.|D|Hicret 622 yılında gerçekleşmiştir.
+3>|Taş çağından başlayarak sırala.|Paleolitik|Mezolitik|Neolitik|Kalkolitik
+3|Orhun Yazıtları’nı 1893’te ilk çözen bilim insanı kimdir?|Vilhelm Thomsen|Strahlenberg|Radloff|Barthold
+k|Kronoloji|Olayları zaman sırasına koyan bilim
+k|Arkeoloji|Kazı yaparak geçmişi inceleyen bilim
+k|Paleografya|Eski yazıları inceleyen bilim
+k|Nümizmatik|Eski paraları inceleyen bilim
+k|Epigrafi|Yazıtları (kitabeleri) inceleyen bilim
+k|Etnografya|Toplumların kültür ve geleneklerini inceleyen bilim
+k|Kut|Türk hükümdarına Tanrı’nın verdiğine inanılan yönetme yetkisi
+k|Töre|Eski Türklerde yazısız hukuk kuralları
+k|Kurultay (toy)|Eski Türklerde devlet işlerinin görüşüldüğü meclis
+k|Hatun|Eski Türklerde hükümdarın eşi
+k|Balbal|Eski Türklerde mezar başına dikilen taş
+k|Ziggurat|Mezopotamya’da çok katlı tapınak
+k|Tapınak ekonomisi|Mezopotamya’da ürünlerin tapınakta toplanıp dağıtılması
+k|Pankuş|Hititlerde soylulardan oluşan meclis
+k|Polis|Eski Yunan’da şehir devleti
+#9.2
+1|Kavimler Göçü hangi yılda başlamıştır?|375|476|395|1071
+1|Batı Roma İmparatorluğu hangi yılda yıkılmıştır?|476|375|1453|622
+1|Hz. Muhammed’in Mekke’den Medine’ye göçüne ne denir?|Hicret|Biat|Fetih|Miraç
+1|Avrupa Hun Devleti’nin en ünlü hükümdarı kimdir?|Attila|Mete|Bumin|Bilge
+1|Yerleşik hayata geçen ilk Türk devleti hangisidir?|Uygurlar|Hunlar|Göktürkler|Avarlar
+2|Türklerin kitleler hâlinde İslam’a girmesini hızlandıran 751 tarihli savaş hangisidir?|Talas Savaşı|Dandanakan Savaşı|Malazgirt Savaşı|Katvan Savaşı
+2|Türk adıyla kurulan ilk devlet hangisidir?|Göktürkler|Uygurlar|Karahanlılar|Hazarlar
+2|Orta Çağ Avrupa’sında toprağa dayalı yönetim düzenine ne denir?|Feodalizm|Demokrasi|Cumhuriyet|Merkantilizm
+2|Beytü’l-Hikme hangi şehirde kurulmuştur?|Bağdat|Şam|Kahire|Kurtuba
+2|“Tıbbın Kanunu” (el-Kanun fi’t-Tıb) eserinin yazarı kimdir?|İbni Sina|Farabi|Harezmî|Birunî
+2?|İpek Yolu hangi ülkeden başlar?|Çin
+2?|Dört Halife’nin ilki kimdir? (Hz. ...)|Ebubekir/Ebu Bekir/Hz Ebubekir/Hz Ebu Bekir
+2=|Bilginleri alanlarıyla eşleştir.|Harezmî:Cebir|İbni Sina:Tıp|İbnü’l-Heysem:Optik
+2=|İslam devletlerini başkentleriyle eşleştir.|Emeviler:Şam|Abbasiler:Bağdat|Endülüs Emevileri:Kurtuba
+1!|Musevilik, Hazar Devleti’nin yöneticileri arasında kabul görmüştür.|D|Hazarlarda farklı dinler bir arada yaşamıştır.
+3>|Halifeleri göreve geliş sırasına göre diz.|Hz. Ebu Bekir|Hz. Ömer|Hz. Osman|Hz. Ali
+3|Bizans’ı 678 ve 718 kuşatmalarında koruyan yanıcı silah hangisidir?|Rum (Grek) ateşi|Mancınık|Şahi topu|Humbara
+k|Kavimler Göçü|Hunların batıya ilerlemesiyle Avrupa’yı değiştiren büyük göç
+k|Feodalite|Toprağa ve himayeye dayalı Orta Çağ Avrupa düzeni
+k|Senyör|Orta Çağ Avrupa’sında toprak sahibi soylu
+k|Serf|Orta Çağ Avrupa’sında toprağa bağlı köylü
+k|İkta|Hizmet karşılığı toprak gelirinin verilmesi sistemi
+k|Aforoz|Kilisenin bir kişiyi dinden çıkarması
+k|Endüljans|Kilisenin sattığı günah bağışlama belgesi
+k|Mevali|Emevilerde Arap olmayan Müslümanlara verilen ad
+k|Divan|İslam devletlerinde devlet işlerinin görüldüğü kurum
+k|Baharat Yolu|Hindistan’dan Akdeniz’e uzanan ticaret yolu
+k|Kürk Yolu|Hazar çevresinden kuzeydoğuya, Çin’e uzanan ticaret yolu
+k|Bengü taş|Türklerin sonsuza kalsın diye diktiği yazılı anıt
+k|Biat|Halifeye bağlılık sözü verme
+#10.1
+1|Malazgirt Savaşı hangi yılda yapılmıştır?|1071|1040|1176|1243
+1|Malazgirt Savaşı’nı kazanan Selçuklu sultanı kimdir?|Alp Arslan|Tuğrul Bey|Melikşah|Sencer
+1|Büyük Selçuklu Devleti’nin kuruluşunu sağlayan savaş hangisidir?|Dandanakan|Malazgirt|Pasinler|Katvan
+1|Kudüs’ü 1187’de Haçlılardan alan hükümdar kimdir?|Selahaddin Eyyubi|Kılıç Arslan|Baybars|Nureddin Zengi
+1|Türkiye Selçuklu Devleti’nin başkenti uzun süre neresi olmuştur?|Konya|Bursa|Erzurum|Kayseri
+2|Anadolu’nun Türk yurdu olduğunu kesinleştiren 1176 tarihli savaş hangisidir?|Miryokefalon|Malazgirt|Kösedağ|Pasinler
+2|Moğolların Türkiye Selçuklularını yendiği savaş hangisidir?|Kösedağ|Miryokefalon|Yassıçemen|Ayn Calut
+2|Moğolları ilk kez durduran devlet hangisidir?|Memlükler|Eyyubiler|Harzemşahlar|Anadolu Selçukluları
+2|Nizamülmülk’ün yazdığı devlet yönetimi kitabı hangisidir?|Siyasetname|Kutadgu Bilig|Divan-ı Hikmet|Şehname
+2|Danişmentliler hangi yörede kurulmuştur?|Sivas – Tokat|İzmir|Diyarbakır|Mardin
+2?|Büyük Selçukluların kurduğu ünlü medreselerin adı nedir? (... Medreseleri)|Nizamiye/Nizamiye Medreseleri
+2?|Türkiye Selçuklu Devleti’nin kurucusu kimdir?|Kutalmışoğlu Süleyman Şah/Süleyman Şah
+2=|Beylikleri eserleriyle eşleştir.|Mengücekliler:Divriği Ulu Camii|Saltuklular:Tepsi Minare|Artuklular:Malabadi Köprüsü
+2=|Savaşları yıllarıyla eşleştir.|Dandanakan:1040|Malazgirt:1071|Kösedağ:1243
+1!|Çaka Bey, ilk Türk denizcisi kabul edilir.|D|İzmir çevresinde kurduğu beylikle donanma oluşturmuştur.
+3>|Savaşları eskiden yeniye sırala.|Dandanakan|Malazgirt|Miryokefalon|Kösedağ
+3|1230’da Alaeddin Keykubad ile Harzemşahlar arasında yapılan savaş hangisidir?|Yassıçemen|Kösedağ|Katvan|Ayn Calut
+k|Kervansaray|Ticaret yollarında yolcuların konakladığı yapı
+k|Ahilik|Anadolu’da esnaf dayanışma teşkilatı
+k|Atabey|Selçuklularda şehzadeleri eğiten görevli
+k|Melik|Selçuklularda şehzadelere verilen unvan
+k|Haçlı Seferleri|Avrupalıların Kudüs’ü almak için düzenlediği seferler
+k|Gulam|Selçuklularda sarayda yetiştirilen ücretli asker
+k|Bacıyan-ı Rum|Anadolu’da kadınların oluşturduğu teşkilat
+k|Gaziyan-ı Rum|Anadolu’nun fethinde görev alan gazi savaşçılar
+k|Darüşşifa|Selçuklu ve Osmanlı’da hastane
+k|Medrese|Dinî ve fennî bilimlerin okutulduğu eğitim kurumu
+k|Vakıf|Bir malın hayır için sürekli olarak ayrılması
+k|Derbent|Geçit ve yolların güvenliğini sağlayan teşkilat
+#10.2
+1|Osmanlı Beyliği’nin kurucusu kimdir?|Osman Bey|Orhan Bey|Ertuğrul Gazi|I. Murad
+1|İstanbul’u fetheden padişah kimdir?|II. Mehmed (Fatih)|I. Selim|I. Süleyman|II. Murad
+1|Halifelik Osmanlı’ya hangi padişah döneminde geçmiştir?|Yavuz Sultan Selim|Kanuni Sultan Süleyman|Fatih Sultan Mehmed|II. Bayezid
+1|Osmanlı tahtında en uzun süre kalan padişah kimdir?|Kanuni Sultan Süleyman|Fatih Sultan Mehmed|II. Abdülhamid|IV. Mehmed
+1|Süleymaniye Camii’nin mimarı kimdir?|Mimar Sinan|Mimar Hayreddin|Sedefkâr Mehmed Ağa|Davut Ağa
+2|Osmanlı’nın Rumeli’deki ilk toprağı hangisidir?|Çimpe Kalesi|Edirne|Selanik|Belgrad
+2|Fetret Devri hangi savaştan sonra başlamıştır?|Ankara Savaşı|Niğbolu Savaşı|Varna Savaşı|Çaldıran Savaşı
+2|Barbaros Hayreddin Paşa’nın Haçlı donanmasını yendiği deniz savaşı hangisidir?|Preveze|İnebahtı|Çeşme|Navarin
+2|1526’da Macaristan’a karşı kazanılan savaş hangisidir?|Mohaç|Varna|Haçova|Kosova
+2|Memlük Devleti’ne son veren savaş hangisidir?|Ridaniye|Mercidabık|Çaldıran|Otlukbeli
+2?|Yavuz Sultan Selim’in Safevileri 1514’te yendiği savaşın adı nedir?|Çaldıran
+2?|İstanbul hangi yıl fethedilmiştir?|1453
+2=|Olayları padişahlarıyla eşleştir.|İstanbul’un fethi:Fatih|Mısır’ın fethi:Yavuz|Mohaç Savaşı:Kanuni
+2=|Şehirleri fetheden padişahlarla eşleştir.|Bursa:Orhan Bey|Edirne:I. Murad|Belgrad:Kanuni
+1!|Osmanlı’nın kuruluş yılı olarak 1299 kabul edilir.|D|Osman Bey döneminde Söğüt ve çevresinde kurulmuştur.
+3>|Osmanlı başkentlerini sırala.|Söğüt|Bursa|Edirne|İstanbul
+3|Osmanlı’da ilk altın para hangi padişah döneminde bastırılmıştır?|Fatih Sultan Mehmed|Orhan Bey|I. Murad|Yavuz Sultan Selim
+k|Tımar sistemi|Toprak gelirinin asker beslemek şartıyla sipahiye verilmesi
+k|Devşirme|Hristiyan çocukların alınıp devlet hizmeti için yetiştirilmesi
+k|Yeniçeri Ocağı|Osmanlı’nın kapıkulu piyade birliği
+k|Divan-ı Hümayun|Osmanlı’da devlet işlerinin görüşüldüğü en yüksek kurul
+k|Kazasker|Osmanlı’da ordu ve adalet işlerine bakan divan üyesi
+k|Defterdar|Osmanlı’da mali işlerden sorumlu görevli
+k|Nişancı|Padişah tuğrasını çeken ve yazışmaları yürüten görevli
+k|Enderun|Sarayda devlet adamı yetiştiren okul
+k|İskân politikası|Fethedilen yerlere Türk nüfusun yerleştirilmesi
+k|İstimalet|Fethedilen yerlerdeki halka hoşgörülü davranma siyaseti
+k|Fetret Devri|1402–1413 arasındaki taht kavgaları dönemi
+k|Kapitülasyon|Yabancılara tanınan ticari ve hukuki ayrıcalık
+k|Millet sistemi|Osmanlı’da halkın inancına göre örgütlenmesi
+#11.1
+1|Osmanlı’nın ilk büyük toprak kaybı sayılan antlaşma hangisidir?|Karlofça|Pasarofça|Kasr-ı Şirin|Küçük Kaynarca
+1|Osmanlı’da ilk Türk matbaasını kuran kişi kimdir?|İbrahim Müteferrika|Evliya Çelebi|Kâtip Çelebi|Piri Reis
+1|Lale Devri padişahı kimdir?|III. Ahmed|I. Mahmud|III. Selim|II. Mahmud
+1|Sanayi Devrimi ilk hangi ülkede başlamıştır?|İngiltere|Fransa|Almanya|İtalya
+2|II. Viyana Kuşatması hangi yılda yapılmıştır?|1683|1529|1699|1718
+2|Lale Devri’ni başlatan antlaşma hangisidir?|Pasarofça|Karlofça|Belgrad|Prut
+2|Lale Devri’ni bitiren isyan hangisidir?|Patrona Halil İsyanı|Kabakçı Mustafa İsyanı|Celali İsyanları|31 Mart Olayı
+2|Kırım’ın bağımsız olmasını sağlayan 1774 tarihli antlaşma hangisidir?|Küçük Kaynarca|Yaş|Belgrad|Edirne
+2|Sanayi Devrimi’nin en önemli buluşu hangisidir?|Buhar makinesi|Telefon|Uçak|Telgraf
+2|Amerika’nın bağımsızlığını ilan ettiği yıl hangisidir?|1776|1789|1492|1815
+2?|Lale Devri’nin ünlü sadrazamı kimdir? (Nevşehirli Damat ... Paşa)|İbrahim/Damat İbrahim/Nevşehirli Damat İbrahim
+2?|1711’de Rusya ile yapılan ve Azak’ın geri alındığı antlaşmanın adı nedir?|Prut
+2=|Antlaşmaları yıllarıyla eşleştir.|Karlofça:1699|Pasarofça:1718|Küçük Kaynarca:1774
+2=|Düşünürleri görüşleriyle eşleştir.|Montesquieu:Kuvvetler ayrılığı|Rousseau:Toplum sözleşmesi|Adam Smith:Serbest ekonomi
+1!|Fransız İhtilali 1789’da başlamıştır.|D|Milliyetçilik ve eşitlik düşüncelerini yaymıştır.
+3>|Antlaşmaları eskiden yeniye sırala.|Karlofça|Prut|Pasarofça|Küçük Kaynarca
+3|I. Mahmud döneminde Humbaracı Ocağı’nı düzenleyen kişi kimdir?|Humbaracı Ahmed Paşa|Baron de Tott|Halil Hamid Paşa|Yirmisekiz Mehmed Çelebi
+k|Lale Devri|1718–1730 arasındaki barış ve yenilik dönemi
+k|Aydınlanma|Akıl ve bilimi öne çıkaran 18. yüzyıl düşünce hareketi
+k|Sanayi Devrimi|El üretiminden makineli üretime geçiş
+k|Merkantilizm|Zenginliği altın ve gümüş birikiminde gören ekonomi anlayışı
+k|Sömürgecilik|Güçlü devletin başka ülkelerin kaynaklarına el koyması
+k|Rönesans|Avrupa’da sanat ve bilimde yeniden doğuş
+k|Reform|Avrupa’da Katolik Kilisesi’ne karşı dinde yenileşme hareketi
+k|Malikâne sistemi|Vergi gelirinin ömür boyu kiraya verilmesi
+k|İltizam|Vergi toplama işinin ihaleyle kişilere verilmesi
+k|Ayan|Taşrada güçlenen yerel ileri gelen
+k|Mutlak monarşi|Kralın sınırsız yetkiyle yönettiği düzen
+#11.2
+1|Tanzimat Fermanı hangi yılda ilan edilmiştir?|1839|1856|1876|1908
+1|Yeniçeri Ocağı’nı kaldıran padişah kimdir?|II. Mahmud|III. Selim|Abdülmecid|II. Abdülhamid
+1|Osmanlı’nın ilk anayasası hangisidir?|Kanun-ı Esasi|Teşkilat-ı Esasiye|Sened-i İttifak|Islahat Fermanı
+1|Çanakkale Savaşı’nın “18 Mart” zaferi hangi yılda kazanılmıştır?|1915|1914|1916|1918
+1|Osmanlı I. Dünya Savaşı’ndan hangi antlaşmayla çekilmiştir?|Mondros Ateşkesi|Mudanya Ateşkesi|Sevr Antlaşması|Lozan Antlaşması
+2|Nizam-ı Cedid ordusunu kuran padişah kimdir?|III. Selim|II. Mahmud|I. Abdülhamid|III. Ahmed
+2|I. Dünya Savaşı’nı başlatan olay nerede yaşanmıştır?|Saraybosna|Viyana|Berlin|Belgrad
+2|Osmanlı’nın Afrika’daki son toprağını kaybettiği savaş hangisidir?|Trablusgarp Savaşı|I. Balkan Savaşı|Kırım Savaşı|93 Harbi
+2|Kut’ül-Amare zaferi hangi devlete karşı kazanılmıştır?|İngiltere|Rusya|Fransa|İtalya
+2|Osmanlı’nın ilk dış borcunu aldığı savaş hangisidir?|Kırım Savaşı|93 Harbi|Balkan Savaşları|Trablusgarp Savaşı
+2?|II. Meşrutiyet hangi yılda ilan edilmiştir?|1908
+2?|1877–1878 Osmanlı–Rus Savaşı halk arasında hangi adla bilinir?|93 Harbi/doksan üç harbi
+2=|Belgeleri yıllarıyla eşleştir.|Sened-i İttifak:1808|Tanzimat Fermanı:1839|Islahat Fermanı:1856
+2=|Cepheleri rakip devletle eşleştir.|Kafkas:Rusya|Kanal:İngiltere|Çanakkale:İngiltere ve Fransa
+1!|Sened-i İttifak padişah ile ayanlar arasında yapılmıştır.|D|Padişahın yetkilerini sınırlayan ilk belge sayılır.
+3>|Olayları eskiden yeniye sırala.|Tanzimat Fermanı|I. Meşrutiyet|II. Meşrutiyet|Mondros Ateşkesi
+3|Vaka-i Hayriye hangi yılda yaşanmıştır?|1826|1808|1839|1807
+k|Vaka-i Hayriye|Yeniçeri Ocağı’nın 1826’da kaldırılması
+k|Meşrutiyet|Padişahın yanında meclisin de bulunduğu yönetim
+k|Düyun-ı Umumiye|Osmanlı borçlarını toplamak için kurulan idare
+k|Panslavizm|Rusya’nın Slavları birleştirme siyaseti
+k|Osmanlıcılık|Bütün halkı Osmanlı kimliğinde birleştirme düşüncesi
+k|İslamcılık|Müslümanları halifelik çevresinde birleştirme düşüncesi
+k|Türkçülük|Türkleri ortak kültürde birleştirme düşüncesi
+k|Denge politikası|Büyük devletlerin çekişmesinden yararlanma siyaseti
+k|Meclis-i Mebusan|Osmanlı’da üyeleri seçimle gelen meclis
+k|Hicaz Demiryolu|II. Abdülhamid’in Şam–Medine arasında yaptırdığı hat
+k|Asakir-i Mansure-i Muhammediye|Yeniçeri Ocağı yerine kurulan ordu
+#12.1
+1|Mustafa Kemal Samsun’a hangi tarihte çıkmıştır?|19 Mayıs 1919|23 Nisan 1920|30 Ağustos 1922|29 Ekim 1923
+1|TBMM hangi tarihte açılmıştır?|23 Nisan 1920|19 Mayıs 1919|29 Ekim 1923|30 Ağustos 1922
+1|Cumhuriyet hangi tarihte ilan edilmiştir?|29 Ekim 1923|23 Nisan 1920|24 Temmuz 1923|3 Mart 1924
+1|Millî Mücadele’yi bitiren ve yeni devleti tanıtan antlaşma hangisidir?|Lozan|Sevr|Gümrü|Ankara
+1|Başkomutanlık Meydan Muharebesi hangi yılda kazanılmıştır?|1922|1921|1920|1923
+2|“Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.” ifadesi nerede geçer?|Amasya Genelgesi|Havza Genelgesi|Erzurum Kongresi|Misakımillî
+2|“Manda ve himaye kabul edilemez.” kararı ilk kez nerede alınmıştır?|Erzurum Kongresi|Amasya Genelgesi|Balıkesir Kongresi|Alaşehir Kongresi
+2|Doğu Cephesi komutanı kimdir?|Kâzım Karabekir|İsmet İnönü|Fevzi Çakmak|Ali Fuat Cebesoy
+2|TBMM’nin imzaladığı ilk uluslararası antlaşma hangisidir?|Gümrü|Moskova|Kars|Lozan
+2|Sakarya Zaferi’nden sonra Mustafa Kemal’e hangi unvan verilmiştir?|Gazi|Paşa|Başbuğ|Halife
+2?|Halifelik hangi yılda kaldırılmıştır?|1924
+2?|Türk Medeni Kanunu hangi yılda kabul edilmiştir?|1926
+2=|İnkılapları yıllarıyla eşleştir.|Saltanatın kaldırılması:1922|Harf İnkılabı:1928|Soyadı Kanunu:1934
+2=|İlkeleri anlamlarıyla eşleştir.|Laiklik:Din ve devlet işlerinin ayrılması|Halkçılık:Kanun önünde eşitlik|Devletçilik:Ekonomide devlet öncülüğü
+1!|Misakımillî, son Osmanlı Mebusan Meclisi’nde kabul edilmiştir.|D|28 Ocak 1920’de kabul edilmiştir.
+3>|Kongre ve genelgeleri sırala.|Havza Genelgesi|Amasya Genelgesi|Erzurum Kongresi|Sivas Kongresi
+3>|Muharebeleri sırala.|I. İnönü|II. İnönü|Sakarya|Büyük Taarruz
+3|Tekâlif-i Milliye Emirleri hangi savaştan hemen önce yayımlanmıştır?|Sakarya Meydan Muharebesi|I. İnönü Muharebesi|Büyük Taarruz|II. İnönü Muharebesi
+k|Kuvayımilliye|İşgallere karşı kurulan gönüllü direniş birlikleri
+k|Misakımillî|Vatanın sınırlarını belirleyen millî ant
+k|Tekâlif-i Milliye|Ordunun ihtiyacı için halktan istenen yardım emirleri
+k|Tevhid-i Tedrisat|Öğretimin birleştirilmesi kanunu
+k|Mudanya Ateşkesi|Kurtuluş Savaşı’nın askerî safhasını bitiren belge
+k|Sevr Antlaşması|Osmanlı’ya imzalatılan ama yürürlüğe girmeyen antlaşma
+k|Heyet-i Temsiliye|TBMM açılana kadar millî mücadeleyi yöneten kurul
+k|Cumhuriyetçilik|Egemenliğin millete ait olduğu yönetimi savunan ilke
+k|İnkılapçılık|Çağın gereklerine göre yenileşmeyi savunan ilke
+k|Kabotaj Kanunu|Türk karasularında taşıma hakkını Türklere veren kanun
+k|Montrö Sözleşmesi|1936’da Boğazların yönetimini Türkiye’ye bırakan sözleşme
+#12.2
+1|II. Dünya Savaşı hangi ülkenin işgaliyle başlamıştır?|Polonya|Fransa|Belçika|Avusturya
+1|Atom bombası atılan ilk şehir hangisidir?|Hiroşima|Nagazaki|Tokyo|Berlin
+1|Türkiye NATO’ya hangi yılda üye olmuştur?|1952|1945|1960|1974
+1|Kıbrıs Barış Harekâtı hangi yılda yapılmıştır?|1974|1964|1983|1960
+2|Türkiye’de çok partili hayata geçişin ardından iktidar ilk kez hangi yılda seçimle değişmiştir?|1950|1946|1960|1938
+2|Soğuk Savaş’ın iki süper gücü hangileridir?|ABD ve SSCB|İngiltere ve Fransa|Çin ve Japonya|Almanya ve İtalya
+2|Berlin Duvarı hangi yılda yıkılmıştır?|1989|1961|1991|1979
+2|SSCB hangi yılda dağılmıştır?|1991|1989|1985|2001
+2|Türkiye’nin asker göndererek NATO üyeliğine yol açan savaş hangisidir?|Kore Savaşı|Vietnam Savaşı|Körfez Savaşı|Süveyş Krizi
+2|ABD’nin Avrupa ülkelerine yaptığı ekonomik yardım planı hangisidir?|Marshall Planı|Schuman Planı|Molotov Planı|Dawes Planı
+2?|II. Dünya Savaşı hangi yılda sona ermiştir?|1945
+2?|KKTC hangi yılda ilan edilmiştir?|1983
+2=|Kuruluşları yıllarıyla eşleştir.|Birleşmiş Milletler:1945|NATO:1949|Varşova Paktı:1955
+2=|Liderleri ülkeleriyle eşleştir.|Churchill:İngiltere|Roosevelt:ABD|Stalin:SSCB
+1!|Türkiye II. Dünya Savaşı’nda cephede savaşmamıştır.|D|1945’te Almanya’ya savaş ilan etmiş ama fiilen savaşa girmemiştir.
+3>|Olayları eskiden yeniye sırala.|II. Dünya Savaşı’nın bitişi|Kore Savaşı|Küba Füze Krizi|SSCB’nin dağılması
+3|1970’lerde bloklar arası gerginliğin azaldığı döneme ne denir?|Yumuşama (Detant)|Çevreleme|Glasnost|Perestroyka
+k|Soğuk Savaş|ABD ve SSCB’nin doğrudan savaşmadığı gerginlik dönemi
+k|Truman Doktrini|ABD’nin Türkiye ve Yunanistan’a yardım politikası
+k|Glasnost|Gorbaçov’un açıklık politikası
+k|Perestroyka|Gorbaçov’un yeniden yapılanma politikası
+k|Mihver Devletler|Almanya, İtalya ve Japonya’nın oluşturduğu grup
+k|Bağlantısızlar Hareketi|İki bloğa da katılmayan ülkelerin hareketi
+k|Küreselleşme|Dünyada ekonomi ve kültürün birbirine bağlanması
+k|Varlık Vergisi|1942’de savaş koşullarında çıkarılan vergi
+k|Varşova Paktı|SSCB önderliğindeki askerî ittifak
+k|NATO|Batı ülkelerinin 1949’da kurduğu askerî ittifak
+k|Avrupa Birliği|Maastricht Antlaşması’yla bugünkü adını alan birlik
+#9.1
+k|Birinci el kaynak|Olayın yaşandığı dönemden kalan kaynak
+k|Tarih felsefesi|Tarihsel olayların anlamını sorgulayan alan
+k|Diplomatik|Resmî belgeleri inceleyen bilim
+k|Antropoloji|İnsan topluluklarını ve kültürlerini inceleyen bilim
+k|Neolitik Dönem|Tarım ve yerleşik yaşamın başladığı çağ
+k|Göbeklitepe|Şanlıurfa’daki en eski tapınak alanı
+k|Çatalhöyük|Konya’daki ilk yerleşimlerden biri
+k|Hammurabi Kanunları|Babil’e ait, kısas esaslı yasalar
+k|Hiyeroglif|Eski Mısır’ın resim yazısı
+k|Anal|Hititlerin tanrılara hesap vermek için yazdığı yıllık
+k|Tuşpa|Urartuların başkenti olan bugünkü Van
+k|Fenike alfabesi|Latin alfabesine kaynaklık eden harf yazısı
+k|On İki Levha Kanunları|Roma hukukunun ilk yazılı yasaları
+k|Orhun Yazıtları|Kök Türk dönemine ait taş yazıtlar
+k|Kurgan|Türklerin mezar odalı tümseği
+k|Yabgu|Devletin batı kanadını yöneten hanedan üyesi
+#9.2
+k|Talas Savaşı|751’de Çin’e karşı yapılan, Türklerin İslam’la yakınlaştığı savaş
+k|Karahanlılar|Orta Asya’da ilk Müslüman Türk devleti
+k|Gazneliler|Hindistan’a seferler yapan Türk devleti
+k|Tolunoğulları|Mısır’da kurulan ilk Müslüman Türk devleti
+k|Dört Halife Dönemi|Hz. Ebu Bekir’den Hz. Ali’ye uzanan dönem
+k|Hakem Olayı|Sıffin Savaşı sonunda Müslümanların ayrılmasını derinleştiren olay
+k|Emeviler|Halifeliği saltanata dönüştüren hanedan
+k|Abbasiler|Başkenti Bağdat olan hanedan
+k|Beytülhikme|Bağdat’taki çeviri ve bilim merkezi
+k|Avasım|Abbasilerin Bizans sınırındaki askerî şehirleri
+k|Endülüs|Müslümanların İspanya’da kurduğu uygarlık
+k|Kutadgu Bilig|Yusuf Has Hacip’in devlet yönetimi eseri
+k|Divanu Lugati’t-Türk|Kaşgarlı Mahmut’un sözlüğü
+k|Skolastik düşünce|Orta Çağ Avrupası’nda kilise öğretisine dayalı düşünce
+k|Magna Carta|1215’te İngiliz kralının yetkilerini sınırlayan belge
+k|İpek Yolu|Çin’den Akdeniz’e uzanan ticaret yolu
+#10.1
+k|Dandanakan Savaşı|1040’ta Büyük Selçukluların Gaznelileri yendiği savaş
+k|Pasinler Savaşı|1048’de Selçukluların Bizans’la ilk büyük savaşı
+k|Miryokefalon Savaşı|1176’da Anadolu’nun Türk yurdu olduğunu kesinleştiren savaş
+k|Kösedağ Savaşı|1243’te Türkiye Selçuklularının Moğollara yenilmesi
+k|Nizamülmülk|Siyasetname yazarı Selçuklu veziri
+k|Nizamiye Medreseleri|Nizamülmülk’ün kurduğu yükseköğretim kurumları
+k|Siyasetname|Devlet yönetimi üzerine öğüt kitabı
+k|Danişmentliler|Sivas–Tokat çevresinde kurulan beylik
+k|Saltuklular|Erzurum’da kurulan ilk Anadolu beyliği
+k|Mengücekliler|Erzincan–Divriği çevresindeki beylik
+k|Artuklular|Mardin–Hasankeyf çevresindeki beylik
+k|Çaka Bey|İlk Türk denizcisi sayılan İzmir beyi
+k|Babailer İsyanı|1240’ta Selçukluyu zayıflatan Türkmen ayaklanması
+k|Karamanoğlu Mehmet Bey|Türkçenin kullanılmasını buyuran bey
+#10.2
+k|Koyunhisar Savaşı|1302’de Osmanlı’nın Bizans’la ilk büyük savaşı
+k|Çimpe Kalesi|Osmanlı’nın Rumeli’deki ilk toprağı
+k|Ankara Savaşı|1402’de Yıldırım Bayezid’in Timur’a yenilmesi
+k|Niğbolu Savaşı|1396’da Haçlılara karşı kazanılan zafer
+k|Varna Savaşı|1444’te II. Murat’ın Haçlıları yenmesi
+k|Otlukbeli Savaşı|1473’te Fatih’in Akkoyunluları yenmesi
+k|Çaldıran Savaşı|1514’te Yavuz’un Safevileri yenmesi
+k|Mercidabık Savaşı|1516’da Yavuz’un Memlükleri yendiği savaş
+k|Mohaç Savaşı|1526’da Macar ordusunun yenilmesi
+k|Preveze Deniz Savaşı|1538’de Barbaros’un Haçlı donanmasını yenmesi
+k|Şeyhülislam|Fetva veren en yüksek din görevlisi
+k|Lonca|Osmanlı’da esnaf örgütü
+k|Sahn-ı Seman|Fatih’in kurduğu yüksek medrese
+k|Kanunname|Padişahın koyduğu örfi kuralların toplandığı kitap
+k|Sancak sistemi|Şehzadelerin yönetim deneyimi kazandığı düzen
+k|Şahi topu|İstanbul’un fethinde kullanılan büyük top
+#11.1
+k|Karlofça Antlaşması|1699’da ilk büyük toprak kaybını getiren antlaşma
+k|Zitvatorok Antlaşması|1606’da Avusturya ile eşitlik sağlayan antlaşma
+k|Kasr-ı Şirin Antlaşması|1639’da bugünkü İran sınırını büyük ölçüde çizen antlaşma
+k|Küçük Kaynarca Antlaşması|1774’te Kırım’ın Osmanlı’dan ayrıldığı antlaşma
+k|Celali isyanları|Anadolu’da ekonomik bozulmaya tepki ayaklanmaları
+k|Otuz Yıl Savaşları|Avrupa’da 1618–1648 arası din ve güç savaşları
+k|Vestfalya Barışı|1648’de modern devletler düzenini başlatan barış
+k|Coğrafi Keşifler|Yeni yollar ve kıtaların bulunması
+k|Hümanizm|İnsanı ve antik eserleri öne alan düşünce
+k|Fransız İhtilali|1789’da eşitlik ve ulus düşüncesini yayan devrim
+k|Nizam-ı Cedit|III. Selim’in kurduğu yeni ordu ve yenilikler
+k|Sekban-ı Cedit|Alemdar Mustafa Paşa’nın Nizam-ı Cedit yerine kurduğu ocak
+k|Kâtip Çelebi|Cihannüma’nın yazarı Osmanlı bilgini
+k|Humbaracı Ahmet Paşa|Topçu ocağını yenileyen Fransız asıllı uzman
+k|Enflasyon|Fiyatların genel ve sürekli artması
+#11.2
+k|Sened-i İttifak|1808’de ayanlarla padişah arasında yapılan sözleşme
+k|Islahat Fermanı|1856’da gayrimüslim haklarını genişleten belge
+k|Kırım Savaşı|1853–1856’da Osmanlı’nın İngiltere ve Fransa ile Rusya’ya karşı savaşı
+k|93 Harbi|1877–1878 Osmanlı–Rus Savaşı
+k|Berlin Antlaşması|1878’de Ayastefanos’un yerini alan antlaşma
+k|Trablusgarp Savaşı|1911’de İtalya’ya karşı yapılan savaş
+k|Uşi Antlaşması|Trablusgarp’ın İtalya’ya bırakıldığı antlaşma
+k|Balkan Savaşları|1912–1913’te Rumeli’nin büyük bölümünün kaybı
+k|31 Mart Vakası|1909’da meşrutiyete karşı çıkan ayaklanma
+k|İttihat ve Terakki|II. Meşrutiyet’in ilanında etkili cemiyet
+k|Sarıkamış Harekâtı|1914’te ağır kış şartlarında kayıplar verilen harekât
+k|Kut’ül-Amare|1916’da İngilizlere karşı kazanılan Irak zaferi
+k|Kanal Cephesi|Süveyş’i ele geçirmek için açılan cephe
+k|Sykes–Picot|Osmanlı topraklarını paylaşan gizli anlaşma
+k|Wilson İlkeleri|ABD başkanının 14 maddelik barış planı
+k|Takvim-i Vekayi|İlk resmî Türkçe gazete
+#12.1
+k|Amasya Genelgesi|“Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.”
+k|Erzurum Kongresi|Vatanın bölünmez bütün olduğunun ilk kez kararlaştırıldığı kongre
+k|Sivas Kongresi|Millî cemiyetlerin tek çatı altında birleştiği kongre
+k|Havza Genelgesi|İşgallere karşı mitingler yapılmasını isteyen genelge
+k|Sakarya Meydan Muharebesi|“Hattı müdafaa yoktur, sathı müdafaa vardır.” emrinin verildiği savaş
+k|Büyük Taarruz|26 Ağustos 1922’de başlayan son saldırı
+k|Gümrü Antlaşması|TBMM’nin imzaladığı ilk uluslararası antlaşma
+k|Moskova Antlaşması|1921’de Sovyet Rusya ile yapılan antlaşma
+k|Teşkilat-ı Esasiye|1921 Anayasası
+k|Saltanatın kaldırılması|1 Kasım 1922’de alınan karar
+k|Halifeliğin kaldırılması|3 Mart 1924’te alınan karar
+k|Türk Medeni Kanunu|1926’da aile ve kişi hukukunu yenileyen yasa
+k|Harf İnkılabı|1928’de Latin temelli Türk harflerine geçiş
+k|Halkçılık|Kanun önünde eşitliği savunan ilke
+k|Devletçilik|Ekonomide devletin öncü olmasını savunan ilke
+k|Laiklik|Din ve devlet işlerinin ayrılması
+k|Balkan Antantı|1934’te Yunanistan, Yugoslavya ve Romanya ile kurulan birlik
+k|Sadabat Paktı|1937’de İran, Irak ve Afganistan’la yapılan pakt
+#12.2
+k|Faşizm|İtalya’da Mussolini’nin kurduğu baskıcı düzen
+k|Nazizm|Almanya’da Hitler’in ırkçı ideolojisi
+k|1929 Buhranı|ABD’de borsa çöküşüyle başlayan dünya ekonomik krizi
+k|Pearl Harbor|Japon saldırısıyla ABD’nin savaşa girdiği yer
+k|Normandiya Çıkarması|1944’te Müttefiklerin Fransa’ya çıkması
+k|Yalta Konferansı|Savaş sonrası düzenin görüşüldüğü 1945 toplantısı
+k|Birleşmiş Milletler|1945’te barışı korumak için kurulan örgüt
+k|Marshall Planı|ABD’nin Avrupa’ya ekonomik yardım programı
+k|Berlin Duvarı|1961–1989 arasında bir şehri ikiye bölen yapı
+k|Kore Savaşı|Türkiye’nin 1950’de asker gönderdiği savaş
+k|Küba Füze Krizi|1962’de nükleer savaş tehlikesi yaratan bunalım
+k|Detant|Soğuk Savaş’ta yumuşama dönemi
+k|Dörtlü Takrir|1945’te CHP içinde demokrasi isteyen önerge
+k|27 Mayıs|1960’taki askerî müdahale
+k|Dayton Antlaşması|1995’te Bosna Savaşı’nı bitiren antlaşma
+k|Karabağ Zaferi|2020’de Azerbaycan’ın topraklarını geri alması

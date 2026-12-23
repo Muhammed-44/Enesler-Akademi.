@@ -269,21 +269,14 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Logo: kullanıcının EneslerVerse logosu (`QV_LOGO('simge'|'yazi'|'')`, `verse/logo.svg`). Tema 8/9 = marka sahnesi koyu/açık; menü ve varsayılan oyun teması bunlar.
 - Henüz yok: süreli ödev yarışması, turnuva.
 
-## Türkçe Akademisi (`#turkce`, `#edebiyat`)
-- index.html'de yalnız sondaki `<script id="eaTurkceKur">` bloğu var (panel başlığı, iki sayfa, ilk açılışta yükleme). Arayüz `js/turkce.js` + `js/turkce.css`. Bunlardan biri ya da `turkce/**` değişince `python3 araclar/turkce_surum.py` çalıştır.
-- Veri: `turkce/index.json` (diller, seviyeler, sınıflar, kaynakça; `hazir:true` olan açılır), `seviye/<a0>.json`, `sozluk/<a0>.json` (kök + çekimli biçimler), `dil/<en>/<a0>.json` (anlam + cümle çevirileri), `edebiyat/<sinif>-<tema>.json`. Yeni seviyede `hazir:true` ve `metin:[id…]` gerekir. Doğru şık veride 0. sıradadır, arayüz karıştırır.
-- İçerikler özgün; ders kitabından/telifli eserden alıntı yok. Temalar 2026 TDE programından (mufredat.meb.gov.tr, 202651815… PDF).
-- İlerleme `ea_tr_<kullanıcı>` anahtarında (hesapla eşitlenir). Dinleme cihazın Türkçe sesiyle; ses yoksa metin açılır.
-- Okuma Kütüphanesi (Türkçe sayfasının ilk sekmesi): kullanıcı isteğiyle Arapça kütüphanedeki 92 metnin Türkçesi, aynı görünüm ve mantık. `turkce/kitap/*.json` elle yazılmaz, `python3 araclar/turkce_kitap.py` ak.html'den üretir. Kapaklar `kapak/<id>.webp`. Alıştırmalar metinden anında kurulur. Kelime anlamı yalnız `index.json > sozluk` listesindeki sözlüklerde olan kelimelerde açılır (altı noktalı).
-- Dolu: seviye dersleri A0, A1; Edebiyat Hazırlık ve 9. Eksik: A2–C2 dersleri, 10–12 (program çerçevesi görünüyor), 92 metnin kalan kelime anlamları.
-- Türkçe sayfasında arayüz, yönerge, soru çevirisi ve açıklamalar seçilen dile göre değişir: `T('Türkçe metin')` → `turkce/dil/<dil>/arayuz.json` (anahtar Türkçe metnin kendisi). Yeni yazı eklersen 10 dile de ekle. Edebiyat Türkçe kalır.
-- Dil Kuralları (Türkçe'nin 3. sekmesi): `turkce/kural/<sv>.json` (Türkçe tablo, örnek, alıştırma; doğru şık hep ilk) + `turkce/dil/<dil>/kural-<sv>.json` (başlık, 3 kural, 3 örnek çevirisi, aynı sıra). Yeni seviye eklerken `index.json > kural` listesine ekle. Konu %60 ile açılır (`R.<sv>.<n>`), günde bir konu önerilir (`P.g`). A0 (12 konu) dolu; sırada A1, A2, B1…
-- "Dersler" sekmesi kullanıcı isteğiyle kalktı; `sozluk/a0,a1` kütüphane için duruyor.
-- Kütüphane kelimeleri: `araclar/kitap_kelime/` içinde `lem.py` (pip: zeyrek; biçim→yalın adayları) sonra `kur4.py -y`. Seviye dosyası `k_<sv>.txt`: `yalın=biçim,biçim|en|zh|hi|es|fr|ar|bn|pt|ru|ur`, özel adlar `oz_<sv>.txt`. Çıktı `sozluk/k-<sv>.json`; `index.json > sozluk` listesine ekle. A0 tamam; sırada A1, A2, B1, B2, C1. İleri seviyede yalnız kesin eşleşen biçimler açılır; otomatik çeviri kullanma.
-- Ses: `sesAta` konuşmacıya kadın/erkek/yaşlı sesi verir; anahtar varsa ElevenLabs (`enesler_el_key`), üretilen ses `ea-tr-ses` önbelleğinde. Kredi bitince cihaz sesine döner.
-- Edebiyat: kütüphane düzeni (`edRaf`), kapaklar `kapakS` (SVG). Zor kelimeler `araclar/edebiyat_sozluk.txt` → `edebiyat_sozluk.py`. Yeni tema eklenince `index.json > metinler` listesini de doldur.
-- Kullanıcı kuralı: kaydırınca üstte kalıp içeriği örten şerit OLMAZ (Kur'an, Yönetim, Diyaloglar, Türkçe Akademisi…). Yalnız `.topbar` sabittir. Eski "dinleme çubuğu üstte kalsın" isteği bununla geçersiz.
-- Telefonda metinler sola yaslı (iki yana yaslama kelime aralarını açıyor diye kullanıcı beğenmedi).
+## Edebiyat Akademisi (`#edebiyat`)
+- Kullanıcı isteğiyle Türkçe (A0–C2) bölümü tamamen kaldırıldı (eski dosyalar git geçmişinde, `turkce/`). Türkçe yalnız oyunlarda, ENESLER VERSE'te ve çeviride ders/dil olarak duruyor. Eski `#turkce` adresi Edebiyat'a gider.
+- index.html'de yalnız `<script id="eaEdebiyatKur">` var (`EDV` sürümü). Arayüz `js/edebiyat.js` (ES5) + `js/edebiyat.css`. Bunlar ya da `edebiyat/**` değişince `python3 araclar/edebiyat_surum.py`.
+- Veri: `edebiyat/index.json` (`siniflar`, `kaynakca`, `not`, `metinler`; `hazir:true` olan tema açılır) ve `edebiyat/<sinif>-<tema>.json`. Yeni tema eklenince `metinler` listesini de doldur. Doğru şık veride ilk sırada, arayüz karıştırır.
+- Zor kelimeler: `araclar/edebiyat_sozluk.txt` → `python3 araclar/edebiyat_sozluk.py`.
+- Dolu: Hazırlık ve 9. Eksik: 10, 11, 12. İçerikler özgün; kitaptan alıntı yok. Temalar 2026 TDE programından (mufredat.meb.gov.tr).
+- İlerleme `ea_tr_<kullanıcı>`; ses `sesAta` (kadın/erkek/yaşlı), anahtar varsa ElevenLabs (`enesler_el_key`), önbellek `ea-tr-ses`.
+- Kullanıcı kuralı: kaydırınca üstte kalıp içeriği örten şerit OLMAZ; yalnız `.topbar` sabittir. Telefonda metinler sola yaslı.
 
 ## Oyunlar, Çeviri ve soru bankası (DİĞER bölümü)
 - `window.OYD` (index.html, `#eaOyd`): oyunların ortak ders/seviye katmanı (Arapça, Kur'an, Türkçe, Edebiyat, İngilizce; `localStorage.enesler_oyun_ders`). Arapça `js/tabu.js` DKW'den, diğerleri `oyun/<ders>.json`'dan gelir. Kaynak metin `araclar/oyun/*.txt`; değişince `python3 araclar/oyun_veri.py` çalıştır, index.html'deki `.json?v=` değerini de değiştir. `js/tabu.js` değişince `?v=` özeti elle güncellenir.
@@ -291,4 +284,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Çeviri (ak.html): Google `dt=bd,at` ile numaralı/gizlenebilir anlamlar, Latin okunuş (zh, hi, bn, ru, ur; Arapça bilerek yok), küçük mikrofonlar. Çerçeve (`#akFrame`) ekrandan uzunsa `ea-ak-lock` kalkmalı ve çerçevenin `overscroll-behavior`u boş olmalı; yoksa telefonda sayfa kaymaz.
 - Kelime Düellosu: dersi davet eden seçer (`OYD.bar()`), soruları o kurar ve `ready` yayınıyla rakibe gönderir; SQL gerekmez. Paket gelmezse iki taraf da eski `qs(seed)` Arapça listesine döner.
 - Hafıza Kartları (`HZ`): 6/8/10 çift, rekor anahtarı `enesler_hafiza_best`+çift; `sigdir()` uzun yazıyı karta sığdırır.
-- `araclar/verse_ders/*.txt`: ENESLER VERSE için sınıf/dönem soruları (henüz oyuna bağlı değil).
+- ENESLER VERSE soru bankası: `araclar/verse_ders/<ders>.txt` → `python3 araclar/verse_havuz_ders.py` → `verse/d/<ders>.json`. Bölümler `#9.1`…`#12.2` (sınıf.dönem), dillerde `#A0`…`#C1`. `k|Kavram|Tanım` satırından her oyunda beş ayrı soru biçimi kurulur (`kavP`); aynı bölümde kavram ve tanım tekrar etmemeli, tanımlar başka kavrama da uymamalı.
+- `js/verse-uret.js` (matematik, fizik, kimya, biyoloji sayı soruları) ve `js/verse-dil.js` (Türkçe, İngilizce, Arapça dil bilgisi) kurala göre soru üretir, yalnız gerekince yüklenir. Arapçada soruların %40'ı dil bilgisi, kalanı seçilen diyaloglardan. Bunlar, `oyun/*.json` ya da `js/verse*.js` değişince `python3 araclar/verse_surum.py`.
+- Soru türleri `kd`: yok=çoktan seçmeli, `dy`, `es`, `si`, `ac`. Süre zorlukla artar, asla azalmaz (`diz`).
+- `supabase/v40.sql` yeni soru türleri için; çalıştırılana kadar canlı oyunda yalnız çoktan seçmeli gelir (`qv_ver`<40), tek başına oyunda hepsi var.

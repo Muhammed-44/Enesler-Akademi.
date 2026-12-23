@@ -139,3 +139,253 @@
 2=|Genotipleri adlarıyla eşleştir.|AA:Homozigot baskın|Aa:Heterozigot|aa:Homozigot çekinik
 1!|Renk körlüğü erkeklerde kadınlardan daha sık görülür.|D|Erkekte tek X olduğundan tek çekinik gen yeterlidir.
 3>|Genetik yapıları küçükten büyüğe sırala.|Nükleotit|Gen|Kromozom|Genom
+#9.1
+k|Homeostazi|Canlının iç dengesini koruması
+k|Adaptasyon|Yaşadığı ortama uyum sağlayan kalıtsal özellik
+k|Metabolizma|Hücredeki yapım ve yıkım tepkimelerinin tümü
+k|Anabolizma|Küçük moleküllerden büyük molekül yapımı
+k|Katabolizma|Büyük moleküllerin parçalanması
+k|Enzim|Tepkimeleri hızlandıran biyolojik katalizör
+k|Hipotez|Bir probleme verilen geçici, sınanabilir cevap
+k|Kontrol grubu|Deneyde etkenin değiştirilmediği grup
+k|Monosakkarit|Sindirilmeden hücreye geçen en küçük karbonhidrat
+k|Glikojen|Hayvanlarda ve insanda depo karbonhidratı
+k|Selüloz|Bitki hücre çeperini oluşturan karbonhidrat
+k|Denatürasyon|Proteinin yapısının ısı ya da asitle bozulması
+#9.2
+k|Osmoz|Suyun yarı geçirgen zardan geçişi
+k|Aktif taşıma|ATP harcayarak az yoğundan çok yoğuna geçiş
+k|Endositoz|Büyük maddelerin zarla sarılarak hücreye alınması
+k|Ekzositoz|Büyük maddelerin hücre dışına atılması
+k|Plazmoliz|Hücrenin su kaybedip büzülmesi
+k|Turgor|Hücrenin su alıp zarının çepere basınç yapması
+k|Ribozom|Protein sentezleyen organel
+k|Golgi aygıtı|Salgı maddelerini paketleyen organel
+k|Lizozom|Hücre içi sindirim yapan organel
+k|Koful|Su ve atık depolayan kesecik
+k|Prokaryot|Zarla çevrili çekirdeği olmayan hücre
+k|Ökaryot|Zarla çevrili çekirdeği olan hücre
+#10.1
+k|Fotosentez|Işık enerjisiyle besin üretme
+k|Kemosentez|Kimyasal enerjiyle besin üretme
+k|Fermantasyon|Oksijen kullanmadan besinden enerji elde etme
+k|Glikoliz|Glikozun sitoplazmada pirüvata parçalanması
+k|Klorofil|Işığı soğuran yeşil pigment
+k|Fotoliz|Fotosentezde suyun ışık etkisiyle ayrışması
+k|Villus|İnce bağırsakta emilim yüzeyini artıran çıkıntı
+k|Peristaltik hareket|Besini ilerleten dalgalı kas hareketi
+k|Safra|Karaciğerin ürettiği, yağları parçalara ayıran sıvı
+k|Pepsin|Midede protein sindirimini başlatan enzim
+k|Amilaz|Nişasta sindiren enzim
+#10.2
+k|Popülasyon|Aynı bölgedeki aynı tür canlılar topluluğu
+k|Komünite|Bir alandaki popülasyonların tümü
+k|Ekosistem|Canlılar ile cansız çevrenin oluşturduğu bütün
+k|Habitat|Bir türün doğal yaşama yeri
+k|Ekolojik niş|Türün ekosistemdeki görevi ve yaşam biçimi
+k|Mutualizm|İki türün de yarar gördüğü birliktelik
+k|Kommensalizm|Birinin yarar gördüğü, diğerinin etkilenmediği birliktelik
+k|Parazitlik|Birinin yarar, diğerinin zarar gördüğü birliktelik
+k|Süksesyon|Komünitelerin zamanla sırayla değişmesi
+k|Biyolojik birikim|Zehirli maddenin üst basamaklarda artması
+k|Ayrıştırıcı|Ölü organizmaları parçalayan canlı
+k|Biyoçeşitlilik|Bir bölgedeki canlı türlerinin zenginliği
+#11.1
+k|Nöron|Sinir sisteminin temel hücresi
+k|Sinaps|İki nöronun bağlantı bölgesi
+k|Akson|Uyartıyı hücre gövdesinden uzağa ileten uzantı
+k|Dendrit|Uyartıyı hücre gövdesine getiren uzantı
+k|Refleks|Uyarana karşı ani ve istemsiz tepki
+k|Beyincik|Denge ve kas uyumunu sağlayan bölüm
+k|Omurilik soğanı|Solunum ve kalp atışını düzenleyen bölüm
+k|Fototropizma|Bitkinin ışığa yönelmesi
+k|Nasti|Uyaranın yönüne bağlı olmayan bitki hareketi
+k|Etilen|Meyve olgunlaşmasını sağlayan bitki hormonu
+k|Tendon|Kası kemiğe bağlayan yapı
+k|Sarkomer|Çizgili kasın kasılma birimi
+#11.2
+k|Nefron|Böbreğin süzme birimi
+k|Alveol|Akciğerde gaz alışverişi yapılan kesecik
+k|İnsülin|Kan şekerini düşüren hormon
+k|Glukagon|Kan şekerini yükselten hormon
+k|Adrenalin|Korku ve heyecanda artan hormon
+k|Tiroksin|Metabolizma hızını düzenleyen hormon
+k|Hemoglobin|Alyuvarda oksijen taşıyan protein
+k|Trombosit|Kanın pıhtılaşmasını sağlayan hücre parçası
+k|Akyuvar|Vücudu mikroplara karşı savunan kan hücresi
+k|Aort|Kalpten vücuda temiz kan taşıyan en büyük damar
+k|Antikor|Mikroba karşı üretilen savunma proteini
+k|Diyafram|Soluk alıp vermede çalışan kubbe biçimli kas
+#12.1
+k|Mitoz|Kromozom sayısı aynı iki hücre oluşturan bölünme
+k|Mayoz|Kromozom sayısını yarıya indiren bölünme
+k|İnterfaz|DNA’nın eşlendiği, bölünmeye hazırlık evresi
+k|Krossing over|Homolog kromozomlar arasında parça değişimi
+k|Gamet|Üreme hücresi
+k|Zigot|Döllenmiş yumurta
+k|Partenogenez|Döllenmemiş yumurtadan birey gelişmesi
+k|Tomurcuklanma|Ana canlıda oluşan çıkıntıdan yeni birey gelişmesi
+k|Vejetatif üreme|Bitkinin kök, gövde ya da yaprağından çoğalması
+k|Ovulasyon|Yumurtanın yumurtalıktan atılması
+k|Plasenta|Anne ile bebek arasında madde alışverişi sağlayan yapı
+#12.2
+k|Gen|DNA’nın kalıtsal özellik taşıyan bölümü
+k|Alel|Aynı özelliği belirleyen genin farklı biçimi
+k|Genotip|Canlının genetik yapısı
+k|Fenotip|Canlının dış görünüşü
+k|Homozigot|Aynı iki aleli taşıyan
+k|Heterozigot|Farklı iki alel taşıyan
+k|Transkripsiyon|DNA’dan mRNA sentezlenmesi
+k|Translasyon|mRNA şifresine göre protein sentezi
+k|Mutasyon|DNA’daki kalıcı değişim
+k|Kodon|mRNA’da bir amino asidi şifreleyen üç baz
+k|Eş baskınlık|İki alelin etkisini birlikte göstermesi
+k|Karyotip|Kromozomların dizilmiş görüntüsü
+#9.1
+k|Bilimsel teori|Çok sayıda kanıtla desteklenen kapsamlı açıklama
+k|Bağımsız değişken|Deneyde araştırmacının değiştirdiği etken
+k|Bağımlı değişken|Deneyde ölçülen sonuç
+k|Gözlem|Duyularla ya da araçlarla veri toplama
+k|Aminoasit|Proteinin yapı birimi
+k|Peptit bağı|Aminoasitleri birbirine bağlayan bağ
+k|Yağ asidi|Yağların yapısına gliserolle birlikte katılan molekül
+k|Steroit|Kolesterol ve bazı hormonların yapısındaki lipit
+k|Fosfolipit|Hücre zarının temel lipidi
+k|Nişasta|Bitkilerde depo karbonhidratı
+k|Kitin|Böcek kabuğu ve mantar çeperindeki polisakkarit
+k|Laktoz|Süt şekeri
+k|Koenzim|Enzime yardımcı organik molekül
+k|Aktif bölge|Enzimin substrata bağlandığı yer
+k|Substrat|Enzimin etki ettiği madde
+k|Raşitizm|D vitamini eksikliğinde çocuklarda kemik zayıflığı
+k|Gece körlüğü|A vitamini eksikliğinde görülen hastalık
+k|Skorbüt|C vitamini eksikliğinde diş eti kanaması
+k|Guatr|İyot eksikliğinde tiroit bezinin büyümesi
+#9.2
+k|Mitokondri|Oksijenli solunumla ATP üreten organel
+k|Kloroplast|Fotosentez yapan organel
+k|Endoplazmik retikulum|Hücre içi taşıma sağlayan kanal ağı
+k|Sentrozom|Hayvan hücresinde bölünmede iğ ipliği oluşturan organel
+k|Hücre zarı|Seçici geçirgen, madde alışverişini düzenleyen yapı
+k|Hücre çeperi|Bitki hücresine şekil ve dayanıklılık veren dış yapı
+k|Difüzyon|Maddenin çok yoğundan az yoğuna enerji harcamadan geçişi
+k|Kolaylaştırılmış difüzyon|Taşıyıcı proteinle, enerjisiz geçiş
+k|Fagositoz|Katı büyük maddelerin hücreye alınması
+k|Pinositoz|Sıvı maddelerin cep oluşturarak alınması
+k|Hipertonik ortam|Hücreye göre daha yoğun ortam
+k|Hipotonik ortam|Hücreye göre daha az yoğun ortam
+k|Tür|Çiftleşince verimli yavru oluşturan canlılar topluluğu
+k|Cins|Yakın akraba türlerin oluşturduğu birim
+k|Arkeler|Aşırı koşullarda yaşayabilen prokaryotlar
+k|Omurgasız|Omurgası bulunmayan hayvan grubu
+k|Memeli|Yavrusunu sütle besleyen, kıllı omurgalı
+#10.1
+k|ATP|Hücrenin enerji taşıyan molekülü
+k|Fosforilasyon|ADP’ye fosfat eklenerek ATP üretilmesi
+k|Calvin döngüsü|Işıktan bağımsız, karbondioksitin tutulduğu tepkimeler
+k|Tilakoit|Işığa bağlı tepkimelerin gerçekleştiği zar yapısı
+k|Stroma|Kloroplastta ışıktan bağımsız tepkimelerin yeri
+k|Krebs döngüsü|Mitokondri matriksinde gerçekleşen solunum evresi
+k|Elektron taşıma sistemi|En çok ATP üretilen solunum evresi
+k|Etil alkol fermantasyonu|Mayaların hamuru kabartan, CO₂ çıkaran olayı
+k|Laktik asit fermantasyonu|Yoğurt yapımında ve yorulan kasta görülen olay
+k|Ototrof|Kendi besinini üreten canlı
+k|Heterotrof|Besinini dışarıdan alan canlı
+k|Mekanik sindirim|Besinin enzimsiz, fiziksel parçalanması
+k|Kimyasal sindirim|Besinin enzim ve suyla yapı taşlarına ayrılması
+k|Lipaz|Yağları sindiren enzim
+k|Pankreas|Sindirim enzimi ve insülin salgılayan bez
+k|Reflü|Mide içeriğinin yemek borusuna geri kaçması
+#10.2
+k|Üretici|Besin zincirinin ilk halkasındaki canlı
+k|Birincil tüketici|Doğrudan üreticilerle beslenen canlı
+k|Besin ağı|Birbirine bağlı besin zincirleri
+k|Enerji piramidi|Basamaklardaki enerjinin azalışını gösteren şema
+k|Abiyotik etken|Işık, su, sıcaklık gibi cansız etken
+k|Biyotik etken|Ekosistemdeki canlı etken
+k|Azot döngüsü|Azotun hava, toprak ve canlılar arasında dolaşımı
+k|Karbon döngüsü|Fotosentez ve solunumla süren madde dolaşımı
+k|Nitrifikasyon|Amonyağın nitrit ve nitrata dönüşmesi
+k|Denitrifikasyon|Nitratın atmosfer azotuna dönüşmesi
+k|Taşıma kapasitesi|Ortamın besleyebileceği en fazla birey sayısı
+k|Rekabet|Canlıların aynı kaynak için yarışması
+k|Avcılık|Bir canlının diğerini yakalayıp yemesi
+k|İstilacı tür|Yeni ortama yayılıp yerli türlere zarar veren tür
+k|Biyoremediasyon|Kirliliğin canlılarla temizlenmesi
+k|Baskın tür|Komünitede sayı ya da etki bakımından öne çıkan tür
+#11.1
+k|Miyelin kılıf|Uyartı iletimini hızlandıran örtü
+k|Ranvier boğumu|Aksonda miyelinsiz kalan bölüm
+k|Nörotransmitter|Sinapsta uyartıyı aktaran kimyasal madde
+k|Hipotalamus|Vücut sıcaklığı, açlık ve susuzluğu düzenleyen merkez
+k|Talamus|Koku dışındaki duyuları yönlendiren bölüm
+k|Uç beyin|Düşünme, öğrenme ve hafıza merkezi
+k|Sempatik sinirler|Tehlike anında vücudu hızlandıran sinirler
+k|Parasempatik sinirler|Vücudu dinlenme durumuna döndüren sinirler
+k|Kornea|Gözün saydam ön tabakası
+k|Kohlea (salyangoz)|İşitme reseptörlerinin bulunduğu yapı
+k|Yarım daire kanalları|Kulakta dengeyle ilgili kanallar
+k|Ligament|Kemiği kemiğe bağlayan yapı
+k|Osteoporoz|Kemik yoğunluğunun azalması
+k|Kıkırdak|Eklemlerde sürtünmeyi azaltan esnek doku
+k|Oksin|Bitkide boyca uzamayı sağlayan hormon
+k|Giberellin|Tohum çimlenmesini uyaran bitki hormonu
+k|Geotropizma|Bitkinin yer çekimine göre yönelmesi
+k|Meristem|Bitkide sürekli bölünen doku
+#11.2
+k|Atardamar|Kanı kalpten uzaklaştıran damar
+k|Toplardamar|Kanı kalbe getiren damar
+k|Kılcal damar|Madde alışverişinin yapıldığı en ince damar
+k|Lenf|Doku sıvısını kana geri taşıyan sistem sıvısı
+k|Hipofiz|Diğer bezleri denetleyen salgı bezi
+k|Aldosteron|Böbrekte sodyum geri emilimini artıran hormon
+k|ADH|Böbrekte suyun geri emilimini artıran hormon
+k|Parathormon|Kan kalsiyumunu yükselten hormon
+k|Kalsitonin|Kan kalsiyumunu düşüren hormon
+k|Negatif geri bildirim|Sonucun kendini oluşturan olayı azaltması
+k|Glomerulus|Nefronda süzülmenin olduğu kılcal yumak
+k|Bowman kapsülü|Süzüntünün toplandığı nefron bölümü
+k|Üreter|İdrarı böbrekten mesaneye taşıyan kanal
+k|Aşı|Bağışıklık kazandırmak için verilen zayıflatılmış mikrop ya da parçası
+k|Serum|Hazır antikor içeren sıvı
+k|Alerji|Zararsız maddeye bağışıklığın aşırı tepkisi
+k|Sistol|Kalp kasının kasılması
+k|Diyastol|Kalp kasının gevşemesi
+#12.1
+k|Profaz|Kromozomların belirginleştiği evre
+k|Metafaz|Kromozomların hücre ortasına dizildiği evre
+k|Anafaz|Kardeş kromatitlerin kutuplara çekildiği evre
+k|Telofaz|Çekirdek zarının yeniden oluştuğu evre
+k|Sitokinez|Sitoplazmanın bölünmesi
+k|Sentromer|Kardeş kromatitleri bir arada tutan bölge
+k|Homolog kromozom|Biri anneden, biri babadan gelen eş kromozom
+k|Diploit|İki takım kromozom taşıyan hücre
+k|Haploit|Tek takım kromozom taşıyan hücre
+k|Rejenerasyon|Kopan parçanın yenilenmesi
+k|Sporla üreme|Eğrelti otu ve mantarlarda görülen üreme
+k|İkiye bölünme|Bakterilerin eşeysiz üreme biçimi
+k|Testis|Sperm ve testosteron üreten organ
+k|Yumurtalık|Yumurta ve östrojen üreten organ
+k|Rahim|Embriyonun geliştiği organ
+k|Tozlaşma|Çiçek tozunun dişicik tepesine taşınması
+k|Embriyo|Zigotun bölünmesiyle oluşan ilk gelişim evresi
+k|Kanser|Hücrelerin denetimsiz çoğalması
+#12.2
+k|Nükleotit|DNA ve RNA’nın yapı birimi
+k|Replikasyon|DNA’nın kendini eşlemesi
+k|tRNA|Aminoasitleri ribozoma taşıyan RNA
+k|rRNA|Ribozomun yapısına katılan RNA
+k|Antikodon|tRNA’da kodona karşılık gelen üç baz
+k|Baskın alel|Etkisini tek başına da gösteren alel
+k|Çekinik alel|Etkisini yalnız homozigotken gösteren alel
+k|Kontrol çaprazlaması|Genotipi bulmak için çekinik bireyle yapılan çaprazlama
+k|Hemofili|Kanın pıhtılaşmadığı, X’e bağlı kalıtsal hastalık
+k|Down sendromu|21. kromozomun fazladan bulunması
+k|Ayrılmama|Mayozda kromozomların kutuplara eşit gitmemesi
+k|Gen mühendisliği|Genleri değiştirme ya da aktarma çalışmaları
+k|GDO|Geni değiştirilmiş canlı
+k|Rekombinant DNA|Farklı canlıların DNA’sını birleştirerek elde edilen DNA
+k|Klonlama|Genetik kopya oluşturma
+k|Doğal seçilim|Ortama uygun bireylerin yaşama şansının artması
+k|Varyasyon|Tür içindeki kalıtsal çeşitlilik
+k|Soyağacı|Bir özelliğin aile içindeki aktarımını gösteren şema

@@ -137,3 +137,223 @@
 2=|Fonksiyonel grupları bileşik sınıflarıyla eşleştir.|-OH:Alkol|-COOH:Karboksilik asit|-NH₂:Amin
 1!|Boyaya duyarlı güneş pilleri fotosentezden esinlenir.|D|Boya, klorofil gibi ışığı soğurur.
 3>|Alkanları karbon sayısı azdan çoğa sırala.|Metan|Etan|Propan|Bütan
+#9.1
+k|Kütle numarası|Proton ve nötron sayılarının toplamı
+k|İzotop|Proton sayısı aynı, nötron sayısı farklı atomlar
+k|Katyon|Pozitif yüklü iyon
+k|Anyon|Negatif yüklü iyon
+k|İyonlaşma enerjisi|Gaz atomdan elektron koparmak için gereken enerji
+k|Elektron ilgisi|Gaz atomun elektron aldığında oluşan enerji değişimi
+k|Elektronegatiflik|Atomun bağ elektronlarını çekme yeteneği
+k|Orbital|Elektronun bulunma olasılığının yüksek olduğu bölge
+k|Hund kuralı|Eş enerjili orbitallere elektronların önce birer birer yerleşmesi
+k|Grup|Periyodik tablodaki düşey sütun
+k|Periyot (tablo)|Periyodik tablodaki yatay sıra
+k|Soy gaz|Son katmanı dolu, kararlı element
+#9.2
+k|İyonik bağ|Elektron alışverişiyle oluşan bağ
+k|Kovalent bağ|Elektronların ortak kullanılmasıyla oluşan bağ
+k|Metalik bağ|Metal iyonlarını elektron denizinin bir arada tutması
+k|Hidrojen bağı|F, O, N’ye bağlı hidrojenin moleküller arası güçlü çekimi
+k|London kuvvetleri|Geçici dipoller arasındaki zayıf çekim
+k|Viskozite|Sıvının akmaya karşı direnci
+k|Yüzey gerilimi|Sıvı yüzeyini genişletmek için gereken enerji
+k|Adezyon|Farklı cins moleküller arası çekim
+k|Kohezyon|Aynı cins moleküller arası çekim
+k|Amorf katı|Tanecikleri düzensiz dizilen katı
+k|Alaşım|Metallerin eritilip karıştırılmasıyla oluşan madde
+k|Lewis yapısı|Değerlik elektronlarının noktalarla gösterimi
+#10.1
+k|Mol|6,02 × 10²³ tane tanecik içeren miktar
+k|Avogadro sayısı|Bir moldeki tanecik sayısı
+k|Sınırlayıcı bileşen|Tepkimede ilk tükenen madde
+k|Boyle yasası|Sabit sıcaklıkta basınçla hacmin ters orantılı olması
+k|Charles yasası|Sabit basınçta hacmin mutlak sıcaklıkla doğru orantılı olması
+k|Difüzyon (gaz)|Gazın başka gaz içinde yayılması
+k|Efüzyon|Gazın küçük delikten boşluğa çıkması
+k|Çözünme–çökelme|Çözeltide katı oluşan tepkime türü
+k|Yanma|Maddenin oksijenle ısı ve ışık vererek tepkimesi
+k|Kısmi basınç|Karışımdaki bir gazın tek başına yaptığı basınç
+#10.2
+k|Molarite|1 litre çözeltideki çözünen mol sayısı
+k|Molalite|1 kilogram çözücüdeki çözünen mol sayısı
+k|ppm|Milyonda bir kısım derişim
+k|Doymuş çözelti|Çözebileceği en çok maddeyi içeren çözelti
+k|Aşırı doymuş çözelti|Çözebileceğinden fazla madde içeren kararsız çözelti
+k|Koligatif özellik|Yalnız çözünen tanecik sayısına bağlı özellik
+k|Ozmoz (kimya)|Çözücünün yarı geçirgen zardan derişik tarafa geçmesi
+k|Emülsiyon|Sıvının sıvı içinde dağıldığı karışım
+k|Süspansiyon|Katının sıvı içinde dağıldığı, zamanla çöken karışım
+k|Asit yağmuru|Kükürt ve azot oksitlerin suyla oluşturduğu yağış
+#11.1
+k|Ekzotermik tepkime|Dışarıya ısı veren tepkime
+k|Endotermik tepkime|Isı alan tepkime
+k|Aktivasyon enerjisi|Tepkimenin başlaması için gereken en düşük enerji
+k|Katalizör|Tepkimeyi hızlandırıp kendisi harcanmayan madde
+k|İnhibitör|Tepkimeyi yavaşlatan madde
+k|Entalpi|Sabit basınçta maddenin ısı içeriği
+k|Hess yasası|Tepkime ısısının izlenen yola bağlı olmaması
+k|Bağ enerjisi|Bir mol bağı koparmak için gereken enerji
+k|Aktifleşmiş kompleks|Tepkimede oluşan yüksek enerjili geçici yapı
+k|Hız sabiti|Hız denkleminde sıcaklığa bağlı k değeri
+#11.2
+k|Kimyasal denge|İleri ve geri tepkime hızlarının eşit olması
+k|Le Chatelier ilkesi|Dengedeki sistemin etkiyi azaltacak yöne kayması
+k|pH|Çözeltideki hidrojen iyonu derişiminin eksi logaritması
+k|Tampon çözelti|Az miktar asit ya da baz eklenince pH’ı çok değişmeyen çözelti
+k|Nötralleşme|Asit ile bazın tuz ve su oluşturması
+k|Titrasyon|Derişimi bilinenle bilinmeyen çözeltiyi belirleme
+k|İndikatör|pH’a göre renk değiştiren madde
+k|Eşlenik asit–baz|Aralarında bir proton farkı olan çift
+k|Kuvvetli asit|Suda tamamen iyonlaşan asit
+k|Amfoter madde|Hem asit hem baz gibi davranan madde
+#12.1
+k|Yükseltgenme|Elektron verme
+k|İndirgenme|Elektron alma
+k|Anot|Yükseltgenmenin gerçekleştiği elektrot
+k|Katot|İndirgenmenin gerçekleştiği elektrot
+k|Elektroliz|Elektrik enerjisiyle bileşiği ayrıştırma
+k|Galvanik hücre|Kimyasal enerjiyi elektriğe çeviren hücre
+k|Tuz köprüsü|Pilde yük denkliğini sağlayan bağlantı
+k|Korozyon|Metalin çevre etkisiyle aşınması
+k|Katodik koruma|Metali daha aktif bir metale bağlayarak koruma
+k|Elektrokaplama|Metali elektrolizle başka metalle kaplama
+k|Yükseltgen madde|Karşısındakini yükseltgeyip kendisi indirgenen madde
+#12.2
+k|Alkan|Yalnız tekli bağ içeren hidrokarbon
+k|Alken|Karbonlar arasında ikili bağ içeren hidrokarbon
+k|Alkin|Karbonlar arasında üçlü bağ içeren hidrokarbon
+k|İzomer|Molekül formülü aynı, yapısı farklı bileşik
+k|Fonksiyonel grup|Organik bileşiğe özelliğini veren atom grubu
+k|Hibritleşme|Orbitallerin karışıp eş enerjili orbital oluşturması
+k|Allotrop|Aynı elementin farklı dizilişli biçimi
+k|Polimer|Küçük moleküllerin zincir hâlinde birleşmesi
+k|Esterleşme|Asit ile alkolün ester ve su oluşturması
+k|Sabunlaşma|Yağın kuvvetli bazla sabun ve gliserin oluşturması
+k|Aromatik bileşik|Benzen halkası içeren bileşik
+#9.1
+k|Analitik kimya|Maddenin bileşimini ve miktarını inceleyen dal
+k|Biyokimya|Canlılardaki kimyasal olayları inceleyen dal
+k|Organik kimya|Karbon bileşiklerini inceleyen dal
+k|Anorganik kimya|Karbon dışındaki elementlerin bileşiklerini inceleyen dal
+k|Fizikokimya|Kimyasal olaylardaki enerji ve hızı inceleyen dal
+k|Simya|Kimyanın bilim olmadan önceki, deneme yanılmaya dayalı dönemi
+k|Proton|Çekirdekteki pozitif yüklü tanecik
+k|Nötron|Çekirdekteki yüksüz tanecik
+k|Elektron|Çekirdek çevresindeki negatif yüklü tanecik
+k|İzoton|Nötron sayısı aynı, proton sayısı farklı atomlar
+k|İzoelektronik|Elektron sayısı ve dizilişi aynı olan tanecikler
+k|Thomson atom modeli|Üzümlü keke benzetilen atom modeli
+k|Rutherford atom modeli|Atomun büyük bölümünün boşluk olduğunu gösteren model
+k|Aufbau kuralı|Elektronların en düşük enerjili orbitalden başlayarak yerleşmesi
+k|Pauli ilkesi|Bir orbitalde en çok iki zıt spinli elektron bulunması
+k|Atom yarıçapı|Atom çekirdeği ile son katman arasındaki uzaklık
+k|Halojen|7A grubundaki elementler
+k|Alkali metal|1A grubundaki çok aktif metaller
+#9.2
+k|Polar molekül|Yük dağılımı dengesiz olan molekül
+k|Apolar molekül|Yük dağılımı dengeli olan molekül
+k|Oktet kuralı|Son katmanda elektronu sekize tamamlama
+k|Dublet kuralı|Son katmanda elektronu ikiye tamamlama
+k|Dipol–dipol etkileşimi|Polar moleküller arasındaki çekim
+k|Kristal katı|Tanecikleri düzenli dizilen katı
+k|İyonik katı|Zıt yüklü iyonlardan oluşan kristal
+k|Kovalent katı|Elmas gibi atomları ağ örgüsüyle bağlı katı
+k|Moleküler katı|Buz gibi molekülleri zayıf çekimle bağlı katı
+k|Buhar basıncı|Sıvısıyla dengedeki buharın yaptığı basınç
+k|Kaynama|Buhar basıncının dış basınca eşitlenmesi
+k|Bağıl nem|Havadaki su buharının o sıcaklıkta alabileceği en çok miktara oranı
+k|Plazma|Maddenin iyonlaşmış gaz hâli
+k|Nanomalzeme|1–100 nanometre boyutlu yapılardan oluşan malzeme
+k|Hidrat|Yapısında su molekülü bulunan tuz
+#10.1
+k|Bağıl atom kütlesi|Karbon-12’ye göre belirlenen atom kütlesi
+k|Mol kütlesi|Bir mol taneciğin gram cinsinden kütlesi
+k|Kütlenin korunumu yasası|Tepkimede toplam kütlenin değişmemesi
+k|Sabit oranlar yasası|Bir bileşikte elementlerin kütlece hep aynı oranda bulunması
+k|Katlı oranlar yasası|İki elementin birden çok bileşiğinde basit tam sayılı oran bulunması
+k|Verim yüzdesi|Elde edilen ürünün hesaplanan ürüne oranı
+k|Sentez tepkimesi|Maddelerin birleşip tek ürün oluşturması
+k|Analiz tepkimesi|Bir maddenin daha basit maddelere ayrışması
+k|Avogadro yasası|Aynı koşullarda eşit hacimlerde eşit sayıda tanecik bulunması
+k|Gay-Lussac yasası|Sabit hacimde basıncın mutlak sıcaklıkla doğru orantılı olması
+k|İdeal gaz|Tanecikleri arasında çekim olmadığı varsayılan gaz
+k|Dalton yasası|Toplam basıncın kısmi basınçların toplamına eşit olması
+k|Kinetik teori|Gaz taneciklerinin sürekli, rastgele hareket ettiğini açıklar
+k|Basit formül|Atom sayılarının en küçük oranını gösteren formül
+#10.2
+k|Çözücü|Çözeltide genellikle miktarı çok olan bileşen
+k|Çözünürlük|Belirli sıcaklıkta 100 g suda çözünebilen en çok madde
+k|Seyreltik çözelti|Birim hacimde az çözünen içeren çözelti
+k|Derişik çözelti|Birim hacimde çok çözünen içeren çözelti
+k|Mol kesri|Bir bileşenin molünün toplam mole oranı
+k|Kaynama noktası yükselmesi|Uçucu olmayan madde eklenince kaynamanın gecikmesi
+k|Donma noktası alçalması|Çözünen eklenince daha düşük sıcaklıkta donma
+k|Koloit|Tanecikleri gözle görülmeyen, ışığı saçan karışım
+k|Aerosol|Sıvı ya da katının gaz içinde dağılması
+k|Diyaliz|Yarı geçirgen zarla taneciklerin ayrılması
+k|Damıtma|Kaynama noktası farkıyla ayırma
+k|Ayırma hunisi|Birbirine karışmayan sıvıları ayıran araç
+k|Kristallendirme|Çözünmüş maddeyi soğutarak ya da buharlaştırarak ayırma
+k|Sera gazı|Yer yüzeyinden yayılan ısıyı tutan gaz
+k|Ötrofikasyon|Fazla besin yüzünden sularda alg patlaması
+k|Sürdürülebilirlik|Kaynakları gelecek kuşakları düşünerek kullanma
+#11.1
+k|Tepkime entalpisi|Ürünler ile girenlerin entalpi farkı
+k|Standart oluşum entalpisi|Elementlerinden 1 mol bileşik oluşurken alınan ya da verilen ısı
+k|Çarpışma teorisi|Tepkime için uygun yön ve yeterli enerjiyle çarpışmayı şart koşan teori
+k|Homojen katalizör|Girenlerle aynı fazda bulunan katalizör
+k|Heterojen katalizör|Girenlerden farklı fazda bulunan katalizör
+k|Hız belirleyen basamak|Mekanizmanın en yavaş basamağı
+k|Ara ürün|Bir basamakta oluşup sonrakinde harcanan madde
+k|Tepkime derecesi|Hız denklemindeki üslerin toplamı
+k|Etkin çarpışma|Ürün oluşturan çarpışma
+k|Sistem|Üzerinde inceleme yapılan bölüm
+k|Kapalı sistem|Enerji alışverişi olan, madde alışverişi olmayan sistem
+k|İzole sistem|Madde ve enerji alışverişi olmayan sistem
+#11.2
+k|Denge sabiti|Dengedeki ürün ve giren derişimlerinin oranından bulunan değer
+k|Dinamik denge|Olayların iki yönde eşit hızla sürdüğü denge
+k|Çözünürlük çarpımı (Kçç)|Az çözünen tuzun iyon derişimleri çarpımı
+k|Ortak iyon etkisi|Aynı iyon bulunan çözeltide çözünürlüğün azalması
+k|Arrhenius asidi|Suda H⁺ iyonu veren madde
+k|Arrhenius bazı|Suda OH⁻ iyonu veren madde
+k|Brønsted–Lowry asidi|Proton veren madde
+k|Brønsted–Lowry bazı|Proton alan madde
+k|pOH|Hidroksit derişiminin eksi logaritması
+k|Suyun oto-iyonizasyonu|Su moleküllerinin birbirine proton aktarması
+k|Hidroliz|Tuz iyonunun suyla tepkimeye girmesi
+k|Dönüm noktası|Titrasyonda indikatörün renk değiştirdiği an
+k|Zayıf asit|Suda kısmen iyonlaşan asit
+k|Yeşil hidrojen|Yenilenebilir enerjiyle suyun elektrolizinden elde edilen hidrojen
+#12.1
+k|Yükseltgenme basamağı|Atomun bileşikteki yükünü gösteren sayı
+k|İndirgen madde|Karşısındakini indirgeyip kendisi yükseltgenen madde
+k|Yarı hücre|Bir elektrot ile çözeltisinden oluşan bölüm
+k|Standart hidrojen elektrodu|Potansiyeli sıfır kabul edilen elektrot
+k|Nernst eşitliği|Derişime göre hücre gerilimini veren bağıntı
+k|Faraday sabiti|Bir mol elektronun yükü, yaklaşık 96500 C
+k|Aktiflik sırası|Metallerin elektron verme isteğine göre dizilişi
+k|Yakıt pili|Hidrojen ve oksijenden sürekli elektrik üreten pil
+k|Lityum iyon pil|Telefonlarda kullanılan, şarj edilebilen pil
+k|Kurşunlu akü|Araçlarda kullanılan, sülfürik asitli pil
+k|Derişim pili|Aynı elektrotların farklı derişimli çözeltileriyle kurulan pil
+k|Eloksal|Alüminyum yüzeyinde koruyucu oksit tabakası oluşturma
+k|Pasivasyon|Metalin yüzeyinde koruyucu tabaka oluşması
+#12.2
+k|Sigma bağı|Orbitallerin uç uca örtüşmesiyle oluşan bağ
+k|Pi bağı|Orbitallerin yan yana örtüşmesiyle oluşan bağ
+k|Alkol|Hidroksil (-OH) grubu taşıyan organik bileşik
+k|Eter|İki alkil grubu arasında oksijen bulunan bileşik
+k|Aldehit|Ucunda karbonil grubu bulunan bileşik
+k|Keton|İki karbon arasında karbonil grubu bulunan bileşik
+k|Karboksilik asit|-COOH grubu taşıyan bileşik
+k|Ester|Meyve kokularında bulunan, -COO- gruplu bileşik
+k|Amin|Azot içeren, amonyak türevi bileşik
+k|Grafen|Karbonun tek atom kalınlığındaki biçimi
+k|Fulleren|Karbonun futbol topuna benzeyen biçimi
+k|Grafit|Karbonun yumuşak, elektriği ileten biçimi
+k|Elmas|Karbonun en sert allotropu
+k|Markovnikov kuralı|Hidrojenin, hidrojeni çok olan karbona bağlanması
+k|VSEPR|Molekül geometrisini elektron çiftlerinin itmesiyle açıklayan kuram
+k|Biyobozunur plastik|Mikroorganizmalarca parçalanabilen plastik

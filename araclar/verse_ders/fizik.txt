@@ -138,3 +138,218 @@
 2=|Dalgaları kullanım alanlarıyla eşleştir.|X ışını:Kemik görüntüleme|Kızılötesi:Televizyon kumandası|Mikrodalga:Yemek ısıtma
 1!|Kırmızı ve yeşil ışık üst üste düşünce sarı görünür.|D|Işıkta ana renkler toplanarak ara renkleri oluşturur.
 3>|Elektromanyetik dalgaları enerjisi az olandan çok olana sırala.|Radyo dalgası|Görünür ışık|X ışını|Gama ışını
+#9.1
+k|Mekanik|Hareket ve kuvveti inceleyen fizik dalı
+k|Akustik|Sesi inceleyen fizik dalı
+k|Elektromanyetizma|Elektrik ve manyetizmayı birlikte inceleyen fizik dalı
+k|Temel büyüklük|Başka büyüklüğe ihtiyaç duymadan ifade edilen büyüklük
+k|Türetilmiş büyüklük|Temel büyüklüklerden elde edilen büyüklük
+k|Skaler büyüklük|Yalnız sayı ve birimle ifade edilen büyüklük
+k|Vektörel büyüklük|Yönü de olan büyüklük
+k|Yer değiştirme|Son konum ile ilk konum arasındaki fark
+k|Bileşke kuvvet|Birden çok kuvvetin yaptığı işi tek başına yapan kuvvet
+k|Kütle çekim kuvveti|Kütlesi olan cisimlerin birbirini çekmesi
+k|Zayıf nükleer kuvvet|Beta bozunmasından sorumlu temel kuvvet
+#9.2
+k|Basınç|Birim yüzeye dik etki eden kuvvet
+k|Kaldırma kuvveti|Akışkanın içindeki cisme yukarı yönde uyguladığı kuvvet
+k|Öz ısı|1 gram maddenin sıcaklığını 1 °C artıran ısı
+k|Isı sığası|Maddenin tamamının sıcaklığını 1 °C artıran ısı
+k|Hâl değişim ısısı|1 gram maddenin sıcaklığı değişmeden hâl değiştirmesi için ısı
+k|Isıl denge|Temas eden cisimlerin sıcaklıklarının eşitlenmesi
+k|İletim|Isının tanecik çarpışmalarıyla yayılması
+k|Konveksiyon|Isının akışkanın hareketiyle taşınması
+k|Işıma|Isının dalgalarla, madde olmadan yayılması
+k|Pascal ilkesi|Kapalı sıvıya yapılan basıncın her yere aynen iletilmesi
+k|Bernoulli ilkesi|Akışkanın hızı artınca basıncının azalması
+#10.1
+k|İvme|Hızın birim zamandaki değişimi
+k|Güç|Birim zamanda yapılan iş
+k|Kinetik enerji|Hareketten kaynaklanan enerji
+k|Potansiyel enerji|Konum ya da durumdan kaynaklanan enerji
+k|Mekanik enerji|Kinetik ve potansiyel enerjinin toplamı
+k|Verim|Alınan yararlı enerjinin verilen enerjiye oranı
+k|Düzgün doğrusal hareket|Sabit hızla yapılan hareket
+k|Ortalama hız|Toplam yer değiştirmenin geçen zamana oranı
+k|Anlık hız|Cismin belli bir andaki hızı
+k|Sürat|Alınan yolun geçen zamana oranı
+#10.2
+k|Elektrik akımı|Birim zamanda kesitten geçen yük miktarı
+k|Direnç|İletkenin akıma gösterdiği zorluk
+k|Potansiyel fark|İki nokta arasında birim yük başına enerji farkı
+k|Ohm yasası|Gerilimin akıma oranının sabit olması (V = I·R)
+k|Periyot|Bir tam dalganın geçme süresi
+k|Frekans|Bir saniyede oluşan dalga sayısı
+k|Genlik|Dalganın denge konumundan en büyük uzaklığı
+k|Dalga boyu|Ardışık iki tepe arasındaki uzaklık
+k|Rezonans|Doğal frekansla zorlanınca genliğin büyümesi
+k|Topraklama|Kaçak akımı toprağa iletme
+k|Boyuna dalga|Titreşimi yayılma doğrultusunda olan dalga
+k|Enine dalga|Titreşimi yayılma doğrultusuna dik olan dalga
+#11.1
+k|Eylemsizlik|Cismin hareket durumunu koruma isteği
+k|Serbest düşme|Yalnız yer çekimi etkisinde bırakılan cismin hareketi
+k|Limit hız|Düşen cismin ulaştığı sabit en büyük hız
+k|Merkezcil ivme|Çembersel harekette merkeze yönelen ivme
+k|Merkezcil kuvvet|Cismi çembersel yörüngede tutan net kuvvet
+k|Çizgisel hız|Çembersel harekette birim zamanda alınan yay
+k|Açısal hız|Birim zamanda taranan açı
+k|Menzil|Atılan cismin yatayda aldığı en büyük yol
+k|Bağıl hız|Bir cismin başka bir gözlemciye göre hızı
+k|Statik sürtünme|Duran cismin harekete geçmesini engelleyen kuvvet
+#11.2
+k|İndüksiyon akımı|Değişen manyetik akının oluşturduğu akım
+k|Transformatör|Alternatif gerilimi yükselten ya da düşüren aygıt
+k|Kırılma|Işığın ortam değiştirirken doğrultu değiştirmesi
+k|Tam yansıma|Işığın sınır açısından büyük gelince hiç kırılmadan dönmesi
+k|Mercek|Işığı kırarak toplayan ya da dağıtan saydam cisim
+k|Miyop|Uzağı net görememe
+k|Hipermetrop|Yakını net görememe
+k|Elektrik alan|Birim yüke etki eden elektriksel kuvvet
+k|Manyetik akı|Bir yüzeyden geçen manyetik alan çizgilerinin ölçüsü
+k|Aydınlanma şiddeti|Birim yüzeye düşen ışık akısı
+k|Jeneratör|Hareket enerjisini elektriğe çeviren aygıt
+#12.1
+k|Tork|Kuvvetin döndürme etkisi
+k|Momentum|Kütle ile hızın çarpımı
+k|İtme (impuls)|Kuvvet ile etki süresinin çarpımı
+k|Eylemsizlik momenti|Cismin dönmeye karşı direnci
+k|Açısal momentum|Dönen cismin korunan hareket büyüklüğü
+k|Esnek çarpışma|Kinetik enerjinin korunduğu çarpışma
+k|Kütle merkezi|Cismin kütlesinin toplandığı düşünülen nokta
+k|Basit harmonik hareket|Denge çevresinde kendini yineleyen titreşim
+k|Geri çağırıcı kuvvet|Cismi denge konumuna döndüren kuvvet
+k|Denge|Net kuvvetin ve net torkun sıfır olması
+#12.2
+k|Foton|Işık enerjisini taşıyan paketçik
+k|Fotoelektrik olay|Işığın metalden elektron koparması
+k|Kırınım|Dalganın dar aralıktan geçerken bükülmesi
+k|Girişim|Dalgaların üst üste binerek birbirini güçlendirmesi ya da söndürmesi
+k|Doppler olayı|Kaynak hareket edince algılanan frekansın değişmesi
+k|Fisyon|Ağır çekirdeğin bölünmesi
+k|Füzyon|Hafif çekirdeklerin birleşmesi
+k|Süper iletken|Çok düşük sıcaklıkta direnci sıfır olan madde
+k|Yarı iletken|İletkenliği iletken ile yalıtkan arasında olan madde
+k|Eşik enerjisi (fotoelektrik)|Elektronu metalden koparan en küçük enerji
+k|Kuark|Proton ve nötronu oluşturan temel tanecik
+k|Yarılanma süresi|Radyoaktif çekirdeklerin yarısının bozunma süresi
+#9.1
+k|Optik|Işık olaylarını inceleyen fizik dalı
+k|Termodinamik|Isı, sıcaklık ve enerji ilişkisini inceleyen fizik dalı
+k|Katıhâl fiziği|Kristal ve katı maddelerin yapısını inceleyen dal
+k|Nükleer fizik|Atom çekirdeğini inceleyen fizik dalı
+k|Kelvin|Sıcaklığın SI birimi
+k|Kandela|Işık şiddetinin SI birimi
+k|Alınan yol|Hareketlinin izlediği yolun toplam uzunluğu
+k|Öteleme hareketi|Cismin bütün noktalarının aynı yönde yer değiştirmesi
+k|Dönme hareketi|Cismin bir eksen çevresinde hareketi
+k|Titreşim hareketi|İki nokta arasında gidip gelme hareketi
+k|Dengelenmiş kuvvet|Bileşkesi sıfır olan kuvvetler
+k|Dinamometre|Kuvveti ölçen alet
+k|Güçlü nükleer kuvvet|Proton ve nötronları çekirdekte tutan kuvvet
+#9.2
+k|Barometre|Açık hava basıncını ölçen alet
+k|Manometre|Kapalı kaptaki gaz basıncını ölçen alet
+k|Kalorimetre kabı|Isı alışverişini ölçmek için kullanılan yalıtılmış kap
+k|İç enerji|Taneciklerin kinetik ve potansiyel enerjilerinin toplamı
+k|Sıcaklık|Taneciklerin ortalama kinetik enerjisinin göstergesi
+k|Genleşme|Isınan maddenin boyutlarının artması
+k|Isı yalıtımı|Isı geçişini azaltmak için yapılan önlem
+k|Arşimet ilkesi|Kaldırma kuvvetinin yeri değiştirilen sıvının ağırlığına eşit olması
+k|Torricelli deneyi|Açık hava basıncını cıva sütunuyla ölçen deney
+k|Hidrolik fren|Sıvı basıncının iletilmesiyle çalışan araç sistemi
+k|Süblimleşme|Katının doğrudan gaz hâline geçmesi
+k|Kırağılaşma|Gazın doğrudan katı hâle geçmesi
+k|Yoğuşma|Gazın sıvı hâle geçmesi
+k|Joule|Enerjinin SI birimi
+#10.1
+k|İş|Kuvvetin cismi kendi yönünde yol aldırması
+k|Watt|Gücün SI birimi
+k|Konum–zaman grafiğinin eğimi|Hızı verir
+k|İvme–zaman grafiğinin alanı|Hız değişimini verir
+k|Esneklik potansiyel enerjisi|Gerilen ya da sıkışan yayda depolanan enerji
+k|Çekim potansiyel enerjisi|Yükseklikten kaynaklanan enerji
+k|Enerjinin korunumu|Enerjinin yok olmayıp yalnız biçim değiştirmesi
+k|Yenilenebilir enerji|Kaynağı tükenmeyen enerji
+k|Fosil yakıt|Milyonlarca yılda oluşan kömür, petrol ve doğal gaz
+k|Düzgün yavaşlayan hareket|Hızı eşit sürelerde eşit miktarda azalan hareket
+k|Kilowatt-saat|Elektrik faturasında kullanılan enerji birimi
+k|Rüzgâr türbini|Havanın hareket enerjisini elektriğe çeviren düzenek
+k|Jeotermal enerji|Yer altındaki ısıdan elde edilen enerji
+#10.2
+k|Ampermetre|Akım şiddetini ölçen, seri bağlanan alet
+k|Voltmetre|Potansiyel farkı ölçen, paralel bağlanan alet
+k|Reosta|Direnci ayarlanabilen devre elemanı
+k|Öz direnç|İletkenin cinsine bağlı ayırt edici direnç
+k|Kısa devre|Akımın dirençsiz yoldan geçmesi
+k|Sigorta|Akım aşırı artınca devreyi kesen eleman
+k|Paralel bağlama|Uçları ortak noktalara bağlanan dirençler
+k|Seri bağlama|Dirençlerin art arda, aynı akım geçecek biçimde bağlanması
+k|Atma|Kısa süreli tek dalga
+k|Mekanik dalga|Yayılmak için ortama ihtiyaç duyan dalga
+k|Deprem dalgası|Yer kabuğundaki kırılmayla yayılan dalga
+k|Sismograf|Deprem dalgalarını kaydeden alet
+k|Sesin yüksekliği|Frekansa bağlı olan incelik–kalınlık özelliği
+k|Sesin şiddeti|Genliğe bağlı olan ses özelliği
+k|Tını|Aynı notayı çalan çalgıları ayırt etmeyi sağlayan özellik
+k|Desibel|Ses düzeyi birimi
+#11.1
+k|Newton’ın birinci yasası|Net kuvvet sıfırsa cismin hareket durumunu koruması
+k|Newton’ın ikinci yasası|Net kuvvetin kütle ile ivmenin çarpımına eşit olması
+k|Newton’ın üçüncü yasası|Her etkiye eşit ve zıt bir tepki olması
+k|Kinetik sürtünme|Kayan cisme etki eden sürtünme
+k|Yer çekimi ivmesi|Serbest düşen cismin kazandığı yaklaşık 9,8 m/s² ivme
+k|Yatay atış|Cismin yatay ilk hızla atıldığı hareket
+k|Eğik atış|Cismin yatayla açı yapacak biçimde atıldığı hareket
+k|Uçuş süresi|Atılan cismin havada kaldığı süre
+k|Vektörün bileşenleri|Bir vektörün dik eksenler üzerindeki izdüşümleri
+k|Serbest cisim diyagramı|Cisme etki eden bütün kuvvetleri gösteren çizim
+k|Viraj eğimi|Araçların savrulmasını azaltmak için yola verilen eğim
+k|Hava direnci|Havanın harekete ters yönde uyguladığı kuvvet
+k|Radyan|Yayın yarıçapa eşit olduğu açının birimi
+#11.2
+k|Coulomb yasası|Yükler arasındaki kuvvetin uzaklığın karesiyle ters orantılı olması
+k|Coulomb|Elektrik yükünün birimi
+k|Sığa|Bir iletkenin yük depolama yeteneği
+k|Sığaç|Elektrik yükü depolayan devre elemanı
+k|Lorentz kuvveti|Manyetik alanda hareket eden yüke etki eden kuvvet
+k|Lenz yasası|İndüksiyon akımının kendini oluşturan etkiye karşı koyması
+k|Alternatif akım|Yönü ve şiddeti periyodik değişen akım
+k|Doğru akım|Yönü değişmeyen akım
+k|Çukur ayna|Işığı odakta toplayan ayna
+k|Tümsek ayna|Görüntüyü küçülten, geniş alan gösteren ayna
+k|Kırılma indisi|Işığın boşluktaki hızının ortamdaki hızına oranı
+k|Sınır açısı|Kırılma açısını 90° yapan gelme açısı
+k|Kalın kenarlı mercek|Işığı dağıtan mercek
+k|İnce kenarlı mercek|Işığı toplayan mercek
+k|Astigmat|Kornea bozukluğuyla bulanık görme
+#12.1
+k|Basit makine|Kuvvetin yönünü ya da büyüklüğünü değiştiren düzenek
+k|Kaldıraç|Destek noktası çevresinde dönebilen çubuk
+k|Makara|Çevresinden ip geçirilen dönen disk
+k|Eğik düzlem|Yükü daha küçük kuvvetle yükseğe çıkaran yüzey
+k|Kuvvet kazancı|Yükün kuvvete oranı
+k|Esnek olmayan çarpışma|Kinetik enerjinin bir bölümünün kaybolduğu çarpışma
+k|Momentumun korunumu|Dış kuvvet yoksa toplam momentumun değişmemesi
+k|Hooke yasası|Yaydaki kuvvetin uzama miktarıyla doğru orantılı olması
+k|Uzanım|Titreşen cismin denge noktasına uzaklığı
+k|Basit sarkaç|İpe asılı küçük kütlenin salınım düzeneği
+k|Kepler yasaları|Gezegenlerin hareketini açıklayan üç yasa
+k|Ağırlık merkezi|Cismin ağırlığının uygulandığı düşünülen nokta
+k|Genel çekim sabiti|Kütle çekim yasasındaki G değeri
+#12.2
+k|Huygens ilkesi|Dalga cephesindeki her noktanın yeni kaynak gibi davranması
+k|Çift yarık deneyi|Işığın dalga özelliğini gösteren Young deneyi
+k|Elektromanyetik dalga|Boşlukta da yayılabilen elektrik ve manyetik alan dalgası
+k|Siyah cisim ışıması|Üzerine düşen ışığı soğuran cismin yaptığı ışıma
+k|Planck sabiti|Foton enerjisini frekansa bağlayan sabit
+k|Compton olayı|Fotonun elektrona çarpıp enerji kaybetmesi
+k|De Broglie dalgası|Hareketli her maddeye eşlik eden dalga
+k|Bohr atom modeli|Elektronların belirli enerji düzeylerinde bulunduğunu savunan model
+k|Özel görelilik|Işık hızının her gözlemci için sabit olduğunu temel alan kuram
+k|Zaman genişlemesi|Hızlı hareket eden sistemde zamanın yavaş akması
+k|Alfa ışıması|Helyum çekirdeği salınan bozunma
+k|Gama ışıması|Yüksek enerjili foton salınan ışıma
+k|Lazer|Tek renkli, aynı fazlı ışık demeti
+k|Nanoteknoloji|Metrenin milyarda biri ölçeğinde çalışan teknoloji
+k|Higgs bozonu|Parçacıklara kütle kazandıran alanla ilişkili tanecik

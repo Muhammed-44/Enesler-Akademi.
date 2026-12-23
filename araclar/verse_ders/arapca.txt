@@ -1,0 +1,131 @@
+#A0
+1|Arapça hangi yönde yazılır?|Sağdan sola|Soldan sağa|Yukarıdan aşağıya|Aşağıdan yukarıya
+1|Arap alfabesinde kaç harf vardır (hemze ayrı sayılmaz)?|28|29|26|32
+1|Kısa “a/e” sesi veren hareke hangisidir?|Fetha (üstün)|Kesra (esre)|Damme (ötre)|Sükûn
+1|Kısa “i” sesi veren hareke hangisidir?|Kesra (esre)|Fetha (üstün)|Damme (ötre)|Şedde
+1|Kısa “u/ü” sesi veren hareke hangisidir?|Damme (ötre)|Kesra (esre)|Fetha (üstün)|Sükûn
+1|Harfi iki kez okutan işaret hangisidir?|Şedde|Sükûn|Tenvin|Med
+1|“أَنَا” ne demektir?|Ben|Sen|O|Biz
+1|“مَنْ هَذَا؟” ne demektir?|Bu kim?|Bu ne?|Nerede?|Nasılsın?
+1|“مَا هَذَا؟” ne demektir?|Bu ne?|Bu kim?|Ne zaman?|Kaç tane?
+2|Sonrasına bitişmeyen harf hangisidir?|د|ب|س|ن
+2|Uzatma (med) harfleri hangileridir?|ا و ي|ب ت ث|د ذ ر|م ن هـ
+2|Kelimeyi belirli yapan takı hangisidir?|الـ|ة|ـون|سـ
+2|“كِتَابٌ” kelimesinin belirli hâli hangisidir?|الكِتَابُ|الكِتَابٌ|كِتَابُ|كِتَابًا
+2|“مُدَرِّسٌ” kelimesinin müennesi hangisidir?|مُدَرِّسَةٌ|مُدَرِّسُونَ|مُدَرِّسَانِ|مُدَرِّسِي
+2|Kapalı te (ة) çoğunlukla neyi gösterir?|Müennesliği (dişilliği)|Çoğulluğu|Geçmiş zamanı|Soruyu
+1!|Arapçada büyük harf–küçük harf ayrımı vardır.|Y|Böyle bir ayrım yoktur.
+1!|“هَذِهِ” dişil kelimeler için “bu” demektir.|D|هَذِهِ سَيَّارَةٌ
+2=|Zamirleri eşleştir.|هُوَ:o (erkek)|هِيَ:o (kadın)|نَحْنُ:biz
+2=|Soru kelimelerini eşleştir.|أَيْنَ:nerede|مَتَى:ne zaman|كَيْفَ:nasıl
+2>|Sayıları küçükten büyüğe sırala.|وَاحِد|اِثْنَان|ثَلَاثَة|أَرْبَعَة
+2>|Harfleri alfabe sırasına diz.|ا|ب|ت|ث
+#A1
+1|“فِي” harf-i cerri ne demektir?|İçinde, -de|Üstünde|-den|-e doğru
+1|“عَلَى” harf-i cerri ne demektir?|Üstünde|İçinde|Altında|-den
+1|“مِنْ” harf-i cerri ne demektir?|-den, -dan|-e, -a|İle|Gibi
+1|“إِلَى” harf-i cerri ne demektir?|-e, -a doğru|-den|İçinde|İle
+2|Harf-i cerden sonra gelen isim hangi hâldedir?|Mecrûr|Merfû|Mansûb|Meczûm
+2|“فِي ___” boşluğa hangisi gelir?|البَيْتِ|البَيْتُ|البَيْتَ|البَيْتْ
+2|İsim cümlesinin birinci ögesi hangisidir?|Mübtedâ|Haber|Fâil|Mef’ûl
+2|“الطَّالِبُ مُجْتَهِدٌ” cümlesinde haber hangisidir?|مُجْتَهِدٌ|الطَّالِبُ|İkisi de|Haber yoktur
+2|“كِتَابَانِ” ne demektir?|İki kitap|Bir kitap|Kitaplar|Kitabım
+2|Müsennâ (ikil) eki merfû hâlde hangisidir?|ـَانِ|ـُونَ|ـَاتٌ|ـِينَ
+2|“مُعَلِّمُونَ” nasıl bir çoğuldur?|Cemi müzekker sâlim|Cemi müennes sâlim|Cemi teksîr|Müsennâ
+2|“مُعَلِّمَاتٌ” nasıl bir çoğuldur?|Cemi müennes sâlim|Cemi müzekker sâlim|Cemi teksîr|Müsennâ
+2|“كِتَابٌ” kelimesinin çoğulu hangisidir?|كُتُبٌ|كِتَابَاتٌ|كِتَابُونَ|كَاتِبٌ
+2|“قَلَمٌ” kelimesinin çoğulu hangisidir?|أَقْلَامٌ|قَلَمُونَ|قُلُمٌ|قَلَمَاتٌ
+2|“بَيْتٌ” kelimesinin çoğulu hangisidir?|بُيُوتٌ|بَيْتُونَ|أَبْيُتَانِ|بَائِتٌ
+2|İsim tamlamasında ikinci isim (muzâfun ileyh) nasıl olur?|Mecrûr|Merfû|Mansûb|Sâkin
+2|“بَابُ البَيْتِ” ne demektir?|Evin kapısı|Kapı ve ev|Evde kapı|Kapının evi
+2!|Muzâf olan isim “الـ” takısı alır.|Y|Muzâf ne الـ ne tenvin alır.
+2!|Sıfat, nitelediği isme cinsiyette uyar.|D|بِنْتٌ جَمِيلَةٌ
+2=|İşaret isimlerini eşleştir.|هَذَا:bu (erkek)|تِلْكَ:şu (kadın)|هَؤُلَاءِ:bunlar
+2=|Yön kelimelerini eşleştir.|فَوْقَ:üstünde|تَحْتَ:altında|أَمَامَ:önünde
+#A2
+2|Fiil cümlesinde işi yapan ögeye ne denir?|Fâil|Mef’ûl|Haber|Muzâf
+2|Fâilin i’râbı hangisidir?|Merfû|Mansûb|Mecrûr|Meczûm
+2|Mef’ûlün bihin i’râbı hangisidir?|Mansûb|Merfû|Mecrûr|Meczûm
+2|“كَتَبَ الوَلَدُ الدَّرْسَ” cümlesinde mef’ûl hangisidir?|الدَّرْسَ|الوَلَدُ|كَتَبَ|Yoktur
+2|Muzâri fiile gelecek anlamı veren harf hangisidir?|سَـ|لَمْ|مَا|قَدْ
+2|“سَأَذْهَبُ” ne demektir?|Gideceğim|Gittim|Gitmedim|Git
+2|Geçmiş zamanı olumsuz yapan hangisidir?|مَا|سَوْفَ|هَلْ|إِنَّ
+2|Şimdiki/geniş zamanı olumsuz yapan hangisidir?|لَا|لَمَّا|قَدْ|سَـ
+2|“هَلْ” ne için kullanılır?|Evet/hayır sorusu için|Olumsuzluk için|Gelecek için|Yemin için
+2|“أَكْبَرُ مِنْ” yapısı ne bildirir?|Karşılaştırma|Soru|Emir|Geçmiş zaman
+2|“الأَكْبَرُ” ne demektir?|En büyük|Büyükçe|Daha küçük|Büyüklük
+2|“كَبِيرٌ” kelimesinin ism-i tafdîli hangisidir?|أَكْبَرُ|كُبْرٌ|مَكْبُورٌ|كَابِرٌ
+2|“الكِتَابُ الجَدِيدُ” nasıl bir yapıdır?|Sıfat tamlaması|İsim tamlaması|Fiil cümlesi|İsim cümlesi
+2|“الكِتَابُ جَدِيدٌ” nasıl bir yapıdır?|İsim cümlesi|Sıfat tamlaması|İsim tamlaması|Fiil cümlesi
+2|“ثَلَاثَةُ ___” boşluğa hangisi gelir?|كُتُبٍ|كِتَابٌ|كِتَابًا|كِتَابَانِ
+2|Fiil cümle başındaysa ve fâil çoğulsa fiil nasıl gelir?|Tekil|Çoğul|İkil|Emir
+2!|Mâzî fiil geçmiş zaman bildirir.|D|كَتَبَ: yazdı
+2!|“ذَهَبَتِ البَنَاتُ” cümlesinde fiil çoğul gelmiştir.|Y|Fiil başta olduğu için tekildir.
+2=|Zaman zarflarını eşleştir.|أَمْسِ:dün|اليَوْمَ:bugün|غَدًا:yarın
+2=|Cümle ögelerini eşleştir.|يَشْرَبُ:fiil|الوَلَدُ:fâil|الحَلِيبَ:mef’ûl
+2>|Zamanı geçmişten geleceğe sırala.|أَمْسِ|اليَوْمَ|غَدًا|بَعْدَ غَدٍ
+#B1
+2|“كَانَ” isim cümlesinde haberi nasıl yapar?|Mansûb|Merfû|Mecrûr|Meczûm
+2|“إِنَّ” isim cümlesinde mübtedâyı nasıl yapar?|Mansûb|Merfû|Mecrûr|Meczûm
+2|“كَانَ الجَوُّ ___” boşluğa hangisi gelir?|جَمِيلًا|جَمِيلٌ|جَمِيلٍ|الجَمِيلُ
+2|“إِنَّ ___ مُفِيدٌ” boşluğa hangisi gelir?|العِلْمَ|العِلْمُ|العِلْمِ|عِلْمٌ
+2|“لَمْ” muzâri fiili nasıl yapar?|Meczûm|Mansûb|Merfû|Mecrûr
+2|“لَنْ” muzâri fiili nasıl yapar?|Mansûb|Meczûm|Merfû|Mecrûr
+2|“لَنْ أَنْسَى” ne demektir?|Unutmayacağım|Unuttum|Unutma|Unutuyorum
+2|Hangisi “كَانَ”nin kardeşlerindendir?|لَيْسَ|لَكِنَّ|لَعَلَّ|كَأَنَّ
+2|Hangisi “إِنَّ”nin kardeşlerindendir?|لَعَلَّ|صَارَ|أَصْبَحَ|لَيْسَ
+2|“الَّذِي” nedir?|İsm-i mevsûl|İşaret ismi|Soru edatı|Zamir
+2|“الَّتِي” hangi kelime için kullanılır?|الطَّالِبَةُ|الطَّالِبُ|الرِّجَالُ|الوَلَدَانِ
+2|Nehiy (yasaklama) hangisidir?|لَا تَكْتُبْ|لَمْ تَكْتُبْ|لَا تَكْتُبُ|مَا كَتَبْتَ
+2|“لِكَيْ” ne bildirir?|Amaç|Zaman|Yer|Şart
+2|Gayr-ı âkil (insan dışı) çoğul nasıl kabul edilir?|Müfred müennes|Cemi müzekker|Müsennâ|Müfred müzekker
+2|“الكُتُبُ ___” boşluğa hangisi gelir?|جَدِيدَةٌ|جَدِيدُونَ|جَدِيدٌ|جُدُدًا
+2|“ضَرَبْتُهُ” kelimesindeki “ـهُ” hangi görevdedir?|Mef’ûl|Fâil|Mübtedâ|Muzâf
+2!|“لَيْسَ” olumsuzluk bildirir.|D|لَيْسَ البَيْتُ كَبِيرًا
+2!|“إِنَّ” haberi mansûb yapar.|Y|İsmini mansûb, haberini merfû yapar.
+2=|Edatları eşleştir.|لَكِنَّ:fakat|لَعَلَّ:umulur ki|كَأَنَّ:sanki
+2=|Edatın muzâriye etkisini eşleştir.|لَمْ:cezm eder|لَنْ:nasb eder|سَوْفَ:merfû bırakır
+#B2
+2|“كَاتِبٌ” hangi türden bir isimdir?|İsm-i fâil|İsm-i mef’ûl|Masdar|İsm-i mekân
+2|“مَكْتُوبٌ” hangi türden bir isimdir?|İsm-i mef’ûl|İsm-i fâil|Masdar|İsm-i tafdîl
+2|“مَكْتَبٌ” hangi türden bir isimdir?|İsm-i mekân|İsm-i mef’ûl|İsm-i fâil|İsm-i âlet
+2|“مِفْتَاحٌ” hangi türden bir isimdir?|İsm-i âlet|İsm-i mekân|İsm-i fâil|Masdar
+2|“كِتَابَةٌ” hangi türden bir isimdir?|Masdar|İsm-i fâil|İsm-i mekân|İsm-i âlet
+2|“عَلَّمَ” hangi bâbdandır?|تَفْعِيل|إِفْعَال|مُفَاعَلَة|تَفَعُّل
+2|“أَرْسَلَ” hangi bâbdandır?|إِفْعَال|تَفْعِيل|اِفْتِعَال|اِنْفِعَال
+2|“سَافَرَ” hangi bâbdandır?|مُفَاعَلَة|تَفَاعُل|إِفْعَال|تَفْعِيل
+2|“تَعَلَّمَ” hangi bâbdandır?|تَفَعُّل|تَفَاعُل|تَفْعِيل|اِفْتِعَال
+2|“اِجْتَمَعَ” hangi bâbdandır?|اِفْتِعَال|اِنْفِعَال|اِسْتِفْعَال|تَفَعُّل
+2|“اِنْكَسَرَ” hangi bâbdandır?|اِنْفِعَال|اِفْتِعَال|إِفْعَال|تَفَاعُل
+2|“اِسْتَغْفَرَ” hangi bâbdandır?|اِسْتِفْعَال|اِفْتِعَال|تَفَعُّل|إِفْعَال
+2|Meçhul fiilde fâilin yerine geçen ögeye ne denir?|Nâibü’l-fâil|Mef’ûlün leh|Hâl|Temyîz
+2|Nâibü’l-fâilin i’râbı hangisidir?|Merfû|Mansûb|Mecrûr|Meczûm
+2|“جَاءَ الوَلَدُ ضَاحِكًا” cümlesinde “ضَاحِكًا” hangi ögedir?|Hâl|Temyîz|Haber|Sıfat
+2|“نَجَحَ نَجَاحًا” cümlesinde “نَجَاحًا” hangi ögedir?|Mef’ûlün mutlak|Mef’ûlün fîh|Hâl|Temyîz
+2|“إِنْ تَدْرُسْ تَنْجَحْ” nasıl bir cümledir?|Şart cümlesi|Soru cümlesi|Emir cümlesi|Yemin cümlesi
+2|Şart edatından sonra gelen iki muzâri nasıl olur?|Meczûm|Mansûb|Merfû|Mebnî
+2!|İsm-i mef’ûl sülâsî fiilde “مَفْعُول” vezninde gelir.|D|مَكْتُوبٌ
+2=|Vezinleri eşleştir.|فَاعِل:ism-i fâil|مَفْعُول:ism-i mef’ûl|أَفْعَل:ism-i tafdîl
+2=|Masdarları fiilleriyle eşleştir.|عَلَّمَ:تَعْلِيم|سَافَرَ:مُسَافَرَة|اِسْتَخْدَمَ:اِسْتِخْدَام
+#C1
+2|“قَالَ” fiilinin aslî ikinci harfi hangisidir?|و|ي|ا|ل
+2|“بَاعَ” fiilinin aslî ikinci harfi hangisidir?|ي|و|ا|ع
+2|“قَالَ” nasıl bir fiildir?|Ecvef|Nâkıs|Misâl|Sâlim
+2|“وَعَدَ” nasıl bir fiildir?|Misâl|Ecvef|Nâkıs|Muzaaf
+2|“دَعَا” nasıl bir fiildir?|Nâkıs|Ecvef|Misâl|Mehmûz
+2|“مَدَّ” nasıl bir fiildir?|Muzaaf|Mehmûz|Misâl|Ecvef
+2|“أَكَلَ” nasıl bir fiildir?|Mehmûz|Muzaaf|Misâl|Ecvef
+2|“وَقَى” nasıl bir fiildir?|Lefîf|Muzaaf|Mehmûz|Sâlim
+2|“قَالَ” fiilinin emri hangisidir?|قُلْ|قُولْ|اُقْوُلْ|قَالْ
+2|“وَعَدَ” fiilinin muzârisi hangisidir?|يَعِدُ|يَوْعِدُ|يُوعَدُ|يَعُودُ
+2|“مَا أَجْمَلَ السَّمَاءَ!” nasıl bir cümledir?|Taaccüb (hayret)|Soru|Olumsuz|Şart
+2|“نِعْمَ الرَّجُلُ” hangi üslûptur?|Medih (övgü)|Zem (yergi)|Yemin|Nidâ
+2|“بِئْسَ” ne için kullanılır?|Yermek için|Övmek için|Yemin için|Çağırmak için
+2|Fer’î i’râbla yalnız iki hareke alan, tenvin almayan isme ne denir?|Gayr-ı munsarif|Mebnî|Maksûr|Mankûs
+2|“إِلَّا” hangi üslûpta kullanılır?|İstisna|Nidâ|Yemin|Taaccüb
+2|“يَا عَبْدَ اللهِ” ifadesinde münâdâ neden mansûbdur?|Muzâf olduğu için|Tekil özel ad olduğu için|Belirli nekre olduğu için|Meçhul olduğu için
+2|“عِشْرُونَ ___” boşluğa hangisi gelir?|طَالِبًا|طَالِبٌ|طُلَّابٍ|طَالِبٍ
+2|“عِشْرُونَ كِتَابًا” ifadesinde “كِتَابًا” hangi ögedir?|Temyîz|Hâl|Sıfat|Mef’ûlün bih
+2!|“أَبٌ, أَخٌ” muzâf olunca vav ile merfû olur.|D|Esmâ-i hamse: أَبُوكَ
+2=|Fiil çeşitlerini eşleştir.|وَصَلَ:misâl|صَامَ:ecvef|رَمَى:nâkıs
+2=|Esmâ-i hamsenin i’râbını eşleştir.|أَبُوكَ:merfû|أَبَاكَ:mansûb|أَبِيكَ:mecrûr

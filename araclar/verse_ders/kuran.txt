@@ -1,0 +1,327 @@
+#9.1
+1|Kur’an-ı Kerim’in ilk suresi hangisidir?|Fatiha|Bakara|İhlas|Alak
+1|Kur’an-ı Kerim’in en uzun suresi hangisidir?|Bakara|Yasin|Nisa|Âl-i İmrân
+1|Kur’an-ı Kerim’in en kısa suresi hangisidir?|Kevser|İhlas|Nasr|Asr
+1|Bir cüz kaç sayfadır?|20|10|30|5
+1|Kur’an harfleri hangi yönde yazılır?|Sağdan sola|Soldan sağa|Yukarıdan aşağıya|Aşağıdan yukarıya
+2|Kur’an-ı Kerim hangi gecede indirilmeye başlanmıştır?|Kadir Gecesi|Berat Gecesi|Miraç Gecesi|Regaip Gecesi
+2|Başında besmele bulunmayan sure hangisidir?|Tevbe|Neml|Enfal|Yunus
+2|İçinde iki besmele geçen sure hangisidir?|Neml|Tevbe|Hud|Fatiha
+2|Med harfleri hangileridir?|Elif, vav, ya|Lam, mim, nun|Ba, ta, sa|Kaf, tı, ba
+2|Fatiha suresi kaç ayettir?|7|5|6|10
+2?|Kur’an’ın son suresinin adı nedir?|Nas/Nâs
+2?|Kur’an harflerinin sayısı lamelif hariç kaçtır?|28
+2=|Sureleri ayet sayılarıyla eşleştir.|Kevser:3|İhlas:4|Fatiha:7
+2=|İşaretleri okunuşuyla eşleştir.|Üstün:e / a|Esre:i / ı|Ötre:ü / u
+1!|Kur’an-ı Kerim ezberlenerek de yazılarak da korunmuştur.|D|Vahiy kâtipleri yazmış, hafızlar ezberlemiştir.
+3>|Mushaftaki sıraya göre diz.|Fatiha|Bakara|Âl-i İmrân|Nisa
+k|Tecvit|Harfleri hakkını vererek doğru okuma ilmi
+k|Mahreç|Harfin ağızdan çıktığı yer
+k|Med|Sesi uzatarak okuma
+k|Medd-i tabii|Bir elif miktarı uzatılan doğal med
+k|Şedde|Harfi iki kez okutan işaret
+k|Cezm|Harfin harekesiz olduğunu gösteren işaret
+k|Tenvin|İki üstün, iki esre ya da iki ötre
+k|Sebeb-i med|Uzatmayı artıran hemze ya da sükûn
+k|Hizb|Beş sayfalık Kur’an bölümü
+k|Vahiy kâtibi|İnen ayetleri yazan sahabi
+k|Elif miktarı|Bir parmak kaldırıp indirecek kadar süre
+#9.2
+1|İhfa harfleri kaç tanedir?|15|6|4|14
+1|İzhar harfleri kaç tanedir?|6|15|2|5
+1|Tenvin ya da sakin nundan sonra “ba” gelirse hangi kural uygulanır?|İklab|İzhar|İhfa|İdgam
+1|Âyetü’l-Kürsî hangi surededir?|Bakara|Yasin|Mülk|Haşr
+1|Fil suresi hangi olayı anlatır?|Ebrehe’nin ordusunu|Bedir Savaşı’nı|Nuh tufanını|Hicreti
+2|İdgam-ı bila gunne harfleri hangileridir?|Lam ve ra|Ya ve vav|Mim ve nun|Kaf ve kef
+2|İdgam-ı maal gunne harfleri hangi kelimede toplanır?|Yemnu (يمنو)|Kutbu ced|Elif, vav, ya|Lam, ra
+2|“Allah birdir, Samed’dir” anlamı hangi surededir?|İhlas|Kevser|Felak|Maun
+2|Âyetü’l-Kürsî Bakara suresinin kaçıncı ayetidir?|255|285|183|286
+2|Felak ve Nas surelerine birlikte ne ad verilir?|Muavvizeteyn|Amenerrasulü|Tebareke|Zehraveyn
+2?|Amenerrasulü hangi surenin son iki ayetidir?|Bakara
+2?|Kâbe’nin sahibine kulluk etmeyi, kış ve yaz yolculuğunu anlatan sure hangisidir?|Kureyş
+2=|Kuralları harfleriyle eşleştir.|İklab:ب|İdgam-ı bila gunne:ل ر|İzhar:Boğaz harfleri
+2=|Sureleri anlamlarıyla eşleştir.|Fil:Fil|Nasr:Yardım|Felak:Sabah aydınlığı
+2=|Sureleri ilk ayetleriyle eşleştir.|Kevser:İnnâ a’taynâke’l-kevser|Nasr:İzâ câe nasrullâhi|Kâfirûn:Kul yâ eyyühe’l-kâfirûn
+1!|Sübhaneke duası namazın başında okunur.|D|İftitah tekbirinden sonra okunur.
+3>|Mushaftaki sıraya göre diz.|Fil|Kureyş|Maun|Kevser
+3>|Mushaftaki sıraya göre diz.|Tebbet|İhlas|Felak|Nas
+k|İzhar|Sakin nun ya da tenvini açıkça okuma
+k|İhfa|Sakin nunu genizden gizleyerek okuma
+k|İklab|Sakin nunu “mim”e çevirerek okuma
+k|İdgam|Bir harfi sonraki harfe katarak okuma
+k|Gunne|Genizden gelen ses
+k|İdgam-ı misleyn|Aynı iki harfin birleştirilmesi
+k|İdgam-ı mütecaniseyn|Mahreci aynı, sıfatı farklı iki harfin birleştirilmesi
+k|İdgam-ı mütekaribeyn|Mahreç ya da sıfatı yakın iki harfin birleştirilmesi
+k|İdgam-ı şemsiyye|Lam-ı tarifin sonraki harfe katılması
+k|İzhar-ı kameriyye|Lam-ı tarifin açıkça okunması
+k|Amenerrasulü|Bakara suresinin son iki ayeti
+#10.1
+1|Kalkale harfleri kaç tanedir?|5|3|6|7
+1|Kalkale harfleri hangi ifadede toplanır?|Kutbu ced|Yemnu|Elif, vav, ya|Lam, ra
+1|Âl-i İmrân mushafta kaçıncı suredir?|3|2|4|5
+1|Üstünlü “ra” nasıl okunur?|Kalın|İnce|Uzatılarak|Okunmaz
+2|Sakin mimden sonra “ba” gelirse hangi kural uygulanır?|Dudak ihfası|İklab|İzhar|Kalkale
+2|Sakin mimden sonra “mim” gelirse hangi kural uygulanır?|İdgam-ı misleyn maal gunne|İklab|Dudak ihfası|Kalkale
+2|Allah lafzından önceki harf esreliyse lafzatullah nasıl okunur?|İnce|Kalın|Uzatılmadan atlanır|Genizden
+2|Esreli “ra” nasıl okunur?|İnce|Kalın|Şeddeli|Sakin
+2|Nisa kelimesi ne anlama gelir?|Kadınlar|İnsanlar|Yıldızlar|Melekler
+2|Kur’an’da iman, helal–haram ve aile konularına geniş yer veren, 176 ayetli sure hangisidir?|Nisa|Fatiha|Mülk|Yasin
+2?|Kalkale harflerini Türkçe adlarıyla yazarken “kaf, tı, ba, cim, ...” Son harf hangisidir?|dal
+2?|Nisa suresi mushafta kaçıncı suredir?|4
+2=|Sakin mim kurallarını sonraki harfle eşleştir.|Dudak ihfası:ب|İdgam:م|İzhar:Diğer harfler
+2=|“Ra”nın okunuşunu harekesiyle eşleştir.|رَ:Kalın (üstün)|رِ:İnce (esre)|رُ:Kalın (ötre)
+1!|Allah lafzından önce üstün varsa lafzatullah kalın okunur.|D|Ötrede de kalın, esrede ince okunur.
+3>|Mushaftaki sıraya göre diz.|Âl-i İmrân|Nisa|Maide|Enam
+k|Kalkale|Sakin harfi mahrecini sarsarak kuvvetli okuma
+k|Lafzatullah|“Allah” kelimesi
+k|Tefhim|Harfi kalın okuma
+k|Terkik|Harfi ince okuma
+k|Dudak ihfası|Sakin mimi “ba”dan önce gizleyerek okuma
+k|Tedebbür|Ayetlerin anlamı üzerinde derinlemesine düşünme
+k|Mukabele|Birinin okuyup diğerlerinin takip ettiği Kur’an okuma
+k|Hatim|Kur’an’ı baştan sona okuyup bitirme
+k|İstiaze|“Eûzü billâhi mineşşeytânirracîm” deme
+k|Zehraveyn|Bakara ve Âl-i İmrân surelerinin ortak adı
+#10.2
+1|Yasin suresi mushafta kaçıncı suredir?|36|18|67|55
+1|Yasin suresi kaç ayettir?|83|78|96|40
+1|Nebe suresi hangi cüzün başındadır?|30.|29.|28.|1.
+1|Nebe kelimesi ne demektir?|Haber|Yıldız|Gece|Kalem
+2|Kur’an’da nefes almadan kısa süre durulan sekte kaç yerdedir (Hafs rivayeti)?|4|7|14|2
+2|Vakıf işareti “م” ne anlama gelir?|Durmak gerekir|Durulmaz|Geçmek daha iyidir|Secde edilir
+2|Vakıf işareti “لا” ne anlama gelir?|Durulmaz|Mutlaka durulur|Secde edilir|Uzatılır
+2|Secavent işaretlerinden “ج” ne anlama gelir?|Durmak da geçmek de caizdir|Durulmaz|Durmak zorunludur|Sekte yapılır
+2|Zamirden önceki harf harekeliyse zamir nasıl okunur?|Bir elif uzatılır|Hiç uzatılmaz|İnce okunur|Şeddeli okunur
+2|İnşirah suresinde “Her zorlukla birlikte ... vardır” ifadesinde boşluğa ne gelir?|Kolaylık|Sabır|Şükür|Kazanç
+2?|“İkra” (Oku) emriyle başlayan sure hangisidir?|Alak
+2?|Bin aydan hayırlı geceyi anlatan surenin adı nedir?|Kadir/Kadr
+2=|Vakıf işaretlerini anlamıyla eşleştir.|م:Durmak gerekir|لا:Durulmaz|ج:İkisi de caizdir
+2=|Sureleri anlamlarıyla eşleştir.|Tin:İncir|Zilzal:Deprem|Karia:Kapıyı çalan felaket
+1!|Vakıf, okurken nefes alarak durmaktır.|D|Durduktan sonra devam etmeye ibtida denir.
+3>|Mushaftaki sıraya göre diz.|Duha|İnşirah|Tin|Alak
+3>|Mushaftaki sıraya göre diz.|Kadir|Beyyine|Zilzal|Adiyat
+k|Vakıf|Okurken nefes alarak durma
+k|İbtida|Durduktan sonra okumaya yeniden başlama
+k|Vasıl|Durmadan geçerek okuma
+k|Sekte|Nefes almadan kısa süre sesi kesme
+k|Secavent|Mushaftaki durak işaretleri
+k|Zamir (he)|Kelime sonunda “o” anlamına gelen harf
+k|Duha|Kuşluk vakti
+k|Asr|Zaman, ikindi vakti
+k|Tekasür|Çoklukla övünme
+k|Hümeze|İnsanları arkadan çekiştiren
+k|Tilavet secdesi|Secde ayeti okununca yapılan secde
+#11.1
+1|Kur’an-ı Kerim’in en temel özelliği hangisidir?|İnsanlara yol göstermesi (hidayet)|Tarih kitabı olması|Şiir kitabı olması|Yalnız Araplara gelmesi
+1|Hz. Peygamber döneminde Kur’an öğretiminin yapıldığı mescit bölümü hangisidir?|Suffe|Mihrap|Minber|Şadırvan
+1|Maide kelimesi ne demektir?|Sofra|İnek|Örümcek|Arı
+2|Medine’ye Kur’an öğretmeni olarak gönderilen ilk sahabi kimdir?|Musab b. Umeyr|Bilal-i Habeşi|Halid b. Velid|Ammar b. Yasir
+2|Mekke’de Müslümanların gizlice Kur’an öğrendiği ev kimindir?|Erkam b. Ebi’l-Erkam|Ebu Talib|Hz. Ömer|Ebu Süfyan
+2|Mushafta 5. sırada bulunan sure hangisidir?|Maide|Enam|Araf|Nisa
+2|Enam kelimesi ne demektir?|Hayvanlar (davarlar)|Nimetler|Ganimetler|Peygamberler
+2|Med harfinden sonra aynı kelimede hemze gelirse hangi med olur?|Medd-i muttasıl|Medd-i munfasıl|Medd-i lazım|Medd-i arız
+2|Med harfinden sonra ayrı kelimede hemze gelirse hangi med olur?|Medd-i munfasıl|Medd-i muttasıl|Medd-i lin|Medd-i arız
+2|Medd-i muttasılın hükmü nedir?|Vacip|Caiz|Haram|Mekruh
+2?|Medd-i lazım kaç elif miktarı uzatılır?|4/dört
+2?|Suffe’de yetişen sahabilere ne ad verilir? (Ashab-ı ...)|Suffe/Ashab-ı Suffe
+2=|Medleri sebepleriyle eşleştir.|Muttasıl:Aynı kelimede hemze|Munfasıl:Ayrı kelimede hemze|Lazım:Kalıcı sükûn
+2=|Sureleri anlamlarıyla eşleştir.|Bakara:Sığır|Maide:Sofra|Nahl:Arı
+1!|Medd-i arız, kelime sonunda durunca ortaya çıkar.|D|Durma sebebiyle geçici sükûn oluşur.
+3>|Mushaftaki sıraya göre diz.|Maide|Enam|Araf|Enfal
+k|Medd-i muttasıl|Med harfiyle hemzenin aynı kelimede bulunması
+k|Medd-i munfasıl|Med harfiyle hemzenin ayrı kelimelerde bulunması
+k|Medd-i lazım|Med harfinden sonra kalıcı sükûn gelmesi
+k|Medd-i arız|Med harfinden sonra durunca sükûn oluşması
+k|Medd-i lin|Lin harfinden sonra sükûn gelmesi
+k|Lin harfleri|Üstünden sonra gelen sakin vav ve ya
+k|Hidayet|Doğru yolu gösterme
+k|Suffe|Mescid-i Nebevi’de eğitim yapılan bölüm
+k|Kurra|Kur’an okumada uzman kişiler
+k|Darülerkam|Mekke’de gizli Kur’an eğitimi yapılan ev
+#11.2
+1|Mülk suresi hangi kelimeyle başlar?|Tebâreke|Elhamdülillah|Kul|Yâsîn
+1|Bakara 153. ayette “Ey iman edenler! ... ve namazla yardım isteyin.” boşluğa ne gelir?|Sabır|Oruç|Zekât|Hac
+1|“Biz Allah’a aidiz ve O’na döneceğiz” anlamındaki ifade hangisidir?|İnnâ lillâhi ve innâ ileyhi râciûn|Elhamdülillah|Sübhanallah|Maşallah
+2|Mülk suresi hangi cüzdedir?|29.|30.|28.|15.
+2|Araf suresinde kıssası en geniş anlatılan peygamberlerden biri hangisidir?|Hz. Musa|Hz. Yunus|Hz. Yusuf|Hz. Eyüb
+2|Hz. Yusuf’un kıssası hangi surede baştan sona anlatılır?|Yusuf|Hud|Meryem|Kasas
+2|Yasin suresinde sekte hangi kelimededir?|Merkadinâ|Yâsîn|Mübîn|Kün
+2|Kehf suresi kimlerin kıssasını anlatır?|Mağara arkadaşlarının|Fil ordusunun|Ebu Leheb’in|Semud kavminin yalnızca
+2|Mülk suresi kaç ayettir?|30|83|11|40
+2?|Kadın adı taşıyan tek sure hangisidir?|Meryem
+2?|“Febieyyi âlâi rabbikümâ tükezzibân” ayeti hangi surede tekrar eder?|Rahman/Rahmân
+2=|Sureleri cüzleriyle eşleştir.|Nebe:30. cüz|Mülk:29. cüz|Fatiha:1. cüz
+2=|Kıssaları sureleriyle eşleştir.|Ashab-ı Kehf:Kehf|Hz. Yusuf:Yusuf|Fil ordusu:Fil
+1!|Mekki surelerde daha çok inanç ve ahlak konuları işlenir.|D|Medeni surelerde hukuk ve toplum konuları ağırlıktadır.
+3>|Mushaftaki sıraya göre diz.|Yusuf|Meryem|Yasin|Rahman
+k|Tebareke|Mülk suresinin yaygın adı
+k|Kıssa|Kur’an’da anlatılan ibret verici geçmiş olay
+k|Ashab-ı Kehf|Mağarada yıllarca uyuyan gençler
+k|Araf|Cennet ile cehennem arasındaki yer
+k|İstirca|“İnnâ lillâhi ve innâ ileyhi râciûn” deme
+k|Hurûf-ı mukattaa|Sure başlarında ayrı ayrı okunan harfler
+k|İ’caz|Kur’an’ın benzerinin yapılamaması
+k|Emsal|Kur’an’daki örnekler, benzetmeler
+k|Kasem|Kur’an’daki yeminler
+#12.1
+1|Kur’an’ı en ağır ve harflerin hakkını tam vererek okuma şekli hangisidir?|Tahkik|Tedvir|Hadr|Kalkale
+1|Kur’an’ı kurallara uyarak hızlı okuma şekli hangisidir?|Hadr|Tahkik|Tedvir|Sekte
+1|Türkiye’de okunan kıraat hangisidir?|Âsım kıraatinin Hafs rivayeti|Nâfi kıraatinin Verş rivayeti|İbn Kesir kıraati|Hamza kıraati
+2|Yaygın olarak kabul edilen mütevatir kıraat sayısı kaçtır?|10|4|20|3
+2|Fetih suresi hangi olayın ardından inmiştir?|Hudeybiye Antlaşması|Bedir Savaşı|Uhud Savaşı|Hicret
+2|“Müminler ancak kardeştir” ayeti hangi surededir?|Hucurat|Fetih|Rahman|Cuma
+2|Hucurat kelimesi ne demektir?|Odalar|Yıldızlar|Saflar|Kapılar
+2|Hucurat suresinde yasaklanan davranışlardan biri hangisidir?|Gıybet|Ticaret|Yolculuk|Avcılık
+2|Kur’an’ı orta hızda okuma şekli hangisidir?|Tedvir|Tahkik|Hadr|Vakıf
+2?|Verş rivayeti hangi kıraat imamına aittir?|Nafi/Nâfi
+2?|Fetih suresi mushafta kaçıncı suredir?|48
+2=|Okuma şekillerini hızıyla eşleştir.|Tahkik:Ağır|Tedvir:Orta|Hadr:Hızlı
+2=|Kıraat imamlarını ravileriyle eşleştir.|Âsım:Hafs|Nâfi:Verş|Ebu Amr:Dûrî
+1!|Hadr okuyuşunda tecvit kurallarına uyulmaz.|Y|Hızlı okunur ama kurallara yine uyulur.
+3>|Yavaştan hızlıya sırala.|Harf harf heceleme|Tahkik|Tedvir|Hadr
+k|Kıraat ilmi|Kur’an kelimelerinin okunuş biçimlerini inceleyen ilim
+k|Kıraat imamı|Bir okuyuş biçiminin kendisine nispet edildiği âlim
+k|Ravi|Kıraati imamdan aktaran kişi
+k|Tahkik|Ağır ve harflerin hakkını tam vererek okuma
+k|Tedvir|Orta hızda okuma
+k|Hadr|Kurallara uyarak hızlı okuma
+k|Mütevatir kıraat|Yalan üzerinde birleşilemeyecek toplulukla gelen okuyuş
+k|Tertil|Kur’an’ı ağır ağır, düşünerek okuma
+k|Fem-i muhsin|Kur’an’ı doğru okuyan hocanın ağzı
+#12.2
+1|Cuma namazını emreden ayet hangi surededir?|Cuma|Saf|Rahman|Vakıa
+1|Vakıa kelimesi neyi anlatır?|Kıyameti|Hicreti|Orucu|Zekâtı
+1|Rahman suresi hangi isimle başlar?|er-Rahman|el-Melik|el-Alim|es-Selam
+2|Vakıa suresinde insanlar kaç gruba ayrılır?|3|2|4|7
+2|Saf suresi kelime olarak ne demektir?|Sıra, dizi|Temiz|Cuma günü|Ganimet
+2|Cuma günü ezan okununca ne bırakılmalıdır (Cuma 9)?|Alışveriş|Oruç|Sadaka|Dua
+2|Âl-i İmrân 189–194. ayetlerde akıl sahipleri ne üzerinde düşünür?|Göklerin ve yerin yaratılışı|Ticaret kuralları|Miras payları|Savaş ganimetleri
+2|Haşr suresinin son ayetlerinde en çok ne geçer?|Allah’ın güzel isimleri|Peygamber kıssaları|Miras hükümleri|Cihad emri
+2|Fetih 27. ayette müjdelenen nedir?|Mescid-i Haram’a girileceği|Bedir zaferi|Kudüs’ün fethi|Hicret izni
+2?|Rahman suresi mushafta kaçıncı suredir?|55
+2?|Fetih suresinin son ayetinde adı geçen peygamber kimdir? (Hz. ...)|Muhammed/Hz Muhammed
+2=|Sureleri anlamlarıyla eşleştir.|Vakıa:Kıyamet|Saf:Sıra|Hucurat:Odalar
+2=|Sureleri mushaf sırasıyla eşleştir.|Rahman:55|Vakıa:56|Cuma:62
+1!|Saf suresinde Hz. İsa’nın “Ahmed” adlı bir peygamberi müjdelediği bildirilir.|D|Saf suresinin 6. ayetinde geçer.
+3>|Mushaftaki sıraya göre diz.|Fetih|Hucurat|Rahman|Vakıa
+k|Ashab-ı yemin|Amel defteri sağdan verilen cennetlikler
+k|Ashab-ı şimal|Amel defteri soldan verilenler
+k|Mukarrebûn|Allah’a en yakın, öne geçen kullar
+k|Fetih|Açma, zafer
+k|Hucurat|Odalar
+k|Haşr|Toplanma, bir araya getirilme
+k|Hüvallahüllezî|Haşr suresinin son ayetlerinin yaygın adı
+k|Ulü’l-elbab|Akıl sahipleri
+k|Biatürrıdvan|Hudeybiye’de ağaç altında yapılan bağlılık sözü
+#9.1
+k|Kur’an|Hz. Muhammed’e indirilen son ilahi kitap
+k|Fatiha|Kur’an’ın ilk suresi
+k|Besmele|“Bismillâhirrahmânirrahîm” sözü
+k|Üstün (fetha)|Harfi “a/e” okutan hareke
+k|Esre (kesra)|Harfi “i” okutan hareke
+k|Ötre (damme)|Harfi “u/ü” okutan hareke
+k|Sakin harf|Üzerinde cezm bulunan harf
+k|Harf-i med|Uzatma yapan elif, vav ve ya
+k|Lahn|Kur’an okurken yapılan hata
+k|Lahn-i celi|Anlamı bozabilen açık okuma hatası
+k|Lahn-i hafi|Tecvit kuralına uymamaktan doğan gizli hata
+k|Boğaz harfleri|Boğazdan çıkan altı harf
+k|Dudak harfleri|be, mim, vav ve fe harfleri
+k|Peltek harfler|se, zel ve zı harfleri
+#9.2
+k|İzhar harfleri|Hemze, he, ayn, ha, gayn, hı
+k|İdgam-ı mea’l-gunne|Ye, mim, nun, vav harflerinde gunneyle katma
+k|İdgam-ı bila gunne|Lam ve ra harflerinde gunnesiz katma
+k|Dudak izharı|Sakin mimden sonra be ve mim dışındaki harfte açık okuma
+k|Şemsi harfler|El takısının lamı okunmayan 14 harf
+k|Kameri harfler|El takısının lamı açık okunan 14 harf
+k|Âyetü’l-Kürsî|Bakara suresinin 255. ayeti
+k|İhlas suresi|Allah’ın birliğini anlatan dört ayetli sure
+k|Felak suresi|Sabahın Rabbine sığınmayı öğreten sure
+k|Nas suresi|İnsanların Rabbine sığınmayı öğreten son sure
+k|Kevser suresi|En kısa sure
+k|Fil suresi|Ebrehe’nin ordusunu anlatan sure
+k|Kureyş suresi|Kâbe’nin Rabbine kulluğu hatırlatan sure
+#10.1
+k|İzhar-ı şefevi|Sakin mimin açık okunması
+k|İdgam-ı misleyn mea’l-gunne|Sakin mimden sonra mim gelince gunneyle katma
+k|Kalın harfler|Hı, sad, dad, gayn, tı, kaf, zı
+k|İnce harfler|Kalın olmayan, ince okunan harfler
+k|Ra’nın hükmü|Ra harfinin harekeye göre kalın ya da ince okunması
+k|Kutbü cedin|Kalkale harflerini toplayan söz
+k|Âl-i İmrân|“İmran ailesi” anlamına gelen üçüncü sure
+k|Bakara|En uzun sure
+k|Tilavet adabı|Kur’an okurken uyulan saygı kuralları
+k|Rahle|Üzerinde Kur’an okunan küçük masa
+k|Hatim duası|Kur’an baştan sona okununca yapılan dua
+k|Nisa suresi|“Kadınlar” anlamına gelen sure
+#10.2
+k|Yasin|Mushafta 36. sırada bulunan sure
+k|Nebe|“Haber” anlamına gelen sure
+k|Amme cüzü|Nebe suresiyle başlayan son cüz
+k|Vakf-ı lazım|Mim (م) işaretiyle gösterilen, durulması gerekli yer
+k|Lâ işareti|Durulmaması gereken yeri gösteren işaret
+k|Cim (ج) durağı|Durmak da geçmek de caiz olan yer
+k|Tı (ط) durağı|Durmanın daha uygun olduğu yer
+k|İnşirah|“Göğsü açma, ferahlatma” anlamına gelen sure
+k|Tin|“İncir” anlamına gelen sure
+k|Alak|İlk inen ayetlerin bulunduğu sure
+k|Kadir|Kur’an’ın indirildiği geceyi anlatan sure
+k|Zilzal|Kıyamet sarsıntısını anlatan sure
+k|Maun|Yetimi itip kakanı ve yardımı engelleyeni kınayan sure
+k|Leyl|“Gece” anlamına gelen sure
+k|Şems|“Güneş” anlamına gelen sure
+#11.1
+k|Sebeb-i med hemze|Uzatmayı artıran hemze harfi
+k|Sebeb-i med sükûn|Uzatmayı artıran cezimli harf
+k|Kasr|Bir elif miktarı uzatma
+k|Tul|Dört elif miktarı uzatma
+k|Tevassut|İki–üç elif miktarı uzatma
+k|Mus’ab b. Umeyr|Medine’ye gönderilen ilk Kur’an öğretmeni
+k|Abdullah b. Mesud|Mekke’de Kur’an’ı açıktan okuyan ilk sahabi
+k|Übey b. Kâ’b|Kıraatiyle övülen sahabi
+k|Maide|“Sofra” anlamına gelen sure
+k|En’am|“Hayvanlar” anlamına gelen sure
+k|Furkan|Hakkı batıldan ayıran anlamında Kur’an’ın adı
+k|Zikir (isim)|“Hatırlatma” anlamında Kur’an’ın adı
+k|Şifa|Kur’an’ın gönüllere iyilik vermesini anlatan niteliği
+#11.2
+k|Mülk suresi|“Tebareke” olarak bilinen 67. sure
+k|Yusuf suresi|“Kıssaların en güzeli”nin anlatıldığı sure
+k|Kehf suresi|Mağara arkadaşlarını anlatan sure
+k|Meryem suresi|Hz. İsa’nın annesinin adını taşıyan sure
+k|Lokman suresi|Bir babanın oğluna öğütlerini içeren sure
+k|Hud suresi|Âd kavmine gönderilen peygamberin adını taşıyan sure
+k|Enfal suresi|“Savaş ganimetleri” anlamına gelen sure
+k|Tövbe suresi|Başında besmele bulunmayan sure
+k|Zülkarneyn|Set yapan hükümdar olarak anlatılan kişi
+k|Semud kavmi|Hz. Salih’in gönderildiği kavim
+k|Âd kavmi|Hz. Hud’un gönderildiği kavim
+k|Medyen halkı|Hz. Şuayb’ın gönderildiği topluluk
+#12.1
+k|İmam Âsım|Türkiye’de okunan kıraatin imamı
+k|Hafs|İmam Âsım’ın kıraatini aktaran ravi
+k|Verş|İmam Nafi’nin Kuzey Afrika’da yaygın ravisi
+k|Kıraat-i seb’a|Yedi kıraat
+k|Kıraat-i aşere|On kıraat
+k|Şaz kıraat|Sıhhat şartlarını taşımayan okuyuş
+k|İmale|Üstünü esreye doğru eğerek okuma
+k|İşmam|Dudakları ötreye işaret edecek biçimde yumma
+k|Revm|Harekeyi hafif bir sesle belli etme
+k|Muhammed suresi|Hz. Peygamber’in adını taşıyan 47. sure
+k|Ahkâf suresi|“Kum tepeleri” anlamına gelen sure
+k|Duhan suresi|“Duman” anlamına gelen sure
+#12.2
+k|Cuma suresi|Cuma namazına çağrıyı emreden sure
+k|Rahman suresi|“Rabbinizin hangi nimetini yalanlarsınız?” ayeti yinelenen sure
+k|Vakıa suresi|Kıyametin kopuşunu anlatan sure
+k|Hadid suresi|“Demir” anlamına gelen sure
+k|Necm suresi|“Yıldız” anlamına gelen sure
+k|Kamer suresi|“Ay” anlamına gelen sure
+k|Tur suresi|Hz. Musa’ya hitap edilen dağın adını taşıyan sure
+k|Münafikun suresi|İkiyüzlülerin özelliklerini anlatan sure
+k|Saf suresi|“Sıra” anlamına gelen sure
+k|Mücadele suresi|Eşi için Hz. Peygamber’e başvuran kadını anlatan sure
+k|Mümtehine suresi|“İmtihan edilen kadın” anlamına gelen sure
+k|Tahrim suresi|“Haram kılma” anlamına gelen sure

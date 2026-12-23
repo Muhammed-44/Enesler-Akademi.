@@ -1,0 +1,128 @@
+#A0
+1|Türk alfabesinde kaç harf vardır?|29|28|26|31
+1|Türkçede kaç ünlü (sesli) harf vardır?|8|5|6|10
+1|Hangisi ünlü (sesli) harftir?|ö|ğ|y|ş
+1|Hangisi kalın ünlüdür?|a|e|i|ü
+1|Hangisi ince ünlüdür?|e|a|ı|u
+1|Cümlenin sonuna hangi işaret konur?|Nokta|Virgül|Kesme|Tire
+1|Soru cümlesinin sonuna ne konur?|Soru işareti|Nokta|Virgül|Ünlem
+1|Özel adlar nasıl başlar?|Büyük harfle|Küçük harfle|Rakamla|Tırnakla
+1|“Ben öğrenci___.” Boşluğa hangisi gelir?|yim|sin|siniz|ler
+1|“Sen öğretmen___.” Boşluğa hangisi gelir?|sin|im|iz|ler
+1|“Bu ne?” sorusunun cevabı hangisidir?|Bu bir kitap.|Evet, kitap.|Ben iyiyim.|Okuldayım.
+1|“Nasılsın?” sorusunun cevabı hangisidir?|İyiyim, teşekkürler.|Adım Ali.|Saat üç.|Türkiye’den.
+2|Bir kişiye saygıyla nasıl seslenilir?|siz|sen|o|biz
+2|“Kahve sıcak değil.” cümlesi ne bildirir?|Olumsuzluk|Soru|Emir|Çokluk
+2|Hangisinin yazımı doğrudur?|İstanbul|istanbul|İstan Bul|İstambul
+1!|Türkçede “ğ” harfi kelime başında bulunmaz.|D|Yumuşak g ile kelime başlamaz.
+1!|“q” Türk alfabesinde vardır.|Y|q, w, x yoktur.
+2=|Zamirleri eşleştir.|ben:1. tekil kişi|siz:2. çoğul kişi|onlar:3. çoğul kişi
+2=|Selamlaşma sözlerini eşleştir.|Günaydın:sabah|İyi akşamlar:akşam|İyi geceler:yatarken
+2>|Harfleri alfabe sırasına diz.|c|ç|d|e
+2>|Harfleri alfabe sırasına diz (2).|h|ı|i|j
+3?|“bir, iki, üç, ___” Sıradaki sayıyı yaz.|dört
+3?|“büyük” kelimesinin karşıt anlamlısını yaz.|küçük
+#A1
+1|“Ali eve gid___.” (şimdi)|iyor|di|ecek|er
+1|“Dün sinemaya git___.” (ben)|tim|iyorum|eceğim|erim
+1|“Yarın İzmir’e gid___.” (biz)|eceğiz|tik|iyorduk|ermişiz
+1|“Masa___ üstünde kitap var.”|nın|yı|da|dan
+1|“Okul___ geliyorum.” (çıkış yeri)|dan|da|a|u
+2|“Benim araba___ yeni.”|m|n|sı|mız
+2|“Onun ev___ büyük.”|i|im|in|imiz
+2|“Çay iç___ misin?” Kibar teklif hangisidir?|er|di|miş|ecek
+2|“Kitabı oku___.” (olumsuz emir)|ma|mı|r|du
+2|Soru eki hangisinde doğru yazılmıştır?|Geldin mi?|Geldinmi?|Geldin-mi?|Geldi nmi?
+2|Hangisi yer bildirir?|Kitap çantada.|Kitabı aldım.|Kitap güzel.|Kitaba baktım.
+2|“Kaç yaşındasın?” sorusu neyi sorar?|Yaşı|Adı|Yeri|Saati
+2|“Hava çok ___, palto giy.”|soğuk|sıcak|tatlı|uzun
+2!|Soru eki “mi” kendinden önceki kelimeye bitişik yazılır.|Y|Ayrı yazılır: Geldi mi?
+2!|“ağaç + ı” birleşince “ağacı” olur.|D|ç, c’ye yumuşar.
+2=|Hâl eklerini eşleştir.|evde:bulunma|eve:yönelme|evden:ayrılma
+2=|Zamanları eşleştir.|geldi:geçmiş|geliyor:şimdi|gelecek:sonra
+2>|Mevsimleri kıştan başlayarak sırala.|kış|ilkbahar|yaz|sonbahar
+3?|“kitap + ı” birleşimini yaz.|kitabı
+3?|“renk + i” birleşimini yaz.|rengi
+3?|“git + iyor” birleşimini yaz.|gidiyor
+#A2
+2|“Ahmet dün gel___.” (başkasından duydum)|miş|di|iyor|ecek
+2|“Eskiden burada otur___.” (alışkanlık)|urduk|acağız|uyoruz|un
+2|“Sen bu ağır kutuyu kaldır___ misin?” (güç yetme)|abilir|malı|mış|sa
+2|“Ders çalış___ lazım.” (benim)|mam|dım|arak|ınca
+2|“Eve gel___ yemek yedim.” (sonra)|ip|erken|se|mek
+2|Karşılaştırma hangisinde doğrudur?|Ali, Veli’den daha uzun.|Ali Veli daha uzun.|Ali, Veli’ye daha uzun.|Ali, en Veli uzun.
+2|“En” sözcüğü ne bildirir?|Üstünlük|Eşitlik|Olumsuzluk|Soru
+2|“Hasta olduğum ___ okula gitmedim.”|için|kadar|gibi|ile
+2|“Kalem ___ yazıyorum.”|ile|için|gibi|kadar
+2|“Yağmur yağ___ şemsiyeni al.” (koşul)|arsa|dı|mak|ınca mı
+2|Bağlaç olan “de” nasıl yazılır?|Ayrı|Bitişik|Kesmeyle|Tireyle
+2|Hangisinde “de” doğru yazılmıştır?|Ben de geliyorum.|Bende geliyorum.|Ben-de geliyorum.|Ben’de geliyorum.
+2|Tarih yazımı hangisinde doğrudur?|29 Ekim 1923|29 ekim 1923|Ekim 29, 1923|29’uncu ekim 1923
+2|“Kitapçı” sözcüğündeki -çı eki ne bildirir?|Mesleği|Küçüklüğü|Çokluğu|Yeri
+2!|Bulunma eki “-de” kelimeye bitişik yazılır.|D|evde, okulda
+2=|Ekleri anlamlarıyla eşleştir.|tuzlu:içinde var|tuzsuz:içinde yok|tuzluk:kabı
+2=|Edatları eşleştir.|için:amaç|gibi:benzerlik|ile:araç
+3?|“gelmek” fiilinin “ben, gereklilik (-meli)” biçimini yaz.|gelmeliyim
+3?|“ucuz” kelimesinin karşıt anlamlısını yaz.|pahalı
+#B1
+2|“Mektup yazıldı.” cümlesinde fiil nasıldır?|Edilgen|Etken|Dönüşlü|İşteş
+2|“Mektuplaştılar” fiilinin çatısı hangisidir?|İşteş|Edilgen|Ettirgen|Dönüşlü
+2|“Saçımı kestirdim.” cümlesinde fiil hangi eki almıştır?|Ettirgenlik|Edilgenlik|İşteşlik|Olumsuzluk
+2|“Koşan çocuk düştü.” cümlesinde “koşan” hangisidir?|Sıfat-fiil|İsim-fiil|Zarf-fiil|Çekimli fiil
+2|“Okumak güzeldir.” cümlesinde “okumak” hangisidir?|İsim-fiil|Sıfat-fiil|Zarf-fiil|Bağlaç
+2|“Gülerek girdi.” cümlesinde “gülerek” hangisidir?|Zarf-fiil|Sıfat-fiil|İsim-fiil|Zamir
+2|“Çocuk topu attı.” cümlesinin nesnesi hangisidir?|topu|çocuk|attı|çocuk topu
+2|“Dün akşam geldiler.” cümlesinde “dün akşam” hangi ögedir?|Zarf tamlayıcısı|Özne|Nesne|Yüklem
+2|“Okula gitti.” cümlesinde “okula” hangi ögedir?|Dolaylı tümleç|Nesne|Özne|Yüklem
+2|“Evin kapısı” nasıl bir tamlamadır?|Belirtili isim tamlaması|Belirtisiz isim tamlaması|Sıfat tamlaması|Zincirleme tamlama
+2|“Çay bardağı” nasıl bir tamlamadır?|Belirtisiz isim tamlaması|Belirtili isim tamlaması|Sıfat tamlaması|Bağlama grubu
+2|“Mavi gökyüzü” nasıl bir tamlamadır?|Sıfat tamlaması|Belirtili isim tamlaması|Belirtisiz isim tamlaması|Ünlem grubu
+2|“Etekleri zil çalmak” deyiminin anlamı nedir?|Çok sevinmek|Acele etmek|Korkmak|Yorulmak
+2|“Göz atmak” deyiminin anlamı nedir?|Kısaca bakmak|Kıskanmak|Uyumak|Kırılmak
+2|“Ali geleceğini söyledi.” ne tür anlatımdır?|Dolaylı anlatım|Doğrudan anlatım|Betimleme|Tartışma
+2!|Zarf-fiiller kişi eki alır.|Y|gelince, gelerek kişi eki almaz.
+2=|Çatıları eşleştir.|yıkandı (kendi kendine):dönüşlü|yazıldı:edilgen|yazdırdı:ettirgen
+2=|Deyimleri eşleştir.|kulak vermek:dinlemek|dil dökmek:ikna etmeye çalışmak|baş koymak:adamak
+3?|“görmek” fiilinin edilgen biçimini yaz (mastar).|görülmek
+3?|Cümlede işi yapan ögenin adını yaz.|özne
+#B2
+2|“Hem çalıştı hem kazandı.” cümlesi yapıca nasıldır?|Bağlı cümle|Basit cümle|Birleşik cümle|Devrik cümle
+2|“Geldi bahar.” cümlesi ögelerinin dizilişine göre nasıldır?|Devrik|Kurallı|Eksiltili|Birleşik
+2|“Çalışırsan başarırsın.” cümlesi yapıca nasıldır?|Şartlı birleşik cümle|Basit cümle|Sıralı cümle|Ki’li birleşik cümle
+2|“Kitap okumak insanı geliştirir.” cümlesindeki yan cümlecik hangi ögedir?|Özne|Nesne|Dolaylı tümleç|Zarf tamlayıcısı
+2|Hangisinde anlatım bozukluğu vardır?|Yaklaşık yüz kadar kişi geldi.|Yüze yakın kişi geldi.|Yaklaşık yüz kişi geldi.|Yüz kadar kişi geldi.
+2|“Kesinlikle belki gelir.” cümlesindeki bozukluk nedir?|Çelişen sözcükler|Özne eksikliği|Ek yanlışı|Nesne eksikliği
+2|“Burun” kelimesi “burnu” olunca hangi ses olayı görülür?|Ünlü düşmesi|Ünsüz yumuşaması|Ünlü daralması|Ünsüz türemesi
+2|“Bekliyor” kelimesinde hangi ses olayı vardır?|Ünlü daralması|Ünlü düşmesi|Ünsüz benzeşmesi|Ulama
+2|“Kitapta” kelimesinde hangi ses olayı vardır?|Ünsüz benzeşmesi|Ünsüz yumuşaması|Ünlü düşmesi|Ünsüz türemesi
+2|“His” kelimesi “hissi” olunca hangi ses olayı görülür?|Ünsüz türemesi|Ünlü türemesi|Ünsüz düşmesi|Ünlü daralması
+2|Hangisi gerçek anlamda kullanılmıştır?|Soğuk su içti.|Soğuk davrandı.|Soğuk bir şaka yaptı.|Araları soğudu.
+2|Açıklama yapılacağını gösteren işaret hangisidir?|İki nokta|Noktalı virgül|Üç nokta|Kısa çizgi
+2|Hangisinin yazımı doğrudur?|herkes|herkez|her kes|herkeş
+2|Hangisinin yazımı doğrudur? (2)|yalnız|yanlız|yalınız|yanlıs
+2|“Damlaya damlaya göl olur.” atasözü neyi anlatır?|Birikimin önemini|Suyun değerini|Aceleciliği|Dostluğu
+2!|“Şey” sözcüğü her zaman ayrı yazılır.|D|bir şey, her şey
+2!|“Birçok” sözcüğü ayrı yazılır.|Y|Bitişik yazılır.
+2=|Ses olaylarını eşleştir.|kitabı:yumuşama|ağzı:ünlü düşmesi|affı:ünsüz türemesi
+3?|“Yanlız” sözcüğünün doğru yazımını yaz.|yalnız
+#C1
+2|“Ayağını yorganına göre uzat.” atasözü ne öğütler?|Gelirine göre harcamayı|Erken yatmayı|Çok çalışmayı|Az konuşmayı
+2|“Denize düşen yılana sarılır.” ne anlatır?|Çaresiz kişi her yola başvurur|Yılanlar suda yaşar|Yüzme önemlidir|Korkaklık kötüdür
+2|“Müspet” sözcüğünün Türkçe karşılığı hangisidir?|Olumlu|Olumsuz|Belirsiz|Eski
+2|“Tekâmül” sözcüğünün anlamı hangisidir?|Gelişme, olgunlaşma|Gerileme|Karışıklık|Tekrar
+2|“Mütevazı” sözcüğünün anlamı hangisidir?|Alçak gönüllü|Paralel|Kibirli|Cömert
+2|“Mütevazi” sözcüğünün anlamı hangisidir?|Paralel|Alçak gönüllü|Sessiz|Uzak
+2|Düşünceyi geliştirmek için ünlü birinin sözüne yer verme hangisidir?|Tanık gösterme|Tanımlama|Benzetme|Örneklendirme
+2|Farklı iki şeyin zıt yönlerini gösterme hangisidir?|Karşılaştırma|Tanık gösterme|Tanımlama|Sayısal veri
+2|“Bu roman 300 sayfadır.” cümlesi nasıl bir yargıdır?|Nesnel|Öznel|Varsayım|Eleştiri
+2|“Yazarın dili büyüleyici.” cümlesi nasıl bir yargıdır?|Öznel|Nesnel|Tanım|Neden-sonuç
+2|“Sınavı kazanmak için çalıştı.” cümlesinde hangi ilişki vardır?|Amaç-sonuç|Neden-sonuç|Koşul|Karşılaştırma
+2|“Hastalandığı için gelmedi.” cümlesinde hangi ilişki vardır?|Neden-sonuç|Amaç-sonuç|Koşul|Tanım
+2|Paragrafın ana düşüncesi nedir?|Asıl anlatılmak istenen yargı|İlk cümle|En uzun cümle|Verilen örnek
+2|Az sözle çok şey anlatma özelliği hangisidir?|Yoğunluk|Akıcılık|Duruluk|Özgünlük
+2|Gereksiz sözcük bulunmaması hangi anlatım niteliğidir?|Duruluk|Akıcılık|Yoğunluk|Yalınlık
+2!|“Arz etmek” üst makama yazılan dilekçede kullanılır.|D|Üste arz, asta rica edilir.
+2=|Sözcükleri anlamlarıyla eşleştir.|vasat:orta|nadide:ender|münferit:tek başına
+2=|Sözcükleri Türkçe karşılıklarıyla eşleştir.|izah:açıklama|ihtimal:olasılık|tecrübe:deneyim
+3?|“Mukayese” sözcüğünün Türkçe karşılığını yaz.|karşılaştırma/kıyaslama
+3?|“Netice” sözcüğünün Türkçe karşılığını yaz.|sonuç
