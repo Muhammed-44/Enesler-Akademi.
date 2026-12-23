@@ -7786,7 +7786,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223000936';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223001651';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8578,7 +8578,7 @@ function spaced(a){return String(a||'').split('').join(' ')}
 /* ---------- ses ---------- */
 var AU=new Audio();AU.preload='none';var PL={s:0,a:0,all:0};
 function stop(){try{AU.pause()}catch(e){}PL.all=0;PL.a=0;mark(0);var b=$('qrPlayAll');if(b)b.innerHTML=ico('play')+'<span>Dinle</span>'}
-function mark(a){document.querySelectorAll('#qrRoot .qr-ay.play,#qrRoot .qr-ma.play,#qrRoot .qr-mtr li.play').forEach(function(e){e.classList.remove('play')});if(!a)return;var e=document.getElementById('qa-'+PL.s+'-'+a);if(e){e.classList.add('play');if(e.closest('.qr-mar')){var li=document.querySelector('#qrRoot .qr-mtr li[data-a="'+a+'"]');if(li)li.classList.add('play');paneTo(e);return}var r=e.getBoundingClientRect();if(r.top<80||r.bottom>innerHeight-40)window.scrollTo({top:scrollY+r.top-110,behavior:'smooth'})}}
+function mark(a){document.querySelectorAll('#qrRoot .qr-ay.play,#qrRoot .qr-ma.play,#qrRoot .qr-mtr li.play').forEach(function(e){e.classList.remove('play')});if(!a)return;var e=document.getElementById('qa-'+PL.s+'-'+a);if(e){e.classList.add('play');if(e.closest('.qr-mar')){var li=document.querySelector('#qrRoot .qr-mtr li[data-a="'+a+'"]');if(li)li.classList.add('play');paneTo(e);return}var r=e.getBoundingClientRect();if(r.top<ustB()-12||r.bottom>innerHeight-40)window.scrollTo({top:scrollY+r.top-ustB(),behavior:'smooth'})}}
 function play(s,a,all){PL.s=s;PL.a=a;PL.all=all?1:0;AU.src='https://everyayah.com/data/'+(ST.rc||RCT[0][0])+'/'+pad(s)+pad(a)+'.mp3';AU.playbackRate=ST.rate||1;AU.play().catch(function(){toast('Ses çalınamadı. İnternet bağlantını kontrol et.');stop()});mark(a);var b=$('qrPlayAll');if(b&&all)b.innerHTML=ico('pause')+'<span>Durdur</span>'}
 AU.addEventListener('ended',function(){if(PL.all&&PL.a<SR[PL.s-1][3])play(PL.s,PL.a+1,1);else{if(PL.all){READ[PL.s]=1;LS('ea_qr_read',JSON.stringify(READ));updDone()}stop()}});
 function toast(t){if(window.toast)try{window.toast(t);return}catch(e){}}
@@ -8608,7 +8608,7 @@ function oneMode(s,a){var r=root();if(!r)return;r.classList.add('qr-onem');var n
  b.innerHTML='<button class="qr-btn" data-onev="-1"'+(a<=1?' disabled':'')+'>'+ico('back')+'<span>Önceki ayet</span></button><b>'+esc(name(s))+' '+s+':'+a+'</b><button class="qr-btn" data-onev="1"'+(a>=n?' disabled':'')+'><span>Sonraki ayet</span>'+ico('next')+'</button><button class="qr-btn qr-onea" data-oneall="1">Tüm sureyi göster</button>';
  window.scrollTo({top:0})}
 document.addEventListener('click',function(ev){var t=ev.target.closest('[data-onev],[data-oneall]');if(!t)return;var r=root();if(!r)return;
- if(t.dataset.oneall){r.classList.remove('qr-onem');var o=$('qrOne');if(o)o.remove();var e=$('qa-'+VIEW.s+'-'+VIEW.oa);if(e)setTimeout(function(){window.scrollTo({top:scrollY+e.getBoundingClientRect().top-100,behavior:'smooth'})},30);return}
+ if(t.dataset.oneall){r.classList.remove('qr-onem');var o=$('qrOne');if(o)o.remove();var e=$('qa-'+VIEW.s+'-'+VIEW.oa);if(e)setTimeout(function(){window.scrollTo({top:scrollY+e.getBoundingClientRect().top-ustB(),behavior:'smooth'})},30);return}
  stop();oneMode(VIEW.s,(VIEW.oa||1)+(+t.dataset.onev))});
 function ayHTML(s,i,x){var a=i+1;return '<div class="qr-ay" data-a="'+a+'" id="qa-'+s+'-'+a+'"><div class="qr-ayh"><span class="qr-key">'+s+':'+a+'</span><span class="qr-act"><button data-pa="'+a+'" title="Dinle">'+ico('play')+'</button><button data-wa="'+a+'" title="Kelime kelime">'+ico('words')+'</button><button data-cm="'+a+'" title="Mealleri karşılaştır">'+ico('layers')+'</button><button data-ca="'+a+'" title="Kopyala">'+ico('copy')+'</button><button data-ma="'+a+'" title="Kaldığım yer">'+ico('mark')+'</button></span></div>'+
  '<div class="qr-arb" lang="ar" dir="rtl">'+wordsHTML(x[0],a)+' <span class="qr-end" data-n="'+String(a).length+'"><i>'+arNum(a)+'</i></span></div>'+
@@ -8619,13 +8619,18 @@ function readHTML(s,o){return '<div class="qr-mus"><div class="qr-mar" lang="ar"
 var LET=/[\u0620-\u064A\u0671-\u06D3]/;
 function wordsHTML(t,a){var i=0;return t.split(' ').map(function(w){if(!LET.test(w))return esc(w);return '<span class="qr-wd" data-wi="'+(i++)+'" data-wa2="'+a+'">'+esc(w)+'</span>'}).join(' ')}
 function arNum(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
+function ustB(){var b=document.querySelector('#qrRoot .qr-bar');return b?(parseFloat(getComputedStyle(b).top)||0)+b.offsetHeight+12:100}
+function setAc(a){var p=$('qrSet'),b=$('qrSetB');if(!p||p.hidden===!a)return;p.hidden=!a;if(a){var z=p.getBoundingClientRect().width/p.offsetWidth||1;var gk=Math.min(p.scrollHeight*z,520)-(innerHeight-p.getBoundingClientRect().top-14),br=document.querySelector('#qrRoot .qr-bar'),en=br.getBoundingClientRect().top-(parseFloat(getComputedStyle(br).top)||0)*z;if(gk>0&&en>0)window.scrollBy({top:Math.min(gk,en),left:0,behavior:'instant'});p.style.maxHeight=Math.max(200,(innerHeight-p.getBoundingClientRect().top-14)/z)+'px';p.scrollTop=0}if(b){b.setAttribute('aria-expanded',!!a);b.classList.toggle('on',!!a)}}
+document.addEventListener('pointerdown',function(e){var p=$('qrSet');if(p&&!p.hidden&&e.target.closest&&!e.target.closest('#qrSet,#qrSetB'))setAc(0)},true);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setAc(0)});
 function cls(){var r=root();if(!r)return;r.classList.toggle('no-meal',!ST.meal);r.classList.toggle('no-tl',!ST.tl);r.classList.toggle('wbw',!!ST.wbw);r.classList.toggle('m-read',ST.mode==='r');r.style.setProperty('--qr-fs',ST.fs);}
 function open(s,a){s=+s;a=+a||0;if(!SR[s-1])return;stop();VIEW.s=s;var one=a&&VIEW.one?a:0,om=ST.mode;VIEW.one=0;if(one)ST.mode='a';var r=root();if(!r)return;var cur=document.querySelector('.page.active');if(!cur||cur.id!=='page-mushaf')window.showPage('mushaf');r.className='qr-read';
  var S=SR[s-1];
- r.innerHTML='<div class="qr-bar"><button class="qr-back" data-list="1">'+ico('back')+'<span>Sureler</span></button><div class="qr-tools"><button id="qrPlayAll" class="qr-btn">'+ico('play')+'<span>Dinle</span></button><button class="qr-btn qr-ic" data-fs="-1" title="Yazıyı küçült">'+ico('minus')+'</button><button class="qr-btn qr-ic" data-fs="1" title="Yazıyı büyüt">'+ico('plus')+'</button><button class="qr-btn qr-ic" id="qrSetB" title="Görünüm">'+ico('set')+'</button></div></div>'+
- '<div class="qr-set" id="qrSet" hidden><label class="qr-rate">Meal <select id="qrEd">'+EDS.map(function(e){return '<option value="'+e[0]+'"'+(ST.ed===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label><input type="checkbox" data-st="meal"'+(ST.meal?' checked':'')+'> Türkçe meali göster</label><label><input type="checkbox" data-st="wbw"'+(ST.wbw?' checked':'')+'> Kelime kelime anlam</label><label><input type="checkbox" data-st="tl"'+(ST.tl?' checked':'')+'> Okunuş (Latin harfleriyle)</label><label class="qr-rate">Okuyan <select id="qrRc">'+RCT.map(function(e){return '<option value="'+e[0]+'"'+(ST.rc===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label class="qr-rate">Okuma hızı <select id="qrRate"><option value="0.75">0,75×</option><option value="1">1×</option><option value="1.25">1,25×</option></select></label><label class="qr-rate qr-vs">Kelime sesi '+(window.eaVoiceSel?eaVoiceSel():'')+'</label></div>'+
- '<div class="qr-info"><div class="qr-har" lang="ar" dir="rtl">سُورَةُ '+S[2]+'</div><div class="qr-inf"><h2>'+s+'. '+esc(S[1])+' Suresi</h2><p>'+esc(MEAN[s-1])+' · '+S[3]+' ayet · '+(MED[s]?'Medenî':'Mekkî')+'<span id="qrJuz"></span></p></div><div class="qr-seg qr-mode"><button data-mode="a" class="'+(ST.mode!=='r'?'on':'')+'">Ayet ayet</button><button data-mode="r" class="'+(ST.mode==='r'?'on':'')+'">Okuma</button></div><p class="qr-meal">Meal: '+esc(edName(ST.ed))+' · '+(ST.mode==='r'&&ST.meal?'Ayete dokununca meali işaretlenir; işaretli ayette kelimeye dokununca anlamı açılır.':'Bir kelimeye dokununca anlamı, okunuşu ve kökü açılır.')+'</p><button type="button" class="qr-btn qr-mon" data-mealon="1">Türkçe meali göster</button></div>'+
- (s!==1&&s!==9?'<div class="qr-besm" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>':'')+
+ r.innerHTML='<button class="qr-geri" data-list="1">'+ico('back')+'<span>Sureler</span></button>'+
+ '<div class="qr-info"><div class="qr-har" lang="ar" dir="rtl">سُورَةُ '+S[2]+'</div><div class="qr-inf"><h2>'+s+'. '+esc(S[1])+' Suresi</h2><p>'+esc(MEAN[s-1])+' · '+S[3]+' ayet · '+(MED[s]?'Medenî':'Mekkî')+'<span id="qrJuz"></span></p></div><p class="qr-meal">Meal: '+esc(edName(ST.ed))+' · '+(ST.mode==='r'&&ST.meal?'Ayete dokununca meali işaretlenir; işaretli ayette kelimeye dokununca anlamı açılır.':'Bir kelimeye dokununca anlamı, okunuşu ve kökü açılır.')+'</p><button type="button" class="qr-btn qr-mon" data-mealon="1">Türkçe meali göster</button></div>'+
+ '<div class="qr-bar"><button id="qrPlayAll" class="qr-btn">'+ico('play')+'<span>Dinle</span></button><div class="qr-seg qr-mode"><button data-mode="a" class="'+(ST.mode!=='r'?'on':'')+'">Ayet ayet</button><button data-mode="r" class="'+(ST.mode==='r'?'on':'')+'">Okuma</button></div><div class="qr-tools"><div class="qr-fs"><button data-fs="-1" title="Yazıyı küçült" aria-label="Yazıyı küçült">A−</button><button data-fs="1" title="Yazıyı büyüt" aria-label="Yazıyı büyüt">A+</button></div><button class="qr-btn" id="qrSetB" aria-expanded="false" title="Okuma ayarları">'+ico('set')+'<span>Ayarlar</span></button></div>'+
+ '<div class="qr-set" id="qrSet" role="dialog" aria-label="Okuma ayarları" hidden><div class="qr-sth"><b>Okuma ayarları</b><button type="button" id="qrSetX" aria-label="Kapat">'+ico('x')+'</button></div><label class="qr-rate">Meal <select id="qrEd">'+EDS.map(function(e){return '<option value="'+e[0]+'"'+(ST.ed===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label><input type="checkbox" data-st="meal"'+(ST.meal?' checked':'')+'> Türkçe meali göster</label><label><input type="checkbox" data-st="wbw"'+(ST.wbw?' checked':'')+'> Kelime kelime anlam</label><label><input type="checkbox" data-st="tl"'+(ST.tl?' checked':'')+'> Okunuş (Latin harfleriyle)</label><label class="qr-rate">Okuyan <select id="qrRc">'+RCT.map(function(e){return '<option value="'+e[0]+'"'+(ST.rc===e[0]?' selected':'')+'>'+e[1]+'</option>'}).join('')+'</select></label><label class="qr-rate">Okuma hızı <select id="qrRate"><option value="0.75">0,75×</option><option value="1">1×</option><option value="1.25">1,25×</option></select></label><label class="qr-rate qr-vs">Kelime sesi '+(window.eaVoiceSel?eaVoiceSel():'')+'</label></div></div>'+
+ (s!==1&&s!==9?'<div class="qr-besm" role="img" aria-label="Bismillâhirrahmânirrahîm"><i></i><b></b><i></i></div>':'')+
  '<div id="qrAys"><p class="qr-empty">Sure yükleniyor… İlk açılışta internet gerekir, sonra bu cihazda saklanır.</p></div>';
  var rs=$('qrRate');if(rs)rs.value=String(ST.rate||1);
  cls();window.scrollTo(0,0);
@@ -8634,7 +8639,7 @@ function open(s,a){s=+s;a=+a||0;if(!SR[s-1])return;stop();VIEW.s=s;var one=a&&VI
   box.innerHTML=(o.a.some(function(x){return x[1]})?'':'<p class="qr-empty">Meal şu an yüklenemedi. <button class="qr-btn" data-open="'+s+'">Tekrar dene</button></p>')+(ST.mode==='r'?readHTML(s,o):o.a.map(function(x,i){return ayHTML(s,i,x)}).join(''))+
   '<div class="qr-foot"><button class="qr-btn'+(READ[s]?' on':'')+'" id="qrDone">'+ico('check')+'<span>'+(READ[s]?'Okundu':'Okudum olarak işaretle')+'</span></button><div class="qr-nav">'+(s>1?'<button class="qr-btn" data-open="'+(s-1)+'">'+ico('back')+'<span>'+esc(name(s-1))+'</span></button>':'<span></span>')+(s<114?'<button class="qr-btn" data-open="'+(s+1)+'"><span>'+esc(name(s+1))+'</span>'+ico('next')+'</button>':'')+'</div></div>';
   if(ST.wbw&&ST.mode!=='r')lazyWords();side(s);esle();if(one){ST.mode=om;oneMode(s,one)}
-  if(a){var e=$('qa-'+s+'-'+a);if(e){e.classList.add('hl');setTimeout(function(){if(e.closest('.qr-mar')){paneTo(e);return}var r=e.getBoundingClientRect();window.scrollTo({top:scrollY+r.top-100,behavior:'smooth'})},60);setTimeout(function(){e.classList.remove('hl')},2600)}}
+  if(a){var e=$('qa-'+s+'-'+a);if(e){e.classList.add('hl');setTimeout(function(){if(e.closest('.qr-mar')){paneTo(e);return}var r=e.getBoundingClientRect();window.scrollTo({top:scrollY+r.top-ustB(),behavior:'smooth'})},60);setTimeout(function(){e.classList.remove('hl')},2600)}}
  }).catch(function(){var box=$('qrAys');if(box)box.innerHTML='<p class="qr-empty">Sure yüklenemedi. İnternet bağlantını kontrol edip <button class="qr-btn" data-open="'+s+'">tekrar dene</button>.</p>'})}
 /* Okuma: Arapca ve meal tek ekranlik iki pencere, ayete gore es zamanli kayar */
 var ESW=0;
@@ -8682,7 +8687,7 @@ document.addEventListener('click',function(ev){var r=root();if(!r||!r.contains(e
  if(d.mode){ST.mode=d.mode;saveST();open(VIEW.s,0);return}
  if(d.cm){var cb=document.querySelector('#qrAys .qr-cmp[data-cb="'+d.cm+'"]');if(!cb)return;cb.hidden=!cb.hidden;if(!cb.hidden&&!cb.dataset.ok){cb.innerHTML='<p class="qr-wl">Mealler yükleniyor…</p>';var s0=VIEW.s;compare(s0,+d.cm).then(function(L){cb.dataset.ok=1;cb.innerHTML=L.map(function(x){return '<div><b>'+esc(edName(x[0]))+'</b><p>'+esc(x[1])+'</p></div>'}).join('')}).catch(function(){cb.innerHTML='<p class="qr-wl">Mealler şu an yüklenemedi.</p>'})}return}
  if(t.id==='qrPlayAll'){if(PL.all){stop()}else play(VIEW.s,PL.a&&PL.s===VIEW.s?PL.a:1,1);return}
- if(t.id==='qrSetB'){var p=$('qrSet');p.hidden=!p.hidden;return}
+ if(t.id==='qrSetB'||t.id==='qrSetX'){setAc($('qrSet').hidden);return}
  if(d.fs){ST.fs=Math.max(.8,Math.min(1.6,Math.round((ST.fs+(+d.fs)*.1)*10)/10));saveST();cls();return}
  if(d.pa){var a=+d.pa;if(PL.a===a&&!AU.paused&&!PL.all){stop()}else play(VIEW.s,a,0);return}
  if(d.wa){var e=document.querySelector('#qrAys .qr-wb[data-wb="'+d.wa+'"]');var ay=e&&e.closest('.qr-ay');if(ay){ay.classList.toggle('show-w');fillW(+d.wa)}return}
@@ -9233,5 +9238,50 @@ html body #qrRoot .qr-end[data-n="3"]>i{font-size:.76em}
 html body #qrRoot .qr-mus :is(.qr-ma,.qr-mtr li){cursor:pointer}
 html body #qrRoot .qr-mus .qr-ma:is(.sec,.play){background:color-mix(in srgb,var(--gold) 24%,transparent);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 html body #qrRoot .qr-mus .qr-mtr li:is(.sec,.play){background:color-mix(in srgb,var(--gold) 20%,transparent);box-shadow:-10px 0 0 color-mix(in srgb,var(--gold) 20%,transparent),10px 0 0 color-mix(in srgb,var(--gold) 20%,transparent)}
+</style>
+<style id="eaOkumaBas">
+html body #qrRoot .qr-geri{display:inline-flex;align-items:center;justify-self:start;gap:6px;border:0!important;background:none!important;box-shadow:none!important;padding:6px 10px 10px 0;font:inherit;font-size:15px;font-weight:600;color:var(--muted);cursor:pointer}
+html body #qrRoot .qr-geri:hover{color:var(--gold)}
+html body #qrRoot .qr-info{border:1px solid var(--qb);border-bottom:0;border-radius:18px 18px 0 0;padding:18px 20px 12px;margin:0;grid-template-columns:auto 1fr}
+html body #qrRoot .qr-bar{top:calc(var(--topbar-h,64px) - 1px);border:1px solid var(--qb);border-top:0;border-radius:0 0 18px 18px;padding:10px 20px 16px;margin:0;gap:12px;justify-content:flex-start;background:color-mix(in srgb,var(--qc) 100%,var(--c0,var(--bg)));background-color:var(--bg);background-image:linear-gradient(var(--qc),var(--qc));-webkit-backdrop-filter:none;backdrop-filter:none;z-index:6}
+html body #qrRoot .qr-bar{flex-wrap:wrap}html body #qrRoot .qr-bar .qr-seg,html body #qrRoot .qr-bar .qr-btn{flex:none}
+html body #qrRoot .qr-tools{margin-left:auto;align-items:center;gap:8px}
+html body #qrRoot .qr-bar .qr-btn{height:42px;padding:0 16px;border-radius:12px;font-size:14px;color:var(--ink)}
+html body #qrRoot .qr-bar #qrPlayAll{background:color-mix(in srgb,var(--tb) 20%,transparent)!important;border-color:color-mix(in srgb,var(--tb) 40%,transparent)!important;color:var(--ink)!important;padding:0 20px}
+html body #qrRoot .qr-bar #qrPlayAll svg{color:var(--tb)}
+html[data-tema=beyaz] body #qrRoot .qr-bar #qrPlayAll{background:#2a7d57!important;color:#fff!important}
+html[data-tema=beyaz] body #qrRoot .qr-bar #qrPlayAll svg{color:#fff}
+html body #qrRoot .qr-bar .qr-seg{border-radius:12px;height:42px;box-sizing:border-box;padding:3px;overflow:hidden}
+html body #qrRoot .qr-fs{display:flex;height:42px;box-sizing:border-box;border:1px solid var(--qb);border-radius:12px;overflow:hidden}
+html body #qrRoot .qr-fs button{border:0;background:none;color:var(--ink);font:inherit;font-weight:700;width:44px;cursor:pointer}
+html body #qrRoot .qr-fs button:first-child{font-size:13px;border-right:1px solid var(--qb)}
+html body #qrRoot .qr-fs button:last-child{font-size:17px}
+html body #qrRoot .qr-fs button:hover{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+html body #qrRoot .qr-set{position:absolute;top:calc(100% - 4px);right:16px;z-index:9;width:min(400px,calc(100% - 32px));box-sizing:border-box;flex-direction:column;flex-wrap:nowrap;gap:13px;margin:0;padding:14px 18px 18px;border-radius:16px;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);background:var(--pz)!important;box-shadow:0 18px 44px -10px #000a;max-height:min(70vh,520px);overflow:auto}
+html body #qrRoot .qr-set[hidden]{display:none!important}
+html body #qrRoot .qr-set label.qr-rate{justify-content:space-between;gap:14px}
+html body #qrRoot .qr-set label.qr-rate>select{flex:0 1 210px;min-width:0}
+html body #qrRoot .qr-set option{background:#fff;color:#111}
+html body #qrRoot .qr-set label.qr-vs{flex:none}
+.qr-sth{display:flex;align-items:center;justify-content:space-between;font-size:15px}
+html body #qrRoot .qr-sth button{border:0;background:none;color:var(--ink);padding:6px;cursor:pointer;line-height:0}
+html body #qrRoot .qr-besm{display:flex;align-items:center;justify-content:center;gap:20px;padding:24px 0 22px}
+.qr-besm b{flex:none;width:min(320px,58vw);aspect-ratio:5056/1842;background:linear-gradient(180deg,#f6e2a6,#dcae52 55%,#b98527);-webkit-mask:url(besmele.svg?v=9474e8db) center/contain no-repeat;mask:url(besmele.svg?v=9474e8db) center/contain no-repeat}
+@supports not (aspect-ratio:1){.qr-besm b{height:116px}}
+html[data-tema=beyaz] .qr-besm b{background:linear-gradient(180deg,#a8761d,#7d540c)}
+.qr-besm i{flex:0 1 150px;height:9px;position:relative;opacity:.75;background:linear-gradient(90deg,transparent,#d9b15a) center/100% 1px no-repeat}
+.qr-besm i:last-child{transform:scaleX(-1)}
+.qr-besm i:after{content:"";position:absolute;right:0;top:0;width:9px;height:9px;box-sizing:border-box;background:#d9b15a;transform:rotate(45deg) scale(.75)}
+@media(max-width:560px){
+html body #qrRoot .qr-info{grid-template-columns:1fr;padding:16px 14px 10px}
+html body #qrRoot .qr-bar{flex-wrap:wrap;gap:8px;padding:8px 12px 12px}
+html body #qrRoot .qr-bar .qr-seg{flex:1;justify-content:center}
+html body #qrRoot .qr-bar .qr-seg button{flex:1;padding:0 8px}
+html body #qrRoot .qr-tools{width:100%;margin:0}
+html body #qrRoot .qr-fs,html body #qrRoot .qr-tools>.qr-btn{flex:1;justify-content:center}
+html body #qrRoot .qr-fs button{flex:1}
+html body #qrRoot .qr-set{left:12px;right:12px;width:auto}
+html body #qrRoot .qr-besm{gap:12px;padding:20px 0 18px}
+}
 </style>
 </body></html>
