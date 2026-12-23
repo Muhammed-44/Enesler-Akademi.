@@ -776,7 +776,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
      <div class="actions"><button class="btn" onclick="logActivity('Arapça','Seviyeli metin okuma','Metin tamamlandı')">Okumayı tamamladım</button><button class="btn light" onclick="arabicTab('practice')">Metin alıştırmalarına geç</button></div>
     </div>
     <div class="arabic-panel" id="ar-panel-library" style="padding-top:16px">
-     <div class="row"><div><h3>Diyalog kütüphanesi (92 diyalog · A0–C1)</h3><p class="inline-note">Bir diyaloğa tıkla: kelimeye dokununca anlamı çıkar, “Metnin anlamına bak” ile Türkçesini gör.</p></div><input id="arLibrarySearch" placeholder="Başlık veya konu ara..." style="max-width:220px;background:var(--c9);color:var(--c2);border:1px solid var(--line);padding:9px;border-radius:8px" oninput="filterArabicLibrary()"></div>
+     <div class="row"><div><h3>Diyalog kütüphanesi (92 diyalog · A0–C1)</h3><p class="inline-note">Bir diyaloğa tıkla: kelimeye dokununca anlamı çıkar, “Anlam” ile Türkçesini gör.</p></div><input id="arLibrarySearch" placeholder="Başlık veya konu ara..." style="max-width:220px;background:var(--c9);color:var(--c2);border:1px solid var(--line);padding:9px;border-radius:8px" oninput="filterArabicLibrary()"></div>
      <div id="arLvChips"></div><div class="stack" id="arabicLibrary" style="margin-top:13px">
       <div class="reading-card" data-level="A1"><div class="cover"><svg class=ic><use href=#i-leaf></use></svg></div><div><strong>الْحَدِيقَةُ الْجَمِيلَةُ · Güzel Bahçe</strong><small>A1 · 3 dk · Doğa ve günlük yaşam · İsimler, fiiller, sıfat uyumu</small></div><button class="btn small" onclick="openArabicStory('garden')">Oku</button></div>
       <div class="reading-card" data-level="A1"><div class="cover"><svg class=ic><use href=#i-school></use></svg></div><div><strong>يَوْمٌ فِي الْمَدْرَسَةِ · Okulda Bir Gün</strong><small>A1 · 4 dk · Okul hayatı · Zaman zarfları ve fiil cümlesi</small></div><button class="btn small" onclick="openArabicStory('school')">Oku</button></div>
@@ -1030,7 +1030,7 @@ titles.dilbilgisi='Arapça Dil Bilgisi';
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();f.onload=()=>send(pending,pa);
-  fetch('ak.html?v=cff8d79e').then(r=>r.text()).then(t=>{f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME}))});
+  fetch('ak.html?v=2e1dc8f2').then(r=>r.text()).then(t=>{f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME}))});
  }
  window.akGo=function(v,a){
   pending=v||'hm';pa=a;
@@ -1042,7 +1042,7 @@ titles.dilbilgisi='Arapça Dil Bilgisi';
  };
  document.querySelectorAll('[data-akgo]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();akGo(el.dataset.akgo)}));
  // Mevcut sayfalara "Akademi'de aç" köprüleri (hiçbir içerik silinmez)
- const bridges={mushaf:['kr','Akademi\'deki Kur\'an okuma alanında kısa sureleri kelime kelime oku.'],kelime:['kr','Kelimelere dokunarak anlamlarını Akademi\'de incele.'],dinleme:['dl','Akademi\'de Arapça dinleme alıştırması yap.'],arapca:['lib','92 diyalog (A0–C1): kelimeye dokun, anlamını gör; “Metnin anlamına bak” ile Türkçesini aç.'],hikaye:['lib','Seviyeli diyalogları oku, dinle; “Metnin anlamına bak” ile Türkçe anlamı göster.'],kelimebankasi:['wb','Akademi\'deki Kelime Bankası defterini aç.'],sinav:['qz','Akademi\'de kelime testi çöz.'],ezber:['kr','Akademi\'de ayetleri okuyarak tekrar et.'],gramer:['@dilbilgisi','Arapça Dil Bilgisi derslerini ve mini sınavlarını aç.']};
+ const bridges={mushaf:['kr','Akademi\'deki Kur\'an okuma alanında kısa sureleri kelime kelime oku.'],kelime:['kr','Kelimelere dokunarak anlamlarını Akademi\'de incele.'],dinleme:['dl','Akademi\'de Arapça dinleme alıştırması yap.'],arapca:['lib','92 diyalog (A0–C1): kelimeye dokun, anlamını gör; “Anlam” ile Türkçesini aç.'],hikaye:['lib','Seviyeli diyalogları oku, dinle; “Anlam” ile Türkçe anlamı göster.'],kelimebankasi:['wb','Akademi\'deki Kelime Bankası defterini aç.'],sinav:['qz','Akademi\'de kelime testi çöz.'],ezber:['kr','Akademi\'de ayetleri okuyarak tekrar et.'],gramer:['@dilbilgisi','Arapça Dil Bilgisi derslerini ve mini sınavlarını aç.']};
  Object.keys(bridges).forEach(id=>{
   const p=document.getElementById('page-'+id);if(!p)return;
   const d=document.createElement('div');d.className='bridge';
@@ -1248,7 +1248,7 @@ rec.salt=rs(16);rec.ph=hp(pw,rec.salt);r[k]=rec;
  ['t',['sayilar','arapca sayi','rakamlar','1 den 10','bir iki uc'],'1–10: وَاحِدٌ (1), اِثْنَانِ (2), ثَلَاثَةٌ (3), أَرْبَعَةٌ (4), خَمْسَةٌ (5), سِتَّةٌ (6), سَبْعَةٌ (7), ثَمَانِيَةٌ (8), تِسْعَةٌ (9), عَشَرَةٌ (10).'],
  ['t',['arapca cumle kur','cumle kur','cumle yap'],'Basit cümle kurmak için: 1) isim cümlesi: belirli isim + sıfat/haber (اَلْبَابُ كَبِيرٌ), 2) fiil cümlesi: fiil + özne + tamamlayıcı (قَرَأَ أَحْمَدُ الْكِتَابَ), 3) gerekirse harf-i cer ekle (فِي الْمَدْرَسَةِ). Önce kısa cümleler kur, sonra uzat.'],
  ['t',['arapca nasil','arapca ogren','arapca zor mu','arapca calis','nasil baslarim','nasil ogren'],'Arapçaya şu sırayla başlayabilirsin: alfabe ve harekeler, sonra temel kelimeler, kısa diyaloglar, isim/fiil cümlesi ve okuma metinleri. Her gün küçük bir süre ayır: 10 dk diyalog okuma, 5 dk dinleme, 5 dk kelime tekrarı. Okuma Kütüphanesi’ndeki A0 diyaloglarla başla.'],
- ['t',['diyalog','kutuphane','metnin anlam','metin anlam','anlamina bak','kelimeye tikla'],'Akademi bölümünde Okuma Kütüphanesi’nden seviyeni (A0–C1) seç ve bir diyalog aç. Arapça kelimeye dokununca anlamı ve cümle içi kullanımı görünür; “Metnin anlamına bak” tüm diyaloğun Türkçesini açar; “Sadece dinle” metni gizleyip dinleme çalışması yaptırır.'],
+ ['t',['diyalog','kutuphane','metnin anlam','metin anlam','anlamina bak','kelimeye tikla'],'Akademi bölümünde Okuma Kütüphanesi’nden seviyeni (A0–C1) seç ve bir diyalog aç. Arapça kelimeye dokununca anlamı ve cümle içi kullanımı görünür; “Anlam” tüm diyaloğun Türkçesini açar; “Sadece dinle” metni gizleyip dinleme çalışması yaptırır.'],
  ['t',['puan','rozet'],'Puanlar: tamamlanan her metin 10, kelime defterine eklenen her kelime 2 (öğrenilen kelime +3), testlerde yüzdenin onda biri ve her Kur’an okuma kaydı 10 puan; site etkinliklerinden gelen puanlar da toplanır. Ayrıntı “Genel Bakış”taki puan dökümündedir.'],
  ['t',['sinif kodu','ogretmen kodu','ogretmen paneli','sifre','hesap','giris','kayit ol'],'Her hesabın ilerlemesi (puan, metinler, kelimeler) o hesaba kaydedilir. Öğrenci, öğretmeninin verdiği sınıf koduyla sınıfa katılır; öğretmen panelinde öğrencilerini, puanlarını görür ve geri bildirim yazar. Şifreni unutursan öğretmenin “Şifre sıfırla” ile yeni şifre belirlemene izin verebilir. Kayıtlar bu cihazın tarayıcısında tutulur.'],
  ['t',['tema','renk','mavi','yesil','karanlik','gorunum'],'Sağ üstteki renk paleti düğmesinden renk temasını değiştirebilirsin (Koyu, Açık, Yeşil, Turkuaz, Gün Batımı, Mor). Seçimin hatırlanır ve Akademi sayfaları da aynı temayı alır.'],
@@ -7783,7 +7783,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223140706';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223141615';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
