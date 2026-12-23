@@ -2606,6 +2606,8 @@ var lastV=null;setInterval(function(){var x=document.querySelector('.trx[data-pr
 })();
 </script>
 <style id="unvPro">html body div.unvan.unvan{background:var(--cd)!important;background-image:none!important;border:1px solid color-mix(in srgb,var(--tx) 12%,transparent)!important;box-shadow:none!important;color:var(--tx)!important}html body div.unvan.unvan:before,html body div.unvan.unvan:after{display:none!important}html body div.unvan.unvan .uv-ar{color:var(--ac2,#e8b84a)!important;text-shadow:none!important}html body div.unvan.unvan h2{color:var(--tx)!important}html body div.unvan.unvan .uv-sub{color:var(--mu)!important}</style><style id=eaSatir>
+*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--tx,#999) 24%,transparent) transparent}
+#sh .sc{scrollbar-width:none}#sh .sc::-webkit-scrollbar{display:none}
 /* okuma metni: cumleler cercevesiz, alt alta satirlar */
 html[data-tm] body:not(.kq) #tx .ln{background:none!important;border:0!important;box-shadow:none!important;border-radius:12px;padding:6px 10px!important;margin:4px 0!important}
 html[data-tm] body:not(.kq) #tx .ln.pl{background:color-mix(in srgb,var(--ac) 13%,transparent)!important;outline:0!important;transform:none}
@@ -2622,7 +2624,7 @@ const bul=w=>{if(!Z)return null;const t=w.replace(TM,'').replace(/ٱ/g,'ا').rep
 const bk=x=>x[2].replace(H,'');
 const tw0=tWords;tWords=function(d){if(!Z)return tw0(d);const g=new Set(),r=[];d.L.forEach((l,i)=>l[1].split(/\s+/).forEach(w=>{const c=cl(w),x=c&&bul(w);if(!x||g.has(x[2]+x[0]))return;g.add(x[2]+x[0]);r.push({w:c,tr:x[0],tp:x[1],key:bk(x),i,b:x[2]})}));return r};
 const tp0=tTop;tTop=function(d){const r=tp0(d);r.forEach(w=>{if(w.b)w.raw=w.b});return r};
-const sh0=sheet;sheet=function(w,i){const x=bul(w);if(!x){const c=cur;sh0(w,i);if(!Z)yk().then(()=>{if(cur===c&&W&&W.w==w.replace(/[،؟.!?,:؛]/g,'')&&$('#sh').classList.contains('on')&&bul(w))sheet(w,i)});return}
+const sh0=sheet;sheet=function(w,i){const x=bul(w);if(!x){if(Z)return sh0(w,i);const c=cur,am=autoMean;autoMean=()=>new Promise(()=>{});sh0(w,i);autoMean=am;const m=W;yk().then(()=>{if(cur!==c||W!==m||!$('#sh').classList.contains('on'))return;if(bul(w))sheet(w,i);else sh0(w,i)});return}
  const e=look(w),ow=x[1]=='özel ad'||/zamir|edat|bağlaç|soru/.test(x[1]);sh0(w,i);W.k=bk(x);W.g=[x[0],x[1],W.k];W.b=x[2];
  const s=$('#sh'),h=s.querySelector('h3');h.id='';h.className='';h.textContent=x[0];let t=s.querySelector('.tp');if(!t){t=document.createElement('span');t.className='tp';h.after(t)}t.textContent=x[1];
  const ay=x[2].replace(H,'')==w.replace(TM,'').replace(H,'');let m='';
@@ -2630,5 +2632,9 @@ const sh0=sheet;sheet=function(w,i){const x=bul(w);if(!x){const c=cur;sh0(w,i);i
  const sz=v=>v.toLowerCase().split(/[ ,]+/).sort().join();if(e&&!ow&&!ay&&!sz(e[0]).split(',').every(v=>sz(x[0]).split(',').includes(v)))m+='<div>Bu metinde: '+e[0]+'</div>';
  if(m)t.insertAdjacentHTML('afterend','<div class=ash>'+m+'</div>');
  const b=s.querySelector('#ad');if(b)b.hidden=false};
+/* Kelime Bankasi'na eskiden otomatik ceviriyle kaydedilen kelimeleri asil anlamla duzelt */
+const dz=()=>{if(!Z||!S||!S.words)return 0;let n=0;for(const k of Object.keys(S.words)){const o=S.words[k];if(!o||o.b||o.tp!='kelime')continue;const x=bul(o.raw||k);if(!x)continue;const y=bk(x);if(y!=k)delete S.words[k];S.words[y]=Object.assign({},o,S.words[y]&&S.words[y].b?S.words[y]:{},{tr:x[0],tp:x[1],raw:x[2],b:1,ok:o.ok||(S.words[y]&&S.words[y].ok)||0});n++}if(n)sv();return n};
+const esk=()=>S&&S.words&&Object.keys(S.words).some(k=>S.words[k]&&!S.words[k].b&&S.words[k].tp=='kelime');
+const wl1=wbList;wbList=function(){if(dz()<1&&!Z&&esk())yk().then(()=>{if(dz()&&document.querySelector('.wbx,.wtb'))wl1()});return wl1.apply(this,arguments)};
 const r0=V.rd;V.rd=function(){const r=r0.apply(this,arguments);if(!Z){const c=cur;yk().then(()=>{if(Z&&cur===c&&$('#tabW')&&!$('#tabW').hidden)wTab()})}return r};
 })();</script></body></html>
