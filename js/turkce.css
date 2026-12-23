@@ -101,7 +101,7 @@
 #tkKart .or{margin-top:7px;padding-top:7px;border-top:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
 #tkKart small{color:var(--muted);font-size:14px}
 html.tk-ac #nuri{visibility:hidden!important}
-@media(max-width:600px){.tk-ust h2{font-size:18px}.tk-met{padding:4px 13px 13px}.tk-sek{padding:0 2px}.tk-sek button{padding:11px 2px 9px;font-size:14px}.tk p{text-align:left!important}.tk-sv{grid-template-columns:1fr 1fr}.tk-tema{padding-left:0}.tk .tk-dil{max-width:42%}}
+@media(max-width:600px){.tk-ust h2{font-size:18px}.tk-met{padding:4px 13px 13px}.tk-sek{padding:0 2px}.tk-sek button{padding:11px 2px 9px;font-size:14px}.tk p{text-align:start!important}.tk-sv{grid-template-columns:1fr 1fr}.tk-tema{padding-left:0}.tk .tk-dil{max-width:42%}}
 /* okuma kutuphanesi */
 .tk-ust h2{font-family:Georgia,"Times New Roman",serif}
 .tk-ara{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
@@ -136,3 +136,24 @@ html.tk-ac #nuri{visibility:hidden!important}
 .tk-st .t{font-size:calc(19px*var(--pt,1))}.tk-st .a{font-size:calc(21px*var(--pt,1));line-height:1.9;margin-top:4px}
 .tk-yon+.tk-kl{margin-top:0}
 @media(max-width:600px){.tk-kapak{display:block;padding:11px}.tk-kapak img{width:100%;margin-bottom:11px}.tk-kapak h2{font-size:21px}.tk-raf{grid-template-columns:1fr 1fr;gap:10px}.tk-raf b{font-size:15px;padding:0 10px}.tk-raf small{padding:3px 10px 0;font-size:12.5px}.tk-lv{gap:4px}.tk-lv button{font-size:13px}.tk-ses{gap:5px}.tk-ses .tk-dg{padding:4px 8px;font-size:13.5px;min-height:36px;gap:4px}.tk-ses svg{width:16px;height:16px}.tk-ses .tk-cb{flex-basis:100%;order:9}}
+/* dil kurallari */
+.tk-cv{margin:-4px 0 10px;color:var(--muted);font-size:15px}
+.tk-ar{margin:22px 0 10px}
+.tk-gun{padding:18px 20px;margin-bottom:18px;border:1px solid color-mix(in srgb,var(--ac) 45%,transparent);border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 26%,var(--panel)),var(--panel) 75%)}
+.tk-gun>*{display:block}.tk-gun small{color:var(--muted);font-size:14px}.tk-gun b{font:700 22px/1.35 Georgia,"Times New Roman",serif;margin:4px 0 2px}.tk-gun>span{color:var(--muted);text-align:start}.tk-gun .tk-dg{margin:14px 0 16px}
+.tk .tk-yol{list-style:none;margin:0;padding:0;position:relative}
+.tk-yol li{position:relative;padding:0 0 10px}.tk-yol li.lv{font-weight:700;color:var(--ac);padding-bottom:8px}
+.tk-yol li:not(.lv):not(:last-child)::after{content:"";position:absolute;left:31px;top:52px;bottom:-14px;width:2px;background:var(--cz)}
+.tk-yol button{display:flex;align-items:center;gap:14px;width:100%;padding:11px 14px;text-align:left;border:1px solid var(--cz);border-radius:15px;background:var(--panel)}
+.tk-yol button:disabled{opacity:.62;cursor:default}.tk-yol button.su{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 12%,var(--panel))}
+.tk-yol i{position:relative;z-index:1;flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;border:2px solid var(--cz);background:var(--panel);font-style:normal;font-weight:700}
+.tk-yol .su i{border-color:var(--ac);color:var(--ac)}.tk-yol .ok i{background:#1c7a50;border-color:#1c7a50;color:#fff}
+.tk-yol span{min-width:0;flex:1}.tk-yol span>*{display:block}.tk-yol small{color:var(--muted);font-size:14px}
+.tk-kur{padding:15px 18px;margin-bottom:14px;border:1px solid var(--cz);border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 16%,var(--panel)),var(--panel) 70%)}
+.tk-kur h3{margin:0 0 8px;color:var(--ac)}.tk .tk-kur ul{margin:0;padding-inline-start:20px}.tk-kur li{margin:0 0 7px;line-height:1.6}
+.tk-dt th{width:42%;font-size:18px}.tk-dt td{font-size:18px}
+.tk-orn>div{display:flex;gap:12px;align-items:center;padding:10px 13px;margin-bottom:8px;border:1px solid var(--cz);border-radius:14px;background:var(--panel)}
+.tk-orn button{flex:none;width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:11px;background:var(--kt)}.tk-orn svg{width:19px;height:19px}
+.tk-orn span{min-width:0;flex:1}.tk-orn span>*{display:block}.tk-orn b{font-size:18px}.tk-orn small{color:var(--muted);font-size:15px}
+.tk-son>b{display:block;margin-bottom:4px;color:var(--ac)}
+.tk .tk-dil{text-overflow:ellipsis}.tk-yon+.sr,.tk-yon+.tk-s{margin-top:12px}
