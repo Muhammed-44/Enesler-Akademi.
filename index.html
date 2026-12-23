@@ -1578,7 +1578,7 @@ draw();hook();
   setTimeout(function(){c.close()},2500)}catch(e){}}
  function press(){if(window.eaStreakPress&&window.eaStreakPress())return;try{v=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
   if(v.at&&Date.now()-v.at<GUN)return show();
-  v.n=(v.at&&!expired())?(v.n||0)+1:1;v.best=Math.max(v.best||0,v.n);v.at=Date.now();save();cheer();toast(v.n+' günlük seri! Yarın yine bas.');show()}
+  v.n=(v.at&&!expired())?(v.n||0)+1:1;v.best=Math.max(v.best||0,v.n);v.at=Date.now();save();cheer();toast(v.n+' günlük seri. Maşallah, böyle devam!');show()}
  function show(){if(window.eaStreakShow&&window.eaStreakShow())return;var n=expired()?0:(v.n||0),left=v.at?v.at+GUN-Date.now():0,p=g('stPress');
   g('stTxt').innerHTML='<svg class=ic><use href=#i-flame></use></svg> Seri: '+n+' gün (en iyi: '+(v.best||0)+')';p.disabled=left>0;p.style.opacity=left>0?.6:1;
   p.innerHTML=left>0?'Yeni hak: '+Math.floor(Math.ceil(left/6e4)/60)+' sa '+Math.ceil(left/6e4)%60+' dk':'<svg class=ic><use href=#i-flame></use></svg> Seriye bas';
@@ -7744,8 +7744,8 @@ function bonus(p){var o=window.EA_SBONUS||0;window.EA_SBONUS=+p||0;window.EA_BON
 function local(){var me=localStorage.getItem('enesler_current_user');try{return JSON.parse(localStorage.getItem('enesler_streak_'+me)||'{}')}catch(e){return {}}}
 function show(){var p=g('stPress'),t=g('stTxt');if(!p||!t||!ST)return false;
 t.innerHTML='<svg class=ic><use href=#i-flame></use></svg> Seri: '+(ST.n||0)+' gün (en iyi: '+(ST.best||0)+')';
-p.disabled=!!ST.done;p.style.opacity=ST.done?.6:1;
-p.innerHTML=ST.done?'Bugün tamam · yarın yine gel':'<svg class=ic><use href=#i-flame></use></svg> Seriye bas (+20 puan)';
+p.disabled=!!ST.done;p.style.opacity=ST.done?.9:1;
+p.innerHTML=ST.done?'Maşallah, böyle devam!':'<svg class=ic><use href=#i-flame></use></svg> Seriye bas (+20 puan)';
 var b=g('stBtn');if(b)b.hidden=('Notification' in window)&&Notification.permission=='granted';return true}
 function load(){if(!window.EA_SB||!window.EA_ME)return setTimeout(load,1500);
 Promise.resolve(EA_SB.rpc('streak_state')).then(function(r){if(!r||r.error||!r.data)return;ST=r.data;bonus(ST.bonus_pts);show()},function(){})}
@@ -7753,7 +7753,7 @@ window.eaStreakShow=show;
 window.eaStreakPress=function(){if(!ST||!window.EA_SB)return false;if(ST.done||busy)return true;busy=1;
 var v=local(),prev=(v.at&&Date.now()-v.at<48*3600*1000)?(v.n||0):0;
 Promise.resolve(EA_SB.rpc('streak_press',{p_prev:prev,p_best:v.best||0})).then(function(r){busy=0;if(!r||r.error||!r.data){T('Seri kaydedilemedi, biraz sonra tekrar dene.');return}
-ST=r.data;bonus(ST.bonus_pts);show();if(ST.gained)T('+20 puan! '+ST.n+' günlük seri. Yarın yine gel.')},function(){busy=0;T('Bağlantı kurulamadı, tekrar dene.')});return true};
+ST=r.data;bonus(ST.bonus_pts);show();if(ST.gained)T('+20 puan! '+ST.n+' günlük seri. Maşallah, böyle devam!')},function(){busy=0;T('Bağlantı kurulamadı, tekrar dene.')});return true};
 function plat(){var u=navigator.userAgent||'',app=(document.referrer||'').indexOf('android-app://')==0||(/Android/i.test(u)&&window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
 if(app)return 'app';if(/iPhone|iPad|iPod/i.test(u))return 'ios';if(/Android/i.test(u))return 'and';return 'pc'}
 var STEPS={
@@ -7783,7 +7783,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223142318';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223143921';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9361,4 +9361,4 @@ html body #page-mushaf #qrRoot .qr-sdt input#qrSq::placeholder{color:var(--muted
 html body #qrRoot #qrSide button[hidden]{display:none!important}
 .qr-sdy{margin:4px 10px 10px;font-size:13px;color:var(--muted)}
 </style>
-<style id="eaAkSh">@media(max-width:700px){html body.ak-sh #nuri{visibility:hidden!important;pointer-events:none!important}}</style></body></html>
+<style id="eaAkSh">@media(max-width:700px){html body.ak-sh #nuri{visibility:hidden!important;pointer-events:none!important}}</style><style id="eaSeriOk">html body #streak #stPress#stPress:disabled{opacity:1!important;filter:none!important;color:var(--ink)!important}</style></body></html>

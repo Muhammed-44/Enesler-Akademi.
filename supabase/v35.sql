@@ -1,0 +1,3 @@
+select cron.schedule('ea-streak-remind', '0 11,17 * * 1-5', $c$select net.http_post(url := 'https://obmaexhbhkcvcndxbmzt.supabase.co/functions/v1/push', headers := '{"Content-Type":"application/json","apikey":"sb_publishable_hJRczPfIonEXKeQbwNHj2w_4VdJmE4N"}'::jsonb, body := '{"action":"streak"}'::jsonb)$c$);
+select cron.schedule('ea-streak-remind-hs', '0 6,16 * * 0,6', $c$select net.http_post(url := 'https://obmaexhbhkcvcndxbmzt.supabase.co/functions/v1/push', headers := '{"Content-Type":"application/json","apikey":"sb_publishable_hJRczPfIonEXKeQbwNHj2w_4VdJmE4N"}'::jsonb, body := '{"action":"streak"}'::jsonb)$c$);
+select jobname, schedule from cron.job where jobname like 'ea-streak%' order by jobname;
