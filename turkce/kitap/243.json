@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Buyan",
+"t": "Merhaba Tarık, şu an Tuva Cumhuriyeti'nin başkenti Kızıl şehrindeyiz.",
+"ar": "أَهْلًا يَا طَارِقُ، نَحْنُ الْآنَ فِي مَدِينَةِ قِيزِيلَ عَاصِمَةِ جُمْهُورِيَّةِ تُوفَا."
+},
+{
+"k": "Tarık",
+"t": "Kızıl'ın büyük Yenisey Nehri'ni oluşturan iki nehrin birleştiği yerde olduğunu okudum.",
+"ar": "قَرَأْتُ أَنَّ قِيزِيلَ تَقَعُ عِنْدَ الْتِقَاءِ نَهْرَيْنِ يُشَكِّلَانِ نَهْرَ يِينِيسِي الْعَظِيمَ."
+},
+{
+"k": "Buyan",
+"t": "Doğru, Kızıl kelimesi de Türk dillerinde kırmızı anlamına gelir.",
+"ar": "صَحِيحٌ، وَكَلِمَةُ قِيزِيلَ تَعْنِي الْأَحْمَرَ فِي اللُّغَاتِ التُّرْكِيَّةِ."
+},
+{
+"k": "Tarık",
+"t": "Höömey müziğini dinleyeceğimiz kültür merkezi burası mı?",
+"ar": "هَلْ هَذَا هُوَ الْمَرْكَزُ الثَّقَافِيُّ الَّذِي سَنَسْتَمِعُ فِيهِ إِلَى مُوسِيقَى الْخُومِي؟"
+},
+{
+"k": "Buyan",
+"t": "Evet, üstat Kamgal bize gırtlak şarkısı üzerine özel bir dinleti sunacak.",
+"ar": "نَعَمْ، الْأُسْتَاذُ كَامْغَالُ سَيُقَدِّمُ لَنَا عَرْضًا خَاصًّا بِالْغِنَاءِ الْحَنْجَرِيِّ."
+},
+{
+"k": "Tarık",
+"t": "Ne ilginç! Şarkıcı aynı anda iki farklı sesi nasıl çıkarabiliyor?",
+"ar": "يَا لَلْعَجَبِ! كَيْفَ يَسْتَطِيعُ الْمُغَنِّي إِصْدَارَ صَوْتَيْنِ مُخْتَلِفَيْنِ فِي وَقْتٍ وَاحِدٍ؟"
+},
+{
+"k": "Buyan",
+"t": "Rüzgar, su ve kuş seslerini taklit etmek için nefesini ve gırtlağını kontrol eder.",
+"ar": "يَتَحَكَّمُ فِي التَّنَفُّسِ وَالْحَنْجَرَةِ لِيُحَاكِيَ أَصْوَاتَ الرِّيحِ وَالْمَاءِ وَالطُّيُورِ."
+},
+{
+"k": "Tarık",
+"t": "At başlı şu telli çalgının adı nedir?",
+"ar": "وَهَذِهِ الْآلَةُ الْوَتَرِيَّةُ ذَاتُ الرَّأْسِ الْخَيْلِيِّ، مَا اسْمُهَا؟"
+},
+{
+"k": "Buyan",
+"t": "İgil denir; şarkıya eşlik etmek için ahşap bir yayla çalarlar.",
+"ar": "تُسَمَّى إِيغِيلْ، وَيَعْزِفُونَ عَلَيْهَا بِقَوْسٍ خَشَبِيٍّ لِتُرَافِقَ الْغِنَاءَ."
+},
+{
+"k": "Tarık",
+"t": "Ses çok derin ve etkileyici, sanki uçsuz bucaksız bozkırların hikayesini anlatıyor.",
+"ar": "الصَّوْتُ عَمِيقٌ وَمُؤَثِّرٌ جِدًّا، كَأَنَّهُ يَحْكِي قِصَّةَ السُّهُوبِ الْوَاسِعَةِ."
+},
+{
+"k": "Buyan",
+"t": "Höömey sanatı dünyanın somut olmayan kültürel mirasına dahil edilmiştir.",
+"ar": "أُدْرِجَ فَنُّ الْخُومِي ضِمْنَ التُّرَاثِ الثَّقَافِيِّ غَيْرِ الْمَادِّيِّ لِلْعَالَمِ."
+},
+{
+"k": "Tarık",
+"t": "Bugün Tuva'daki gençler bu sanatı öğreniyor mu?",
+"ar": "وَهَلْ يَتَعَلَّمُ الشَّبَابُ فِي تُوفَا هَذَا الْفَنَّ الْيَوْمَ؟"
+},
+{
+"k": "Buyan",
+"t": "Evet, onu çocuklara ve gençlere düzenli öğreten müzik okulları var.",
+"ar": "نَعَمْ، هُنَاكَ مَدَارِسُ مُوسِيقِيَّةٌ تُدَرِّسُهُ لِلْأَطْفَالِ وَالشَّبَابِ بِانْتِظَامٍ."
+},
+{
+"k": "Tarık",
+"t": "Bu, mirasın nesilden nesile sürmesini güvence altına alır.",
+"ar": "هَذَا يَضْمَنُ اسْتِمْرَارَ التُّرَاثِ مِنْ جِيلٍ إِلَى جِيلٍ."
+},
+{
+"k": "Buyan",
+"t": "Dinletiden sonra Asya'nın Merkezi adı verilen anıta yürüyeceğiz.",
+"ar": "بَعْدَ الْعَرْضِ سَنَمْشِي إِلَى النُّصُبِ التَّذْكَارِيِّ الَّذِي يُسَمَّى مَرْكَزَ آسْيَا."
+},
+{
+"k": "Tarık",
+"t": "Evet, nehir kıyısında uzaktan gördüm; meşhur bir simge.",
+"ar": "نَعَمْ، رَأَيْتُهُ مِنْ بَعِيدٍ عَلَى ضِفَّةِ النَّهْرِ، إِنَّهُ مَعْلَمٌ مَشْهُورٌ."
+},
+{
+"k": "Buyan",
+"t": "Yarın da eski altın eserleri görmek için Ulusal Müze'yi ziyaret edeceğiz.",
+"ar": "وَسَنَزُورُ الْمَتْحَفَ الْوَطَنِيَّ غَدًا لِرُؤْيَةِ الْمَقْتَنَيَاتِ الذَّهَبِيَّةِ الْقَدِيمَةِ."
+},
+{
+"k": "Tarık",
+"t": "Tuva tarihi ve eşsiz müziğiyle çok zengin.",
+"ar": "تُوفَا غَنِيَّةٌ بِتَارِيخِهَا وَمُوسِيقَاهَا الْفَرِيدَةِ."
+},
+{
+"k": "Buyan",
+"t": "Çıkmadan önce sütlü ve tuzlu Tuva çayını içmeye buyur.",
+"ar": "تَفَضَّلْ بِشُرْبِ الشَّايِ التُّوفِيِّ بِالْحَلِيبِ وَالْمِلْحِ قَبْلَ أَنْ نَخْرُجَ."
+},
+{
+"k": "Tarık",
+"t": "Memnuniyetle deneyeceğim, teşekkürler Buyan.",
+"ar": "سَأُجَرِّبُهُ بِكُلِّ سُرُورٍ، شُكْرًا يَا بُويَانُ."
+}
+]
+}

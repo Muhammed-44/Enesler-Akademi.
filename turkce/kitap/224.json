@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Berdah",
+"t": "Merhaba Ayşe, burası Karakalpakistan'daki meşhur Nukus Müzesi.",
+"ar": "أَهْلًا يَا عَائِشَةُ، هَذَا هُوَ مَتْحَفُ نُوكُوسَ الْمَعْرُوفُ فِي قَرَاقَلْبَاقِسْتَانَ."
+},
+{
+"k": "Ayşe",
+"t": "İçinde nadir tablolar ve güzel halk sanatları eserleri olduğunu duydum.",
+"ar": "سَمِعْتُ أَنَّ فِيهِ لَوْحَاتٍ نَادِرَةً وَتُحَفًا شَعْبِيَّةً جَمِيلَةً."
+},
+{
+"k": "Berdah",
+"t": "Evet, müze Orta Asya'dan binlerce sanat eseri barındırıyor.",
+"ar": "نَعَمْ، يَضُمُّ الْمَتْحَفُ آلافَ الْأَعْمَالِ الْفَنِّيَّةِ مِنْ آسْيَا الْوُسْطَى."
+},
+{
+"k": "Ayşe",
+"t": "Bu gümüş takılar ve geleneksel kıyafetler ne kadar güzel!",
+"ar": "مَا أَجْمَلَ هَذِهِ الْحُلِيَّ الْفِضِّيَّةَ وَالْمَلَابِسَ التَّقْلِيدِيَّةَ!"
+},
+{
+"k": "Berdah",
+"t": "Bunlar Karakalpak kadınının zevkini ve bozkır tarihini yansıtıyor.",
+"ar": "إِنَّهَا تَعْكِسُ ذَوْقَ الْمَرْأَةِ الْقَرَاقَلْبَاقِيَّةِ وَتَارِيخَ السُّهُوبِ."
+},
+{
+"k": "Ayşe",
+"t": "Aral Gölü'nü anlatan tablolar salonu nerede?",
+"ar": "وَأَيْنَ قَاعَةُ اللَّوْحَاتِ الَّتِي تَحْكِي عَنْ بَحْرِ آرَالَ؟"
+},
+{
+"k": "Berdah",
+"t": "İkinci katta, gel birlikte merdivenden çıkalım.",
+"ar": "فِي الطَّابِقِ الثَّانِي، تَعَالَيْ نَصْعَدِ الدَّرَجَ مَعًا."
+},
+{
+"k": "Ayşe",
+"t": "Bu tablo mavi sudaki eski gemileri gösteriyor.",
+"ar": "هَذِهِ اللَّوْحَةُ تُظْهِرُ السُّفُنَ الْقَدِيمَةَ فِي الْمَاءِ الْأَزْرَقِ."
+},
+{
+"k": "Berdah",
+"t": "Evet, sanatçılar onu denizin suları çekilmeden önce çizmişler.",
+"ar": "نَعَمْ، رَسَمَهَا الْفَنَّانُونَ قَبْلَ انْحِسَارِ مِيَاهِ الْبَحْرِ."
+},
+{
+"k": "Ayşe",
+"t": "O bölgeye yeşil hayatın geri dönmesini umuyorum.",
+"ar": "أَتَمَنَّى أَنْ تَعُودَ الْحَيَاةُ الْخَضْرَاءُ إِلَى تِلْكَ الْمِنْطَقَةِ."
+},
+{
+"k": "Berdah",
+"t": "Kurumuş deniz tabanına ağaç dikmek için yeni projeler var.",
+"ar": "هُنَاكَ مَشَارِيعُ جَدِيدَةٌ لِزِرَاعَةِ الْأَشْجَارِ فِي قَاعِ الْبَحْرِ الْجَافِّ."
+},
+{
+"k": "Ayşe",
+"t": "Bu çevre ve insanlar için çok sevindirici bir haber.",
+"ar": "هَذَا خَبَرٌ مُفْرِحٌ جِدًّا لِلْبِيئَةِ وَالنَّاسِ."
+},
+{
+"k": "Berdah",
+"t": "Müzenin Arapça broşürünü almak ister misin?",
+"ar": "هَلْ تُحِبِّينَ الْحُصُولَ عَلَى كُتَيِّبِ الْمَتْحَفِ بِاللُّغَةِ الْعَرَبِيَّةِ؟"
+},
+{
+"k": "Ayşe",
+"t": "Evet, akşam otelde okumak istiyorum.",
+"ar": "نَعَمْ، أُرِيدُ قِرَاءَتَهُ فِي الْفُنْدُقِ مَسَاءً."
+},
+{
+"k": "Berdah",
+"t": "Müzeden sonra tatlı kavun almak için pazara gideceğiz.",
+"ar": "بَعْدَ الْمَتْحَفِ سَنَذْهَبُ إِلَى السُّوقِ لِشِرَاءِ الْبِطِّيخِ الْحُلْوِ."
+},
+{
+"k": "Ayşe",
+"t": "Nukus karpuz ve kavunla mı ünlüdür?",
+"ar": "هَلْ تَشْتَهِرُ نُوكُوسُ بِالْبِطِّيخِ وَالشَّمَّامِ؟"
+},
+{
+"k": "Berdah",
+"t": "Evet, Harezm ve Karakalpakistan kavunu tatlılığıyla tanınır.",
+"ar": "نَعَمْ، شَمَّامُ خُوَارِزْمَ وَقَرَاقَلْبَاقِسْتَانَ مَعْرُوفٌ بِحَلَاوَتِهِ."
+},
+{
+"k": "Ayşe",
+"t": "Bu keyifli kültür turu için teşekkürler Berdah.",
+"ar": "شُكْرًا يَا بِرْدَاخُ عَلَى هَذِهِ الْجَوْلَةِ الثَّقَافِيَّةِ الْمُمْتِعَةِ."
+},
+{
+"k": "Berdah",
+"t": "Rica ederim Ayşe, şehrimizi ziyaret etmenden mutluyum.",
+"ar": "عَفْوًا يَا عَائِشَةُ، سَعِيدٌ بِزِيَارَتِكِ لِمَدِينَتِنَا."
+},
+{
+"k": "Ayşe",
+"t": "Bu harika müzeyi her zaman hatırlayacağım.",
+"ar": "سَأَتَذَكَّرُ هَذَا الْمَتْحَفَ الرَّائِعَ دَائِمًا."
+}
+]
+}

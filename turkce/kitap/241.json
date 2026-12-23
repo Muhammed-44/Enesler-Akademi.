@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Dilşad",
+"t": "Merhaba Amine, şu an üzüm bağlarıyla tanınan Turfan vadisindeyiz.",
+"ar": "أَهْلًا يَا آمِنَةُ، نَحْنُ الْآنَ فِي وَادِي تُورْفَانَ الْمَعْرُوفِ بِبَسَاتِينِ الْعِنَبِ."
+},
+{
+"k": "Amine",
+"t": "Bu şaşırtıcı! Etrafımızdaki dağlar kurak ama vadi yemyeşil ve verimli.",
+"ar": "هَذَا مُدْهِشٌ! الْجِبَالُ حَوْلَنَا جَافَّةٌ، وَلَكِنَّ الْوَادِيَ أَخْضَرُ وَخِصْبٌ."
+},
+{
+"k": "Dilşad",
+"t": "Bunun sırrı Karez adı verilen yer altı tarihi sulama kanallarıdır.",
+"ar": "السِّرُّ فِي ذَلِكَ هُوَ قَنَوَاتُ الرِّيِّ التَّارِيخِيَّةُ تَحْتَ الْأَرْضِ، وَتُسَمَّى كَارِيزَ."
+},
+{
+"k": "Amine",
+"t": "Bu kanallar bağlara suyu nereden getiriyor?",
+"ar": "مِنْ أَيْنَ تَجْلِبُ هَذِهِ الْقَنَوَاتُ الْمِيَاهَ إِلَى الْبَسَاتِينِ؟"
+},
+{
+"k": "Dilşad",
+"t": "Karlı dağlardan gelen temiz suları buharlaşmadan uzun tünellerle taşır.",
+"ar": "تَنْقُلُ الْمِيَاهَ النَّقِيَّةَ مِنَ الْجِبَالِ الثَّلْجِيَّةِ عَبْرَ أَنْفَاقٍ طَوِيلَةٍ دُونَ تَبَخُّرٍ."
+},
+{
+"k": "Amine",
+"t": "Sıcak çölde suyu koruyan ne zeki bir mühendislik!",
+"ar": "يَا لَهَا مِنْ هَنْدَسَةٍ ذَكِيَّةٍ تَحْفَظُ الْمَاءَ فِي الصَّحْرَاءِ الْحَارَّةِ!"
+},
+{
+"k": "Dilşad",
+"t": "Atalar bu kanalları yüzlerce yıl önce elle kazmışlar.",
+"ar": "حَفَرَ الْأَجْدَادُ هَذِهِ الْقَنَوَاتِ يَدَوِيًّا قَبْلَ مِئَاتِ السِّنِينَ."
+},
+{
+"k": "Amine",
+"t": "Bağlardaki çok sayıda deliği olan bu kerpiç kuleler nedir?",
+"ar": "وَمَا هَذِهِ الْأَبْرَاجُ الطِّينِيَّةُ ذَاتُ الثُّقُوبِ الْكَثِيرَةِ فِي الْبَسَاتِينِ؟"
+},
+{
+"k": "Dilşad",
+"t": "Bunlar üzüm kurutma evleridir; kuru hava her yandan içeri girer.",
+"ar": "إِنَّهَا بُيُوتُ تَجْفِيفِ الْعِنَبِ، حَيْثُ يَدْخُلُ الْهَوَاءُ الْجَافُّ مِنْ كُلِّ جَانِبٍ."
+},
+{
+"k": "Amine",
+"t": "Üzüm doğrudan güneş ışığı olmadan mı kuruyor?",
+"ar": "هَلْ يَجِفُّ الْعِنَبُ بِدُونِ أَشِعَّةِ الشَّمْسِ الْمُبَاشِرَةِ؟"
+},
+{
+"k": "Dilşad",
+"t": "Evet, gölgede kurur; böylece yeşil rengini ve tatlı tadını korur.",
+"ar": "نَعَمْ، يَجِفُّ فِي الظِّلِّ فَيَحْتَفِظُ بِلَوْنِهِ الْأَخْضَرِ وَطَعْمِهِ الْحُلْوِ."
+},
+{
+"k": "Amine",
+"t": "Bu yeşil kuru üzümü tadacağım, tadı çok lezzetli.",
+"ar": "سَأَتَذَوَّقُ هَذَا الزَّبِيبَ الْأَخْضَرَ، طَعْمُهُ لَذِيذٌ جِدًّا."
+},
+{
+"k": "Dilşad",
+"t": "Turfan üzümü Asya'daki en tatlı üzüm çeşitlerinden biri olarak bilinir.",
+"ar": "عِنَبُ تُورْفَانَ مَعْرُوفٌ بِأَنَّهُ مِنْ أَحْلَى أَنْوَاعِ الْعِنَبِ فِي آسْيَا."
+},
+{
+"k": "Amine",
+"t": "Sakinler bu alçak vadide yaz sıcağına nasıl dayanıyor?",
+"ar": "كَيْفَ يَتَحَمَّلُ السُّكَّانُ حَرَارَةَ الصَّيْفِ فِي هَذَا الْوَادِي الْمُنْخَفِضِ؟"
+},
+{
+"k": "Dilşad",
+"t": "Gölgelik üzüm asmalarının altında oturup çay içer ve karpuz yerler.",
+"ar": "يَجْلِسُونَ تَحْتَ عَرَائِشِ الْعِنَبِ الظَّلِيلَةِ وَيَشْرَبُونَ الشَّايَ وَيَأْكُلُونَ الْبِطِّيخَ."
+},
+{
+"k": "Amine",
+"t": "Akşamları ise sıcaklık biraz düşer ve hoş esintiler eser.",
+"ar": "وَفِي الْمَسَاءِ يَنْخَفِضُ الْحَرُّ قَلِيلًا وَتَهُبُّ نَسَمَاتٌ لَطِيفَةٌ."
+},
+{
+"k": "Dilşad",
+"t": "Yer altı kanallarının maketlerini görmek için Karez Müzesi'ni de ziyaret edeceğiz.",
+"ar": "سَنَزُورُ أَيْضًا مَتْحَفَ كَارِيزَ لِنَرَى نَمَاذِجَ الْقَنَوَاتِ التَّحْتِيَّةِ."
+},
+{
+"k": "Amine",
+"t": "Bu harika, çünkü geleneksel sulama yöntemleri ve su tasarrufuyla ilgileniyorum.",
+"ar": "هَذَا رَائِعٌ، فَأَنَا مُهْتَمَّةٌ بِطُرُقِ الرِّيِّ التَّقْلِيدِيَّةِ وَحِفْظِ الْمِيَاهِ."
+},
+{
+"k": "Dilşad",
+"t": "Haydi bir paket taze kuru üzüm alalım sonra müzeye gidelim.",
+"ar": "هَيَّا نَشْتَرِ كِيسًا مِنَ الزَّبِيبِ الطَّازَجِ ثُمَّ نَذْهَبْ إِلَى الْمَتْحَفِ."
+},
+{
+"k": "Amine",
+"t": "Teşekkürler Dilşad, bugün çok faydalı şeyler öğrendim.",
+"ar": "شُكْرًا يَا دِلْشَادُ، تَعَلَّمْتُ الْيَوْمَ أَشْيَاءَ مُفِيدَةً جِدًّا."
+}
+]
+}

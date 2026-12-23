@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Salih",
+"t": "Tarihî Konya şehrine hoş geldin Zeynep.",
+"ar": "أَهْلًا بِكِ يَا زَيْنَبُ فِي مَدِينَةِ قُونْيَا التَّارِيخِيَّةِ."
+},
+{
+"k": "Zeynep",
+"t": "Teşekkür ederim Salih, bu benim Konya'ya ilk ziyaretim.",
+"ar": "شُكْرًا يَا صَالِحُ، هَذِهِ أَوَّلُ زِيَارَةٍ لِي إِلَى قُونْيَا."
+},
+{
+"k": "Salih",
+"t": "Şu an Mevlânâ Celâleddîn-i Rûmî Müzesi'nin önündeyiz.",
+"ar": "نَحْنُ الْآنَ أَمَامَ مَتْحَفِ مَوْلَانَا جَلَالِ الدِّينِ الرُّومِيِّ."
+},
+{
+"k": "Zeynep",
+"t": "Güneşin altında parlayan bu yeşil kubbe ne kadar güzel!",
+"ar": "مَا أَجْمَلَ هَذِهِ الْقُبَّةَ الْخَضْرَاءَ السَّاطِعَةَ تَحْتَ الشَّمْسِ!"
+},
+{
+"k": "Salih",
+"t": "O Kubbe-i Hadrâ'dır ve Konya şehrinin meşhur simgesidir.",
+"ar": "إِنَّهَا قُبَّةُ الْخَضْرَاءِ، وَهِيَ رَمْزُ مَدِينَةِ قُونْيَا الشَّهِيرُ."
+},
+{
+"k": "Zeynep",
+"t": "Konya, Anadolu'da eski bir başkent miydi?",
+"ar": "هَلْ كَانَتْ قُونْيَا عَاصِمَةً قَدِيمَةً فِي الْأَنَاضُولِ؟"
+},
+{
+"k": "Salih",
+"t": "Evet, uzun yıllar boyunca Selçuklu Devleti'nin başkentiydi.",
+"ar": "نَعَمْ، كَانَتْ عَاصِمَةَ الدَّوْلَةِ السَّلْجُوقِيَّةِ لِسَنَوَاتٍ طَوِيلَةٍ."
+},
+{
+"k": "Zeynep",
+"t": "Avluda güzel bir gül bahçesi ve bir su şadırvanı görüyorum.",
+"ar": "أَرَى حَدِيقَةَ وُرُودٍ جَمِيلَةً وَنَافُورَةَ مَاءٍ فِي السَّاحَةِ."
+},
+{
+"k": "Salih",
+"t": "Burası dergâh avlusudur ve dünyanın her yerinden ziyaretçiler buraya gelir.",
+"ar": "هَذِهِ سَاحَةُ الدَّرْوِيشِ، وَيَأْتِي إِلَيْهَا الزُّوَّارُ مِنْ كُلِّ الْعَالَمِ."
+},
+{
+"k": "Zeynep",
+"t": "İçeri girdiğimizde müzenin içinde neler göreceğiz?",
+"ar": "مَاذَا نُشَاهِدُ دَاخِلَ الْمَتْحَفِ عِنْدَمَا نَدْخُلُ؟"
+},
+{
+"k": "Salih",
+"t": "Mesnevî'nin nadir el yazmalarını ve eski tarihî eşyaları göreceğiz.",
+"ar": "نُشَاهِدُ مَخْطُوطَاتٍ نَادِرَةً لِلْمَثْنَوِيِّ وَأَدَوَاتٍ تَارِيخِيَّةً قَدِيمَةً."
+},
+{
+"k": "Zeynep",
+"t": "Geleneksel müzik aletleri için de bir bölüm var mı?",
+"ar": "هَلْ يُوجَدُ أَيْضًا قِسْمٌ لِلْآلَاتِ الْمُوسِيقِيَّةِ التَّقْلِيدِيَّةِ؟"
+},
+{
+"k": "Salih",
+"t": "Elbette; ney, rebap ve derviş odaları için özel bir bölüm vardır.",
+"ar": "بِالتَّأْكِيدِ، هُنَاكَ قِسْمٌ خَاصٌّ لِلنَّايِ وَالرَّبَابِ وَغُرَفُ الدَّرَاوِيشِ."
+},
+{
+"k": "Zeynep",
+"t": "Mekân çok sakin; kalbi huzur ve barışla dolduruyor.",
+"ar": "الْمَكَانُ هَادِئٌ جِدًّا وَيَمْلَُأ الْقَلْبَ بِالسَّكِينَةِ وَالسَّلَامِ."
+},
+{
+"k": "Salih",
+"t": "Doğru; Mevlânâ'nın mesajı daima sevgiye ve hoşgörüye çağırır.",
+"ar": "صَحِيحٌ، فَرِسَالَةُ مَوْلَانَا تَدْعُو دَائِمًا إِلَى الْمَحَبَّةِ وَالتَّسَامُحِ."
+},
+{
+"k": "Zeynep",
+"t": "Bu geziden sonra Alâeddin Tepesi'ni de ziyaret edecek miyiz?",
+"ar": "هَلْ نَزُورُ تَلَّ عَلَاءِ الدِّينِ بَعْدَ هَذِهِ الْجَوْلَةِ؟"
+},
+{
+"k": "Salih",
+"t": "Evet, buradan yakındır ve köklü bir Selçuklu camisini barındırır.",
+"ar": "نَعَمْ، هُوَ قَرِيبٌ مِنْ هُنَا وَيَضُمُّ جَامِعًا سَلْجُوقِيًّا عَرِيقًا."
+},
+{
+"k": "Zeynep",
+"t": "Peki öğle yemeğimiz ne olacak? Konya yemek konusunda ne ile meşhurdur?",
+"ar": "وَمَاذَا عَنْ غَدَائِنَا؟ بِمَاذَا تَشْتَهِرُ قُونْيَا فِي الطَّعَامِ؟"
+},
+{
+"k": "Salih",
+"t": "Çarşıda geleneksel etli ekmeği ve sıcak çayı ile meşhurdur.",
+"ar": "تَشْتَهِرُ بِخُبْزِ اللَّحْمِ التَّقْلِيدِيِّ وَالشَّايِ السَّاخِنِ فِي السُّوقِ."
+},
+{
+"k": "Zeynep",
+"t": "Harika! Haydi şimdi müzeye girelim, sonra da yemeğimizi yiyelim.",
+"ar": "رَائِعٌ! هَيَّا نَدْخُلُ الْمَتْحَفَ الْآنَ ثُمَّ نَتَنَاوَلُ الطَّعَامَ."
+}
+]
+}

@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Murat",
+"t": "Günaydın amca, nasılsın?",
+"ar": "صَبَاحُ الْخَيْرِ يَا عَمُّ، كَيْفَ حَالُكَ؟"
+},
+{
+"k": "Fırıncı",
+"t": "Hoş geldin evladım, hayırlı ve neşeli sabahlar.",
+"ar": "أَهْلًا بِكَ يَا بُنَيَّ، صَبَاحُ النُّورِ وَالسُّرُورِ."
+},
+{
+"k": "Murat",
+"t": "Bakü'deki bu eski mahallenin adı nedir?",
+"ar": "مَا اسْمُ هَذَا الْحَيِّ الْقَدِيمِ فِي بَاكُو؟"
+},
+{
+"k": "Fırıncı",
+"t": "Burası Eski Şehir'dir, biz ona İçerişehir deriz.",
+"ar": "هَذِهِ الْمَدِينَةُ الْقَدِيمَةُ، وَنُسَمِّيهَا إِيتْشَرِي شَهِيرْ."
+},
+{
+"k": "Murat",
+"t": "Bu sokakta ekmek kokusu çok lezzetli!",
+"ar": "رَائِحَةُ الْخُبْزِ لَذِيذَةٌ جِدًّا فِي هَذَا الشَّارِعِ!"
+},
+{
+"k": "Fırıncı",
+"t": "Bu taze tandır ekmeğidir, fırından şimdi çıktı.",
+"ar": "هَذَا خُبْزُ التَّنُّورِ الطَّازَجُ، خَرَجَ مِنَ الْفُرْنِ الْآنَ."
+},
+{
+"k": "Murat",
+"t": "Lütfen, iki adet sıcak ekmek istiyorum.",
+"ar": "مِنْ فَضْلِكَ، أُرِيدُ رَغِيفَيْنِ مِنَ الْخُبْزِ السَّاخِنِ."
+},
+{
+"k": "Fırıncı",
+"t": "Buyur oğlum, Türkiye'den gelen bir turist misin?",
+"ar": "تَفَضَّلْ يَا وَلَدِي، هَلْ أَنْتَ سَائِحٌ مِنْ تُرْكِيَا؟"
+},
+{
+"k": "Murat",
+"t": "Evet, Ankara'dan bir öğrenciyim ve Azerbaycan'ı ziyaret ediyorum.",
+"ar": "نَعَمْ، أَنَا طَالِبٌ مِنْ أَنْقَرَةَ وَأَزُورُ أَذَرْبِيجَانَ."
+},
+{
+"k": "Fırıncı",
+"t": "İkinci vatanın Azerbaycan'a hoş geldin!",
+"ar": "مَرْحَبًا بِكَ فِي بَلَدِكَ الثَّانِي أَذَرْبِيجَانَ!"
+},
+{
+"k": "Murat",
+"t": "Çok teşekkür ederim, Azerbaycan halkı cömert ve nazik.",
+"ar": "شُكْرًا جَزِيلًا، الشَّعْبُ الْأَذَرْبِيجَانِيُّ كَرِيمٌ وَلَطِيفٌ."
+},
+{
+"k": "Fırıncı",
+"t": "Bu sabah kahvaltıdan sonra nereye gidiyorsun?",
+"ar": "أَيْنَ تَذْهَبُ بَعْدَ الْفُطُورِ هَذَا الصَّبَاحَ؟"
+},
+{
+"k": "Murat",
+"t": "Meşhur Kız Kulesi'ni ziyaret etmek istiyorum.",
+"ar": "أُرِيدُ أَنْ أَزُورَ بُرْجَ الْعَذْرَاءِ الْمَشْهُورَ."
+},
+{
+"k": "Fırıncı",
+"t": "O çok yakın, dümdüz yürü sonra sağa dön.",
+"ar": "هُوَ قَرِيبٌ جِدًّا، امْشِ مُسْتَقِيمًا ثُمَّ اتَّجِهْ يَمِينًا."
+},
+{
+"k": "Murat",
+"t": "Hazar Denizi'ne de yakın mı?",
+"ar": "هَلْ هُوَ قَرِيبٌ مِنْ بَحْرِ قَزْوِينَ أَيْضًا؟"
+},
+{
+"k": "Fırıncı",
+"t": "Evet, önünde denizi ve büyük parkı göreceksin.",
+"ar": "نَعَمْ، سَتَرَى الْبَحْرَ وَالْحَدِيقَةَ الْكَبِيرَةَ أَمَامَكَ."
+},
+{
+"k": "Murat",
+"t": "Ekmeğin fiyatı ne kadar lütfen?",
+"ar": "كَمْ ثَمَنُ الْخُبْزِ مِنْ فَضْلِكَ؟"
+},
+{
+"k": "Fırıncı",
+"t": "Sadece bir manat, bu da misafir için hediye olsun.",
+"ar": "مَانَاتٌ وَاحِدٌ فَقَطْ، هَذَا هَدِيَّةٌ مِنْ أَجْلِ الضَّيْفِ."
+},
+{
+"k": "Murat",
+"t": "Allah bereket versin amca, görüşmek üzere!",
+"ar": "بَارَكَ اللَّهُ فِيكَ يَا عَمُّ، إِلَى اللِّقَاءِ!"
+},
+{
+"k": "Fırıncı",
+"t": "Güle güle, Bakü'de mutlu bir gezi dilerim!",
+"ar": "مَعَ السَّلَامَةِ، رِحْلَةٌ سَعِيدَةٌ فِي بَاكُو!"
+}
+]
+}

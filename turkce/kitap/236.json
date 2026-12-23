@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Kanat",
+"t": "Merhaba Zeynep, Kırgızistan'ın yüksek Narin yaylalarına hoş geldin.",
+"ar": "مَرْحَبًا يَا زَيْنَبُ، أَهْلًا بِكِ فِي مُرُوجِ نَارِينَ الْمُرْتَفِعَةِ بِقِيرْغِيزِسْتَانَ."
+},
+{
+"k": "Zeynep",
+"t": "Teşekkürler Kanat, bu beyaz çadırlar ve özgür atlar ne kadar güzel!",
+"ar": "شُكْرًا يَا قَانَاتُ، مَا أَجْمَلَ هَذِهِ الْخِيَامَ الْبَيْضَاءَ وَالْخُيُولَ الْحُرَّةَ!"
+},
+{
+"k": "Kanat",
+"t": "Bazı aileler her yıl bu yaz yaylalarına taşınır.",
+"ar": "تَنْتَقِلُ بَعْضُ الْعَائِلَاتِ إِلَى هَذِهِ الْمَرَاعِي الصَّيْفِيَّةِ كُلَّ عَامٍ."
+},
+{
+"k": "Zeynep",
+"t": "Kırgız yurdu nasıl kurulur ve kurulumu ne kadar zaman alır?",
+"ar": "كَيْفَ يُبْنَى الْيُورْتُ الْقِيرْغِيزِيُّ، وَكَمْ وَقْتًا يَحْتَاجُ تَرْكِيبُهُ؟"
+},
+{
+"k": "Kanat",
+"t": "İskeleti ahşaptan yapılır ve yün keçe ile kaplanır; iki saatte kurulur.",
+"ar": "يُصْنَعُ هَيْكَلُهُ مِنَ الْخَشَبِ وَيُغَطَّى بِاللُّبَّادِ الصُّوفِيِّ، وَيُرَكَّبُ فِي سَاعَتَيْنِ."
+},
+{
+"k": "Zeynep",
+"t": "Yurdun tavanının en üstündeki bu ahşap daire nedir?",
+"ar": "مَا هَذِهِ الدَّائِرَةُ الْخَشَبِيَّةُ فِي أَعْلَى سَقْفِ الْيُورْتِ؟"
+},
+{
+"k": "Kanat",
+"t": "O tündüktür; ışığın girmesine ve dumanın çıkmasına izin verir ve ailenin sembolüdür.",
+"ar": "إِنَّهَا تُونْدُوكْ، تَسْمَحُ بِدُخُولِ الضَّوْءِ وَخُرُوجِ الدُّخَانِ، وَهِيَ رَمْزُ الْعَائِلَةِ."
+},
+{
+"k": "Zeynep",
+"t": "Bu şekli biliyorum! Kırgızistan bayrağında da var.",
+"ar": "أَعْرِفُ هَذَا الشَّكْلَ! إِنَّهُ مَوْجُودٌ عَلَى عَلَمِ قِيرْغِيزِسْتَانَ أَيْضًا."
+},
+{
+"k": "Kanat",
+"t": "Aferin, yerdeki renkli yün kilime de şırdak denir.",
+"ar": "أَحْسَنْتِ، الْبِسَاطُ الصُّوفِيُّ الْمُلَوَّنُ عَلَى الْأَرْضِ يُسَمَّى شِيرْدَاكْ."
+},
+{
+"k": "Zeynep",
+"t": "Çok kalın ve sıcak, desenleri de dağlardan ve sudan esinlenmiş.",
+"ar": "إِنَّهُ سَمِيكٌ وَدَافِئٌ جِدًّا، وَنُقُوشُهُ مُسْتَوْحَاةٌ مِنَ الْجِبَالِ وَالْمَاءِ."
+},
+{
+"k": "Kanat",
+"t": "Oturmaya buyur, annem bizim için boorsok ekmeği ve kaymak hazırladı.",
+"ar": "تَفَضَّلِي بِالْجُلُوسِ، أُمِّي أَعَدَّتْ لَنَا خُبْزَ الْبَاوُرْسَاكِ وَالْقَيْمَاقَ."
+},
+{
+"k": "Zeynep",
+"t": "Çay ve dut reçeli ile sıcak boorsok ne kadar lezzetli!",
+"ar": "مَا أَطْيَبَ الْبَاوُرْسَاكِ السَّاخِنَ مَعَ الشَّايِ وَمُرَبَّى التُّوتِ!"
+},
+{
+"k": "Kanat",
+"t": "Akşamları dağ geceleri soğuk olduğu için küçük sobayı yakarız.",
+"ar": "فِي الْمَسَاءِ نُشْعِلُ الْمَوْقِدَ الصَّغِيرَ لَِأنَّ لَيَالِيَ الْجِبَالِ بَارِدَةٌ."
+},
+{
+"k": "Zeynep",
+"t": "Burada yaylalarda güneş enerjisi kullanıyor musunuz?",
+"ar": "هَلْ تَسْتَخْدِمُونَ الطَّاقَةَ الشَّمْسِيَّةَ هُنَا فِي الْمَرَاعِي؟"
+},
+{
+"k": "Kanat",
+"t": "Evet, birçok aile aydınlatma için küçük güneş panelleri koyuyor.",
+"ar": "نَعَمْ، كَثِيرٌ مِنَ الْأُسَرِ تَضَعُ أَلْوَاحًا شَمْسِيَّةً صَغِيرَةً لِلْإِضَاءَةِ."
+},
+{
+"k": "Zeynep",
+"t": "Özgün miras ile modern teknolojinin harika bir birleşimi.",
+"ar": "جَمْعٌ رَائِعٌ بَيْنَ التُّرَاثِ الْأَصِيلِ وَالتِّكْنُولُوجْيَا الْحَدِيثَةِ."
+},
+{
+"k": "Kanat",
+"t": "Güneş batmadan önce ata binmek ister misin?",
+"ar": "هَلْ تُرِيدِينَ رُكُوبَ الْخَيْلِ قَبْلَ غُرُوبِ الشَّمْسِ؟"
+},
+{
+"k": "Zeynep",
+"t": "Elbette, ama yavaşça çünkü binicilikte yeniyim.",
+"ar": "بِالتَّأْكِيدِ، وَلَكِنْ بِبُطْءٍ لَِأنَّنِي مُبْتَدِئَةٌ فِي الْفُرُوسِيَّةِ."
+},
+{
+"k": "Kanat",
+"t": "Endişelenme, bu at sakin ve iyi eğitilmiştir.",
+"ar": "لَا تَقْلَقِي، هَذَا الْحِصَانُ هَادِئٌ وَمُدَرَّبٌ جَيِّدًا."
+},
+{
+"k": "Zeynep",
+"t": "Bu asil cömertlik için sana ve ailene teşekkür ederim.",
+"ar": "شُكْرًا لَكَ وَلِعَائِلَتِكَ عَلَى هَذَا الْكَرَمِ الْأَصِيلِ."
+}
+]
+}

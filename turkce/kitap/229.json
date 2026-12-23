@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Murat",
+"t": "Merhaba Saliha, şu an Kabardino-Balkarya'da Elbruz Dağı yakınındayız.",
+"ar": "أَهْلًا يَا صَالِحَةُ، نَحْنُ الْآنَ فِي قَبَرْدِينُو بَلْقَارِيَا قُرْبَ جَبَلِ أَلْبُرُوزَ."
+},
+{
+"k": "Saliha",
+"t": "Bu Avrupa ve Kafkasya'nın en yüksek dağı, öyle değil mi?",
+"ar": "هَذَا أَعْلَى جَبَلٍ فِي أُورُوبَّا وَالْقَوْقَازِ، أَلَيْسَ كَذَلِكَ؟"
+},
+{
+"k": "Murat",
+"t": "Evet, beyaz karlı zirvesi mavi gökyüzünün altında parlıyor.",
+"ar": "نَعَمْ، قِمَّتُهُ الثَّلْجِيَّةُ الْبَيْضَاءُ تَلْمَعُ تَحْتَ السَّمَاءِ الزَّرْقَاءِ."
+},
+{
+"k": "Saliha",
+"t": "Yukarı istasyona çıkmak için teleferiğe binecek miyiz?",
+"ar": "هَلْ سَنَرْكَبُ التِّلِيفْرِيكَ لِلصُّعُودِ إِلَى الْمَحَطَّةِ الْعُلْيَا؟"
+},
+{
+"k": "Murat",
+"t": "Evet, teleferik güvenli ve bize vadilere harika bir bakış sunuyor.",
+"ar": "نَعَمْ، التِّلِيفْرِيكُ آمِنٌ وَيَمْنَحُنَا إِطْلَالَةً رَائِعَةً عَلَى الْوِدْيَانِ."
+},
+{
+"k": "Saliha",
+"t": "Yukarıda hava soğuk, eldivenlerimi ve yün beremi giyeceğim.",
+"ar": "الْهَوَاءُ فِي الْأَعْلَى بَارِدٌ، سَأَلْبَسُ قُفَّازَيَّ وَقُبَّعَتِي الصُّوفِيَّةَ."
+},
+{
+"k": "Murat",
+"t": "İyi yaptın, indikten sonra güzel bir Balkar köyünü ziyaret edeceğiz.",
+"ar": "أَحْسَنْتِ، وَبَعْدَ النُّزُولِ سَنَزُورُ قَرْيَةً بَلْقَارِيَّةً جَمِيلَةً."
+},
+{
+"k": "Saliha",
+"t": "Bu dağların halkı misafirlikte ne yer?",
+"ar": "مَاذَا يَأْكُلُ أَهْلُ هَذِهِ الْجِبَالِ فِي الضِّيَافَةِ؟"
+},
+{
+"k": "Murat",
+"t": "Hıçın ikram ederler; peynir ve patatesle doldurulmuş ince bir ekmektir.",
+"ar": "يُقَدِّمُونَ خِيتْشِينْ، وَهُوَ خُبْزٌ رَقِيقٌ مَحْشُوٌّ بِالْجُبْنِ وَالْبَطَاطِسِ."
+},
+{
+"k": "Saliha",
+"t": "Yanında ayran mı yoksa çay mı içerler?",
+"ar": "وَهَلْ يَشْرَبُونَ مَعَهُ الْعَيْرَانَ أَمِ الشَّايَ؟"
+},
+{
+"k": "Murat",
+"t": "Taze dağ ayranı ve bitki çayı da içerler.",
+"ar": "يَشْرَبُونَ الْعَيْرَانَ الْجَبَلِيَّ الطَّازَجَ وَشَايَ الْأَعْشَابِ أَيْضًا."
+},
+{
+"k": "Saliha",
+"t": "Gezintiden sonra ılık ballı bitki çayını severim.",
+"ar": "أَنَا أُحِبُّ شَايَ الْأَعْشَابِ بِالْعَسَلِ الدَّافِئِ بَعْدَ التَّجَوُّلِ."
+},
+{
+"k": "Murat",
+"t": "Kafkasya halkı cömertlik ve misafire saygıyla tanınır.",
+"ar": "أَهْلُ الْقَوْقَازِ مَعْرُوفُونَ بِالْكَرَمِ وَاحْتِرَامِ الضَّيْفِ."
+},
+{
+"k": "Saliha",
+"t": "Bu bölgede maden suyu kaynakları var mı?",
+"ar": "هَلْ تُوجَدُ يَنَابِيعُ مِيَاهٍ مَعْدِنِيَّةٍ فِي هَذِهِ الْمِنْطَقَةِ؟"
+},
+{
+"k": "Murat",
+"t": "Evet, doğal Narzan suları buradaki kayalardan çıkıyor.",
+"ar": "نَعَمْ، مِيَاهُ نَارْزَانَ الطَّبِيعِيَّةُ تَخْرُجُ مِنَ الصُّخُورِ هُنَا."
+},
+{
+"k": "Saliha",
+"t": "Yakın kaynakların birinden içmeyi deneyeceğim.",
+"ar": "سَأَجَرِّبُ شُرْبَهَا مِنْ أَحَدِ الْيَنَابِيعِ الْقَرِيبَةِ."
+},
+{
+"k": "Murat",
+"t": "Altımızdaki yeşil çayırlarda otlayan atlara bak.",
+"ar": "انْظُرِي إِلَى الْخُيُولِ تَرْعَى فِي الْمُرُوجِ الْخَضْرَاءِ تَحْتَنَا."
+},
+{
+"k": "Saliha",
+"t": "Kar ve yeşilliği bir araya getiren şaşırtıcı bir doğa tablosu.",
+"ar": "لَوْحَةٌ طَبِيعِيَّةٌ مُدْهِشَةٌ تَجْمَعُ بَيْنَ الثَّلْجِ وَالْخُضْرَةِ."
+},
+{
+"k": "Murat",
+"t": "Haydi kalabalıktan önce teleferik istasyonuna doğru ilerleyelim.",
+"ar": "هَيَّا نَتَقَدَّمْ نَحْوَ مَحَطَّةِ التِّلِيفْرِيكِ قَبْلَ الزِّحَامِ."
+},
+{
+"k": "Saliha",
+"t": "Haydi gidelim Murat, tamamen hazırım.",
+"ar": "هَيَّا بِنَا يَا مُرَادُ، أَنَا جَاهِزَةٌ تَمَامًا."
+}
+]
+}

@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Ahmet",
+"t": "Günaydın, burası Konya treninin peronu mu?",
+"ar": "صَبَاحُ الْخَيْرِ، هَلْ هَذَا رَصِيفُ قِطَارِ قُونْيَا؟"
+},
+{
+"k": "Görevli",
+"t": "Günaydın, evet burası dördüncü peron.",
+"ar": "صَبَاحُ النُّورِ، نَعَمْ هَذَا هُوَ الرَّصِيفُ الرَّابِعُ."
+},
+{
+"k": "Ahmet",
+"t": "Hızlı tren saat kaçta kalkıyor?",
+"ar": "فِي أَيِّ سَاعَةٍ يَنْطَلِقُ الْقِطَارُ السَّرِيعُ؟"
+},
+{
+"k": "Görevli",
+"t": "Tam saat sekiz buçukta kalkıyor.",
+"ar": "يَنْطَلِقُ فِي السَّاعَةِ الثَّامِنَةِ وَالنِّصْفِ تَمَامًا."
+},
+{
+"k": "Ahmet",
+"t": "Yolculuğa kaç dakika kaldı?",
+"ar": "كَمْ دَقِيقَةً بَقِيَتْ عَلَى الرِّحْلَةِ؟"
+},
+{
+"k": "Görevli",
+"t": "Sadece on dakika kaldı, buyurun binin.",
+"ar": "بَقِيَتْ عَشْرُ دَقَائِقَ فَقَطْ، تَفَضَّلْ بِالصُّعُودِ."
+},
+{
+"k": "Ahmet",
+"t": "İşte biletim, üçüncü vagon nerede?",
+"ar": "هَذِهِ تَذْكِرَتِي، أَيْنَ تَقَعُ الْعَرَبَةُ الثَّالِثَةُ؟"
+},
+{
+"k": "Görevli",
+"t": "Üçüncü vagon trenin ön tarafında, kırmızı kapının yanında.",
+"ar": "الْعَرَبَةُ الثَّالِثَةُ فِي مُقَدِّمَةِ الْقِطَارِ، بِجَانِبِ الْبَابِ الْأَحْمَرِ."
+},
+{
+"k": "Ahmet",
+"t": "Teşekkürler, biletteki koltuk numaram kaç?",
+"ar": "شُكْرًا، وَمَا رَقْمُ مَقْعَدِي فِي التَّذْكِرَةِ؟"
+},
+{
+"k": "Görevli",
+"t": "Koltuğunuz on iki numara, pencere kenarında.",
+"ar": "مَقْعَدُكَ رَقْمُ اثْنَيْ عَشَرَ، بِجَانِبِ النَّافِذَةِ."
+},
+{
+"k": "Ahmet",
+"t": "Harika, yolculuk sırasında doğayı izlemeyi severim.",
+"ar": "مُمْتَازٌ، أُحِبُّ النَّظَرَ إِلَى الطَّبِيعَةِ أَثْنَاءَ السَّفَرِ."
+},
+{
+"k": "Görevli",
+"t": "Yanınızda büyük bir bavul var mı?",
+"ar": "هَلْ مَعَكَ حَقِيبَةٌ كَبِيرَةٌ؟"
+},
+{
+"k": "Ahmet",
+"t": "Evet, kahverengi bir bavulum ve küçük bir sırt çantam var.",
+"ar": "نَعَمْ، عِنْدِي حَقِيبَةٌ بُنِّيَّةٌ وَحَقِيبَةُ ظَهْرٍ صَغِيرَةٌ."
+},
+{
+"k": "Görevli",
+"t": "Büyük bavulu girişteki rafa koyun.",
+"ar": "ضَعِ الْحَقِيبَةَ الْكَبِيرَةَ فِي الرَّفِّ عِنْدَ الْمَدْخَلِ."
+},
+{
+"k": "Ahmet",
+"t": "Tamam, Ankara'dan Konya'ya yolculuk ne kadar sürer?",
+"ar": "حَسَنًا، وَكَمْ تَسْتَغْرِقُ الرِّحْلَةُ مِنْ أَنْقَرَةَ إِلَى قُونْيَا؟"
+},
+{
+"k": "Görevli",
+"t": "Yaklaşık iki saat sürer.",
+"ar": "تَسْتَغْرِقُ سَاعَتَيْنِ تَقْرِيبًا."
+},
+{
+"k": "Ahmet",
+"t": "Trenin içinde kafe veya restoran var mı?",
+"ar": "هَلْ يُوجَدُ مَقْهًى أَوْ مَطْعَمٌ دَاخِلَ الْقِطَارِ؟"
+},
+{
+"k": "Görevli",
+"t": "Evet, dördüncü vagonda yiyecekler ve sıcak içecekler var.",
+"ar": "نَعَمْ، فِي الْعَرَبَةِ الرَّابِعَةِ تُوجَدُ مَأْكُولَاتٌ وَمَشْرُوبَاتٌ سَاخِنَةٌ."
+},
+{
+"k": "Ahmet",
+"t": "Yardımınız için çok teşekkür ederim beyefendi.",
+"ar": "شُكْرًا جَزِيلًا عَلَى مُسَاعَدَتِكَ يَا سَيِّدِي."
+},
+{
+"k": "Görevli",
+"t": "Rica ederim, size mutlu ve güvenli bir yolculuk dileriz.",
+"ar": "عَفْوًا، نَتَمَنَّى لَكَ رِحْلَةً سَعِيدَةً وَآمِنَةً."
+}
+]
+}

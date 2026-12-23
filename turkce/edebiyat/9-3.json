@@ -1,0 +1,636 @@
+{
+ "konu": [
+  {
+   "b": "Metin nasıl kurulur?",
+   "i": [
+    {
+     "p": "Bir evin temeli, duvarları ve çatısı vardır; bir metnin de yapı unsurları. Hangi unsurların kullanılacağını metnin türü ve yazma amacı belirler."
+    },
+    {
+     "tablo": [
+      [
+       "Metin türü",
+       "Yapı",
+       "Örnek"
+      ],
+      [
+       "Olaya dayalı edebî metin",
+       "Serim, düğüm, çözüm",
+       "Hikâye, roman"
+      ],
+      [
+       "Şiir",
+       "Dize, birim (beyit, dörtlük, bent)",
+       "Koşma, gazel, serbest şiir"
+      ],
+      [
+       "Öğretici metin",
+       "Giriş, gelişme, sonuç",
+       "Gezi yazısı, makale"
+      ],
+      [
+       "Çok modlu metin",
+       "Söz, görüntü, ses birlikte",
+       "Belgesel, bilgi görseli"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Hikâyenin yapı taşları",
+   "i": [
+    {
+     "liste": [
+      "Olay örgüsü: Olayların neden-sonuç bağıyla sıralanması.",
+      "Şahıs kadrosu: Olayı yaşayan kişiler. Belirgin bir özelliğiyle öne çıkan genel kişiye tip, kendine özgü ve çok yönlü kişiye karakter denir.",
+      "Mekân: Olayın geçtiği yer. Açık (deniz kıyısı) ya da kapalı (oda) olabilir; kişinin ruh hâlini yansıtabilir.",
+      "Zaman: Olayın yaşandığı an, gün, mevsim ya da dönem.",
+      "Anlatıcı ve bakış açısı: Olayı kimin, ne kadar bilerek anlattığı."
+     ]
+    },
+    {
+     "tablo": [
+      [
+       "Bakış açısı",
+       "Anlatıcı ne bilir?",
+       "Örnek"
+      ],
+      [
+       "Kahraman",
+       "Yalnız kendi yaşadığını",
+       "Kapıya koştum, kalbim çarpıyordu."
+      ],
+      [
+       "Gözlemci",
+       "Yalnız gördüğünü, duyduğunu",
+       "Kapıya koştu, bir an durdu."
+      ],
+      [
+       "Hâkim (ilahi)",
+       "Her şeyi, düşünceleri bile",
+       "Kapıya koştu; onu göremeyeceğini biliyordu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Gezi yazısı ve nesnellik",
+   "i": [
+    {
+     "p": "Gezi yazısında gezilen yerin doğası, tarihi ve insanları anlatılır. Kanıtlanabilen bilgiler nesnel, kişisel izlenimler özneldir."
+    },
+    {
+     "tablo": [
+      [
+       "Nesnel",
+       "Öznel"
+      ],
+      [
+       "Köprü beş gözlüdür.",
+       "Köprü insanı büyüleyen bir zarafettedir."
+      ],
+      [
+       "Şehir deniz kıyısındadır.",
+       "Bu şehirde zaman daha yavaş akar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Şiirde ahenk unsurları",
+   "i": [
+    {
+     "liste": [
+      "Ölçü: Dizelerin hece sayısına (hece ölçüsü) veya hecelerin uzunluk-kısalığına (aruz) göre düzenlenmesi.",
+      "Kafiye (uyak): Dize sonlarında anlamca farklı sözcüklerdeki ses benzerliği.",
+      "Redif: Dize sonlarında anlamı ve görevi aynı olan ek ya da sözcüklerin tekrarı.",
+      "Aliterasyon: Aynı ünsüzün tekrarı. Asonans: Aynı ünlünün tekrarı."
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Eski Anadolu Türkçesi",
+   "i": [
+    {
+     "p": "Anadolu'da yaklaşık 13. yüzyıldan 15. yüzyılın sonlarına kadar kullanılan yazı dilidir. Yunus Emre, bu dönemde sade Türkçeyle yazdığı ilahilerle tanınır."
+    }
+   ]
+  }
+ ],
+ "kavram": [
+  [
+   "Olay örgüsü",
+   "Olayların neden-sonuç ilişkisiyle düzenlenmesi."
+  ],
+  [
+   "Şahıs kadrosu",
+   "Metindeki kişilerin tümü."
+  ],
+  [
+   "Bakış açısı",
+   "Anlatıcının olaylara baktığı yer ve bildikleri."
+  ],
+  [
+   "Serim-düğüm-çözüm",
+   "Olaya dayalı metnin başlangıç, merak ve sonuç bölümleri."
+  ],
+  [
+   "Giriş-gelişme-sonuç",
+   "Öğretici metnin bölümleri."
+  ],
+  [
+   "Nesnellik",
+   "Kişisel görüş katmadan, kanıtlanabilir biçimde anlatma."
+  ],
+  [
+   "Öznellik",
+   "Kişisel duygu ve görüşle anlatma."
+  ],
+  [
+   "Bilgi görseli",
+   "Bilgiyi kısa metin, simge ve grafikle anlatan görsel (infografik)."
+  ],
+  [
+   "Redif",
+   "Dize sonunda aynı görev ve anlamdaki tekrar."
+  ]
+ ],
+ "metin": [
+  {
+   "tur": "okuma",
+   "ad": "Taş Köprü",
+   "cins": "Hikâye",
+   "c": [
+    {
+     "t": "Köyün iki yakasını bir taş köprü bağlardı. O kış sel gelince köprünün orta gözü çöktü. Aşağı mahalle yukarıya, yukarı mahalle aşağıya küsmüştü zaten; bir otlak yüzünden üç yıldır kimse konuşmuyordu."
+    },
+    {
+     "t": "Muhtar, “Yaptırırız.” dedi ama para yoktu. Bahar geldi, okul açıldı. Öğretmen Nesrin bir sabah sınıfta yalnızca on çocuk saydı. Ötekiler suyun öbür yanındaydı."
+    },
+    {
+     "t": "Ertesi gün derenin iki kıyısında tuhaf bir manzara vardı. Bu yakada on, öbür yakada dokuz çocuk ellerinde taşlarla dizilmişti. Suya taş atıyorlardı; oyun değildi bu. Her taş, bir öncekinin yanına düşsün istiyorlardı."
+    },
+    {
+     "t": "Önce Demirci Yakup geldi, kollarını sıvadı. Karşı kıyıda üç yıldır selam vermediği Hasan belirdi. Bir süre bakıştılar."
+    },
+    {
+     "t": "— O taş oraya oturmaz, diye seslendi Hasan."
+    },
+    {
+     "t": "— Nereye oturur peki, dedi Yakup."
+    },
+    {
+     "t": "Üç yıl sonra ilk konuşmaları bu oldu."
+    },
+    {
+     "t": "Köprü yirmi günde bitti. Orta gözün üstündeki taşlardan birine çocuklar on dokuz küçük çizgi kazıdı. Soranlara kimse bir şey anlatmaz; yalnızca derler ki köprü o gün yıkılmamış, yapılmıştı."
+    }
+   ],
+   "tahlil": [
+    [
+     "Olay örgüsü",
+     "Köprünün çökmesi → çocukların okula gelememesi → çocukların taş dizmeye başlaması → küslerin yardıma gelmesi → köprünün onarılması ve barış."
+    ],
+    [
+     "Şahıs kadrosu",
+     "Öğretmen Nesrin, çocuklar, Demirci Yakup, Hasan, muhtar."
+    ],
+    [
+     "Mekân",
+     "Derenin ikiye böldüğü bir köy; bölünmüş mekân, bölünmüş insanları yansıtır."
+    ],
+    [
+     "Zaman",
+     "Kıştan bahara; onarım yirmi gün sürer."
+    ],
+    [
+     "Bakış açısı",
+     "Gözlemci anlatıma yakındır; kişilerin düşünceleri değil, sözleri ve davranışları verilir."
+    ],
+    [
+     "Tema",
+     "Barış ve iş birliği."
+    ],
+    [
+     "Sembol",
+     "Köprü, insanlar arasındaki bağı simgeler."
+    ],
+    [
+     "Örtük ileti",
+     "“Köprü o gün yıkılmamış, yapılmıştı.” sözü asıl kurulanın dostluk olduğunu sezdirir."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "Suyun Kıyısında Bir Şehir: Amasya",
+   "cins": "Gezi yazısı",
+   "c": [
+    {
+     "t": "Amasya'ya sabah erken varmanızı öneririm. Yeşilırmak'ın üzerinden kalkan sis, Yalıboyu evlerini birer birer ortaya çıkarır; sanki biri perdeyi yavaş yavaş açıyordur."
+    },
+    {
+     "t": "Şehir, iki yanında yükselen kayalıkların arasında kurulmuş. Yukarı baktığınızda kayaya oyulmuş kral mezarlarını görürsünüz. Bunlar Pontus krallarından kalma, iki bin yılı aşkın bir geçmişe sahip anıtlar. Osmanlı döneminde şehzadeler burada yetişmiş; bu yüzden Amasya'ya “Şehzadeler Şehri” de denir. 1919 yılının haziran ayında yayımlanan Amasya Genelgesi ise Millî Mücadele'nin dönüm noktalarından biridir."
+    },
+    {
+     "t": "Öğleden sonra ırmak kıyısında oturdum. Yanımdaki masada yaşlı bir amca elmasını soyuyor, kabuğunu hiç koparmadan uzatıyordu. “Misket elması bu,” dedi, bir dilimini bana verirken. “Başka yerde bunun tadı olmaz.” Doğru muydu, bilmiyorum. Ama o gün, o ırmağın kıyısında, gerçekten başka hiçbir elma onun kadar güzel değildi."
+    }
+   ],
+   "tahlil": [
+    [
+     "Yapı",
+     "Giriş: şehre varış. Gelişme: doğa, tarih ve insanlar. Sonuç: yazarın izlenimi."
+    ],
+    [
+     "Nesnel bilgiler",
+     "Yeşilırmak, kaya mezarları, şehzadeler, 1919 Amasya Genelgesi."
+    ],
+    [
+     "Öznel ifadeler",
+     "“Sanki biri perdeyi açıyordur”, “hiçbir elma onun kadar güzel değildi.”"
+    ],
+    [
+     "Anlatım biçimleri",
+     "Betimleme, açıklama ve kısa bir öyküleme."
+    ],
+    [
+     "Kültürel farkındalık",
+     "Şehrin tarihî evleri, misafirperverliği ve misket elması tanıtılır."
+    ],
+    [
+     "Örtük ileti",
+     "Bir yeri unutulmaz yapan yalnızca eserleri değil, insanlarıdır."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "Bana Seni Gerek Seni (ilk iki dörtlük) – Yunus Emre",
+   "cins": "Ara metin: Şiir",
+   "c": [
+    {
+     "t": "Aşkın aldı benden beni"
+    },
+    {
+     "t": "Bana seni gerek seni"
+    },
+    {
+     "t": "Ben yanarım dün ü günü"
+    },
+    {
+     "t": "Bana seni gerek seni"
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Ne varlığa sevinirim"
+    },
+    {
+     "t": "Ne yokluğa yerinirim"
+    },
+    {
+     "t": "Aşkın ile avunurum"
+    },
+    {
+     "t": "Bana seni gerek seni"
+    }
+   ],
+   "tahlil": [
+    [
+     "Dönem",
+     "Eski Anadolu Türkçesi; 13. yüzyılın ikinci yarısı ile 14. yüzyılın başı."
+    ],
+    [
+     "Tür",
+     "İlahi (tasavvufi halk şiiri)."
+    ],
+    [
+     "Tema",
+     "Allah aşkı."
+    ],
+    [
+     "Yapı",
+     "Birimi dörtlüktür. 4+4=8'li hece ölçüsüyle söylenmiştir."
+    ],
+    [
+     "Ahenk",
+     "“Bana seni gerek seni” dizesi nakarat gibi yinelenir. “Sevinirim / yerinirim / avunurum” sözlerinde ses benzerliği vardır."
+    ],
+    [
+     "Kelime",
+     "dün ü günü: gece gündüz · yerinmek: üzülmek · avunmak: teselli bulmak"
+    ]
+   ],
+   "siir": true
+  },
+  {
+   "tur": "dinleme",
+   "ad": "İlmek İlmek Anadolu",
+   "cins": "Belgesel",
+   "c": [
+    {
+     "k": "Anlatıcı",
+     "t": "Bir halıya bakın. Gördüğünüz yalnızca renk ve desen değildir. O, konuşmadan anlatılmış bir hikâyedir."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Anadolu'da dokuma kültürü yüzyıllar öncesine uzanır. Yün kırkılır, yıkanır, taranır, eğrilir. Ceviz kabuğundan kahverengi, kök boya bitkisinden kırmızı elde edilir."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Sonra sıra desene gelir. Eli belinde motifi anneliği ve bereketi, koçboynuzu gücü ve kahramanlığı anlatır. Kurt izi ise korunma isteğini gösterir."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Isparta'dan Uşak'a, Kars'tan Milas'a her yörenin ilmeği, rengi, deseni başkadır. Türk halılarında yaygın olan çift düğüme Gördes düğümü denir; adını Manisa'nın Gördes ilçesinden alır."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Bir genç kız, söyleyemediğini ilmeğe söyler. Bir anne, duasını desene işler. Bugün müzelerde duran o halılar susmaz. Yeter ki okumayı bilelim."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Anadolu dokuma kültürü ve motiflerin anlamı."
+    ],
+    [
+     "Ana düşünce",
+     "Halılar, Anadolu insanının duygularını taşıyan kültürel birer metindir."
+    ],
+    [
+     "Yapı",
+     "Giriş: halının hikâye oluşu. Gelişme: yapım, motifler, yöreler. Sonuç: okumaya çağrı."
+    ],
+    [
+     "Nesnel bilgi",
+     "Boyaların kaynağı, Gördes düğümü, yöre adları."
+    ],
+    [
+     "Öznel anlatım",
+     "“O halılar susmaz.”"
+    ],
+    [
+     "Hikâyeyle ilişki",
+     "“Taş Köprü”deki on dokuz çizgi gibi motifler de söylenmeyeni işaretle anlatır."
+    ]
+   ]
+  }
+ ],
+ "esle": [
+  [
+   "Kahraman anlatıcı",
+   "“Kapıya koştum.”"
+  ],
+  [
+   "Hâkim anlatıcı",
+   "Kişilerin düşüncelerini bilir"
+  ],
+  [
+   "Redif",
+   "Aynı görevdeki ek veya sözcüğün tekrarı"
+  ],
+  [
+   "Aliterasyon",
+   "Aynı ünsüzün tekrarı"
+  ],
+  [
+   "Koçboynuzu motifi",
+   "Güç ve kahramanlık"
+  ],
+  [
+   "Yunus Emre",
+   "İlahi"
+  ]
+ ],
+ "bosluk": [
+  {
+   "s": "Hikâyenin merak uyandıran bölümüne ___ denir.",
+   "c": [
+    "düğüm",
+    "serim",
+    "dekor"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Kanıtlanabilen, kişiden kişiye değişmeyen yargılara ___ yargı denir.",
+   "c": [
+    "nesnel",
+    "öznel",
+    "örtük"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Dize sonlarında anlamca farklı sözcüklerdeki ses benzerliğine ___ denir.",
+   "c": [
+    "kafiye",
+    "redif",
+    "ölçü"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Kendine özgü, çok yönlü kişiye ___ denir.",
+   "c": [
+    "karakter",
+    "tip",
+    "figüran"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Öğretici metinler giriş, gelişme ve ___ bölümlerinden oluşur.",
+   "c": [
+    "sonuç",
+    "düğüm",
+    "bent"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Bilgiyi simge ve grafikle anlatan görsele bilgi ___ denir.",
+   "c": [
+    "görseli",
+    "romanı",
+    "ölçüsü"
+   ],
+   "d": 0
+  }
+ ],
+ "dogruYanlis": [
+  {
+   "s": "“Köprü beş gözlüdür.” cümlesi nesneldir.",
+   "d": true,
+   "a": "Sayılarak doğrulanabilir."
+  },
+  {
+   "s": "Gözlemci anlatıcı kişilerin düşüncelerini bilir.",
+   "d": false,
+   "a": "Bunu hâkim anlatıcı bilir."
+  },
+  {
+   "s": "Yunus Emre şiirlerini ağır ve süslü bir dille yazmıştır.",
+   "d": false,
+   "a": "Sade Türkçesiyle tanınır."
+  },
+  {
+   "s": "“Taş Köprü” hikâyesinde mekân, kişiler arasındaki kopukluğu yansıtır.",
+   "d": true,
+   "a": "Dere köyü, küslük de insanları ikiye böler."
+  },
+  {
+   "s": "Redif ile kafiye aynı şeydir.",
+   "d": false,
+   "a": "Redif aynı görevdeki tekrardır; kafiye farklı sözcüklerdeki ses benzerliğidir."
+  },
+  {
+   "s": "Belgesel çok modlu bir metindir.",
+   "d": true,
+   "a": "Söz, görüntü ve ses birlikte kullanılır."
+  }
+ ],
+ "test": [
+  {
+   "s": "“Merdivenleri çıktı, kapıda bekledi, zile bastı.” cümlesinin anlatıcısı için hangisi söylenebilir?",
+   "c": [
+    "Gözlemci bakış açısı kullanılmıştır.",
+    "Kahraman anlatıcı vardır.",
+    "Hâkim bakış açısı kesindir.",
+    "Anlatıcı kişinin geleceğini bilmektedir.",
+    "Anlatıcı ikinci kişidir."
+   ],
+   "d": 0,
+   "a": "Yalnızca dışarıdan görülen davranışlar aktarılmıştır."
+  },
+  {
+   "s": "“Taş Köprü” hikâyesinde düğümü oluşturan gelişme hangisidir?",
+   "c": [
+    "Köprünün çökmesiyle çocukların okula gelememesi",
+    "Çizgilerin taşa kazınması",
+    "Köprünün yirmi günde bitmesi",
+    "Demircinin mesleği",
+    "Köyün adı"
+   ],
+   "d": 0,
+   "a": "Merak unsuru bu sorunla başlar ve onarımla çözülür."
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisi özneldir?",
+   "c": [
+    "Amasya, insanın içini huzurla dolduran bir şehirdir.",
+    "Yeşilırmak şehrin içinden geçer.",
+    "Genelge 1919'da yayımlanmıştır.",
+    "Kral mezarları kayaya oyulmuştur.",
+    "Şehirde Yalıboyu evleri vardır."
+   ],
+   "d": 0,
+   "a": "“Huzurla dolduran” kişisel bir değerlendirmedir."
+  },
+  {
+   "s": "“Bana seni gerek seni” dizesinin her dörtlükte yinelenmesi şiire en çok ne kazandırır?",
+   "c": [
+    "Ahenk ve vurgu",
+    "Olay örgüsü",
+    "Nesnellik",
+    "Mekân",
+    "Diyalog"
+   ],
+   "d": 0,
+   "a": "Yinelenen dize hem ritim sağlar hem temayı güçlendirir."
+  },
+  {
+   "s": "Yunus Emre'nin dizelerinde “Ben yanarım dün ü günü” sözündeki “dün” hangi anlamdadır?",
+   "c": [
+    "Gece",
+    "Bir önceki gün",
+    "Yıl",
+    "Gündüz",
+    "Sabah"
+   ],
+   "d": 0,
+   "a": "Eski Anadolu Türkçesinde “dün” gece demektir; “dün ü günü” gece gündüz anlamına gelir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi öğretici metinlerin yapısıyla ilgilidir?",
+   "c": [
+    "Giriş, gelişme, sonuç",
+    "Serim, düğüm, çözüm",
+    "Beyit, bent",
+    "Perde, sahne",
+    "Nakarat, dörtlük"
+   ],
+   "d": 0,
+   "a": "Öğretici metinler düşüncenin gelişimine göre bölümlenir."
+  },
+  {
+   "s": "“İlmek İlmek Anadolu” metnine göre motiflerin işlevi nedir?",
+   "c": [
+    "Duygu ve dilekleri işaretlerle anlatmak",
+    "Halının fiyatını belirlemek",
+    "Dokuma hızını artırmak",
+    "Yünü korumak",
+    "Yalnızca boşluk doldurmak"
+   ],
+   "d": 0,
+   "a": "Motifler anneliği, gücü, korunma isteğini anlatır."
+  },
+  {
+   "s": "Bir hikâyede cimriliğiyle öne çıkan ve benzerlerini temsil eden kişiye ne denir?",
+   "c": [
+    "Tip",
+    "Karakter",
+    "Anlatıcı",
+    "Yazar",
+    "Figür sanatı"
+   ],
+   "d": 0,
+   "a": "Tip, belirgin bir özelliği temsil eden genel kişidir."
+  }
+ ],
+ "acik": [
+  {
+   "s": "“Taş Köprü” hikâyesinin yapı unsurlarını yazıp mekânın anlama katkısını açıklayın.",
+   "o": "Olay, kişiler, mekân, zaman ve anlatıcı sıralanır. Derenin köyü ikiye bölmesi küslüğü görünür kılar; köprünün onarılması barışı simgeler. Böylece mekân yalnızca dekor değil, anlamın parçasıdır.",
+   "z": [
+    "Bütün yapı unsurlarını yazdım.",
+    "Mekân ile tema arasında ilişki kurdum.",
+    "Metinden kanıt gösterdim."
+   ]
+  },
+  {
+   "s": "Hikâyenin dördüncü bölümünü Demirci Yakup'un ağzından yeniden yazın.",
+   "o": "Kahraman bakış açısı kullanılır: “Kollarımı sıvadım. Karşıda Hasan'ı gördüm…” Yakup'un içinden geçenler eklenir ama Hasan'ın düşünceleri bilinemez.",
+   "z": [
+    "Birinci kişi anlatımı kullandım.",
+    "Yakup'un duygularına yer verdim.",
+    "Bakış açısının sınırına uydum."
+   ]
+  },
+  {
+   "s": "Konuşma: “Taş Köprü”deki veya Amasya yazısındaki bir mekânı kendi çevrenizdeki bir mekânla karşılaştırın.",
+   "o": "İki mekân tanıtılır; benzerlik ve farklılıklar en az iki ölçüte göre (görünüş, insan ilişkileri, tarih) anlatılır. Betimleyici sözler kullanılır ve kişisel bir sonuçla bitirilir.",
+   "z": [
+    "En az iki ölçüt kullandım.",
+    "Benzerlik ve farkları belirttim.",
+    "Betimleyici sözler seçtim."
+   ]
+  },
+  {
+   "s": "Yazma: “İlmek İlmek Anadolu” belgeselini bir bilgi görseline dönüştürün.",
+   "o": "Başlık, üç dört kısa bilgi kutusu (yapım aşamaları, boyalar, motifler, yöreler), her kutu için bir simge ve kaynak satırı planlanır. Cümleler kısa tutulur; en önemli bilgi en büyük yazılır.",
+   "z": [
+    "Bilgileri kısalttım.",
+    "Kutuları mantıklı sıraladım.",
+    "Her bilgi için uygun simge seçtim.",
+    "Kaynağı belirttim."
+   ]
+  }
+ ]
+}

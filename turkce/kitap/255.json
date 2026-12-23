@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Nail",
+"t": "Merhaba Kerim, şu an Kazan Üniversitesi Nadir El Yazmaları bölümündeyiz.",
+"ar": "أَهْلًا يَا كَرِيمُ، نَحْنُ الْآنَ فِي قِسْمِ الْمَخْطُوطَاتِ النَّادِرَةِ بِجَامِعَةِ قَازَانَ."
+},
+{
+"k": "Kerim",
+"t": "Eski kitapların kokusu ve bu sayfalardaki zarif Arapça hat yazısı beni büyülüyor.",
+"ar": "تَأْسِرُنِي رَائِحَةُ الْكُتُبِ الْقَدِيمَةِ وَالْخَطُّ الْعَرَبِيُّ الْأَنِيقُ عَلَى هَذِهِ الصَّفَحَاتِ."
+},
+{
+"k": "Nail",
+"t": "Bu kütüphane Arapça, eski Tatarca ve Farsça binlerce el yazmasını barındırıyor.",
+"ar": "تَضُمُّ هَذِهِ الْمَكْتَبَةُ آلافَ الْمَخْطُوطَاتِ بِالْعَرَبِيَّةِ وَالتَّتَارِيَّةِ الْقَدِيمَةِ وَالْفَارِسِيَّةِ."
+},
+{
+"k": "Kerim",
+"t": "Tataristan'daki bütün bu ilim hazineleri nereden toplanmış?",
+"ar": "مِنْ أَيْنَ جُمِعَتْ كُلُّ هَذِهِ الْكُنُوزِ الْعِلْمِيَّةِ فِي تَتَارِسْتَانَ؟"
+},
+{
+"k": "Nail",
+"t": "Bir kısmı eski Tatar medreselerindeydi, bir kısmı ise alim aileleri tarafından bağışlandı.",
+"ar": "بَعْضُهَا كَانَ فِي الْمَدَارِسِ التَّتَارِيَّةِ الْقَدِيمَةِ، وَبَعْضُهَا أُهْدِيَ مِنْ عَائِلَاتِ الْعُلَمَاءِ."
+},
+{
+"k": "Kerim",
+"t": "Tarih, tıp ve fıkıh alanlarında eserler içeriyor mu?",
+"ar": "هَلْ تَحْتَوِي عَلَى مُؤَلَّفَاتٍ فِي التَّارِيخِ وَالطِّبِّ وَالْفِقْهِ؟"
+},
+{
+"k": "Nail",
+"t": "Evet, ayrıca matematik, coğrafya ve klasik edebiyat üzerine nadir risaleler var.",
+"ar": "نَعَمْ، وَفِيهَا رَسَائِلُ نَادِرَةٌ فِي الرِّيَاضِيَّاتِ وَالْجُغْرَافْيَا وَالْأَدَبِ الْكَلَاسِيكِيِّ."
+},
+{
+"k": "Kerim",
+"t": "Uzmanlar kırılgan kağıtları yıpranmaktan nasıl koruyor?",
+"ar": "كَيْفَ يَحْفَظُ الْمُخْتَصُّونَ الْأَوْرَاقَ الْهَشَّةَ مِنَ التَّلَفِ؟"
+},
+{
+"k": "Nail",
+"t": "Sıcaklık ve nem oranını sürekli kontrol ediyoruz ve en değerli nüshaları cam vitrinlere koyuyoruz.",
+"ar": "نُرَاقِبُ دَرَجَةَ الْحَرَارَةِ وَالرُّطُوبَةِ دَائِمًا، وَنَضَعُ النُّسَخَ الْأَثْمَنَ فِي خَزَائِنَ زُجَاجِيَّةٍ."
+},
+{
+"k": "Kerim",
+"t": "Üniversite el yazmalarının restorasyonunu ve dijitalleştirilmesini yapıyor mu?",
+"ar": "وَهَلْ تَقُومُ الْجَامِعَةُ بِتَرْمِيمِ الْمَخْطُوطَاتِ وَرَقْمَنَتِهَا؟"
+},
+{
+"k": "Nail",
+"t": "Elbette; yüksek çözünürlüklü tarama dünya genelindeki araştırmacıların onları okumasını sağlıyor.",
+"ar": "بِالتَّأْكِيدِ، فَالْمَسْحُ الضَّوْئِيُّ عَالِي الدِّقَّةِ يُتِيحُ لِلْبَاحِثِينَ حَوْلَ الْعَالَمِ قِرَاءَتَهَا."
+},
+{
+"k": "Kerim",
+"t": "Bu hem asıl eseri sık temastan koruyor hem de aynı zamanda ilmi yayıyor.",
+"ar": "هَذَا يَحْمِي الْأَصْلَ مِنَ اللَّمْسِ الْمُتَكَرِّرِ وَيَنْشُرُ الْعِلْمَ فِي نَفْسِ الْوَقْتِ."
+},
+{
+"k": "Nail",
+"t": "Kazan alimleri yüzyıllardır Arapçayı büyük bir ustalıkla öğrendiler.",
+"ar": "تَعَلَّمَ عُلَمَاءُ قَازَانَ اللُّغَةَ الْعَرَبِيَّةَ بِإِتْقَانٍ كَبِيرٍ مُنْذُ قُرُونٍ."
+},
+{
+"k": "Kerim",
+"t": "Ve çeşitli bilim dallarında Arapça önemli şerhler ve haşiyeler yazdılar.",
+"ar": "وَقَدْ أَلَّفُوا شُرُوحًا وَحَوَاشِيَ مُهِمَّةً بِاللُّغَةِ الْعَرَبِيَّةِ فِي مُخْتَلِفِ الْعُلُومِ."
+},
+{
+"k": "Nail",
+"t": "El yazmasının başındaki şu altın tezhibe bak, ne kadar ince!",
+"ar": "انْظُرْ إِلَى هَذَا التَّذْهِيبِ الذَّهَبِيِّ فِي بِدَايَةِ الْمَخْطُوطَةِ، كَمْ هُوَ دَقِيقٌ!"
+},
+{
+"k": "Kerim",
+"t": "Doğal renkler yüzlerce yıl sonra bile hala parlak.",
+"ar": "الْأَلْوَانُ الطَّبِيعِيَّةُ مَا زَالَتْ مُشْرِقَةً بَعْدَ مِئَاتِ السِّنِينَ."
+},
+{
+"k": "Nail",
+"t": "Bugün Arapça el yazmalarını kataloglama bölümündeki stajına başlayacaksın.",
+"ar": "سَتَبْدَأُ الْيَوْمَ تَدْرِيبَكَ فِي قِسْمِ فَهْرَسَةِ الْمَخْطُوطَاتِ الْعَرَبِيَّةِ."
+},
+{
+"k": "Kerim",
+"t": "Çok heyecanlıyım, bu fırsattan yararlanmak için elimden gelenin en iyisini yapacağım.",
+"ar": "أَنَا مُتَحَمِّسٌ جِدًّا، سَأَبْذُلُ قُصَارَى جُهْدِي لِلِاسْتِفَادَةِ مِنْ هَذِهِ الْفُرْصَةِ."
+},
+{
+"k": "Nail",
+"t": "Başarılar Kerim, burada akademik araştırmalarını zenginleştirecek çok şey bulacaksın.",
+"ar": "بِالتَّوْفِيقِ يَا كَرِيمُ، سَتَجِدُ هُنَا مَا يَثْرِي أَبْحَاثَكَ الْأَكَادِيمِيَّةَ."
+},
+{
+"k": "Kerim",
+"t": "Güveniniz ve rehberliğiniz için teşekkürler Nail Hocam.",
+"ar": "شُكْرًا يَا أُسْتَاذُ نَائِلُ عَلَى ثِقَتِكَ وَإِرْشَادِكَ."
+}
+]
+}

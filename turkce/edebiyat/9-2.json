@@ -1,0 +1,654 @@
+{
+ "konu": [
+  {
+   "b": "Metni katman katman okumak",
+   "i": [
+    {
+     "p": "Edebî metnin anlamı soğan gibi katmanlıdır. İlk okumada ne olduğunu görürüz, ikinci okumada neden olduğunu, sonra da bize ne söylediğini. Bu katmanlara konu, tema, ana düşünce ve iletiler denir."
+    },
+    {
+     "tablo": [
+      [
+       "Unsur",
+       "Sorusu",
+       "Örnek"
+      ],
+      [
+       "Konu",
+       "Metin neyi anlatıyor?",
+       "Kaybolan bir köpeği arayan çocuk"
+      ],
+      [
+       "Tema",
+       "Hangi temel duygu ya da kavram işleniyor?",
+       "Bağlılık"
+      ],
+      [
+       "Ana düşünce",
+       "Yazar ne söylemek istiyor?",
+       "Sevgi, emek ve sabır ister."
+      ],
+      [
+       "Yardımcı düşünce",
+       "Ana düşünceyi ne destekliyor?",
+       "Arayışta komşular birbirine yardım eder."
+      ],
+      [
+       "Ana duygu",
+       "Şiirde hangi duygu ağır basıyor?",
+       "Özlem, sevinç, hüzün"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Konu ile tema farkı",
+   "i": [
+    {
+     "p": "Konu daha geniş ve somuttur, tema ise konunun özünü oluşturan duygu veya kavramdır. Aynı tema farklı konularla işlenebilir: Özlem teması bir göç hikâyesinde de bir mektupta da bulunabilir."
+    }
+   ]
+  },
+  {
+   "b": "Yazarın tutumu ve yazma amacı",
+   "i": [
+    {
+     "p": "Yazar anlattığına karşı eleştirel, hayranlık duyan, alaycı ya da tarafsız bir tutum takınabilir. Bu tutum kelime seçiminden anlaşılır. Yazma amacı ise bilgi vermek, düşündürmek, eğlendirmek, duygu uyandırmak veya ikna etmek olabilir."
+    }
+   ]
+  },
+  {
+   "b": "Hikâye ve anı karşılaştırması",
+   "i": [
+    {
+     "tablo": [
+      [
+       "Ölçüt",
+       "Hikâye",
+       "Anı"
+      ],
+      [
+       "Gerçeklik",
+       "Kurmaca",
+       "Yaşanmış"
+      ],
+      [
+       "Anlatıcı",
+       "Yazarın kurduğu anlatıcı",
+       "Yazarın kendisi"
+      ],
+      [
+       "Zaman",
+       "Kurgulanmış zaman",
+       "Geçmişte kalan gerçek zaman"
+      ],
+      [
+       "Amaç",
+       "Estetik etki",
+       "Yaşananı paylaşmak, geleceğe bırakmak"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "İstiklal Marşı",
+   "i": [
+    {
+     "p": "İstiklal Marşı'nı Mehmet Âkif Ersoy yazmıştır. Marş, 12 Mart 1921'de Türkiye Büyük Millet Meclisince millî marş olarak kabul edilmiştir. On kıtadan oluşur; ilk dokuz kıta dörder, son kıta beş dizedir. Aruz ölçüsüyle yazılmıştır. Şair, marşı kahraman orduya ithaf etmiş ve şiir kitabı Safahat'a almamıştır; çünkü onu milletin malı saymıştır. Bestesi Osman Zeki Üngör'e aittir."
+    }
+   ]
+  }
+ ],
+ "kavram": [
+  [
+   "Konu",
+   "Metinde ele alınan olay, durum veya düşünce."
+  ],
+  [
+   "Tema",
+   "Metnin özünü oluşturan temel duygu veya kavram."
+  ],
+  [
+   "Ana düşünce",
+   "Yazarın okura iletmek istediği temel yargı."
+  ],
+  [
+   "Yardımcı düşünce",
+   "Ana düşünceyi destekleyen düşünceler."
+  ],
+  [
+   "Ana duygu",
+   "Şiirde ağır basan duygu."
+  ],
+  [
+   "Yazarın tutumu",
+   "Yazarın anlattığı konuya karşı takındığı tavır."
+  ],
+  [
+   "Yazma amacı",
+   "Metnin yazılma nedeni."
+  ],
+  [
+   "Anı",
+   "Yaşanmış olayların sonradan, yaşayanın ağzından anlatıldığı yazı türü."
+  ]
+ ],
+ "metin": [
+  {
+   "tur": "okuma",
+   "ad": "Terazi",
+   "cins": "Hikâye",
+   "c": [
+    {
+     "t": "Bakkal Halil Usta'nın terazisi otuz yıldır aynı yerde dururdu. Pirinçten, iki kefeli, eski bir terazi. Karşı kaldırıma büyük market açılınca çırağı Selim her sabah aynı şeyi söylemeye başladı:"
+    },
+    {
+     "t": "— Usta, şunu dijitalle değiştirelim. Kimse buna inanmıyor artık."
+    },
+    {
+     "t": "Halil Usta gülümser, terazinin kefesini bezle silerdi."
+    },
+    {
+     "t": "Bir gün Selim, müşterinin parasını eksik saydığını fark etti; fazladan on lira kalmıştı elinde. Kadın çoktan sokağın köşesini dönmüştü. Selim parayı kasaya koydu, sesini çıkarmadı."
+    },
+    {
+     "t": "Akşam kapanışta Halil Usta teraziyi önüne çekti. Bir kefeye on liralık bir banknot koydu. Öteki kefe boştu."
+    },
+    {
+     "t": "— Bak, dedi. Kâğıt para tartıda hiç ağır gelmez, değil mi?"
+    },
+    {
+     "t": "Selim'in yüzü kızardı. Usta, boş kefeye parmağının ucuyla hafifçe dokundu; terazi o yana yattı."
+    },
+    {
+     "t": "— Ama bu tarafta uykun var, dedi. O ağır gelir."
+    },
+    {
+     "t": "Selim o gece iyi uyuyamadı. Sabah dükkân açılmadan kadının evini buldu, parayı verdi. Dönünce bezi eline aldı, terazinin kefelerini silmeye başladı."
+    },
+    {
+     "t": "— Usta, dedi. Bunu değiştirmeyelim."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Fazladan kalan parayı saklayan çırağın ustasından ders alması."
+    ],
+    [
+     "Tema",
+     "Dürüstlük."
+    ],
+    [
+     "Ana düşünce",
+     "Haksız kazanç ne kadar küçük olursa olsun insanın vicdanını rahatsız eder."
+    ],
+    [
+     "Yardımcı düşünceler",
+     "Güven yıllar içinde kazanılır. Gerçek usta, utandırmadan öğretir."
+    ],
+    [
+     "Karakter gelişimi",
+     "Selim başta teraziyi modası geçmiş bir eşya sayar; sonunda onu bir değer olarak görür ve siler."
+    ],
+    [
+     "Sembol",
+     "Terazi, adaleti ve vicdanı simgeler."
+    ],
+    [
+     "Açık ileti",
+     "Usta, paranın hafif ama vicdan yükünün ağır olduğunu söyler."
+    ],
+    [
+     "Örtük ileti",
+     "“Bunu değiştirmeyelim.” sözü yalnızca teraziyi değil, dürüstlüğü de korumak istediğini sezdirir."
+    ],
+    [
+     "Yazarın tutumu",
+     "Halil Usta'ya karşı saygılı ve olumlu; Selim'e karşı anlayışlıdır."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "Sınıfın En Kısa Konuşması",
+   "cins": "Anı",
+   "c": [
+    {
+     "t": "Dokuzuncu sınıftaydım. Edebiyat öğretmenimiz herkesin tahtaya çıkıp bir karakteri tanıtmasını istemişti. O hafta sesimin titrediği aklımdan hiç çıkmadı."
+    },
+    {
+     "t": "Sıra bana geldiğinde kâğıdımı evde unuttuğumu fark ettim. Hazırladığım iki sayfalık metinden tek kelime aklımda yoktu. Sınıf bekliyordu. Pencereden okulun bahçesi görünüyordu."
+    },
+    {
+     "t": "“Benim karakterim,” dedim, “çok korkan biri. Ama yine de tahtaya çıkmış.”"
+    },
+    {
+     "t": "Bir sessizlik oldu. Sonra öğretmenim gülümsedi: “Devam et, bu karakteri merak ettim.” Ben de o gün hazırladığım karakteri değil, kendimi anlattım. Üç dakika sürdü. Sınıfın en kısa konuşmasıydı."
+    },
+    {
+     "t": "Yıllar geçti; onlarca topluluğun önünde konuştum. Her seferinde kürsüye çıkarken aynı cümle gelir aklıma. Korkmamak değilmiş mesele, korkarken de çıkabilmekmiş."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Kâğıdını unutan bir öğrencinin ilk konuşma deneyimi."
+    ],
+    [
+     "Ana düşünce",
+     "Cesaret, korkmamak değil, korkuya rağmen harekete geçmektir."
+    ],
+    [
+     "Tür özellikleri",
+     "Birinci kişi anlatımı, yaşanmışlık havası, geçmişin bugünden bakılarak değerlendirilmesi. Metin bu tür için örnek olarak kurgulanmıştır."
+    ],
+    [
+     "Yazma amacı",
+     "Yaşananı paylaşmak ve gençlere cesaret vermek."
+    ],
+    [
+     "Yazarın tutumu",
+     "Kendine karşı içten, hafif alaycı ve hoşgörülü."
+    ],
+    [
+     "Örtük ileti",
+     "İyi bir öğretmen, hatayı fırsata çevirir."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "İstiklal Marşı (ilk iki kıta) – Mehmet Âkif Ersoy",
+   "cins": "Ara metin: Şiir",
+   "c": [
+    {
+     "t": "Korkma, sönmez bu şafaklarda yüzen al sancak;"
+    },
+    {
+     "t": "Sönmeden yurdumun üstünde tüten en son ocak."
+    },
+    {
+     "t": "O benim milletimin yıldızıdır, parlayacak;"
+    },
+    {
+     "t": "O benimdir, o benim milletimindir ancak."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Çatma, kurban olayım, çehreni ey nazlı hilâl!"
+    },
+    {
+     "t": "Kahraman ırkıma bir gül! Ne bu şiddet, bu celâl?"
+    },
+    {
+     "t": "Sana olmaz dökülen kanlarımız sonra helâl..."
+    },
+    {
+     "t": "Hakkıdır, Hakk'a tapan, milletimin istiklâl!"
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Millî Mücadele yıllarında bağımsızlığa duyulan inanç."
+    ],
+    [
+     "Tema",
+     "Vatan, bayrak ve bağımsızlık sevgisi."
+    ],
+    [
+     "Ana duygu",
+     "Umut ve kararlılık."
+    ],
+    [
+     "Sembol",
+     "“Al sancak” ve “hilâl” bayrağı, dolayısıyla bağımsızlığı; “tüten ocak” milletin varlığını simgeler."
+    ],
+    [
+     "Söz sanatı",
+     "İkinci kıtada hilale seslenilmesi nida (seslenme), hilalin kaş çatan biri gibi düşünülmesi kişileştirmedir."
+    ],
+    [
+     "Açık ileti",
+     "Bağımsızlık bu milletin hakkıdır."
+    ],
+    [
+     "Kelime",
+     "şafak: güneş doğmadan önceki aydınlık · çehre: yüz · celâl: öfke, hiddet · istiklâl: bağımsızlık"
+    ]
+   ],
+   "siir": true
+  },
+  {
+   "tur": "dinleme",
+   "ad": "Aradığım",
+   "cins": "Şiir",
+   "c": [
+    {
+     "t": "Bir şey arıyorum, adını bilmiyorum,"
+    },
+    {
+     "t": "Eski ceketimin cebinde değil."
+    },
+    {
+     "t": "Baktım, denizin dibinde de yok,"
+    },
+    {
+     "t": "Haritaların işaret ettiği yerde değil."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Bir türküde duydum sanki sesini,"
+    },
+    {
+     "t": "Bir çocuğun gülüşünde gördüm izini."
+    },
+    {
+     "t": "Uzandım, tutamadım,"
+    },
+    {
+     "t": "Avcumda kaldı yalnız sıcaklığı."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Belki aramakmış aradığım,"
+    },
+    {
+     "t": "Yolmuş, varılacak yer değil."
+    },
+    {
+     "t": "Yürüdükçe çoğalıyor içimde"
+    },
+    {
+     "t": "Bir şey ki eksik ama yok değil."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Ne aradığını tam bilmeyen insanın içsel yolculuğu."
+    ],
+    [
+     "Tema",
+     "Anlam arayışı."
+    ],
+    [
+     "Ana duygu",
+     "Merak ve umut."
+    ],
+    [
+     "Ahenk",
+     "“Değil” sözünün yinelenmesi (redif etkisi) ve “sesini / izini” ses benzerliği şiire ritim kazandırır."
+    ],
+    [
+     "Açık ileti",
+     "Aranan şey bir yerde değil, yolda bulunur."
+    ],
+    [
+     "Örtük ileti",
+     "Hayatın anlamı hazır bulunmaz; insan onu yaşayarak kurar."
+    ]
+   ],
+   "siir": true
+  }
+ ],
+ "esle": [
+  [
+   "Konu",
+   "Metin neyi anlatıyor?"
+  ],
+  [
+   "Tema",
+   "Metnin özündeki duygu veya kavram"
+  ],
+  [
+   "Ana düşünce",
+   "Yazarın iletmek istediği yargı"
+  ],
+  [
+   "Anı",
+   "Yaşanmışı yaşayanın anlatması"
+  ],
+  [
+   "Mehmet Âkif Ersoy",
+   "İstiklal Marşı"
+  ],
+  [
+   "Osman Zeki Üngör",
+   "İstiklal Marşı'nın bestecisi"
+  ]
+ ],
+ "bosluk": [
+  {
+   "s": "Şiirde ağır basan duyguya ana ___ denir.",
+   "c": [
+    "duygu",
+    "olay",
+    "mekân"
+   ],
+   "d": 0
+  },
+  {
+   "s": "İstiklal Marşı 12 Mart ___ tarihinde kabul edilmiştir.",
+   "c": [
+    "1921",
+    "1923",
+    "1919"
+   ],
+   "d": 0
+  },
+  {
+   "s": "İstiklal Marşı ___ kıtadan oluşur.",
+   "c": [
+    "on",
+    "yedi",
+    "dört"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Yaşanmış olayların sonradan anlatıldığı türe ___ denir.",
+   "c": [
+    "anı",
+    "masal",
+    "roman"
+   ],
+   "d": 0
+  },
+  {
+   "s": "“Terazi” hikâyesinin teması ___.",
+   "c": [
+    "dürüstlüktür",
+    "gurbettir",
+    "doğadır"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Ana düşünceyi destekleyen düşüncelere ___ düşünce denir.",
+   "c": [
+    "yardımcı",
+    "örtük",
+    "karşıt"
+   ],
+   "d": 0
+  }
+ ],
+ "dogruYanlis": [
+  {
+   "s": "Aynı tema farklı konularla işlenebilir.",
+   "d": true,
+   "a": "Örneğin özlem teması göç, savaş ya da ayrılık konularıyla işlenebilir."
+  },
+  {
+   "s": "Anı türünde anlatılanlar tümüyle hayal ürünüdür.",
+   "d": false,
+   "a": "Anı, yaşanmış olaylara dayanır."
+  },
+  {
+   "s": "Mehmet Âkif, İstiklal Marşı'nı Safahat'a almamıştır.",
+   "d": true,
+   "a": "Onu milletin malı saymıştır."
+  },
+  {
+   "s": "“Terazi” hikâyesinde Selim karakteri hiç değişmez.",
+   "d": false,
+   "a": "Selim, dürüstlüğün değerini anlayarak değişir."
+  },
+  {
+   "s": "İstiklal Marşı hece ölçüsüyle yazılmıştır.",
+   "d": false,
+   "a": "Aruz ölçüsüyle yazılmıştır."
+  },
+  {
+   "s": "Yazarın tutumu kelime seçiminden anlaşılabilir.",
+   "d": true,
+   "a": "Olumlu, alaycı veya eleştirel sözcükler tutumu ele verir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Bir metnin teması ile ilgili hangisi doğrudur?",
+   "c": [
+    "Metnin özündeki duygu veya kavramdır.",
+    "Metindeki kişi sayısıdır.",
+    "Olayların geçtiği yerdir.",
+    "Metnin ilk cümlesidir.",
+    "Yazarın hayat hikâyesidir."
+   ],
+   "d": 0,
+   "a": "Tema genellikle bir iki kelimeyle söylenebilen temel kavramdır."
+  },
+  {
+   "s": "“Ama bu tarafta uykun var. O ağır gelir.” cümlesindeki “uyku” neyi anlatır?",
+   "c": [
+    "Vicdan rahatlığını",
+    "Yorgunluğu",
+    "Gece mesaisini",
+    "Tembelliği",
+    "Hastalığı"
+   ],
+   "d": 0,
+   "a": "Haksız kazanç insanın huzurunu, dolayısıyla uykusunu kaçırır."
+  },
+  {
+   "s": "“Terazi” hikâyesinde Selim'in son cümlesi neyi gösterir?",
+   "c": [
+    "Dürüstlüğün değerini benimsediğini",
+    "Yeni terazi alacak parası olmadığını",
+    "Markete geçeceğini",
+    "Ustasından korktuğunu",
+    "Teraziyi satacağını"
+   ],
+   "d": 0,
+   "a": "Başta değiştirmek istediği teraziyi artık bir değer olarak görür."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi anıyı hikâyeden ayırır?",
+   "c": [
+    "Yaşanmış olaylara dayanması",
+    "Kişilerinin bulunması",
+    "Bir yerde geçmesi",
+    "Olay içermesi",
+    "Yazılı olması"
+   ],
+   "d": 0,
+   "a": "Hikâye kurmaca, anı gerçektir."
+  },
+  {
+   "s": "İstiklal Marşı ile ilgili aşağıdakilerden hangisi yanlıştır?",
+   "c": [
+    "Sekiz kıtadan oluşur.",
+    "Aruz ölçüsüyle yazılmıştır.",
+    "1921'de kabul edilmiştir.",
+    "Şairi Mehmet Âkif Ersoy'dur.",
+    "Kahraman orduya ithaf edilmiştir."
+   ],
+   "d": 0,
+   "a": "Marş on kıtadır."
+  },
+  {
+   "s": "“Çatma, kurban olayım, çehreni ey nazlı hilâl!” dizesinde şair kime seslenir?",
+   "c": [
+    "Bayraktaki hilale",
+    "Annesine",
+    "Bir askere",
+    "Gökteki yıldıza",
+    "Okura"
+   ],
+   "d": 0,
+   "a": "Hilal, bayrağı ve bağımsızlığı temsil eder; ona insan gibi seslenilir."
+  },
+  {
+   "s": "“Belki aramakmış aradığım, / Yolmuş, varılacak yer değil.” dizelerinin iletisi hangisidir?",
+   "c": [
+    "Değerli olan, arayış sürecinin kendisidir.",
+    "Yolculuk yorucudur.",
+    "Harita kullanmak gerekir.",
+    "İnsan evinden ayrılmamalıdır.",
+    "Aranan şey kesinlikle bulunur."
+   ],
+   "d": 0,
+   "a": "Şair, varılan yerden çok yolun önemli olduğunu söyler."
+  },
+  {
+   "s": "“Yazar bu metni yazarken okuru gıda israfına karşı harekete geçirmek istemiştir.” cümlesi metnin hangi yönünü belirtir?",
+   "c": [
+    "Yazma amacını",
+    "Ahengini",
+    "Mekânını",
+    "Anlatıcısını",
+    "Şahıs kadrosunu"
+   ],
+   "d": 0,
+   "a": "Metnin neden yazıldığı, yazma amacıdır."
+  }
+ ],
+ "acik": [
+  {
+   "s": "“Terazi” hikâyesinin konusunu, temasını ve ana düşüncesini ayrı ayrı yazın.",
+   "o": "Konu: Fazladan kalan parayı saklayan çırağın ustasından ders alması. Tema: Dürüstlük. Ana düşünce: Haksız kazanç küçük de olsa vicdanı rahatsız eder. Üçü arasındaki fark belirtilir.",
+   "z": [
+    "Konuyu olay üzerinden yazdım.",
+    "Temayı bir iki sözcükle belirttim.",
+    "Ana düşünceyi yargı cümlesiyle yazdım."
+   ]
+  },
+  {
+   "s": "“Korkmamak değilmiş mesele, korkarken de çıkabilmekmiş.” cümlesini kendi yaşantınızla ilişkilendirin.",
+   "o": "Cümledeki cesaret tanımı açıklanır. Ardından korktuğunuz hâlde yaptığınız bir iş kısaca anlatılır ve size ne öğrettiği yazılır.",
+   "z": [
+    "Cümleyi kendi sözlerimle açıkladım.",
+    "Yaşantımdan örnek verdim.",
+    "Çıkardığım sonucu yazdım."
+   ]
+  },
+  {
+   "s": "Konuşma: “Terazi” hikâyesinden Selim ya da Halil Usta'yı tanıtan bir sunum hazırlayın.",
+   "o": "Kişinin işi, yaşı ve dış görünüşüyle ilgili çıkarımlar; davranışlarından anlaşılan kişilik özellikleri; hikâyedeki değişimi ve sizin yorumunuz sırayla verilir. Her özellik metinden bir davranışla desteklenir.",
+   "z": [
+    "Özellikleri metinden kanıtladım.",
+    "Değişimi anlattım.",
+    "Süreye uydum."
+   ]
+  },
+  {
+   "s": "Yazma: “Aramak” temalı, en az iki bentlik bir şiir yazın.",
+   "o": "Önce ana duygu belirlenir (merak, özlem, umut). En az bir imge ve bir ses tekrarı kullanılır. Tema doğrudan söylenmez, sezdirilir.",
+   "z": [
+    "Ana duygu belli.",
+    "En az bir özgün imge kullandım.",
+    "Ses tekrarıyla ahenk sağladım."
+   ]
+  }
+ ]
+}

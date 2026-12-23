@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Zeynep",
+"t": "Günaydın Hakan, bugün erken uyandın mı?",
+"ar": "صَبَاحُ الْخَيْرِ يَا هَاقَانُ، هَلِ اسْتَيْقَظْتَ مُبَكِّرًا الْيَوْمَ؟"
+},
+{
+"k": "Hakan",
+"t": "Günaydın Zeynep, evet saat beşte uyandım.",
+"ar": "صَبَاحُ النُّورِ يَا زَيْنَبُ، نَعَمِ اسْتَيْقَظْتُ فِي السَّاعَةِ الْخَامِسَةِ."
+},
+{
+"k": "Zeynep",
+"t": "Bu sabah hava biraz soğuk, öyle değil mi?",
+"ar": "الْجَوُّ بَارِدٌ قَلِيلًا فِي هَذَا الصَّبَاحِ، أَلَيْسَ كَذَلِكَ؟"
+},
+{
+"k": "Hakan",
+"t": "Evet, ama yanımda sıcak bir palto ve sıcak çay var.",
+"ar": "بَلَى، وَلَكِنْ مَعِي مِعْطَفٌ دَافِئٌ وَشَايٌ سَاخِنٌ."
+},
+{
+"k": "Zeynep",
+"t": "Gökyüzüne bak! Renkli balonlar yavaşça yükseliyor.",
+"ar": "انْظُرْ إِلَى السَّمَاءِ! الْمَنَاطِيدُ الْمُلَوَّنَةُ تَرْتَفِعُ بِبُطْءٍ."
+},
+{
+"k": "Hakan",
+"t": "Bu ilginç kayaların üzerindeki manzara ne kadar güzel!",
+"ar": "مَا أَجْمَلَ هَذَا الْمَنْظَرَ فَوْقَ الصُّخُورِ الْعَجِيبَةِ!"
+},
+{
+"k": "Zeynep",
+"t": "Daha önce Kapadokya'da balona bindin mi?",
+"ar": "هَلْ رَكِبْتَ الْمِنْطَادَ مِنْ قَبْلُ فِي كَبَادُوكْيَا؟"
+},
+{
+"k": "Hakan",
+"t": "Hayır, bu ilk seferim ve çok heyecanlıyım.",
+"ar": "لَا، هَذِهِ هِيَ الْمَرَّةُ الْأُولَى، وَأَنَا مُتَحَمِّسٌ جِدًّا."
+},
+{
+"k": "Zeynep",
+"t": "Ben geçen yaz bindim ve yolculuk harikaydı.",
+"ar": "أَنَا رَكِبْتُهُ فِي الصَّيْفِ الْمَاضِي، وَكَانَتِ الرِّحْلَةُ رَائِعَةً."
+},
+{
+"k": "Hakan",
+"t": "Yolculuk havada kaç dakika sürüyor?",
+"ar": "كَمْ دَقِيقَةً تَسْتَمِرُّ الرِّحْلَةُ فِي الْهَوَاءِ؟"
+},
+{
+"k": "Zeynep",
+"t": "Vadi üzerinde yaklaşık bir saat sürüyor.",
+"ar": "تَسْتَمِرُّ نَحْوَ سَاعَةٍ كَامِلَةٍ فَوْقَ الْوَادِي."
+},
+{
+"k": "Hakan",
+"t": "Güneş doğmadan önce hatıra fotoğrafları çekelim mi?",
+"ar": "هَلْ نَلْتَقِطُ صُوَرًا تَذْكَارِيَّةً قَبْلَ شُرُوقِ الشَّمْسِ؟"
+},
+{
+"k": "Zeynep",
+"t": "Elbette, güneş şimdi uzak dağların arkasından görünüyor.",
+"ar": "بِالتَّأْكِيدِ، الشَّمْسُ تَظْهَرُ الْآنَ خَلْفَ الْجِبَالِ الْبَعِيدَةِ."
+},
+{
+"k": "Hakan",
+"t": "Altın ışık bütün vadiyi güzellikle renklendiriyor.",
+"ar": "الضَّوْءُ الذَّهَبِيُّ يُلَوِّنُ الْوَادِيَ كُلَّهُ بِالْجَمَالِ."
+},
+{
+"k": "Zeynep",
+"t": "Kahvaltıdan sonra yer altı şehrini ziyaret edecek miyiz?",
+"ar": "هَلْ سَنَزُورُ الْمَدِينَةَ تَحْتَ الْأَرْضِ بَعْدَ الْفَطُورِ؟"
+},
+{
+"k": "Hakan",
+"t": "Evet, çok eski ve derin bir şehir olduğunu okudum.",
+"ar": "نَعَمْ، لَقَدْ قَرَأْتُ أَنَّهَا مَدِينَةٌ قَدِيمَةٌ وَعَمِيقَةٌ جِدًّا."
+},
+{
+"k": "Zeynep",
+"t": "Ondan sonra Avanos'tan biraz geleneksel çömlek alırız.",
+"ar": "وَبَعْدَ ذَلِكَ نَشْتَرِي بَعْضَ الْفَخَّارِ التَّقْلِيدِيِّ مِنْ أَفَانُوسَ."
+},
+{
+"k": "Hakan",
+"t": "Mükemmel bir fikir, ailem için küçük bir hediye istiyorum.",
+"ar": "فِكْرَةٌ مُمْتَازَةٌ، أُرِيدُ هَدِيَّةً صَغِيرَةً لُِأسْرَتِي."
+},
+{
+"k": "Zeynep",
+"t": "Haydi yakındaki terasta sıcak kahvaltı yapalım.",
+"ar": "هَيَّا نَتَنَاوَلِ الْفَطُورَ السَّاخِنَ فِي الشُّرْفَةِ الْقَرِيبَةِ."
+},
+{
+"k": "Hakan",
+"t": "Haydi gidelim, bu sabah asla unutulmaz.",
+"ar": "هَيَّا بِنَا، هَذَا الصَّبَاحُ لَا يُنْسَى أَبَدًا."
+}
+]
+}

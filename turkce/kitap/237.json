@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Murat",
+"t": "Selamün aleyküm Devlet Bey, at çiftliğini ziyaret ettiğimiz için mutluyuz.",
+"ar": "السَّلَامُ عَلَيْكُمْ يَا سَيِّدَ دَوْلَتُ، نَحْنُ سُعَدَاءُ بِزِيَارَةِ مَزْرَعَةِ الْخُيُولِ."
+},
+{
+"k": "Devlet",
+"t": "Ve aleyküm selam, Ahal Teke atlarının anayurduna hoş geldiniz Murat ve Merve.",
+"ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا بِكُمَا يَا مُرَادُ وَمَرْوَةُ فِي مَوْطِنِ خُيُولِ أَخَالْ تِيكِي."
+},
+{
+"k": "Merve",
+"t": "Bu altın at ne kadar güzel! Derisi güneşin altında metal gibi parlıyor.",
+"ar": "مَا أَجْمَلَ هَذَا الْحِصَانَ الذَّهَبِيَّ! جِلْدُهُ يَلْمَعُ كَالْمَعْدِنِ تَحْتَ الشَّمْسِ."
+},
+{
+"k": "Devlet",
+"t": "Evet, bu ırk bu eşsiz altın rengiyle ve yüksek hızıyla meşhurdur.",
+"ar": "نَعَمْ، هَذِهِ السُّلَالَةُ مَشْهُورَةٌ بِهَذَا اللَّوْنِ الذَّهَبِيِّ الْفَرِيدِ وَالسُّرْعَةِ الْعَالِيَةِ."
+},
+{
+"k": "Murat",
+"t": "Ahal Teke adı nereden gelmiş?",
+"ar": "مِنْ أَيْنَ جَاءَ اسْمُ أَخَالْ تِيكِي؟"
+},
+{
+"k": "Devlet",
+"t": "Onu eskiden beri yetiştiren Ahal vahasına ve Teke Türkmen boyuna nispetle.",
+"ar": "نِسْبَةً إِلَى وَاحَةِ أَخَالَ وَقَبِيلَةِ تِيكِي التُّرْكْمَانِيَّةِ الَّتِي رَبَّتْهَا مُنْذُ الْقِدَمِ."
+},
+{
+"k": "Merve",
+"t": "Bu atların huyunu diğerlerinden ayıran nedir?",
+"ar": "مَا الَّذِي يُمَيِّزُ طِبَاعَ هَذِهِ الْخُيُولِ عَنْ غَيْرِهَا؟"
+},
+{
+"k": "Devlet",
+"t": "Çok zekidirler, sahibine sadıktırlar ve çöl sıcaklığına dayanırlar.",
+"ar": "إِنَّهَا ذَكِيَّةٌ جِدًّا وَمُخْلِصَةٌ لِصَاحِبِهَا وَتَتَحَمَّلُ حَرَارَةَ الصَّحْرَاءِ."
+},
+{
+"k": "Murat",
+"t": "Türkmenlerin atı tarihlerinin ve kültürlerinin bir parçası saydığını duydum.",
+"ar": "سَمِعْتُ أَنَّ التُّرْكْمَانَ يَعْتَبِرُونَ الْحِصَانَ جُزْءًا مِنْ تَارِيخِهِمْ وَثَقَافَتِهِمْ."
+},
+{
+"k": "Devlet",
+"t": "Doğru, Ahal Teke atının resmi Türkmenistan devlet armasını süslemektedir.",
+"ar": "صَحِيحٌ، صُورَةُ حِصَانِ أَخَالْ تِيكِي تَزِينُ شِعَارَ الدَّوْلَةِ التُّرْكْمَانِيَّةِ."
+},
+{
+"k": "Merve",
+"t": "Atların beslenmesi ve günlük eğitimiyle nasıl ilgileniyorsunuz?",
+"ar": "كَيْفَ تَعْتَنُونَ بِتَغْذِيَةِ الْخُيُولِ وَتَدْرِيبِهَا كُلَّ يَوْمٍ؟"
+},
+{
+"k": "Devlet",
+"t": "Onlara temiz arpa, havuç ve yonca veririz; sabah erkenden eğitiriz.",
+"ar": "نُقَدِّمُ لَهَا الشَّعِيرَ النَّقِيَّ وَالْجَزَرَ وَالْبِرْسِيمَ، وَنُدَرِّبُهَا فِي الصَّبَاحِ الْبَاكِرِ."
+},
+{
+"k": "Murat",
+"t": "Türkmenistan'da atlar için yıllık bir festival düzenleniyor mu?",
+"ar": "هَلْ يُقَامُ مَهْرَجَانٌ سَنَوِيٌّ لِلْخُيُولِ فِي تُرْكْمَانِسْتَانَ؟"
+},
+{
+"k": "Devlet",
+"t": "Evet, nisan ayında büyük yarışlarla Türkmen Atı Günü'nü kutlarız.",
+"ar": "نَعَمْ، فِي شَهْرِ أَبْرِيلَ نَحْتَفِلُ بِيَوْمِ الْحِصَانِ التُّرْكْمَانِيِّ بِسِبَاقَاتٍ كَبِيرَةٍ."
+},
+{
+"k": "Merve",
+"t": "Bu küçük taya bir parça havuç verebilir miyim?",
+"ar": "هَلْ يُمْكِنُنِي إِطْعَامُ هَذَا الْمُهْرِ الصَّغِيرِ قِطْعَةَ جَزَرٍ؟"
+},
+{
+"k": "Devlet",
+"t": "Buyur, o naziktir ve misafirleri çok sever.",
+"ar": "تَفَضَّلِي، هُوَ لَطِيفٌ وَيُحِبُّ الضُّيُوفَ كَثِيرًا."
+},
+{
+"k": "Murat",
+"t": "Bak Merve, boynunun zarafetine ve kendinden emin gözlerine.",
+"ar": "انْظُرِي يَا مَرْوَةُ إِلَى رَشَاقَةِ عُنُقِهِ وَعَيْنَيْهِ الْوَاثِقَتَيْنِ."
+},
+{
+"k": "Merve",
+"t": "Gerçekten, ona çölün mücevheri denmesine şaşmamalı.",
+"ar": "حَقًّا، لَا عَجَبَ أَنْ يُسَمَّى جَوْهَرَةَ الصَّحْرَاءِ."
+},
+{
+"k": "Devlet",
+"t": "Gelecek ziyaretinizde bahar yarışlarına katılmanızı dileriz.",
+"ar": "نَتَمَنَّى أَنْ تَحْضُرَا سِبَاقَاتِ الرَّبِيعِ فِي زِيَارَتِكُمَا الْقَادِمَةِ."
+},
+{
+"k": "Murat",
+"t": "Teşekkürler Devlet Bey, unutulmaz bir buluşmaydı.",
+"ar": "شُكْرًا لَكَ يَا سَيِّدَ دَوْلَتُ، كَانَ لِقَاءً لَا يُنْسَى."
+}
+]
+}

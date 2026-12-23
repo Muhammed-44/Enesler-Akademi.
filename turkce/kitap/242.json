@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Yusuf",
+"t": "Günaydın Elif, nihayet Adıyaman'daki Nemrut Dağı'nın zirvesine ulaştık.",
+"ar": "صَبَاحُ الْخَيْرِ يَا أَلِيفُ، وَأَخِيرًا وَصَلْنَا إِلَى قِمَّةِ جَبَلِ نَمْرُودَ فِي أَدِيَامَانَ."
+},
+{
+"k": "Elif",
+"t": "Karanlıkta çıkmak biraz yorucuydu ama manzara her çabaya değer.",
+"ar": "الصُّعُودُ فِي الظَّلَامِ كَانَ مُتْعِبًا قَلِيلًا، وَلَكِنَّ الْمَشْهَدَ يَسْتَحِقُّ كُلَّ جُهْدٍ."
+},
+{
+"k": "Yusuf",
+"t": "Gökyüzüne bak, alçak bulutların üzerinde turuncu renk belirmeye başladı.",
+"ar": "انْظُرِي إِلَى السَّمَاءِ، بَدَأَ اللَّوْنُ الْبُرْتُقَالِيُّ يَظْهَرُ فَوْقَ السُّحُبِ الْمُنْخَفِضَةِ."
+},
+{
+"k": "Elif",
+"t": "Doğu terasında duran bu taş heykeller ne kadar da devasa!",
+"ar": "وَمَا أَضْخَمَ هَذِهِ التَّمَاثِيلَ الْحَجَرِيَّةَ الَّتِي تَقِفُ فِي التُّرَّاسِ الشَّرْقِيِّ!"
+},
+{
+"k": "Yusuf",
+"t": "Bunlar iki bin yıldan fazla süre önce Kommagene Krallığı'na dayanıyor.",
+"ar": "إِنَّهَا تَعُودُ إِلَى مَمْلَكَةِ كُومَاجِينِي قَبْلَ أَكْثَرَ مِنْ أَلْفَيْ عَامٍ."
+},
+{
+"k": "Elif",
+"t": "İki bin metre yükseklikte bu dev başları nasıl yontmuşlar?",
+"ar": "كَيْفَ نَحَتُوا هَذِهِ الرُّؤُوسَ الْعِمْلَاقَةَ عَلَى ارْتِفَاعِ أَلْفَيْ مِتْرٍ؟"
+},
+{
+"k": "Yusuf",
+"t": "Yüksek bir mühendislik becerisiyle yapmışlar ve onları gün doğumu ile gün batımına çevirmişler.",
+"ar": "بِمَهَارَةٍ هَنْدَسِيَّةٍ عَالِيَةٍ، وَجَعَلُوهَا مُوَاجِهَةً لِشُرُوقِ الشَّمْسِ وَغُرُوبِهَا."
+},
+{
+"k": "Elif",
+"t": "Gün doğumundan önce zirvede soğuk çok keskin, sıcak giysiler giymemiz iyi oldu.",
+"ar": "الْبَرْدُ قَارِسٌ هُنَا فِي الْقِمَّةِ قَبْلَ الشُّرُوقِ، جَيِّدٌ أَنَّنَا ارْتَدَيْنَا مَلَابِسَ دَافِئَةً."
+},
+{
+"k": "Yusuf",
+"t": "Evet, ama güneşin ilk ışıkları birkaç dakika sonra bizi ısıtacak.",
+"ar": "نَعَمْ، لَكِنَّ أَشِعَّةَ الشَّمْسِ الْأُولَى سَتُدْفِئُنَا بَعْدَ دَقَائِقَ قَلِيلَةٍ."
+},
+{
+"k": "Elif",
+"t": "İşte güneş doğuyor! Altın ışık vadileri ve tepeleri dolduruyor.",
+"ar": "هَا هِيَ الشَّمْسُ تَشْرُقُ! الضَّوْءُ الذَّهَبِيُّ يَمْلَُأ الْوِدْيَانَ وَالتِّلَالَ."
+},
+{
+"k": "Yusuf",
+"t": "Dağlar arasındaki sis tıpkı sakin beyaz bir deniz gibi görünüyor.",
+"ar": "يَبْدُو الضَّبَابُ بَيْنَ الْجِبَالِ كَأَنَّهُ بَحْرٌ أَبْيَضُ هَادِئٌ."
+},
+{
+"k": "Elif",
+"t": "Kraliyet heykellerinin yanındaki kartal ve aslan heykeline bak.",
+"ar": "انْظُرْ إِلَى تِمْثَالِ النَّسْرِ وَالْأَسَدِ بِجَانِبِ التَّمَاثِيلِ الْمَلَكِيَّةِ."
+},
+{
+"k": "Yusuf",
+"t": "O eski medeniyette gücü ve korumayı simgeliyordu.",
+"ar": "كَانَتْ تَرْمُزُ إِلَى الْقُوَّةِ وَالْحِمَايَةِ فِي تِلْكَ الْحَضَارَةِ الْقَدِيمَةِ."
+},
+{
+"k": "Elif",
+"t": "İndikten sonra ziyaret edeceğimiz diğer tarihi alan neresi?",
+"ar": "مَا هُوَ الْمَوْقِعُ الْأَثَرِيُّ الْآخَرُ الَّذِي سَنَزُورُهُ بَعْدَ النُّزُولِ؟"
+},
+{
+"k": "Yusuf",
+"t": "Nehir üzerindeki eski Roma Cendere Köprüsü'nden geçeceğiz.",
+"ar": "سَنَمُرُّ بِجِسْرِ جَنْدَرَةَ الرُّومَانِيِّ الْقَدِيمِ فَوْقَ النَّهْرِ."
+},
+{
+"k": "Elif",
+"t": "Köprü bugüne kadar hala güçlü ve sağlam mı?",
+"ar": "هَلْ مَا زَالَ الْجِسْرُ قَوِيًّا وَمُتَمَاسِكًا حَتَّى الْيَوْمَ؟"
+},
+{
+"k": "Yusuf",
+"t": "Evet, harç olmadan dev taşlarla inşa edilmiş ve mimari bir şaheser sayılır.",
+"ar": "نَعَمْ، بُنِيَ بِحِجَارَةٍ ضَخْمَةٍ دُونَ مِلَاطٍ، وَيُعْتَبَرُ تُحْفَةً مِعْمَارِيَّةً."
+},
+{
+"k": "Elif",
+"t": "Türkiye birbirini izleyen medeniyetlerin eserleriyle çok zengin.",
+"ar": "تُرْكِيَا غَنِيَّةٌ جِدًّا بِآثَارِ الْحَضَارَاتِ الْمُتَعَاقِبَةِ."
+},
+{
+"k": "Yusuf",
+"t": "Haydi biraz fotoğraf çekelim sonra batı terasına geçelim.",
+"ar": "هَيَّا نَلْتَقِطْ بَعْضَ الصُّوَرِ ثُمَّ نَنْتَقِلْ إِلَى التُّرَّاسِ الْغَرْبِيِّ."
+},
+{
+"k": "Elif",
+"t": "Haydi gidelim, bu gün doğumu hayatımda gördüğüm en güzel manzaralardan biri.",
+"ar": "هَيَّا بِنَا، هَذَا الشُّرُوقُ مِنْ أَجْمَلِ مَا رَأَيْتُ فِي حَيَاتِي."
+}
+]
+}

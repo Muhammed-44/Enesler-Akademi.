@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Ömer",
+"t": "Nihayet Semerkant'a ulaştık Timur!",
+"ar": "أَخِيرًا وَصَلْنَا إِلَى سَمَرْقَنْدَ يَا تَيْمُورُ!"
+},
+{
+"k": "Timur",
+"t": "Evet, bu geniş meydan Registan Meydanı'dır.",
+"ar": "نَعَمْ، هَذِهِ السَّاحَةُ الْوَاسِعَةُ هِيَ سَاحَةُ رِيجِسْتَانَ."
+},
+{
+"k": "Ömer",
+"t": "Mavi kubbelere bak, renkleri gözleri büyülüyor!",
+"ar": "انْظُرْ إِلَى الْقِبَابِ الزَّرْقَاءِ، أَلْوَانُهَا تَسْحَرُ الْعُيُونَ!"
+},
+{
+"k": "Timur",
+"t": "Burada eskiden alimlerin inşa ettiği üç tarihi medrese var.",
+"ar": "هُنَا ثَلَاثُ مَدَارِسَ تَارِيخِيَّةٍ بَنَاهَا الْعُلَمَاءُ قَدِيمًا."
+},
+{
+"k": "Ömer",
+"t": "Ailenle Özbekistan'a ne zaman geldin?",
+"ar": "مَتَى جِئْتَ إِلَى أُوزْبَكِسْتَانَ مَعَ عَائِلَتِكَ؟"
+},
+{
+"k": "Timur",
+"t": "Ben burada Taşkent'te oturuyorum, hızlı trenle geldik.",
+"ar": "أَنَا أَسْكُنُ هُنَا فِي طَشْقَنْدَ، وَجِئْنَا بِالْقِطَارِ السَّرِيعِ."
+},
+{
+"k": "Ömer",
+"t": "Başkentten yolculuk kaç saat sürdü?",
+"ar": "كَمْ سَاعَةً اسْتَغْرَقَتِ الرِّحْلَةُ مِنَ الْعَاصِمَةِ؟"
+},
+{
+"k": "Timur",
+"t": "Sadece iki saat, tren çok rahat ve temiz.",
+"ar": "سَاعَتَيْنِ فَقَطْ، الْقِطَارُ مُرِيحٌ وَنَظِيفٌ جِدًّا."
+},
+{
+"k": "Ömer",
+"t": "Bu Semerkant'a ilk ziyaretin mi?",
+"ar": "هَلْ هَذِهِ أَوَّلُ زِيَارَةٍ لَكَ إِلَى سَمَرْقَنْدَ؟"
+},
+{
+"k": "Timur",
+"t": "Hayır, her yıl annem babam ve küçük kız kardeşimle ziyaret ederim.",
+"ar": "لَا، أَزُورُهَا كُلَّ عَامٍ مَعَ وَالِدَيَّ وَأُخْتِي الصَّغِيرَةِ."
+},
+{
+"k": "Ömer",
+"t": "Kız kardeşin ne yapıyor? Üniversitede mi okuyor?",
+"ar": "مَاذَا تَعْمَلُ أُخْتُكَ؟ هَلْ تَدْرُسُ فِي الْجَامِعَةِ؟"
+},
+{
+"k": "Timur",
+"t": "Hayır, o lisede ve resim ile fotoğrafçılığı seviyor.",
+"ar": "لَا، هِيَ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ، وَتُحِبُّ الرَّسْمَ وَالتَّصْوِيرَ."
+},
+{
+"k": "Ömer",
+"t": "Burada gün batımında güzel fotoğraflar çekebilir.",
+"ar": "يُمْكِنُهَا أَنْ تَلْتَقِطَ صُوَرًا جَمِيلَةً هُنَا عِنْدَ الْغُرُوبِ."
+},
+{
+"k": "Timur",
+"t": "Doğru, güneşin altın ışığı duvarlarda harika görünüyor.",
+"ar": "صَحِيحٌ، ضَوْءُ الشَّمْسِ الذَّهَبِيُّ رَائِعٌ عَلَى الْجُدْرَانِ."
+},
+{
+"k": "Ömer",
+"t": "Yakındaki bir restoranda Özbek pilavı yiyelim mi?",
+"ar": "هَلْ نَتَنَاوَلُ الْأَرُزَّ الْأُوزْبَكِيَّ فِي مَطْعَمٍ قَرِيبٍ؟"
+},
+{
+"k": "Timur",
+"t": "Evet! Çok açım ve Semerkant yemeklerini severim.",
+"ar": "نَعَمْ! أَنَا جَائِعٌ جِدًّا وَأُحِبُّ طَعَامَ سَمَرْقَنْدَ."
+},
+{
+"k": "Ömer",
+"t": "Haydi yan sokağa yürüyelim, orada meşhur bir restoran var.",
+"ar": "هَيَّا نَمْشِي إِلَى الشَّارِعِ الْمُجَاوِرِ، هُنَاكَ مَطْعَمٌ مَشْهُورٌ."
+},
+{
+"k": "Timur",
+"t": "Tamam, akşam yemeğinden sonra yeşil çay içeriz.",
+"ar": "مُوَافِقٌ، وَبَعْدَ الْعَشَاءِ نَشْرَبُ الشَّايَ الْأَخْضَرَ."
+},
+{
+"k": "Ömer",
+"t": "Bu Özbekistan'da unutulmaz bir gün.",
+"ar": "هَذَا يَوْمٌ لَا يُنْسَى فِي أُوزْبَكِسْتَانَ."
+},
+{
+"k": "Timur",
+"t": "Elhamdülillah, her zaman beklerim dostum.",
+"ar": "الْحَمْدُ لِلَّهِ، أَهْلًا بِكَ دَائِمًا يَا صَدِيقِي."
+}
+]
+}

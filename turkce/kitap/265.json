@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Dias",
+"t": "Almatı Lojistik Konferansı'na hoş geldin Aigerim; uluslararası ticarette 'Orta Koridor'un önemi günden güne artıyor.",
+"ar": "أَهْلًا يَا آيْغِيرِيمُ فِي مُؤْتَمَرِ اللُّوجِسْتِيَّاتِ بِأَلْمَاتِي؛ تَتَزَايَدُ أَهَمِّيَّةُ »الْمَمَرِّ الْأَوْسَطِ« يَوْماً بَعْدَ يَوْمٍ فِي التِّجَارَةِ الدَّوْلِيَّةِ."
+},
+{
+"k": "Aigerim",
+"t": "Gerçekten öyle Dias; Kazakistan, Hazar Denizi, Kafkasya ve Türkiye üzerinden geçen bu hat, Asya ile Avrupa arasındaki sevkiyat süresini neredeyse yarıya indiriyor.",
+"ar": "فِعْلًا يَا دِيَاسُ، فَهَذَا الْمَسَارُ الْعَابِرُ لِكَازَاخِسْتَانَ وَبَحْرِ قَزْوِينَ وَالْقَوْقَازِ وَتُرْكِيَا يُقَلِّصُ زَمَنَ الشَّحْنِ بَيْنَ آسْيَا وَأُورُوبَّا إِلَى النِّصْفِ تَقْرِيباً."
+},
+{
+"k": "Dias",
+"t": "Ancak en büyük zorluk her zaman birden fazla sınırda gümrük işlemlerinin koordine edilmesiydi; teknoloji bu engeli nasıl çözüyor?",
+"ar": "لَكِنَّ التَّحَدِّيَ الْأَكْبَرَ كَانَ دَائِماً تَنْسِيقَ الْإِجْرَاءَاتِ الْجُمْرُكِيَّةِ عَبْرَ عِدَّةِ حُدُودٍ، فَكَيْفَ تَعَالِجُ التِّكْنُولُوجْيَا هَذِهِ الْعَقَبَةَ؟"
+},
+{
+"k": "Aigerim",
+"t": "Gümrük verileri için birleşik bir dijital platform geliştirdik; böylece tren istasyona varmadan önce konteyner belgeleri elektronik olarak inceleniyor.",
+"ar": "طَوَّرْنَا مِنْصَّةً رَقْمِيَّةً مُوَحَّدَةً لِلْبَيَانَاتِ الْجُمْرُكِيَّةِ، بِحَيْثُ تُفْحَصُ وَثَائِقُ الْحَاوِيَاتِ إِلِكْتُرُونِيّاً قَبْلَ وُصُولِ الْقِطَارِ إِلَى الْمَحَطَّةِ."
+},
+{
+"k": "Dias",
+"t": "Bu, Aktau Limanı'ndaki ve Horgos sınır kapısındaki bekleme sürelerinin günler yerine birkaç saate inmesi anlamına geliyor.",
+"ar": "هَذَا يَعْنِي تَقْلِيلَ فَتَرَاتِ الِانْتِظَارِ فِي مِينَاءِ أَكْتَاوْ وَمَعْبَرِ خُورْغُوسْ إِلَى بَضْعِ سَاعَاتٍ بَدَلًا مِنْ أَيَّامٍ."
+},
+{
+"k": "Aigerim",
+"t": "Evet, ayrıca gıda ve ilaç ürünlerinin sıcaklığını izlemek için uydu takip teknolojilerini kullanıyoruz.",
+"ar": "نَعَمْ، وَنَسْتَخْدِمُ أَيْضاً تَقْنِيَاتِ التَّتَبُّعِ بِالْأَقْمَارِ الصِّنَاعِيَّةِ لِمُرَاقَبَةِ دَرَجَةِ حَرَارَةِ الْبَضَائِعِ الْغِذَائِيَّةِ وَالدَّوَائِيَّةِ."
+},
+{
+"k": "Dias",
+"t": "Almatı da akıllı ulaşım alanındaki girişimleri destekleyen bir finans ve yazılım merkezi olarak kilit bir rol oynuyor.",
+"ar": "وَتَلْعَبُ أَلْمَاتِي دَوْراً مِحْوَرِيّاً كَمَرْكَزٍ مَالِيٍّ وَبَرْمَجِيٍّ يَدْعَمُ الشَّرِكَاتِ النَّاشِئَةَ فِي مَجَالِ النَّقْلِ الذَّكِيِّ."
+},
+{
+"k": "Aigerim",
+"t": "Kesinlikle; dijitalleşme artık ikincil bir seçenek değil, küresel tedarik zincirlerinin rekabetçiliği için temel bir şart haline geldi.",
+"ar": "بِالتَّأْكِيدِ، فَالرَّقْمَنَةُ لَمْ تَعُدْ خِيَاراً ثَانَوِيّاً، بَلْ أَصْبَحَتْ شَرْطاً أَسَاسِيّاً لِتَنَافُسِيَّةِ سَلَاسِلِ الْإِمْدَادِ الْعَالَمِيَّةِ."
+},
+{
+"k": "Dias",
+"t": "Peki veri güvenliği? Platforma yönelik siber saldırılardan endişe etmiyor musunuz?",
+"ar": "وَمَاذَا عَنْ أَمْنِ الْبَيَانَاتِ؟ أَلَا تَخْشَوْنَ الْهَجَمَاتِ الْإِلِكْتِرُونِيَّةَ عَلَى الْمِنَصَّةِ؟"
+},
+{
+"k": "Aigerim",
+"t": "Hiçbir gümrük belgesinin sahtesinin yapılamaması için ileri şifreleme ve blokzincir teknolojisi kullanıyoruz.",
+"ar": "نَسْتَخْدِمُ التَّشْفِيرَ الْمُتَقَدِّمَ وَتِقْنِيَّةَ سِلْسِلَةِ الْكُتَلِ لِضَمَانِ عَدَمِ تَزْوِيرِ أَيِّ وَثِيقَةٍ جُمْرُكِيَّةٍ."
+},
+{
+"k": "Dias",
+"t": "Platform koridor üzerindeki bütün ülkelerin dillerinde çalışıyor mu?",
+"ar": "وَهَلْ تَعْمَلُ الْمِنَصَّةُ بِلُغَاتِ جَمِيعِ الدُّوَلِ الْوَاقِعَةِ عَلَى الْمَمَرِّ؟"
+},
+{
+"k": "Aigerim",
+"t": "Evet; Rusça ve İngilizcenin yanı sıra Kazakça, Azerice, Türkçe ve Gürcüce olarak da kullanılabiliyor.",
+"ar": "نَعَمْ، فَهِيَ مُتَاحَةٌ بِالْكَازَاخِيَّةِ وَالْأَذَرِيَّةِ وَالتُّرْكِيَّةِ وَالْجُورْجِيَّةِ، إِضَافَةً إِلَى الرُّوسِيَّةِ وَالْإِنْجِلِيزِيَّةِ."
+},
+{
+"k": "Dias",
+"t": "Bu, büyük hukuk departmanları olmayan küçük şirketlerin işini kolaylaştırıyor.",
+"ar": "هَذَا يُسَهِّلُ عَمَلَ الشَّرِكَاتِ الصَّغِيرَةِ الَّتِي لَا تَمْلِكُ أَقْسَامًا قَانُونِيَّةً كَبِيرَةً."
+},
+{
+"k": "Aigerim",
+"t": "Aynen öyle; koridoru kullanan küçük ihracatçıların sayısı yalnızca iki yılda iki katına çıktı.",
+"ar": "بِالضَّبْطِ، فَقَدْ تَضَاعَفَ عَدَدُ الْمُصَدِّرِينَ الصِّغَارِ الَّذِينَ يَسْتَخْدِمُونَ الْمَمَرَّ خِلَالَ عَامَيْنِ فَقَطْ."
+},
+{
+"k": "Dias",
+"t": "Bakü'nün Alat'taki yeni limanını da unutmayalım; Hazar Denizi boyunca belirleyici bağlantı halkası odur.",
+"ar": "وَلَا نَنْسَ مِينَاءَ بَاكُو الْجَدِيدَ فِي أَلَاتْ، فَهُوَ حَلْقَةُ الْوَصْلِ الْحَاسِمَةُ عَبْرَ بَحْرِ قَزْوِينَ."
+},
+{
+"k": "Aigerim",
+"t": "Doğru; trenler oradan Bakü–Tiflis–Kars hattı üzerinden Türkiye'ye ve Avrupa'ya hareket ediyor.",
+"ar": "صَحِيحٌ، وَمِنْ هُنَاكَ تَنْطَلِقُ الْقِطَارَاتُ عَلَى خَطِّ بَاكُو – تِبْلِيسِي – قَارْصْ نَحْوَ تُرْكِيَا وَأُورُوبَّا."
+},
+{
+"k": "Dias",
+"t": "Görünüşe göre eski İpek Yolu yeniden hayat buluyor, ama bu kez dijital araçlarla.",
+"ar": "يَبْدُو أَنَّ طَرِيقَ الْحَرِيرِ الْقَدِيمَ يَعُودُ إِلَى الْحَيَاةِ، وَلَكِنْ بِأَدَوَاتٍ رَقْمِيَّةٍ هَذِهِ الْمَرَّةَ."
+},
+{
+"k": "Aigerim",
+"t": "Çok güzel ifade ettin; kervanlar trenlere, defterler elektronik verilere dönüştü.",
+"ar": "أَحْسَنْتَ التَّعْبِيرَ، فَالْقَوَافِلُ صَارَتْ قِطَارَاتٍ، وَالدَّفَاتِرُ صَارَتْ بَيَانَاتٍ إِلِكْتِرُونِيَّةً."
+},
+{
+"k": "Dias",
+"t": "Türk devletleri arasındaki bu ortaklığın genç mühendisler için nitelikli istihdam fırsatları yaratmasını umuyorum.",
+"ar": "آملُ أَنْ تَسْهِمَ هَذِهِ الشَّرَاكَةُ بَيْنَ الدُّوَلِ التُّرْكِيَّةِ فِي خَلْقِ فُرَصِ عَمَلٍ نَوْعِيَّةٍ لِلْمُهَنْدِسِينَ الشَّبَابِ."
+},
+{
+"k": "Aigerim",
+"t": "Ben de; bu yüzden öğrencileri dijital tedarik zinciri yönetimi konusunda eğitmek için Almatı üniversiteleriyle iş birliği yapıyoruz.",
+"ar": "وَأَنَا كَذَلِكَ، وَلِهَذَا نَتَعَاوَنُ مَعَ جَامِعَاتِ أَلْمَاتِي لِتَدْرِيبِ الطُّلَّابِ عَلَى إِدَارَةِ سَلَاسِلِ الْإِمْدَادِ الرَّقْمِيَّةِ."
+}
+]
+}

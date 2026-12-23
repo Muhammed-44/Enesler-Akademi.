@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Yusuf",
+"t": "Selamün aleyküm Kerim, günaydın.",
+"ar": "السَّلَامُ عَلَيْكُمْ يَا كَرِيمُ، صَبَاحُ الْخَيْرِ."
+},
+{
+"k": "Kerim",
+"t": "Aleyküm selam Yusuf, sana da günaydın.",
+"ar": "وَعَلَيْكُمُ السَّلَامُ يَا يُوسُفُ، صَبَاحُ النُّورِ."
+},
+{
+"k": "Yusuf",
+"t": "Bugün nasılsın? İyi misin?",
+"ar": "كَيْفَ حَالُكَ الْيَوْمَ؟ هَلْ أَنْتَ بِخَيْرٍ؟"
+},
+{
+"k": "Kerim",
+"t": "Elhamdülillah iyiyim, ya sen nasılsın?",
+"ar": "أَنَا بِخَيْرٍ وَالْحَمْدُ لِلَّهِ، وَأَنْتَ كَيْفَ حَالُكَ؟"
+},
+{
+"k": "Yusuf",
+"t": "Çok mutluyum, bu kafe sakin ve güzel.",
+"ar": "أَنَا سَعِيدٌ جِدًّا، هَذَا الْمَقْهَى هَادِئٌ وَجَمِيلٌ."
+},
+{
+"k": "Kerim",
+"t": "Evet, Üsküdar'da denize yakın.",
+"ar": "نَعَمْ، هُوَ قَرِيبٌ مِنَ الْبَحْرِ فِي أُسْكُودَارَ."
+},
+{
+"k": "Yusuf",
+"t": "Boğaz'daki beyaz gemilere bak.",
+"ar": "انْظُرْ إِلَى السُّفُنِ الْبَيْضَاءِ فِي الْبُوسْفُورِ."
+},
+{
+"k": "Kerim",
+"t": "Sabahın erken saatinde manzara gerçekten harika.",
+"ar": "الْمَنْظَرُ رَائِعٌ حَقًّا فِي الصَّبَاحِ الْبَاكِرِ."
+},
+{
+"k": "Yusuf",
+"t": "Ne içersin? Sıcak bir Türk çayı içer misin?",
+"ar": "مَاذَا تَشْرَبُ؟ هَلْ تَشْرَبُ شَايًا تُرْكِيًّا سَاخِنًا؟"
+},
+{
+"k": "Kerim",
+"t": "Evet, taze simit ile Türk çayını severim.",
+"ar": "نَعَمْ، أُحِبُّ الشَّايَ التُّرْكِيَّ مَعَ السِّمِيتِ الطَّازَجِ."
+},
+{
+"k": "Yusuf",
+"t": "Affedersiniz, iki bardak çay ve bir simit istiyoruz.",
+"ar": "لَوْ سَمَحْتَ، نُرِيدُ كُوبَيْنِ مِنَ الشَّايِ وَسِمِيتًا."
+},
+{
+"k": "Garson",
+"t": "Hay hay, zeytin ve peynir de ister misiniz?",
+"ar": "حَاضِرٌ، هَلْ تُرِيدَانِ زَيْتُونًا وَجُبْنًا أَيْضًا؟"
+},
+{
+"k": "Kerim",
+"t": "Hayır teşekkürler, çay ve simit şimdilik yeterli.",
+"ar": "لَا شُكْرًا، الشَّايُ وَالسِّمِيتُ كَافِيَانِ الْآنَ."
+},
+{
+"k": "Yusuf",
+"t": "Masanın üzerindeki bu yeni kitap nedir?",
+"ar": "مَا هَذَا الْكِتَابُ الْجَدِيدُ عَلَى الطَّاوِلَةِ؟"
+},
+{
+"k": "Kerim",
+"t": "Türkçe öğrenmek için faydalı bir kitaptır.",
+"ar": "هُوَ كِتَابٌ مُفِيدٌ لِتَعَلُّمِ اللُّغَةِ التُّرْكِيَّةِ."
+},
+{
+"k": "Yusuf",
+"t": "Harika! İçinde kısa hikayeler ve diyaloglar var mı?",
+"ar": "مُمْتَازٌ! هَلْ فِيهِ قِصَصٌ قَصِيرَةٌ وَحِوَارَاتٌ؟"
+},
+{
+"k": "Kerim",
+"t": "Evet, içinde kolay metinler var.",
+"ar": "نَعَمْ، فِيهِ نُصُوصٌ سَهْلَةٌ."
+},
+{
+"k": "Yusuf",
+"t": "Ben her gün sadece on dakika okuyorum.",
+"ar": "أَنَا أَقْرَأُ كُلَّ يَوْمٍ عَشْرَ دَقَائِقَ فَقَطْ."
+},
+{
+"k": "Kerim",
+"t": "Bu iyi bir alışkanlık, haydi birlikte okuyalım.",
+"ar": "هَذِهِ عَادَةٌ جَيِّدَةٌ، هَيَّا نَقْرَأْ مَعًا."
+},
+{
+"k": "Yusuf",
+"t": "Güzel fikir, buyur birinci dersten başlayalım.",
+"ar": "فِكْرَةٌ طَيِّبَةٌ، تَفَضَّلْ نَبْدَأُ بِالدَّرْسِ الْأَوَّلِ."
+}
+]
+}

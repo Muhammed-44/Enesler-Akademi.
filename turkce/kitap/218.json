@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Azamat",
+"t": "Merhaba Emine, burası Kırgızistan'daki Issık Gölü.",
+"ar": "مَرْحَبًا يَا أَمِينَةُ، هَذِهِ بُحَيْرَةُ إِيسِيكْ كُولْ فِي قِيرْغِيزِسْتَانَ."
+},
+{
+"k": "Emine",
+"t": "Sübhanallah! Çok büyük ve denize benziyor.",
+"ar": "سُبْحَانَ اللَّهِ! إِنَّهَا كَبِيرَةٌ جِدًّا وَتُشْبِهُ الْبَحْرَ."
+},
+{
+"k": "Azamat",
+"t": "Evet, etrafını yüce Tanrı Dağları çevreliyor.",
+"ar": "نَعَمْ، وَتُحِيطُ بِهَا جِبَالُ تِيَانْ شَانْ الشَّاهِقَةُ."
+},
+{
+"k": "Emine",
+"t": "Bu gölün suları kış mevsiminde donuyor mu?",
+"ar": "هَلْ تَتَجَمَّدُ مِيَاهُ هَذِهِ الْبُحَيْرَةِ فِي فَصْلِ الشِّتَاءِ؟"
+},
+{
+"k": "Azamat",
+"t": "Hayır, soğuğa rağmen asla donmaz; bu yüzden adı Sıcak Göl'dür.",
+"ar": "لَا، لَا تَتَجَمَّدُ أَبَدًا رَغْمَ الْبَرْدِ، وَلِذَلِكَ اسْمُهَا الْبُحَيْرَةُ الدَّافِئَةُ."
+},
+{
+"k": "Emine",
+"t": "Su çok berrak ve temiz, dipteki çakılları görebiliyorum.",
+"ar": "الْمَاءُ صَافٍ وَنَقِيٌّ جِدًّا، أَسْتَطِيعُ رُؤْيَةَ الْحَصَى فِي الْقَاعِ."
+},
+{
+"k": "Azamat",
+"t": "Yüzmek mi istersin yoksa tekneyle gezmek mi?",
+"ar": "هَلْ تُرِيدِينَ السِّبَاحَةَ أَمِ التَّجَوُّلَ بِالْقَارِبِ؟"
+},
+{
+"k": "Emine",
+"t": "Karlı zirveleri izlemek için tekneyle gezmeyi tercih ederim.",
+"ar": "أُفَضِّلُ التَّجَوُّلَ بِالْقَارِبِ لِمُشَاهَدَةِ الْقِمَمِ الثَّلْجِيَّةِ."
+},
+{
+"k": "Azamat",
+"t": "Tamam, yarım saat sonra küçük tekneye bineceğiz.",
+"ar": "حَسَنًا، سَنَرْكَبُ الْقَارِبَ الصَّغِيرَ بَعْدَ نِصْفِ سَاعَةٍ."
+},
+{
+"k": "Emine",
+"t": "İnsanlar burada yaz gezilerinde ne yiyor?",
+"ar": "مَاذَا يَأْكُلُ النَّاسُ هُنَا فِي الرَّحَلَاتِ الصَّيْفِيَّةِ؟"
+},
+{
+"k": "Azamat",
+"t": "Beşparmak ve şiş kebap yer, taze kımız içerler.",
+"ar": "يَأْكُلُونَ الْبِشْبَارْمَاكَ وَالشَّاشْلِيكَ وَيَشْرَبُونَ الْقُمُزَ الطَّازَجَ."
+},
+{
+"k": "Emine",
+"t": "Ben ballı çayı ve kuru meyveleri severim.",
+"ar": "أَنَا أُحِبُّ الشَّايَ بِالْعَسَلِ وَالْفَوَاكِهَ الْمُجَفَّفَةَ."
+},
+{
+"k": "Azamat",
+"t": "Buradaki dağ balı lezzetlidir ve her yerde bilinir.",
+"ar": "عَسَلُ الْجِبَالِ هُنَا لَذِيذٌ وَمَعْرُوفٌ فِي كُلِّ مَكَانٍ."
+},
+{
+"k": "Emine",
+"t": "Ailen her yaz buraya geliyor mu?",
+"ar": "هَلْ تَأْتِي عَائِلَتُكَ إِلَى هُنَا كُلَّ صَيْفٍ؟"
+},
+{
+"k": "Azamat",
+"t": "Evet, geleneksel çadırlarda tam bir hafta geçiriyoruz.",
+"ar": "نَعَمْ، نَقْضِي أُسْبُوعًا كَامِلًا فِي الْخِيَامِ التَّقْلِيدِيَّةِ."
+},
+{
+"k": "Emine",
+"t": "Beyaz Kırgız yurdunu mu kastediyorsun?",
+"ar": "هَلْ تَقْصِدُ الْيُورْتَ الْقِيرْغِيزِيَّ الْأَبْيَضَ؟"
+},
+{
+"k": "Azamat",
+"t": "Evet, yıldızların altında yurtta uyumak güzel bir deneyimdir.",
+"ar": "نَعَمْ، النَّوْمُ فِي الْيُورْتِ تَحْتَ النُّجُومِ تَجْرِبَةٌ جَمِيلَةٌ."
+},
+{
+"k": "Emine",
+"t": "Bu yolculukta Karakol şehrini de ziyaret etmeyi umuyorum.",
+"ar": "أَتَمَنَّى أَنْ أَزُورَ مَدِينَةَ قَرَاكُولَ أَيْضًا فِي هَذِهِ الرِّحْلَةِ."
+},
+{
+"k": "Azamat",
+"t": "Buraya yakın, inşallah yarın gideriz.",
+"ar": "إِنَّهَا قَرِيبَةٌ مِنْ هُنَا، سَنَذْهَبُ غَدًا إِنْ شَاءَ اللَّهُ."
+},
+{
+"k": "Emine",
+"t": "Bu cömert misafirperverlik için teşekkürler Azamat.",
+"ar": "شُكْرًا لَكَ عَلَى هَذِهِ الضِّيَافَةِ الْكَرِيمَةِ يَا أَزَمَاتُ."
+}
+]
+}

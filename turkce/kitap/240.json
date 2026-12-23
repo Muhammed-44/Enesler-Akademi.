@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Salavat",
+"t": "Günaydın Zeynep, Ural Dağları'ndaki yürüyüş gezisine hazır mısın?",
+"ar": "صَبَاحُ الْخَيْرِ يَا زَيْنَبُ، هَلْ أَنْتِ مُسْتَعِدَّةٌ لِرِحْلَةِ الْمَشْيِ فِي جِبَالِ الْأُورَالِ؟"
+},
+{
+"k": "Zeynep",
+"t": "Günaydın Salavat, evet, yürüyüş ayakkabısını ve çantayı getirdim.",
+"ar": "صَبَاحُ النُّورِ يَا سَلَاوَاتُ، نَعَمْ، لَقَدْ أَحْضَرْتُ حِذَاءَ الْمَشْيِ وَالْحَقِيبَةَ."
+},
+{
+"k": "Salavat",
+"t": "Şu an Başkurdistan'daki güney doğa parkındayız.",
+"ar": "نَحْنُ الْآنَ فِي الْمُنْتَزَهِ الطَّبِيعِيِّ الْجَنُوبِيِّ بِبَاشْكُورْدِسْتَانَ."
+},
+{
+"k": "Zeynep",
+"t": "Çiçekler ve çam ağaçları arasındaki bu ahşap yol yürümeyi kolaylaştırıyor ve bitkileri koruyor.",
+"ar": "هَذَا الْمَمَرُّ الْخَشَبِيُّ بَيْنَ الْأَزْهَارِ وَالصَّنَوْبَرِ يُسَهِّلُ السَّيْرَ وَيَحْمِي النَّبَاتَاتِ."
+},
+{
+"k": "Salavat",
+"t": "Doğru, ormanın temizliğine ve hayvanları rahatsız etmemeye özen gösteriyoruz.",
+"ar": "صَحِيحٌ، نَحْنُ نَحْرِصُ عَلَى نَظَافَةِ الْغَابَةِ وَعَدَمِ إِزْعَاجِ الْحَيَوَانَاتِ."
+},
+{
+"k": "Zeynep",
+"t": "Yanımızdan akan bu berrak nehrin adı nedir?",
+"ar": "مَا اسْمُ هَذَا النَّهْرِ الصَّافِي الَّذِي يَجْرِي بِجَانِبِنَا؟"
+},
+{
+"k": "Salavat",
+"t": "O Belaya Nehri'dir; anlamı Beyaz Nehir'dir ve Ağidel olarak da adlandırılır.",
+"ar": "إِنَّهُ نَهْرُ بِيِلَايَا، وَمَعْنَاهُ النَّهْرُ الْأَبْيَضُ، وَيُسَمَّى أَيْضًا أَغِيدِلْ."
+},
+{
+"k": "Zeynep",
+"t": "Suyun taşların üzerinden akarken çıkardığı ses ne kadar güzel!",
+"ar": "مَا أَجْمَلَ صَوْتَ الْمَاءِ وَهُوَ يَتَدَفَّقُ فَوْقَ الْحِجَارَةِ!"
+},
+{
+"k": "Salavat",
+"t": "Bu ormanlarda sincaplar, geyikler ve çok sayıda nadir kuş yaşar.",
+"ar": "فِي هَذِهِ الْغَابَاتِ تَعِيشُ السَّنَاجِبُ وَالْغِزْلَانُ وَطُيُورٌ نَادِرَةٌ كَثِيرَةٌ."
+},
+{
+"k": "Zeynep",
+"t": "Başkurt balının üretildiği ıhlamur ağaçları burada da çiçek açıyor mu?",
+"ar": "وَهَلْ تَزْدَهِرُ أَشْجَارُ الزَّيْزَفُونِ الَّتِي يُنْتِجُ مِنْهَا الْعَسَلُ الْبَاشْكِيرِيُّ هُنَا؟"
+},
+{
+"k": "Salavat",
+"t": "Evet, temmuz ayında dağlar ıhlamur çiçeklerinin güzel kokusuyla dolar.",
+"ar": "نَعَمْ، فِي شَهْرِ يُولْيُو تَمْتَلِئُ الْجِبَالُ بِرَائِحَةِ أَزْهَارِ الزَّيْزَفُونِ الزَّكِيَّةِ."
+},
+{
+"k": "Zeynep",
+"t": "Başkurdistan balının uzay istasyonuna bile gönderildiğini duydum.",
+"ar": "سَمِعْتُ أَنَّ عَسَلَ بَاشْكُورْدِسْتَانَ يُرْسَلُ حَتَّى إِلَى مَحَطَّةِ الْفَضَاءِ."
+},
+{
+"k": "Salavat",
+"t": "Bu doğru, çünkü doğal mineraller ve vitaminler açısından zengindir.",
+"ar": "هَذَا صَحِيحٌ، فَهُوَ غَنِيٌّ بِالْمَعَادِنِ وَالْفِيتَامِينَاتِ الطَّبِيعِيَّةِ."
+},
+{
+"k": "Zeynep",
+"t": "Tepenin üzerindeki seyir noktasında biraz duralım mı?",
+"ar": "هَلْ نَتَوَقَّفُ قَلِيلًا عِنْدَ نُقْطَةِ الْمُرَاقَبَةِ فَوْقَ التَّلِّ؟"
+},
+{
+"k": "Salavat",
+"t": "Evet, oradan uzanan Ural Dağları silsilesini harika şekilde görürüz.",
+"ar": "نَعَمْ، مِنْ هُنَاكَ نَرَى سِلْسِلَةَ جِبَالِ الْأُورَالِ الْمُمْتَدَّةَ بِشَكْلٍ رَائِعٍ."
+},
+{
+"k": "Zeynep",
+"t": "Bitki çayı içmek, hurma ve kuruyemiş yemek için dinleniriz.",
+"ar": "وَنَسْتَرِيحُ لِشُرْبِ الشَّايِ الْعُشْبِيِّ وَأَكْلِ التَّمْرِ وَالْمُكَسَّرَاتِ."
+},
+{
+"k": "Salavat",
+"t": "İnmeden önce dağ çayırlarının fotoğraflarını çekmeyi unutmayalım.",
+"ar": "لَا نَنْسَى الْتِقَاطَ الصُّوَرِ لِلْمُرُوجِ الْجَبَلِيَّةِ قَبْلَ النُّزُولِ."
+},
+{
+"k": "Zeynep",
+"t": "Doğada yürümek enerjiyi yeniler ve zihni berraklaştırır.",
+"ar": "الْمَشْيُ فِي الطَّبِيعَةِ يُجَدِّدُ النَّشَاطَ وَيُصَفِّي الذِّهْنَ."
+},
+{
+"k": "Salavat",
+"t": "Gerçekten, bu yüzden her yaz öğrencilerle bu geziyi düzenliyoruz.",
+"ar": "حَقًّا، وَلِذَلِكَ نُنَظِّمُ هَذِهِ الرِّحْلَةَ مَعَ الطُّلَّابِ كُلَّ صَيْفٍ."
+},
+{
+"k": "Zeynep",
+"t": "Teşekkürler Salavat, çok sağlıklı ve keyifli bir gün.",
+"ar": "شُكْرًا يَا سَلَاوَاتُ، إِنَّهُ يَوْمٌ صِحِّيٌّ وَمُمْتِعٌ جِدًّا."
+}
+]
+}

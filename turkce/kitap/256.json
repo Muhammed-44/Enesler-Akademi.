@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Timur",
+"t": "Merhaba Leysan, Güney Ural Dağları'ndaki Şulgan-Taş Mağarası Koruma Alanı'na ulaştık mı?",
+"ar": "أَهْلًا يَا لَيْسَانُ، هَلْ وَصَلْنَا إِلَى مَحْمِيَّةِ كَهْفِ شُولْغَانْ تَاشْ فِي جِبَالِ الْأُورَالِ الْجَنُوبِيَّةِ؟"
+},
+{
+"k": "Leysan",
+"t": "Evet Timur, bu devasa taş giriş bizi Başkurdistan'ın en köklü arkeolojik alanına götürüyor.",
+"ar": "نَعَمْ يَا تِيمُورُ، هَذَا الْمَدْخَلُ الْحَجَرِيُّ الضَّخْمُ يَقُودُنَا إِلَى أَعْرَقِ مَوْقِعٍ أَثَرِيٍّ فِي بَاشْقِيرْدِسْتَانْ."
+},
+{
+"k": "Timur",
+"t": "Bilim insanlarının bu mağaranın içinde keşfettiği duvar resimlerinin yaşı kaçtır?",
+"ar": "كَمْ يَبْلُغُ عُمْرُ الرُّسُومِ الْجِدَارِيَّةِ الَّتِي اكْتَشَفَهَا الْعُلَمَاءُ دَاخِلَ هَذَا الْكَهْفِ؟"
+},
+{
+"k": "Leysan",
+"t": "Bu çizimler Eski Taş Çağı'na, yani yaklaşık on yedi bin yıl öncesine dayanıyor.",
+"ar": "تَعُودُ تِلْكَ الرُّسُومُ إِلَى الْعَصْرِ الْحَجَرِيِّ الْقَدِيمِ، أَيْ قَبْلَ نَحْوِ سَبْعَةَ عَشَرَ أَلْفَ عَامٍ."
+},
+{
+"k": "Timur",
+"t": "O tablolar neyi tasvir ediyor ve eski insan çizim için hangi malzemeleri kullanmış?",
+"ar": "مَاذَا تُصَوِّرُ تِلْكَ اللُّوحَاتُ، وَمَا الْمَوَادُّ الَّتِي اسْتَخْدَمَهَا الْإِنْسَانُ الْقَدِيمُ لِلرَّسْمِ؟"
+},
+{
+"k": "Leysan",
+"t": "Mamutları, yaban atlarını ve gergedanları tasvir ediyor; kırmızı aşı boyası pigmentiyle çizilmişler.",
+"ar": "تُصَوِّرُ حَيَوَانَاتِ الْمَامُوثِ وَالْخُيُولَ الْبَرِّيَّةَ وَوَحِيدَ الْقَرْنِ، وَقَدْ رُسِمَتْ بِصِبْغَةِ الْمُغْرَةِ الْحَمْرَاءِ."
+},
+{
+"k": "Timur",
+"t": "Binlerce yıl geçmesine rağmen mağara duvarları bu renkleri nasıl koruyor?",
+"ar": "لِمَاذَا تُحَافِظُ جُدْرَانُ الْكَهْفِ عَلَى هَذِهِ الْأَلْوَانِ رَغْمَ مُرُورِ آلَافِ السِّنِينَ؟"
+},
+{
+"k": "Leysan",
+"t": "Sabit nem ve zifiri karanlık sayesinde; ancak asıllarını korumak için ziyaretçilere birebir kopyaları sergiliyoruz.",
+"ar": "بِسَبَبِ الرُّطُوبَةِ الثَّابِتَةِ وَالظَّلَامِ الدَّامِسِ، لَكِنَّنَا نَعْرِضُ لِلزُّوَّارِ نُسَخاً طِبْقَ الْأَصْلِ لِحِمَايَةِ الْأَصْلِ."
+},
+{
+"k": "Timur",
+"t": "Çok akıllıca bir koruma önlemi! Ziyaretçilerin nefesi ve güçlü aydınlatma doğal pigmenti bozabilir.",
+"ar": "إِجْرَاءٌ وَقَائِيٌّ حَكِيمٌ جِدّاً! فَأَنْفَاسُ الزُّوَّارِ وَالْإِضَاءَةُ الْقَوِيَّةُ قَدْ تُتْلِفَانِ الصِّبْغَةَ الطَّبِيعِيَّةَ."
+},
+{
+"k": "Leysan",
+"t": "Kesinlikle, ayrıca bu bölge yüksek ağaç gövdelerinde yaban arıcılığı yapılmasıyla da ünlüdür.",
+"ar": "بِالتَّأْكِيدِ، كَمَا تَشْتَهِرُ هَذِهِ الْمِنْطَقَةُ بِتَرْبِيَةِ النَّحْلِ الْبَرِّيِّ فِي جُذُوعِ الْأَشْجَارِ الْعَالِيَةِ."
+},
+{
+"k": "Timur",
+"t": "Başkurt Burzyan balını duymuştum; yapay müdahale olmadan çam ve ıhlamur kovuklarından toplanıyor.",
+"ar": "سَمِعْتُ عَنْ عَسَلِ بُورْزِيَانْ الْبَاشْقِيرِيِّ، فَهُوَ يُجْمَعُ مِنْ تَجَاوِيفِ الصَّنَوْبَرِ وَالزَّيْزَفُونِ دُونَ تَدَخُّلٍ صِنَاعِيٍّ."
+},
+{
+"k": "Leysan",
+"t": "Doğru, bu nadir arıcılık türü bölgenin kültürel miras listesine dahil edilmiştir.",
+"ar": "صَحِيحٌ، وَقَدْ أُدْرِجَ هَذَا النَّوْعُ النَّادِرُ مِنَ التَّرْبِيَةِ فِي قَائِمَةِ التُّرَاثِ الثَّقَافِيِّ لِلْمِنْطَقَةِ."
+},
+{
+"k": "Timur",
+"t": "Derin jeolojik tarih ile özgün Başkurt gelenekleri arasında eşsiz bir uyum var.",
+"ar": "إِنَّهُ تَنَاغُمٌ فَرِيدٌ بَيْنَ التَّارِيخِ الْجِيُولُوجِيِّ الْعَمِيقِ وَالتَّقَالِيدِ الْبَاشْقِيرِيَّةِ الْأَصِيلَةِ."
+},
+{
+"k": "Leysan",
+"t": "Evet, buradaki arıcılar yüksek ağaçlara 'kiram' denen geleneksel deri bir iple tırmanırlar.",
+"ar": "نَعَمْ، وَيَتَسَلَّقُ النَّحَّالُونَ هُنَا الْأَشْجَارَ الْعَالِيَةَ بِحَبْلٍ جِلْدِيٍّ تَقْلِيدِيٍّ يُسَمَّى »الْكِيرَامَ«."
+},
+{
+"k": "Timur",
+"t": "Bu tehlikeli değil mi? Kendilerini yaban arılarının sokmasından nasıl koruyorlar?",
+"ar": "أَلَيْسَ ذَلِكَ خَطِيراً؟ كَيْفَ يَحْمُونَ أَنْفُسَهُمْ مِنْ لَسَعَاتِ النَّحْلِ الْبَرِّيِّ؟"
+},
+{
+"k": "Leysan",
+"t": "Arıları sakinleştirmek için duman kullanırlar; balın yalnızca bir kısmını alıp kalanını kış için bırakırlar.",
+"ar": "يَسْتَخْدِمُونَ الدُّخَانَ لِتَهْدِئَةِ النَّحْلِ، وَيَأْخُذُونَ جُزْءاً مِنَ الْعَسَلِ فَقَطْ وَيَتْرُكُونَ الْبَاقِيَ لِلشِّتَاءِ."
+},
+{
+"k": "Timur",
+"t": "Bu, doğaya derin bir saygıyı ve ormandaki yaşamın sürmesine verilen önemi gösteriyor.",
+"ar": "هَذَا يَدُلُّ عَلَى احْتِرَامٍ عَمِيقٍ لِلطَّبِيعَةِ وَحِرْصٍ عَلَى اسْتِمْرَارِ الْحَيَاةِ فِي الْغَابَةِ."
+},
+{
+"k": "Leysan",
+"t": "Yerel arı ırkını korumak için Şulgan-Taş Doğa Koruma Alanı onlarca yıl önce kuruldu.",
+"ar": "وَلِحِمَايَةِ سُلَالَةِ النَّحْلِ الْمَحَلِّيَّةِ أُنْشِئَتْ مَحْمِيَّةُ »شُولْغَانْ تَاشْ« الطَّبِيعِيَّةُ مُنْذُ عُقُودٍ."
+},
+{
+"k": "Timur",
+"t": "Raporuma mağara ile ormanın birlikte tek bir bilimsel ve kültürel hazine oluşturduğunu yazacağım.",
+"ar": "سَأَكْتُبُ فِي تَقْرِيرِي أَنَّ الْكَهْفَ وَالْغَابَةَ يُشَكِّلَانِ مَعاً كَنْزاً عِلْمِيّاً وَثَقَافِيّاً وَاحِداً."
+},
+{
+"k": "Leysan",
+"t": "Müze turumuzdan sonra dağ otlarıyla demlenmiş çayın yanında taze bal tadacağız.",
+"ar": "بَعْدَ جَوْلَتِنَا فِي الْمَتْحَفِ، سَنَتَذَوَّقُ الْعَسَلَ الطَّازَجَ مَعَ الشَّايِ بِالْأَعْشَابِ الْجَبَلِيَّةِ."
+}
+]
+}

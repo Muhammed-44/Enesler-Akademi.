@@ -1,0 +1,830 @@
+[
+{
+"id": 201,
+"lv": "A0",
+"ad": "İstanbul'da Kitap Kafe",
+"konu": "Türkiye",
+"oz": "İki arkadaş Üsküdar'da Boğaz manzaralı bir kitap kafede buluşur, Türk çayı ve simit eşliğinde kitaplar hakkında sohbet ederler.",
+"kel": 123,
+"sat": 20
+},
+{
+"id": 202,
+"lv": "A0",
+"ad": "Bakü'de Güzel Bir Sabah",
+"konu": "Azerbaycan",
+"oz": "Bir öğrenci Bakü'nün tarihi İçerişehir bölgesini gezer, fırından taze tandır ekmeği ve çay alır, Kız Kulesi'nin yolunu sorar.",
+"kel": 129,
+"sat": 20
+},
+{
+"id": 203,
+"lv": "A0",
+"ad": "Almatı Büyük Çarşısı'nda",
+"konu": "Kazakistan",
+"oz": "Kazakistan'ın Almatı şehrindeki meşhur Yeşil Çarşı'da kırmızı elma, dağ balı ve kuru meyve alışverişi üzerine sıcak bir diyalog.",
+"kel": 128,
+"sat": 20
+},
+{
+"id": 204,
+"lv": "A0",
+"ad": "Semerkant'a Yolculuk",
+"konu": "Özbekistan",
+"oz": "İki arkadaş Özbekistan'ın tarihi Semerkant şehrindeki Registan Meydanı'nı gezer, turkuaz kubbeleri seyreder ve ailelerinden bahsederler.",
+"kel": 134,
+"sat": 20
+},
+{
+"id": 205,
+"lv": "A0",
+"ad": "Kuzey Kıbrıs'ta Bir Gün",
+"konu": "Kuzey Kıbrıs (KKTC)",
+"oz": "Kuzey Kıbrıs'ın Girne limanında bir aile hafta sonunu geçirir, kale ve tekneleri izler, taze limonata ve zeytin eşliğinde sohbet eder.",
+"kel": 127,
+"sat": 20
+},
+{
+"id": 206,
+"lv": "A0",
+"ad": "Kazan'daki Milli Kütüphane",
+"konu": "Tataristan",
+"oz": "Tataristan'ın başkenti Kazan'da iki üniversite öğrencisi kütüphaneye kayıt olur, kitap ödünç alır ve haftalık ders programlarını yaparlar.",
+"kel": 131,
+"sat": 20
+},
+{
+"id": 207,
+"lv": "A0",
+"ad": "Bişkek'in Yeşil Parkında",
+"konu": "Kırgızistan",
+"oz": "Bişkek'teki Meşe Parkı'nda iki genç tanışır, Ala-Too dağlarını seyreder ve Kırgızistan ile Türkiye'deki okul hayatından konuşurlar.",
+"kel": 126,
+"sat": 20
+},
+{
+"id": 208,
+"lv": "A0",
+"ad": "Aşkabat'ta Aile Ziyareti",
+"konu": "Türkmenistan",
+"oz": "Aşkabat'ta beyaz mermerli binalar ve fıskiyeli park manzaralı bir avluda aile ziyareti, Türkmen halısı ve yeşil çay ikramı.",
+"kel": 133,
+"sat": 20
+},
+{
+"id": 209,
+"lv": "A0",
+"ad": "Nahçıvan'da Çay Saati",
+"konu": "Azerbaycan",
+"oz": "Nahçıvan'daki tarihi Mümine Hatun Türbesi'nin gölgesindeki çay bahçesinde iki arkadaş armudu bardakta çay ve reçel eşliğinde sohbet eder.",
+"kel": 140,
+"sat": 20
+},
+{
+"id": 210,
+"lv": "A0",
+"ad": "Ufa'da Kış ve Bal",
+"konu": "Başkurdistan",
+"oz": "Başkurdistan'ın başkenti Ufa'da karlı bir kış gününde iki arkadaş sıcak bir kafede Belaya Nehri'ni izleyip meşhur Başkurt balıyla çay içerler.",
+"kel": 141,
+"sat": 20
+},
+{
+"id": 211,
+"lv": "A0",
+"ad": "Ankara Tren Garı'nda",
+"konu": "Türkiye",
+"oz": "Tarihi Ankara Tren Garı'nda bilet kontrolü, peron sorma ve Konya hızlı trenine biniş üzerine günlük bir seyahat diyaloğu.",
+"kel": 123,
+"sat": 20
+},
+{
+"id": 212,
+"lv": "A0",
+"ad": "Komrat'ta Bağ Bozumu",
+"konu": "Gagavuzya",
+"oz": "Gagavuzya'nın başkenti Komrat'ta sonbahar bağ bozumu sırasında dede ve torunu üzüm toplar, sepetleri doldurur ve köy hayatını konuşurlar.",
+"kel": 135,
+"sat": 20
+},
+{
+"id": 213,
+"lv": "A0",
+"ad": "Buhara'da Baharat Çarşısı",
+"konu": "Özbekistan",
+"oz": "Buhara'nın tarihi kubbeli çarşısında safran, kimyon ve kurutulmuş kayısı alışverişi yapan bir ziyaretçi ile baharatçının diyaloğu.",
+"kel": 142,
+"sat": 20
+},
+{
+"id": 214,
+"lv": "A0",
+"ad": "Konya'da Öğrenci Yurdu",
+"konu": "Türkiye",
+"oz": "Konya'da Mevlana Müzesi manzaralı bir öğrenci yurdu odasında iki arkadaş ders çalışır, Türkçe ödevlerini yapar ve akşam planlarını paylaşırlar.",
+"kel": 137,
+"sat": 20
+},
+{
+"id": 215,
+"lv": "A0",
+"ad": "Volga Kıyısında Bir Akşam",
+"konu": "Çuvaşistan",
+"oz": "Çuvaşistan'ın başkenti Şupaşkar'da (Çeboksarı) gün batımında Volga Nehri kıyısında yürüyüş yapan iki arkadaş şehir kültüründen ve A0 seviyesini tamamlamaktan bahseder.",
+"kel": 139,
+"sat": 20
+},
+{
+"id": 216,
+"lv": "A1",
+"ad": "Kapadokya'da Balon Sabahı",
+"konu": "Türkiye",
+"oz": "Zeynep ve Hakan, gün doğmadan Kapadokya vadisine gider ve rengarenk sıcak hava balonlarını izler.",
+"kel": 140,
+"sat": 20
+},
+{
+"id": 217,
+"lv": "A1",
+"ad": "Şeki Han Sarayı'nda",
+"konu": "Azerbaycan",
+"oz": "Orhan ve Leyla, Azerbaycan'ın tarihi Şeki şehrindeki Han Sarayı'nı gezer ve renkli şebeke pencerelerini inceler.",
+"kel": 146,
+"sat": 20
+},
+{
+"id": 218,
+"lv": "A1",
+"ad": "Issık Göl Kıyısında",
+"konu": "Kırgızistan",
+"oz": "Azamat ve Emine, Kırgızistan'daki Issık Göl kıyısında yürüyüş yapar ve dağ manzarası eşliğinde sohbet eder.",
+"kel": 139,
+"sat": 20
+},
+{
+"id": 219,
+"lv": "A1",
+"ad": "Astana'da Modern Kütüphane",
+"konu": "Kazakistan",
+"oz": "Nurlan ve Aygül, Astana'daki modern bir kütüphanede buluşur ve hem mimariyi hem ders çalışma ortamını konuşur.",
+"kel": 141,
+"sat": 20
+},
+{
+"id": 220,
+"lv": "A1",
+"ad": "Hive'nin Tarihi Sokakları",
+"konu": "Özbekistan",
+"oz": "Rustem ve Meryem, Özbekistan'daki Hive şehrinin İçan Kala bölgesini gezerek kerpiç surları ve çinili minareleri inceler.",
+"kel": 154,
+"sat": 20
+},
+{
+"id": 221,
+"lv": "A1",
+"ad": "Merv'de Tarih Dersleri",
+"konu": "Türkmenistan",
+"oz": "Serdar ve Fatma, Türkmenistan'daki antik Merv şehrini gezer ve eski medreseler ile kütüphaneler hakkında konuşur.",
+"kel": 152,
+"sat": 20
+},
+{
+"id": 222,
+"lv": "A1",
+"ad": "Lefkoşa Büyük Han'da Kahve",
+"konu": "Kuzey Kıbrıs (KKTC)",
+"oz": "Mustafa ve Elif, Kuzey Kıbrıs Türk Cumhuriyeti'nin başkenti Lefkoşa'daki Büyük Han'da oturup kahve içer ve Kıbrıs kültürünü konuşur.",
+"kel": 143,
+"sat": 20
+},
+{
+"id": 223,
+"lv": "A1",
+"ad": "Kazan'da İftar Sofrası",
+"konu": "Tataristan",
+"oz": "Timur ve Saliha, Tataristan'ın başkenti Kazan'da ramazan akşamı bir aile sofrasında iftar yapar ve geleneksel Tatar ikramlarını tanır.",
+"kel": 150,
+"sat": 20
+},
+{
+"id": 224,
+"lv": "A1",
+"ad": "Nukus'ta Savitskiy Müzesi",
+"konu": "Karakalpakistan",
+"oz": "Berdah ve Ayşe, Karakalpakistan'ın başkenti Nukus'ta bulunan ünlü Savitskiy Müzesi'ni ziyaret eder ve sanatsal eserleri inceler.",
+"kel": 146,
+"sat": 20
+},
+{
+"id": 225,
+"lv": "A1",
+"ad": "Kaşgar'ın Eski Çarşılarında Hayat",
+"konu": "Sincan Uygur Özerk Bölgesi",
+"oz": "İlham ve Hatice, Kaşgar'ın tarihi çarşılarında gezer, Uygur el sanatlarını, geleneksel şapkaları ve tandır yemeklerini tanır.",
+"kel": 143,
+"sat": 20
+},
+{
+"id": 226,
+"lv": "A1",
+"ad": "Uzungöl'de Sis ve Ormanlar",
+"konu": "Türkiye",
+"oz": "Tarık ve Sümeyye, Trabzon'daki Uzungöl yaylasında yürüyüş yapar, sisli çam ormanlarını ve Karadeniz kahvaltısını konuşur.",
+"kel": 155,
+"sat": 20
+},
+{
+"id": 227,
+"lv": "A1",
+"ad": "Yakutsk'ta Beyaz Kış",
+"konu": "Saha (Yakutistan)",
+"oz": "Ayhal ve Zeynep, Saha (Yakutistan) başkenti Yakutsk'ta karlı bir kış gününde giyim, ısınma ve soğuk hava yaşamını konuşur.",
+"kel": 158,
+"sat": 20
+},
+{
+"id": 228,
+"lv": "A1",
+"ad": "Altay Dağları'nda Kamp ve Doğa",
+"konu": "Altay",
+"oz": "Mergen ve Yasemin, Altay Dağları eteklerinde nehir kenarında kamp yapar, doğayı, dağ çiçeklerini ve temiz havayı konuşur.",
+"kel": 149,
+"sat": 20
+},
+{
+"id": 229,
+"lv": "A1",
+"ad": "Elbruz Dağı Eteğinde",
+"konu": "Kabardino-Balkarya",
+"oz": "Murat ve Saliha, Kafkasya'daki Kabardino-Balkarya bölgesinde Elbruz Dağı eteklerine çıkar, teleferik yolculuğunu ve Balkar mutfağını konuşur.",
+"kel": 154,
+"sat": 20
+},
+{
+"id": 230,
+"lv": "A1",
+"ad": "Bursa'da Yeşillik ve Tarih",
+"konu": "Türkiye",
+"oz": "Yusuf ve Meryem, Türkiye'nin ilk Osmanlı başkentlerinden Bursa'da Koza Han'ı, Ulu Cami'yi ve Uludağ manzarasını gezer.",
+"kel": 151,
+"sat": 20
+},
+{
+"id": 231,
+"lv": "A1",
+"ad": "Konya'da Mevlânâ Müzesi",
+"konu": "Türkiye",
+"oz": "Salih ve Zeynep, Anadolu'nun kadim başkenti Konya'da Mevlânâ Müzesi'ni, Kubbe-i Hadrâ'yı ve gül bahçesini ziyaret ederler.",
+"kel": 171,
+"sat": 20
+},
+{
+"id": 232,
+"lv": "A2",
+"ad": "Kapalıçarşı'da Halı ve Çini",
+"konu": "Türkiye",
+"oz": "Selim ve Meryem, İstanbul Kapalıçarşı'da el dokuması halılar ile İznik çinilerini inceler ve esnafla sohbet eder.",
+"kel": 172,
+"sat": 20
+},
+{
+"id": 233,
+"lv": "A2",
+"ad": "Gobustan Kaya Resimleri ve Tarih",
+"konu": "Azerbaycan",
+"oz": "Kamran ve Hatice, Azerbaycan'daki Gobustan Milli Parkı'nı ziyaret eder, binlerce yıllık kaya resimlerini ve çalgı taşını inceler.",
+"kel": 162,
+"sat": 20
+},
+{
+"id": 234,
+"lv": "A2",
+"ad": "Türkistan'da Hoca Ahmet Yesevi Türbesi",
+"konu": "Kazakistan",
+"oz": "Serik ve Fatma, Kazakistan'ın tarihi Türkistan şehrindeki Hoca Ahmet Yesevi Türbesi'ni ziyaret ederek mimarisini ve manevi mirasını konuşur.",
+"kel": 177,
+"sat": 20
+},
+{
+"id": 235,
+"lv": "A2",
+"ad": "Taşkent Metrosu ve Şehir Turu",
+"konu": "Özbekistan",
+"oz": "Ömer ve Zühre, Özbekistan'ın başkenti Taşkent'te bir müze gibi süslenmiş metro istasyonlarını gezer ve şehir içi ulaşımı konuşur.",
+"kel": 165,
+"sat": 20
+},
+{
+"id": 236,
+"lv": "A2",
+"ad": "Narin Yaylalarında Yurt Hayatı",
+"konu": "Kırgızistan",
+"oz": "Kanat ve Zeynep, Kırgızistan'ın Narin yaylalarında göçebe yaşam kültürünü, yurt kurulumunu ve geleneksel ikramları öğrenir.",
+"kel": 174,
+"sat": 20
+},
+{
+"id": 237,
+"lv": "A2",
+"ad": "Ahal Teke Atları ve Binicilik",
+"konu": "Türkmenistan",
+"oz": "Murat ve Merve, Türkmenistan'da efsanevi Ahal Teke atlarının yetiştirildiği bir çiftliği ziyaret eder ve antrenörle sohbet eder.",
+"kel": 168,
+"sat": 20
+},
+{
+"id": 238,
+"lv": "A2",
+"ad": "Gazimağusa Surları ve Akdeniz",
+"konu": "Kuzey Kıbrıs (KKTC)",
+"oz": "Hasan ve Zeynep, Kuzey Kıbrıs'taki Gazimağusa'nın tarihi surlarını ve Lala Mustafa Paşa Camii'ni gezer.",
+"kel": 171,
+"sat": 20
+},
+{
+"id": 239,
+"lv": "A2",
+"ad": "Bolgar Tarihi Şehri ve Mirası",
+"konu": "Tataristan",
+"oz": "Damir ve Emine, Tataristan'da Volga Nehri kıyısındaki tarihi Bolgar şehrini ve Beyaz Cami'yi ziyaret eder.",
+"kel": 183,
+"sat": 20
+},
+{
+"id": 240,
+"lv": "A2",
+"ad": "Ural Dağlarında Yürüyüş ve Doğal Yaşam",
+"konu": "Başkurdistan",
+"oz": "Salavat ve Zeynep, Başkurdistan'daki Güney Ural Dağları'nda doğa yürüyüşü yapar, çam ormanlarını ve dağ nehirlerini keşfeder.",
+"kel": 172,
+"sat": 20
+},
+{
+"id": 241,
+"lv": "A2",
+"ad": "Turfan Su Kanalları (Karez) ve Üzüm Bağları",
+"konu": "Sincan Uygur Özerk Bölgesi",
+"oz": "Dilşad ve Amine, Turfan vadisinde yer altı su kanalları Karez'i ve geleneksel üzüm kurutma evlerini gezer.",
+"kel": 179,
+"sat": 20
+},
+{
+"id": 242,
+"lv": "A2",
+"ad": "Nemrut Dağı'nda Gün Doğumu",
+"konu": "Türkiye",
+"oz": "Yusuf ve Elif, Adıyaman'daki Nemrut Dağı zirvesine çıkarak gün doğumunda dev taş heykelleri ve vadi manzarasını izler.",
+"kel": 185,
+"sat": 20
+},
+{
+"id": 243,
+"lv": "A2",
+"ad": "Kızıl Şehri ve Höömey Boğaz Müziği",
+"konu": "Tuva",
+"oz": "Buyan ve Tarık, Tuva Cumhuriyeti'nin başkenti Kızıl'da Yenisey Nehri kenarındaki kültür merkezinde geleneksel Höömey müziğini dinler.",
+"kel": 179,
+"sat": 20
+},
+{
+"id": 244,
+"lv": "A2",
+"ad": "Yenisey Yazıtları ve Bozkır Tarihi",
+"konu": "Hakasya",
+"oz": "Profesör Timur ve öğrenci Leyla, Hakasya bozkırlarındaki açık hava müzesinde eski Türk runik yazıtlarını inceler.",
+"kel": 159,
+"sat": 20
+},
+{
+"id": 245,
+"lv": "A2",
+"ad": "Elbrus Eteklerinde Kafkas Çayı ve Misafirperverlik",
+"konu": "Karaçay-Çerkesya",
+"oz": "İslam ve Meryem, Karaçay-Çerkesya'da karlı dağlara bakan ahşap bir terasta semaver çayı ve Kafkas börekleri eşliğinde misafirperverliği konuşur.",
+"kel": 165,
+"sat": 20
+},
+{
+"id": 246,
+"lv": "A2",
+"ad": "Efes Antik Kenti ve Kültür Gezisi",
+"konu": "Türkiye",
+"oz": "Kerem ve Zeynep, İzmir'deki Efes antik kentini gezer, Celsus Kütüphanesi'nin mermer sütunlarını ve antik tiyatroyu konuşur.",
+"kel": 182,
+"sat": 20
+},
+{
+"id": 247,
+"lv": "A2",
+"ad": "Konya'da Sille Tarihi Köyü ve Taş Köprüleri",
+"konu": "Türkiye",
+"oz": "Ömer ve Halime, Konya'nın merkezine yakın Sille Tarihi Köyü'nde taş kemer köprüleri, eski taş evleri ve vadi yürüyüşünü keşfederler.",
+"kel": 196,
+"sat": 20
+},
+{
+"id": 248,
+"lv": "B1",
+"ad": "Boğaziçi Üniversitesi'nde Bilimsel Konferans",
+"konu": "Türkiye",
+"oz": "Prof. Dr. Ahmet ve araştırmacı Merve, İstanbul'da Boğaziçi Üniversitesi kampüsünde düzenlenen uluslararası konferansta akademik sunumları ve iş birliğini konuşur.",
+"kel": 182,
+"sat": 20
+},
+{
+"id": 249,
+"lv": "B1",
+"ad": "Şuşa Kültür Başkenti ve Muğam Müziği",
+"konu": "Azerbaycan",
+"oz": "Üstat Ferhad ve ziyaretçiler Elif ile Tamer, Azerbaycan'ın kültür başkenti Şuşa'da klasik Muğam müziği ve çalgıları üzerine söyleşi yapar.",
+"kel": 189,
+"sat": 20
+},
+{
+"id": 250,
+"lv": "B1",
+"ad": "Baykonur Uzay Üssü ve Bilim Tarihi",
+"konu": "Kazakistan",
+"oz": "Rehber Aynur ve öğrenci Daniyar, Kazakistan'daki Baykonur Uzay Tarihi Müzesi'ni gezerek uzay araştırmalarının dönüm noktalarını konuşur.",
+"kel": 199,
+"sat": 20
+},
+{
+"id": 251,
+"lv": "B1",
+"ad": "Registan Meydanı ve Uluğ Bey Rasathanesi",
+"konu": "Özbekistan",
+"oz": "Profesör Ferruh ve öğrenci Timur, Semerkant'taki Uluğ Bey Rasathanesi'nde Orta Çağ astronomi araçlarını ve yıldız kataloglarını inceler.",
+"kel": 208,
+"sat": 20
+},
+{
+"id": 252,
+"lv": "B1",
+"ad": "Cengiz Aytmatov Edebiyat Müzesi",
+"konu": "Kırgızistan",
+"oz": "Almaz ve Saliha, Bişkek'teki edebiyat müzesinde Kırgız yazar Cengiz Aytmatov'un romanlarını ve insani mesajlarını tartışır.",
+"kel": 201,
+"sat": 20
+},
+{
+"id": 253,
+"lv": "B1",
+"ad": "Türkmen Halı Müzesi ve Motiflerin Dili",
+"konu": "Türkmenistan",
+"oz": "Küratör Güneş ve araştırmacı Elif, Aşkabat'taki Türkmen Halı Müzesi'nde geleneksel motiflerin anlamlarını ve dokuma sanatını konuşur.",
+"kel": 203,
+"sat": 20
+},
+{
+"id": 254,
+"lv": "B1",
+"ad": "Karpaz Yarımadası ve Doğa Koruma",
+"konu": "Kuzey Kıbrıs (KKTC)",
+"oz": "Kemal ve Ayşe, KKTC'nin en uç noktası Karpaz Yarımadası'nda altın kumsalları, yaban eşeklerini ve çevre koruma çalışmalarını konuşur.",
+"kel": 189,
+"sat": 20
+},
+{
+"id": 255,
+"lv": "B1",
+"ad": "Kazan Devlet Üniversitesi ve Doğu El Yazmaları",
+"konu": "Tataristan",
+"oz": "Prof. Dr. Nail ve öğrenci Kerim, Kazan Üniversitesi Nadir Eserler Kütüphanesi'nde Arapça ve Türkçe el yazmalarını ve restorasyon tekniklerini konuşur.",
+"kel": 193,
+"sat": 20
+},
+{
+"id": 256,
+"lv": "B1",
+"ad": "Başkurdistan'daki Şulgan-Taş Mağarası Çizimleri",
+"konu": "Başkurdistan",
+"oz": "Arkeoloji araştırmacısı Timur ile rehber Leysan, Başkurdistan'daki Şulgan-Taş (Kapova) Mağarası'nda binlerce yıllık kaya resimlerini ve bölgedeki yabani arıcılık geleneğini incelerler.",
+"kel": 243,
+"sat": 20
+},
+{
+"id": 257,
+"lv": "B1",
+"ad": "Yakutistan'daki Lena Nehri Kaya Sütunları",
+"konu": "Saha (Yakutistan)",
+"oz": "Coğrafya öğrencisi Aysen ile kaptan Nikolay, Saha (Yakutistan) Cumhuriyeti'ndeki Lena Nehri boyunca yükselen doğal kaya sütunlarını ve bölgenin iklim yapısını konuşurlar.",
+"kel": 243,
+"sat": 20
+},
+{
+"id": 258,
+"lv": "B1",
+"ad": "Gaziantep'te Mozaik ve Bakır İşçiliği Sanatı",
+"konu": "Türkiye",
+"oz": "Mimar Zeynep ile bakır ustası Mehmet, Gaziantep'teki Zeugma Mozaik Müzesi'ni ve tarihi Bakırcılar Çarşısı'ndaki el sanatlarının korunmasını konuşurlar.",
+"kel": 249,
+"sat": 20
+},
+{
+"id": 259,
+"lv": "B1",
+"ad": "Altay'da Keçe İşçiliği ve Geleneksel Müzik",
+"konu": "Altay",
+"oz": "Kültür belgeselcisi Murat ile Altaylı sanatçı Mergen, Altay Dağları'ndaki keçe halı yapımı ve geleneksel gırtlak müziği (Kay) hakkında söyleşi yaparlar.",
+"kel": 246,
+"sat": 20
+},
+{
+"id": 260,
+"lv": "B1",
+"ad": "Urumçi'deki Uluslararası Büyük Pazar",
+"konu": "Sincan Uygur Özerk Bölgesi",
+"oz": "Tarih öğretmeni Dilnur ile ziyaretçi Faruk, Urumçi'deki Büyük Pazar'da Uygur el sanatlarını, baharatları ve geleneksel On İki Makam müziğini keşfederler.",
+"kel": 240,
+"sat": 20
+},
+{
+"id": 261,
+"lv": "B1",
+"ad": "Ordubad'daki Tarihi Su Kanalları (Kehrizler)",
+"konu": "Nahçıvan",
+"oz": "Su mühendisi Elşad ile şehir tarihçisi Günel, Nahçıvan'ın Ordubad şehrindeki yeraltı su kanalları (kehrizler) ve tarihi bahçelerin sulanması üzerine konuşurlar.",
+"kel": 249,
+"sat": 20
+},
+{
+"id": 262,
+"lv": "B1",
+"ad": "Mardin'de Taş Mimari ve Birlikte Yaşam",
+"konu": "Türkiye",
+"oz": "Tarihçi İbrahim ile taş ustası Yusuf, Mardin'in sarı kalker taşından yapılmış tarihi evlerini, abbaralarını ve kültürlerarası hoşgörüyü konuşurlar.",
+"kel": 256,
+"sat": 20
+},
+{
+"id": 263,
+"lv": "B2",
+"ad": "İstanbul İslam Bilim ve Teknoloji Tarihi Müzesi",
+"konu": "Türkiye",
+"oz": "Bilim tarihçisi Dr. Selim ile yüksek lisans öğrencisi Elif, Gülhane Parkı'ndaki müzede İslam medeniyetinin astronomi, tıp ve mekanik alanındaki katkılarını tartışırlar.",
+"kel": 268,
+"sat": 20
+},
+{
+"id": 264,
+"lv": "B2",
+"ad": "Bakü'de Hazar Denizi Yenilenebilir Enerji Forumu",
+"konu": "Azerbaycan",
+"oz": "Enerji analisti Rauf ile ekonomist Nigar, Bakü'deki forumda Azerbaycan'ın petrol ekonomisinden rüzgâr ve güneş enerjisine geçiş stratejisini değerlendirirler.",
+"kel": 258,
+"sat": 20
+},
+{
+"id": 265,
+"lv": "B2",
+"ad": "Almatı'da Dijital Ticaret ve Orta Koridor",
+"konu": "Kazakistan",
+"oz": "Lojistik yöneticisi Dias ile teknoloji girişimcisi Aigerim, Almatı'da Trans-Hazar Orta Koridoru ve gümrüklerin dijitalleşmesi üzerine konuşurlar.",
+"kel": 280,
+"sat": 20
+},
+{
+"id": 266,
+"lv": "B2",
+"ad": "Taşkent Doğu Yazmaları Kütüphanesi ve Birûnî Mirası",
+"konu": "Özbekistan",
+"oz": "Araştırmacı Nodira ile misafir profesör Tarık, Taşkent'teki El-Birûnî Şarkiyat Enstitüsü'nde nadir el yazmalarının dijitalleştirilmesini konuşurlar.",
+"kel": 235,
+"sat": 20
+},
+{
+"id": 267,
+"lv": "B2",
+"ad": "Bişkek'te Manas Destanı ve Sözlü Edebiyatın Belgelenmesi",
+"konu": "Kırgızistan",
+"oz": "Edebiyat araştırmacısı Bermet ile folklor uzmanı Bolot, Bişkek'te Manas Destanı'nın edebi yapısını, Manasçı geleneğini ve dijital ses arşivlerini incelerler.",
+"kel": 257,
+"sat": 20
+},
+{
+"id": 268,
+"lv": "B2",
+"ad": "Aşkabat'ta Akıllı Şehirler ve Güneş Enerjisi",
+"konu": "Türkmenistan",
+"oz": "Şehir plancısı Döwlet ile çevre mühendisi Maral, Aşkabat yakınlarındaki Arkadağ akıllı şehrinde güneş enerjisi ve su geri dönüşüm sistemlerini incelerler.",
+"kel": 235,
+"sat": 20
+},
+{
+"id": 269,
+"lv": "B2",
+"ad": "Kıbrıs Alagadi Sahilinde Deniz Kaplumbağalarının Korunması",
+"konu": "Kuzey Kıbrıs (KKTC)",
+"oz": "Deniz biyoloğu Derviş ile gönüllü öğrenci Ceren, Girne yakınlarındaki Alagadi Sahili'nde Caretta caretta ve yeşil kaplumbağaların yuvalama alanlarını koruma çalışmalarını konuşurlar.",
+"kel": 234,
+"sat": 20
+},
+{
+"id": 270,
+"lv": "B2",
+"ad": "Kazan'da İslami Matbaacılık ve Yayıncılık Tarihi",
+"konu": "Tataristan",
+"oz": "Tarih profesörü Kamil ile arşivci Alsu, Kazan'da 19. yüzyılda kurulan ilk İslami matbaaların Türk-İslam dünyasındaki entelektüel etkisini tartışırlar.",
+"kel": 251,
+"sat": 20
+},
+{
+"id": 271,
+"lv": "B2",
+"ad": "Çuvaşça Dilinin ve Halk Sanatlarının Korunması",
+"konu": "Çuvaşistan",
+"oz": "Dilbilimci Nikolay ile tasarımcı Elena, Şupaşkar'da Çuvaşçanın Türk dilleri içindeki özel yerini ve geleneksel Çuvaş nakışındaki sembollerin anlamlarını konuşurlar.",
+"kel": 272,
+"sat": 20
+},
+{
+"id": 272,
+"lv": "B2",
+"ad": "Gagavuzya Komrat'ta Sürdürülebilir Tarım ve Eğitim",
+"konu": "Gagavuzya",
+"oz": "Ziraat mühendisi Stepan ile akademisyen Maria, Komrat Devlet Üniversitesi'nde iklim değişikliğine uyumlu tarım ve çok dilli eğitim projelerini konuşurlar.",
+"kel": 232,
+"sat": 20
+},
+{
+"id": 273,
+"lv": "B2",
+"ad": "Eskişehir'de Lületaşı ve Kültürel Canlanma",
+"konu": "Türkiye",
+"oz": "Sanat eleştirmeni Hakan ile lületaşı ustası İhsan, Eskişehir Odunpazarı'nda lületaşı işlemeciliğini ve şehrin müze ve üniversite kentine dönüşümünü konuşurlar.",
+"kel": 266,
+"sat": 20
+},
+{
+"id": 274,
+"lv": "B2",
+"ad": "Ufa'da Arıcılık Araştırmaları ve Çevre Ekonomisi",
+"konu": "Başkurdistan",
+"oz": "Biyolog Gulnaz ile ihracat danışmanı Rustem, Ufa'da Başkurt arıcılık araştırmalarının kalitesi, coğrafi işaret koruması ve ekolojik ekonomi üzerine konuşurlar.",
+"kel": 241,
+"sat": 20
+},
+{
+"id": 275,
+"lv": "B2",
+"ad": "Hotan'da Eski El Yazmalarının Korunması ve Halı Dokumacılığı",
+"konu": "Sincan Uygur Özerk Bölgesi",
+"oz": "Kütüphaneci Bahtiyar ile halı ustası Patigül, İpek Yolu'nun güneyindeki tarihi Hotan vahasında dut kâğıdı yapımı ve ipek halı geleneğini konuşurlar.",
+"kel": 241,
+"sat": 20
+},
+{
+"id": 276,
+"lv": "B2",
+"ad": "Nahçıvan Duzdağ Mağarası'nda Tuz Terapisi (Haloterapi)",
+"konu": "Nahçıvan",
+"oz": "Göğüs hastalıkları uzmanı Dr. Samira ile ziyaretçi Cavid, Nahçıvan'daki Duzdağ tuz mağaralarında solunum yolu hastalıkları için uygulanan doğal tedaviyi konuşurlar.",
+"kel": 250,
+"sat": 20
+},
+{
+"id": 277,
+"lv": "B2",
+"ad": "Kayseri'de Tarihi Ticaret ve Girişimcilik",
+"konu": "Türkiye",
+"oz": "İktisatçı Kemal ile sanayici Ayşe, Kayseri'de Kültepe tabletlerinden günümüz sanayi bölgelerine uzanan köklü ticaret kültürünü konuşurlar.",
+"kel": 249,
+"sat": 20
+},
+{
+"id": 278,
+"lv": "C1",
+"ad": "Tarihsel Sözlükbilim ve Arapça-Türkçe Dil Etkileşimi",
+"konu": "Türkiye",
+"oz": "Dilbilim profesörleri Dr. Ahmet ve Dr. Meryem, İstanbul'da bir sempozyumda Arapça ile Türkçe arasındaki tarihsel sözcük alışverişini ve anlam kaymalarını akademik düzeyde tartışırlar.",
+"kel": 325,
+"sat": 20
+},
+{
+"id": 279,
+"lv": "C1",
+"ad": "Bakü'de Deniz Limanlarının Jeopolitik Denklemleri ve Bölgesel Ticaret",
+"konu": "Azerbaycan",
+"oz": "Uluslararası ilişkiler uzmanı Orhan ile ekonomi stratejisti Leyla, Bakü Alat Uluslararası Deniz Ticaret Limanı'nın Avrasya tedarik zincirlerindeki jeostratejik rolünü analiz ederler.",
+"kel": 293,
+"sat": 20
+},
+{
+"id": 280,
+"lv": "C1",
+"ad": "Astana'da Uluslararası Türk Akademisi ve Akademik Entegrasyon",
+"konu": "Kazakistan",
+"oz": "Araştırmacı Yerlan ile profesör Farida, Astana'daki Uluslararası Türk Akademisi'nde ortak tarih yazımı, eski Türk yazıtları ve akademik ağların güçlendirilmesi üzerine görüşürler.",
+"kel": 294,
+"sat": 20
+},
+{
+"id": 281,
+"lv": "C1",
+"ad": "Semerkant'ta Fikri Miras ve Medeniyetler Diyaloğu Forumu",
+"konu": "Özbekistan",
+"oz": "Felsefe profesörü Behzod ile araştırmacı Aziza, Semerkant'ta Uluğ Bey ve İmam Mâtürîdî mirası ışığında bilimsel rasyonalizm ve medeniyetler arası diyalogu tartışırlar.",
+"kel": 284,
+"sat": 20
+},
+{
+"id": 282,
+"lv": "C1",
+"ad": "Tanrı Dağları'nda Buzulların Erimesi ve Su Diplomasisi",
+"konu": "Kırgızistan",
+"oz": "İklim uzmanı Kanat ile su hukuku uzmanı Bermet, Bişkek'te Tanrı Dağları'ndaki buzulların erimesinin Orta Asya'nın su güvenliği ve bölgesel iş birliği üzerindeki etkilerini tartışırlar.",
+"kel": 312,
+"sat": 20
+},
+{
+"id": 283,
+"lv": "C1",
+"ad": "Aşkabat'ta Tarafsızlık Diplomasisi ve Sınır Ötesi Enerji Güvenliği",
+"konu": "Türkmenistan",
+"oz": "Diplomat Serdar ile enerji hukuku araştırmacısı Gülbahar, Aşkabat'taki uluslararası konferansta Türkmenistan'ın daimî tarafsızlık statüsü ve enerji koridorlarının çeşitlendirilmesini değerlendirirler.",
+"kel": 298,
+"sat": 20
+},
+{
+"id": 284,
+"lv": "C1",
+"ad": "Lefkoşa'da Uluslararası Yükseköğretim ve Bilimsel Araştırma",
+"konu": "Kuzey Kıbrıs (KKTC)",
+"oz": "Rektör yardımcısı Dr. Murat ile uluslararası programlar direktörü Selin, Lefkoşa'da Kuzey Kıbrıs üniversitelerinin küresel eğitim merkezi rolünü ve bilimsel araştırma stratejilerini değerlendirirler.",
+"kel": 273,
+"sat": 20
+},
+{
+"id": 285,
+"lv": "C1",
+"ad": "Kazan'da Şehâbeddin Mercânî Düşüncesi ve Islahçı Yenileşme",
+"konu": "Tataristan",
+"oz": "Fikir tarihçileri Dr. İlham ve Dr. Gülnara, Kazan'da Şehâbeddin Mercânî'nin tarih yazımı, akıl-nakil dengesi ve eğitim reformu alanlarındaki öncü mirasını analiz ederler.",
+"kel": 306,
+"sat": 20
+},
+{
+"id": 286,
+"lv": "C1",
+"ad": "Ural Dağları'nda Çevre Güvenliği ve Sürdürülebilir Orman Yönetimi",
+"konu": "Başkurdistan",
+"oz": "Ekolog Dr. Azamat ile çevre politikaları uzmanı Alfia, Başkurdistan'daki Güney Ural ormanlarının biyolojik çeşitliliğini, karbon yutağı rolünü ve sürdürülebilir yönetimini tartışırlar.",
+"kel": 292,
+"sat": 20
+},
+{
+"id": 287,
+"lv": "C1",
+"ad": "Yakutsk'ta Permafrostun Erimesi ve Kutup Mühendisliği",
+"konu": "Saha (Yakutistan)",
+"oz": "Kutup mühendisi Dr. Aital ile iklim bilimci Dr. Svetlana, Yakutsk'taki Permafrost Enstitüsü'nde donmuş toprağın erimesine karşı geliştirilen yenilikçi yapı tekniklerini incelerler.",
+"kel": 286,
+"sat": 20
+},
+{
+"id": 288,
+"lv": "C1",
+"ad": "Ankara'da Parlamenter Zirve ve Yasama Koordinasyonu",
+"konu": "Türkiye",
+"oz": "Hukuk danışmanı Kerem ile siyaset bilimci Zeynep, Ankara'da Türk Devletleri Parlamenter Asamblesi (TÜRKPA) çerçevesinde model yasalar ve kurumsal uyumu değerlendirirler.",
+"kel": 275,
+"sat": 20
+},
+{
+"id": 289,
+"lv": "C1",
+"ad": "Kaşgar'da Mahmud el-Kâşgarî ve Dîvânu Lugâti't- Türk",
+"konu": "Sincan Uygur Özerk Bölgesi",
+"oz": "Klasik edebiyat profesörü Dr. Abdürreşid ile dil tarihçisi Aygül, Kaşgar'da Mahmud el-Kâşgarî'nin 11. yüzyılda yazdığı Dîvânu Lugâti't-Türk'ün filolojik ve antropolojik değerini tartışırlar.",
+"kel": 308,
+"sat": 20
+},
+{
+"id": 290,
+"lv": "C1",
+"ad": "Aral Havzasında Yeniden Ağaçlandırma ve Ekosistem Restorasyonu",
+"konu": "Karakalpakistan",
+"oz": "Çevre mühendisi Berdah ile toprak bilimci Dinara, Karakalpakistan'ın Nukus kentinde kurumuş Aral Gölü yatağında saksaul ormanlarıyla yapılan ekolojik restorasyonu konuşurlar.",
+"kel": 303,
+"sat": 20
+},
+{
+"id": 291,
+"lv": "C1",
+"ad": "Gagavuzya'da Çok Dilli Eğitim Politikaları ve Özerklik",
+"konu": "Gagavuzya",
+"oz": "Eğitim politikaları uzmanı Elena ile hukukçu Dmitriy, Komrat'ta Gagavuzya özerkliğinin hukuki çerçevesini ve çok dilli eğitim modelinin toplumsal uyuma etkisini incelerler.",
+"kel": 256,
+"sat": 20
+},
+{
+"id": 292,
+"lv": "C1",
+"ad": "İstanbul'da Edebi Çeviri Köprüleri ve Kültürel Yayıncılık",
+"konu": "Türkiye",
+"oz": "Mütercim Dr. Tarık ile yayınevi editörü Selin, İstanbul'da Türk dünyası edebiyatı ile Arap edebiyatı arasındaki doğrudan çevirilerin önemini ve niteliklerini tartışırlar.",
+"kel": 307,
+"sat": 20
+}
+]

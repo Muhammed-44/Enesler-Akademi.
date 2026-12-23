@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Serdar",
+"t": "Merhaba Fatma, şu an Türkmenistan'daki antik Merv şehrindeyiz.",
+"ar": "مَرْحَبًا يَا فَاطِمَةُ، نَحْنُ الْآنَ فِي مَدِينَةِ مَرْوَ الْأَثَرِيَّةِ بِتُرْكْمَانِسْتَانَ."
+},
+{
+"k": "Fatma",
+"t": "Tarih kitaplarında Merv hakkında okumuştum; büyük bir ilim merkeziydi.",
+"ar": "قَرَأْتُ عَنْ مَرْوَ فِي كُتُبِ التَّارِيخِ، كَانَتْ مَرْكَزًا عِلْمِيًّا كَبِيرًا."
+},
+{
+"k": "Serdar",
+"t": "Evet, orada meşhur alimler yaşadı ve çok sayıdaki kütüphanesinde çalıştılar.",
+"ar": "نَعَمْ، عَاشَ فِيهَا عُلَمَاءُ مَشْهُورُونَ وَدَرَسُوا فِي مَكْتَبَاتِهَا الْكَثِيرَةِ."
+},
+{
+"k": "Fatma",
+"t": "Önümüzdeki yüksek kubbeli bu büyük yapı nedir?",
+"ar": "مَا هَذَا الْبِنَاءُ الْكَبِيرُ ذُو الْقُبَّةِ الْعَالِيَةِ أَمَامَنَا؟"
+},
+{
+"k": "Serdar",
+"t": "Bu Sultan Sencer Türbesi'dir, en önemli Selçuklu eserlerindendir.",
+"ar": "هَذَا ضَرِيحُ السُّلْطَانِ سَنْجَرَ، وَهُوَ مِنْ أَبْرَزِ الْمَعَالِمِ السَّلْجُوقِيَّةِ."
+},
+{
+"k": "Fatma",
+"t": "Yapı yüzlerce yıla rağmen devasa ve sağlam duruyor.",
+"ar": "الْمَبْنَى ضَخْمٌ وَمُتَمَاسِكٌ رَغْمَ مِئَاتِ السِّنِينَ."
+},
+{
+"k": "Serdar",
+"t": "Eski şehri koruyan kerpiç surlara bak.",
+"ar": "انْظُرِي إِلَى الْأَسْوَارِ الطِّينِيَّةِ الَّتِي تَحْمِي الْمَدِينَةَ الْقَدِيمَةَ."
+},
+{
+"k": "Fatma",
+"t": "Orta Çağ'da burada hayat nasıldı?",
+"ar": "كَيْفَ كَانَتِ الْحَيَاةُ هُنَا فِي الْعُصُورِ الْوُسْطَى؟"
+},
+{
+"k": "Serdar",
+"t": "Ticaret, ilim ve tarımla hareketli bir şehirdi.",
+"ar": "كَانَتْ مَدِينَةً نَشِيطَةً بِالتِّجَارَةِ وَالْعِلْمِ وَالزِّرَاعَةِ."
+},
+{
+"k": "Fatma",
+"t": "Buradan tüccar kervanları geçer miydi?",
+"ar": "هَلْ كَانَتْ تَمُرُّ بِهَا قَوَافِلُ التُّجَّارِ؟"
+},
+{
+"k": "Serdar",
+"t": "Elbette, Merv doğu ile batı arasında önemli bir kapıydı.",
+"ar": "بِالتَّأْكِيدِ، كَانَتْ مَرْوُ بَوَّابَةً مُهِمَّةً بَيْنَ الشَّرْقِ وَالْغَرْبِ."
+},
+{
+"k": "Fatma",
+"t": "Bugün ziyaret edebileceğimiz yakın bir kale var mı?",
+"ar": "هَلْ تُوجَدُ قَلْعَةٌ قَرِيبَةٌ نَسْتَطِيعُ زِيَارَتَهَا الْيَوْمَ؟"
+},
+{
+"k": "Serdar",
+"t": "Evet, Kız Kale çok yakın ve şekli eşsizdir.",
+"ar": "نَعَمْ، قَلْعَةُ قِيزْ قَلْعَةَ قَرِيبَةٌ جِدًّا وَشَكْلُهَا فَرِيدٌ."
+},
+{
+"k": "Fatma",
+"t": "Bu sakin tarihi mekanlarda fotoğraf çekmeyi seviyorum.",
+"ar": "أُحِبُّ التَّصْوِيرَ فِي هَذِهِ الْأَمَاكِنِ التَّارِيخِيَّةِ الْهَادِئَةِ."
+},
+{
+"k": "Serdar",
+"t": "Güneş şimdi öğleden önce fotoğraf çekmek için uygun.",
+"ar": "الشَّمْسُ الْآنَ مُنَاسِبَةٌ لِلتَّصْوِيرِ قَبْلَ الظُّهْرِ."
+},
+{
+"k": "Fatma",
+"t": "Yakındaki Mary şehrinde bir müze var mı?",
+"ar": "هَلْ هُنَاكَ مَتْحَفٌ فِي مَدِينَةِ مَارِي الْقَرِيبَةِ؟"
+},
+{
+"k": "Serdar",
+"t": "Evet, Mary Müzesi Merv'den nadir arkeolojik eserler sergiliyor.",
+"ar": "نَعَمْ، مَتْحَفُ مَارِي يَعْرِضُ قِطَعًا أَثَرِيَّةً نَادِرَةً مِنْ مَرْوَ."
+},
+{
+"k": "Fatma",
+"t": "Tarihi daha iyi anlamak için öğle yemeğinden sonra müzeyi ziyaret edelim.",
+"ar": "لِنَزُرِ الْمَتْحَفَ بَعْدَ الْغَدَاءِ لِفَهْمِ التَّارِيخِ أَكْثَرَ."
+},
+{
+"k": "Serdar",
+"t": "Kabul, biraz dinlenmek için ağaçların gölgesine yürüyelim.",
+"ar": "مُوَافِقٌ، هَيَّا نَمْشِ نَحْوَ ظِلِّ الْأَشْجَارِ لِلِاسْتِرَاحَةِ قَلِيلًا."
+},
+{
+"k": "Fatma",
+"t": "Bu değerli bilgiler için teşekkürler Serdar.",
+"ar": "شُكْرًا يَا سَرْدَارُ عَلَى هَذِهِ الْمَعْلُومَاتِ الْقَيِّمَةِ."
+}
+]
+}

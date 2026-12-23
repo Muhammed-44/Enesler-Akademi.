@@ -333,7 +333,8 @@
       "sembol",
       "sürükleyicilik",
       "yaratıcılık"
-     ]
+     ],
+     "hazir": true
     },
     {
      "ad": "Anlam Arayışı",
@@ -353,7 +354,8 @@
       "yazarın tutumu",
       "yazar-metin ilişkisi",
       "yazma amacı"
-     ]
+     ],
+     "hazir": true
     },
     {
      "ad": "Anlamın Yapı Taşları",
@@ -375,7 +377,8 @@
       "serim-düğüm-çözüm",
       "şahıs kadrosu",
       "zaman"
-     ]
+     ],
+     "hazir": true
     },
     {
      "ad": "Dilin Zenginliği",
@@ -391,7 +394,8 @@
       "öğretici metin",
       "tenkit",
       "üslup"
-     ]
+     ],
+     "hazir": true
     }
    ]
   },
@@ -683,5 +687,9 @@
    "not": "Bakanlığın dijital öğrenme platformu."
   }
  ],
- "not": "Konu anlatımları, okuma ve dinleme metinleri ile sorular bu uygulama için özgün olarak yazıldı; ders kitabından alıntı değildir."
+ "not": "Buradaki konu anlatımları, metinler ve sorular bu uygulama için özgün olarak yazıldı; ders kitabından alıntı değildir. Yalnızca telif süresi dolmuş klasik eserlerden (şairi ya da eseri belirtilen) kısa bölümler kullanıldı.",
+ "sozluk": [
+  "a0",
+  "a1"
+ ]
 }

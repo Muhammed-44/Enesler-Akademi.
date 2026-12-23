@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Selim",
+"t": "Gülhane Parkı'na hoş geldin Elif; burada bilim insanı Fuat Sezgin'in kurduğu İslam Bilim ve Teknoloji Tarihi Müzesi yer alıyor.",
+"ar": "أَهْلًا بِكِ يَا إِلِيفُ فِي حَدِيقَةِ غُولْهَانَهْ، حَيْثُ يَقَعُ مَتْحَفُ تَارِيخِ الْعُلُومِ وَالتِّكْنُولُوجْيَا فِي الْإِسْلَامِ الَّذِي أَسَّسَهُ الْعَالِمُ فُؤَادُ سِزْغِينْ."
+},
+{
+"k": "Elif",
+"t": "Bu müzenin, dokuzuncu ve on altıncı yüzyıllar arasında İslam medeniyeti âlimlerinin icat ettiği bilimsel aletlerin yeniden inşa edilmiş modellerini barındırdığını okumuştum.",
+"ar": "لَقَدْ قَرَأْتُ أَنَّ هَذَا الْمَتْحَفَ يَضُمُّ نَمَاذِجَ مُعَادَاً بِنَاؤُهَا لِآلَاتٍ عِلْمِيَّةٍ ابْتَكَرَهَا عُلَمَاءُ الْحَضَارَةِ الْإِسْلَامِيَّةِ بَيْنَ الْقَرْنَيْنِ التَّاسِعِ وَالسَّادِسَ عَشَرَ."
+},
+{
+"k": "Selim",
+"t": "Doğru; Cezerî'nin su saatine bak! O, 'Mekanik Hareketlerden Mühendislikte Faydalanmayı İçeren Kitap' adlı eserinde makine mühendisliğinin temellerini atmıştır.",
+"ar": "صَحِيحٌ، انْظُرِي إِلَى السَّاعَةِ الْمَائِيَّةِ لِلْجَزَرِيِّ؛ فَقَدْ وَضَعَ فِي كِتَابِهِ »الْجَامِعُ بَيْنَ الْعِلْمِ وَالْعَمَلِ النَّافِعِ فِي صِنَاعَةِ الْحِيَلِ« أُسُسَ الْهَنْدَسَةِ الْمِيكَانِيكِيَّةِ."
+},
+{
+"k": "Elif",
+"t": "Buradaki usturlap ve gök küresi modellerinin malzemelerinin sadeliğine rağmen son derece yüksek bir astronomik hassasiyetle çalışması beni şaşırtıyor.",
+"ar": "يُدْهِشُنِي أَنَّ نَمَاذِجَ الْأَسْطُرْلَابِ وَالْقِبَّاتِ السَّمَاوِيَّةِ هُنَا تَعْمَلُ بِدِقَّةٍ فَلَكِيَّةٍ مُتَنَاهِيَةٍ رَغْمَ بِسَاطَةِ مَوَادِّهَا."
+},
+{
+"k": "Selim",
+"t": "Tıp ve cerrahi bölümünü de unutmayalım; orada Ebü'l-Kâsım ez-Zehrâvî'nin tasarladığı ve ilkeleri bugün hâlâ kullanılan aletleri görüyoruz.",
+"ar": "وَلَا نَنْسَى قِسْمَ الطِّبِّ وَالْجِرَاحَةِ؛ حَيْثُ نَرَى الْأَدَوَاتِ الَّتِي صَمَّمَهَا أَبُو الْقَاسِمِ الزَّهْرَاوِيُّ وَمَا زَالَتْ مَبَادِئُهَا مُسْتَخْدَمَةً حَتَّى الْيَوْمِ."
+},
+{
+"k": "Elif",
+"t": "Araştırmacılar bu cihazları böylesine hassasiyetle yeniden üretmeyi nasıl başardılar?",
+"ar": "كَيْفَ تَمَكَّنَ الْبَاحِثُونَ مِنْ إِعَادَةِ صِنَاعَةِ هَذِهِ الْأَجْهِزَةِ بِدِقَّةٍ؟"
+},
+{
+"k": "Selim",
+"t": "Fuat Sezgin'in onlarca yıl boyunca dünya kütüphanelerinden topladığı özgün el yazmalarına ve açıklayıcı çizimlere dayandılar.",
+"ar": "اعْتَمَدُوا عَلَى الْمَخْطُوطَاتِ الْأَصْلِيَّةِ وَالرُّسُومِ التَّوْضِيحِيَّةِ الَّتِي جَمَعَهَا فُؤَادُ سِزْغِينْ مِنْ مَكْتَبَاتِ الْعَالَمِ طَوَالَ عُقُودٍ."
+},
+{
+"k": "Elif",
+"t": "Bu durum, o dönemin yaratıcılık olmadan yalnızca Yunan bilimlerini aktarma aşaması olduğu yönündeki yaygın düşünceyi çürütüyor.",
+"ar": "هَذَا يَدْحَضُ الْفِكْرَةَ السَّائِدَةَ بِأَنَّ تِلْكَ الْحِقْبَةَ كَانَتْ مُجَرَّدَ مَرْحَلَةِ نَقْلٍ لِلْعُلُومِ الْيُونَانِيَّةِ دُونَ إِبْدَاعٍ."
+},
+{
+"k": "Selim",
+"t": "Kesinlikle; âlimler deneysel yöntemi geliştirmiş ve optik, cebir ile nicel coğrafyanın temellerini atmışlardır.",
+"ar": "بِالتَّأْكِيدِ، فَقَدْ طَوَّرَ الْعُلَمَاءُ الْمَنْهَجَ التَّجْرِيبِيَّ وَأَسَّسُوا لِلْبَصَرِيَّاتِ وَالْجَبْرِ وَالْجُغْرَافْيَا الْكَمِّيَّةِ."
+},
+{
+"k": "Elif",
+"t": "Peki yan salondaki o büyük rasathane maketi nedir?",
+"ar": "وَمَا ذَلِكَ النَّمُوذَجُ الضَّخْمُ لِلْمَرْصَدِ فِي الْقَاعَةِ الْمُجَاوِرَةِ؟"
+},
+{
+"k": "Selim",
+"t": "O, astronom Takiyüddin'in on altıncı yüzyılda kurduğu İstanbul Rasathanesi'nin maketidir.",
+"ar": "إِنَّهُ نَمُوذَجٌ لِمَرْصَدِ إِسْطَنْبُولَ الَّذِي أَسَّسَهُ الْفَلَكِيُّ تَقِيُّ الدِّينِ فِي الْقَرْنِ السَّادِسَ عَشَرَ."
+},
+{
+"k": "Elif",
+"t": "Yıldızların hareketlerini ölçmek için hassas mekanik saatler yaptığını duymuştum.",
+"ar": "سَمِعْتُ أَنَّهُ صَنَعَ سَاعَاتٍ مِيكَانِيكِيَّةً دَقِيقَةً لِقِيَاسِ حَرَكَاتِ النُّجُومِ."
+},
+{
+"k": "Selim",
+"t": "Evet; saati saniye hassasiyetinde bir astronomik gözlem aracı olarak kullananların ilklerindendi.",
+"ar": "نَعَمْ، وَكَانَ مِنْ أَوَائِلِ مَنِ اسْتَخْدَمُوا السَّاعَةَ أَدَاةً لِلرَّصْدِ الْفَلَكِيِّ بِدِقَّةِ الثَّوَانِي."
+},
+{
+"k": "Elif",
+"t": "Peki optik bölümü? Orada İbnü'l-Heysem'in adını görüyorum.",
+"ar": "وَمَاذَا عَنْ جَنَاحِ الْبَصَرِيَّاتِ؟ أَرَى هُنَاكَ اسْمَ ابْنِ الْهَيْثَمِ."
+},
+{
+"k": "Selim",
+"t": "İbnü'l-Heysem 'Kitâbü'l-Menâzır'da görmenin ışığın gözden çıkmasıyla değil, göze girmesiyle gerçekleştiğini kanıtladı.",
+"ar": "لَقَدْ أَثْبَتَ ابْنُ الْهَيْثَمِ فِي »كِتَابِ الْمَنَاظِرِ« أَنَّ الرُّؤْيَةَ تَحْدُثُ بِدُخُولِ الضَّوْءِ إِلَى الْعَيْنِ لَا بِخُرُوجِهِ مِنْهَا."
+},
+{
+"k": "Elif",
+"t": "Fotoğraf makinesinin icadına zemin hazırlayan karanlık oda ilkesini de o açıklamıştı, değil mi?",
+"ar": "وَهُوَ الَّذِي شَرَحَ مَبْدَأَ الْغُرْفَةِ الْمُظْلِمَةِ الَّتِي مَهَّدَتْ لِاخْتِرَاعِ آلَةِ التَّصْوِيرِ، أَلَيْسَ كَذَلِكَ؟"
+},
+{
+"k": "Selim",
+"t": "Evet; daha da önemlisi, herhangi bir bilimsel hüküm vermeden önce tekrarlanan deneye dayandı.",
+"ar": "بَلَى، وَالْأَهَمُّ أَنَّهُ اعْتَمَدَ عَلَى التَّجْرِبَةِ الْمُتَكَرِّرَةِ قَبْلَ إِصْدَارِ أَيِّ حُكْمٍ عِلْمِيٍّ."
+},
+{
+"k": "Elif",
+"t": "Keşke okullar öğrencilerin bu tarihi tanıması için buraya düzenli ziyaretler düzenlese.",
+"ar": "لَيْتَ الْمَدَارِسَ تُنَظِّمُ زِيَارَاتٍ مُنْتَظِمَةً إِلَى هُنَا لِيَتَعَرَّفَ الطُّلَّابُ عَلَى هَذَا التَّارِيخِ."
+},
+{
+"k": "Selim",
+"t": "Müze zaten öğrencilere eğitim programları sunuyor; araştırmanda onun arşivinden de yararlanabilirsin.",
+"ar": "إِنَّ الْمَتْحَفَ يُقَدِّمُ فِعْلًا بَرَامِجَ تَعْلِيمِيَّةً لِلطُّلَّابِ، وَيُمْكِنُكِ أَنْ تَسْتَفِيدِي مِنْ أَرْشِيفِهِ فِي بَحْثِكِ."
+},
+{
+"k": "Elif",
+"t": "El yazmalarının bilimsel uyanıştaki etkisi üzerine hazırladığım yüksek lisans tezimde bu bilgileri belgeleyeceğim.",
+"ar": "سَأُوَثِّقُ هَذِهِ الْمَعْلُومَاتِ فِي رِسَالَتِي لِلْمَاجِسْتِيرِ حَوْلَ أَثَرِ الْمَخْطُوطَاتِ فِي النَّهْضَةِ الْعِلْمِيَّةِ."
+}
+]
+}

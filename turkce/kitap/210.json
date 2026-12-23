@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Davut",
+"t": "Kafenin penceresinden bak, kar sakince yağıyor.",
+"ar": "انْظُرْ مِنْ نَافِذَةِ الْمَقْهَى، الثَّلْجُ يَتَسَاقَطُ بِهُدُوءٍ."
+},
+{
+"k": "Timur",
+"t": "Evet, Belaya Nehri donmuş ve bütün şehir bembeyaz.",
+"ar": "نَعَمْ، نَهْرُ بِيَلَايَا مُتَجَمِّدٌ وَالْمَدِينَةُ كُلُّهَا بَيْضَاءُ."
+},
+{
+"k": "Davut",
+"t": "Şuradaki tepenin üzerindeki büyük heykelin adı nedir?",
+"ar": "مَا اسْمُ التِّمْثَالِ الْكَبِيرِ فَوْقَ التَّلِّ هُنَاكَ؟"
+},
+{
+"k": "Timur",
+"t": "O Başkurdistan'ın kahramanı Salavat Yulaev'in heykelidir.",
+"ar": "ذَلِكَ تِمْثَالُ سَلَوَاتَ يُولَايِفَ، بَطَلُ بَاشْكُورْدِسْتَانَ."
+},
+{
+"k": "Davut",
+"t": "Bu ahşap kafenin içindeki sıcaklık çok güzel.",
+"ar": "الدِّفْءُ دَاخِلَ هَذَا الْمَقْهَى الْخَشَبِيِّ رَائِعٌ جِدًّا."
+},
+{
+"k": "Timur",
+"t": "Limonlu ve bitkili sıcak bir bardak çay buyur.",
+"ar": "تَفَضَّلْ كُوبًا مِنَ الشَّايِ السَّاخِنِ بِاللَّيْمُونِ وَالْأَعْشَابِ."
+},
+{
+"k": "Davut",
+"t": "Teşekkürler, bardağın yanındaki bu altın rengi kavanoz nedir?",
+"ar": "شُكْرًا، وَمَا هَذَا الْبَرْطَمَانُ الذَّهَبِيُّ بِجَانِبِ الْكُوبِ؟"
+},
+{
+"k": "Timur",
+"t": "Bu meşhur Başkurdistan balıdır, ondan bir kaşık al.",
+"ar": "هَذَا عَسَلُ بَاشْكُورْدِسْتَانَ الْمَشْهُورُ، خُذْ مِلْعَقَةً مِنْهُ."
+},
+{
+"k": "Davut",
+"t": "Tadı çok zengin ve kokulu! Ihlamur balı mı?",
+"ar": "طَعْمُهُ غَنِيٌّ وَعَطِرٌ! هَلْ هُوَ عَسَلُ الزَّيْزَفُونِ؟"
+},
+{
+"k": "Timur",
+"t": "Evet, Ufa ormanları ıhlamur ağaçlarıyla doludur.",
+"ar": "نَعَمْ، غَابَاتُ أُوفَا مَلِيئَةٌ بِأَشْجَارِ الزَّيْزَفُونِ."
+},
+{
+"k": "Davut",
+"t": "İnsanlar Ufa kışında çok üşümüyor mu?",
+"ar": "أَلَا يَبْرُدُ النَّاسُ كَثِيرًا فِي شِتَاءِ أُوفَا؟"
+},
+{
+"k": "Timur",
+"t": "Sıcak paltolar ve yün eldivenler giyeriz.",
+"ar": "نَرْتَدِي مَعَاطِفَ دَافِئَةً وَقُفَّازَاتٍ صُوفِيَّةً."
+},
+{
+"k": "Davut",
+"t": "Ballı çay da vücuda enerji ve sıcaklık veriyor.",
+"ar": "وَالشَّايُ بِالْعَسَلِ يُعْطِي طَاقَةً وَحَرَارَةً لِلْجِسْمِ."
+},
+{
+"k": "Timur",
+"t": "Doğru, bugün dışarıda sıcaklık kaç derece?",
+"ar": "صَحِيحٌ، كَمْ دَرَجَةُ الْحَرَارَةِ الْيَوْمَ فِي الْخَارِجِ؟"
+},
+{
+"k": "Davut",
+"t": "Sıfırın altında on derece, ama gökyüzü açık.",
+"ar": "عَشْرُ دَرَجَاتٍ تَحْتَ الصِّفْرِ، وَلَكِنَّ السَّمَاءَ صَافِيَةٌ."
+},
+{
+"k": "Timur",
+"t": "Yarın ailene hediye bal almak için benimle gelir misin?",
+"ar": "هَلْ تَذْهَبُ مَعِي غَدًا لِشِرَاءِ عَسَلٍ هَدِيَّةً لِعَائِلَتِكَ؟"
+},
+{
+"k": "Davut",
+"t": "Evet kesinlikle, üç büyük kavanoz satın alacağım.",
+"ar": "نَعَمْ بِالتَّأْكِيدِ، سَأَشْتَرِي ثَلَاثَةَ بَرْطَمَانَاتٍ كَبِيرَةٍ."
+},
+{
+"k": "Timur",
+"t": "Ailen bu doğal hediyeye çok sevinecek.",
+"ar": "سَتَفْرَحُ عَائِلَتُكَ كَثِيرًا بِهَذِهِ الْهَدِيَّةِ الطَّبِيعِيَّةِ."
+},
+{
+"k": "Davut",
+"t": "Teşekkürler dostum, bu en güzel kış gezim.",
+"ar": "شُكْرًا يَا صَدِيقِي، هَذِهِ أَجْمَلُ رِحْلَةٍ شَتَوِيَّةٍ."
+},
+{
+"k": "Timur",
+"t": "Afiyet şifa olsun, bir bardak daha içelim.",
+"ar": "بِالصِّحَّةِ وَالْعَافِيَةِ، لِنَشْرَبْ كُوبًا آخَرَ."
+}
+]
+}

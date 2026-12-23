@@ -1,0 +1,623 @@
+{
+ "konu": [
+  {
+   "b": "Üslup nedir?",
+   "i": [
+    {
+     "p": "Üslup (biçem), yazarın dili kendine özgü kullanma biçimidir. Aynı yağmuru iki yazar anlatsa iki ayrı yağmur okuruz. Üslubu; kelime seçimi, cümle uzunluğu, söz sanatları, anlatım teknikleri ve ton belirler."
+    },
+    {
+     "tablo": [
+      [
+       "Üslubu oluşturan unsur",
+       "Kısa örnek"
+      ],
+      [
+       "Kelime seçimi",
+       "“Yürüdü” yerine “süzüldü”"
+      ],
+      [
+       "Cümle yapısı",
+       "Kısa ve kesik ya da uzun ve akıcı cümleler"
+      ],
+      [
+       "Ton",
+       "Alaycı, hüzünlü, coşkulu, tarafsız"
+      ],
+      [
+       "Söz sanatları",
+       "Benzetme, kişileştirme, abartma"
+      ],
+      [
+       "Söz varlığı",
+       "Deyim, atasözü, ağız özellikleri, terim"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Anlatım biçimleri ve teknikleri",
+   "i": [
+    {
+     "liste": [
+      "Öyküleme: Olayı zaman içinde anlatma.",
+      "Betimleme: Varlığı duyulara seslenerek gösterme.",
+      "Açıklama: Bilgi verme.",
+      "Tartışma: Bir görüşü savunma ya da çürütme.",
+      "İç konuşma: Kişinin kendi kendine, düzenli cümlelerle konuşması.",
+      "Bilinç akışı: Düşüncelerin düzensiz, çağrışımlarla akması."
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Düşünceyi geliştirme yolları",
+   "i": [
+    {
+     "p": "Tanımlama, örneklendirme, karşılaştırma, tanık gösterme (alıntı), benzetme ve sayısal verilerden yararlanma başlıca yollardır."
+    }
+   ]
+  },
+  {
+   "b": "Eleştiri (tenkit)",
+   "i": [
+    {
+     "p": "Eleştiri; bir eseri, sanatçıyı ya da düşünceyi olumlu ve olumsuz yönleriyle değerlendiren öğretici metindir. Eleştirmen ölçütlere dayanmalı, görüşünü eserden örneklerle göstermelidir. Kişisel beğeni ağır basarsa öznel (izlenimci) eleştiri, ölçüt ve kanıt ağır basarsa nesnel eleştiri ortaya çıkar. Eleştiri yalnızca kusur bulmak değildir."
+    }
+   ]
+  },
+  {
+   "b": "Otobiyografi ve biyografi",
+   "i": [
+    {
+     "tablo": [
+      [
+       "Ölçüt",
+       "Otobiyografi (öz yaşam öyküsü)",
+       "Biyografi (yaşam öyküsü)"
+      ],
+      [
+       "Yazan",
+       "Kişinin kendisi",
+       "Başkası"
+      ],
+      [
+       "Anlatım",
+       "Birinci kişi (ben)",
+       "Üçüncü kişi (o)"
+      ],
+      [
+       "Kaynak",
+       "Kendi belleği, belgeleri",
+       "Araştırma, belge, tanık"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Roman ile tiyatronun farkı",
+   "i": [
+    {
+     "p": "Romanda olay anlatılır, tiyatroda gösterilir. Romanda anlatıcı vardır; tiyatroda onun yerini diyalog, dekor ve sahne açıklamaları alır."
+    }
+   ]
+  }
+ ],
+ "kavram": [
+  [
+   "Üslup",
+   "Yazarın dili kendine özgü kullanma biçimi."
+  ],
+  [
+   "Tenkit",
+   "Eleştiri; bir eseri ölçütlerle değerlendirme."
+  ],
+  [
+   "Söz varlığı",
+   "Bir dildeki veya kişinin kullandığı sözcük, deyim ve atasözlerinin tümü."
+  ],
+  [
+   "İç konuşma",
+   "Kişinin zihninden kendi kendine konuşması."
+  ],
+  [
+   "Bilinç akışı",
+   "Düşüncelerin düzensiz çağrışımlarla aktarılması."
+  ],
+  [
+   "Otobiyografi",
+   "Kişinin kendi yaşam öyküsünü yazması."
+  ],
+  [
+   "Tanık gösterme",
+   "Düşünceyi güvenilir birinin sözüyle destekleme."
+  ],
+  [
+   "Öğretici metin",
+   "Bilgi vermeyi, açıklamayı amaçlayan metin."
+  ]
+ ],
+ "metin": [
+  {
+   "tur": "okuma",
+   "ad": "Rüzgârın Defteri – Üçüncü Bölüm",
+   "cins": "Roman bölümü",
+   "c": [
+    {
+     "t": "Tren kalkmıyordu. Kalkacaktı, kalkmak zorundaydı ama kalkmıyordu."
+    },
+    {
+     "t": "Defne, pencerenin buğusuna parmağıyla bir harf çizdi, sonra sildi. Bir şey unuttum, diye düşündü. Mutlaka unuttum. Anahtar? Cebimde. Bilet? Elimde. Peki neden içimde açık kalmış bir musluk sesi var?"
+    },
+    {
+     "t": "Karşısında oturan adam gazetesini öyle büyük bir ciddiyetle katlıyordu ki sanırsınız bir ülkenin haritasını kapatıyordu. “İlk gidişiniz mi?” diye sordu."
+    },
+    {
+     "t": "— Neden sordunuz?"
+    },
+    {
+     "t": "— İlk gidenler pencereye bakar, dedi adam. Alışanlar saate."
+    },
+    {
+     "t": "Defne güldü. Ankara'ya, dört yıl sürecek bir hayata gidiyordu. Annesi istasyona gelmemişti; “Sulu gözüm ben, seni de ağlatırım.” demişti telefonda. Sonra çantanın dibinden mavi kapaklı bir defter çıkmıştı. İlk sayfada annesinin eğik yazısı: Rüzgâr ne getirirse yaz."
+    },
+    {
+     "t": "Tren sarsıldı. İstasyon, bavulunu toplayan bir ihtiyar gibi ağır ağır geriye çekildi. Çay bahçesi geçti, okulun duvarı geçti, bisikletten düştüğü yokuş geçti. Demek insan bir şehirden ayrılırken şehir de insandan ayrılıyormuş."
+    },
+    {
+     "t": "Defteri açtı. Kalemi bir süre havada kaldı. Sonra yazdı: “Açık kalan musluğun adı özlemmiş.”"
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Üniversite için evinden ilk kez ayrılan Defne'nin tren yolculuğunun başlangıcı."
+    ],
+    [
+     "Tema",
+     "Ayrılık ve büyüme."
+    ],
+    [
+     "Üslup",
+     "Kısa cümleler gerginliği, uzun cümleler hareketi verir. Benzetmeler gündelik hayattandır."
+    ],
+    [
+     "Teknikler",
+     "İç konuşma (“Bir şey unuttum… Anahtar? Cebimde.”), diyalog, geriye dönüş (annenin telefondaki sözleri), betimleme."
+    ],
+    [
+     "Söz sanatı",
+     "Benzetme: “bavulunu toplayan bir ihtiyar gibi”. Abartma: gazeteyi ülke haritası gibi katlaması."
+    ],
+    [
+     "Söz varlığı",
+     "“Sulu göz” deyimi annenin içten konuşmasını yansıtır."
+    ],
+    [
+     "Bakış açısı",
+     "Hâkim bakış açısı; anlatıcı Defne'nin düşüncelerini bilir."
+    ],
+    [
+     "Örtük ileti",
+     "Annenin istasyona gelmeyişi ilgisizlik değil, sevginin başka bir biçimidir."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "Peron",
+   "cins": "Ara metin: Tiyatro",
+   "c": [
+    {
+     "t": "(Bir tren istasyonu. Bankta DEFNE, yanında bir bavul. Hoparlör cızırdar.)"
+    },
+    {
+     "k": "Ses",
+     "t": "Ankara treni on beş dakika gecikecektir."
+    },
+    {
+     "k": "Defne",
+     "t": "(Telefonda) Anne, tren gecikti. Hayır, üşümüyorum. Evet, yedim. Neden sesin öyle geliyor?"
+    },
+    {
+     "t": "(Sessizlik.)"
+    },
+    {
+     "k": "Defne",
+     "t": "Ağlamıyorum ben. Soğan mı doğruyorsun? Tamam, soğan doğruyorsun."
+    },
+    {
+     "k": "Yolcu",
+     "t": "(Yanına oturur) Benimki de hep soğan doğrardı."
+    },
+    {
+     "k": "Defne",
+     "t": "Anlamadım?"
+    },
+    {
+     "k": "Yolcu",
+     "t": "Annem. Ben her gidişimde… Evde bu kadar soğan ne arar, derdim."
+    },
+    {
+     "t": "(İkisi de güler. Tren sesi yaklaşır. DEFNE bavulunu tutar ama kaldırmaz.)"
+    }
+   ],
+   "tahlil": [
+    [
+     "Roman ile karşılaştırma",
+     "Aynı durum romanda anlatıcının sözleriyle ve iç konuşmayla, tiyatroda yalnız diyalog ve davranışla verilir."
+    ],
+    [
+     "Tema",
+     "Ayrılık."
+    ],
+    [
+     "Sahne açıklamaları",
+     "Parantez içindeki sözler oyuncuya ve yönetmene yol gösterir."
+    ],
+    [
+     "Örtük ileti",
+     "“Soğan doğramak” sözü saklanan gözyaşını anlatır."
+    ],
+    [
+     "Üslup",
+     "Kısa, günlük konuşma diline yakın; mizah hüznü yumuşatır."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "“Rüzgârın Defteri”nde Söyleyiş",
+   "cins": "Eleştiri",
+   "c": [
+    {
+     "t": "“Rüzgârın Defteri”nin üçüncü bölümü, küçük bir olaydan güçlü bir duygu çıkarıyor. Olay yok denecek kadar az: Bir tren kalkıyor. Metni ayakta tutan olay değil, söyleyiş."
+    },
+    {
+     "t": "Yazarın en başarılı yanı, duyguyu adıyla söylemeyi sona saklaması. Özlem kelimesi yalnızca son cümlede geçiyor. O ana kadar okur, “açık kalmış bir musluk sesi” ile baş başa. Bu, hem günlük hayattan alınmış hem de az rastlanan bir imge."
+    },
+    {
+     "t": "Kısa cümleler de amaca uygun. “Anahtar? Cebimde. Bilet? Elimde.” sıralaması, telaşlı bir zihnin ritmini veriyor."
+    },
+    {
+     "t": "Bununla birlikte bölümün zayıf bir yeri var: Karşıdaki adamın “İlk gidenler pencereye bakar, alışanlar saate.” sözü, fazlasıyla hazırlanmış duruyor. Trende rastladığımız biri böyle mi konuşur? Belki; ama yazar burada kahramanını konuşturmaktan çok kendisi konuşuyor gibi."
+    },
+    {
+     "t": "Yine de bölüm, üslubun olaydan ağır basabileceğini gösteren iyi bir örnek."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Bir roman bölümünün üslup bakımından değerlendirilmesi."
+    ],
+    [
+     "Ana düşünce",
+     "Metnin gücü olaydan değil, söyleyişinden gelir."
+    ],
+    [
+     "Olumlu görüşler",
+     "Duygunun geç adlandırılması, özgün imge, kısa cümlelerin işlevi."
+    ],
+    [
+     "Olumsuz görüş",
+     "Yan kişinin sözünün yapay durması."
+    ],
+    [
+     "Kanıt kullanımı",
+     "Her görüş metinden alıntıyla desteklenmiştir."
+    ],
+    [
+     "Yazarın tutumu",
+     "Dengeli; hem beğenisini hem eleştirisini gerekçelendirir."
+    ]
+   ]
+  },
+  {
+   "tur": "dinleme",
+   "ad": "Kendi Sesimle",
+   "cins": "Otobiyografi",
+   "c": [
+    {
+     "k": "Anlatıcı",
+     "t": "1998'de Kayseri'de, iki odalı bir evde doğmuşum. “Doğmuşum” diyorum, çünkü insan kendi başlangıcını hep başkalarından dinler."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Babam matbaacıydı. Eve mürekkep kokusuyla gelirdi. Okumayı okulda değil, onun getirdiği yanlış basılmış afişlerden öğrendim. Belki bu yüzden bugün hâlâ yanlış yazılmış bir kelimenin hâline üzülürüm."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "On dört yaşımda kekemelik yüzünden sınıfta konuşmayı bıraktım. O yıl defterler dolusu yazdım. Sustuğum her şey yazıya dönüştü."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Üniversitede dil bilimi okudum. Şimdi çocuklar için sözlükler hazırlıyorum. Bir kelimeyi tanımlamak, ona ilk kez rastlayan çocuğun elinden tutmaktır."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Hâlâ bazen takılırım konuşurken. Artık saklamıyorum. Bazı cümleler nefes alarak ilerler."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Çocuklar için sözlük hazırlayan birinin kendi hayatını anlatması. Kişi kurmacadır."
+    ],
+    [
+     "Tür özellikleri",
+     "Birinci kişi anlatım, zaman sırası (doğum, çocukluk, gençlik, bugün), seçilmiş dönüm noktaları."
+    ],
+    [
+     "Ana düşünce",
+     "Zorluklar, insanın kendi sesini bulmasına yol açabilir."
+    ],
+    [
+     "Üslup",
+     "İçten ve yalın; hafif bir mizah vardır."
+    ],
+    [
+     "Benzetme",
+     "Tanımlamak, bir çocuğun elinden tutmaya benzetilir."
+    ],
+    [
+     "Örtük ileti",
+     "Eksik sandığımız yanlarımız bizi biz yapan özelliklere dönüşebilir."
+    ]
+   ]
+  }
+ ],
+ "esle": [
+  [
+   "Üslup",
+   "Dili kendine özgü kullanma biçimi"
+  ],
+  [
+   "Otobiyografi",
+   "Kendi yaşamını yazma"
+  ],
+  [
+   "Biyografi",
+   "Başkasının yaşamını yazma"
+  ],
+  [
+   "Tenkit",
+   "Eleştiri"
+  ],
+  [
+   "İç konuşma",
+   "“Bir şey unuttum, diye düşündü.”"
+  ],
+  [
+   "Tanık gösterme",
+   "Uzman sözünden alıntı yapma"
+  ]
+ ],
+ "bosluk": [
+  {
+   "s": "Yazarın dili kendine özgü kullanma biçimine ___ denir.",
+   "c": [
+    "üslup",
+    "dekor",
+    "konu"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Kişinin kendi hayatını yazmasına ___ denir.",
+   "c": [
+    "otobiyografi",
+    "biyografi",
+    "fabl"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Eleştiri, yalnızca kusur ___ değildir.",
+   "c": [
+    "bulmak",
+    "yazmak",
+    "okumak"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Romanda olay anlatılır, tiyatroda ___.",
+   "c": [
+    "gösterilir",
+    "özetlenir",
+    "silinir"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Biyografide genellikle ___ kişi anlatımı kullanılır.",
+   "c": [
+    "üçüncü",
+    "birinci",
+    "ikinci"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Düşüncelerin düzensiz çağrışımlarla verilmesine bilinç ___ denir.",
+   "c": [
+    "akışı",
+    "ölçüsü",
+    "birimi"
+   ],
+   "d": 0
+  }
+ ],
+ "dogruYanlis": [
+  {
+   "s": "Eleştirmen görüşünü eserden örneklerle desteklemelidir.",
+   "d": true,
+   "a": "Kanıt, eleştiriyi inandırıcı kılar."
+  },
+  {
+   "s": "İki yazar aynı konuyu yazarsa üslupları da aynı olur.",
+   "d": false,
+   "a": "Üslup kişiye özgüdür."
+  },
+  {
+   "s": "Tiyatro metninde olayı mutlaka bir anlatıcı anlatır.",
+   "d": false,
+   "a": "Olay diyalog ve hareketle gösterilir."
+  },
+  {
+   "s": "“Rüzgârın Defteri” bölümünde iç konuşma tekniği kullanılmıştır.",
+   "d": true,
+   "a": "“Anahtar? Cebimde.” gibi sözler Defne'nin zihninden geçer."
+  },
+  {
+   "s": "Otobiyografi üçüncü kişi ağzından başkası tarafından yazılır.",
+   "d": false,
+   "a": "Bu tanım biyografiye aittir."
+  },
+  {
+   "s": "Kısa cümleler metne gerilim ve hız katabilir.",
+   "d": true,
+   "a": "Cümle yapısı üslubun bir parçasıdır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Aşağıdakilerden hangisi üslubu oluşturan unsurlardan biri değildir?",
+   "c": [
+    "Kitabın baskı sayısı",
+    "Kelime seçimi",
+    "Cümle uzunluğu",
+    "Söz sanatları",
+    "Anlatım tonu"
+   ],
+   "d": 0,
+   "a": "Baskı sayısı metnin diliyle ilgili değildir."
+  },
+  {
+   "s": "“Anahtar? Cebimde. Bilet? Elimde.” sözlerinde hangi teknik kullanılmıştır?",
+   "c": [
+    "İç konuşma",
+    "Özetleme",
+    "Tanık gösterme",
+    "Tartışma",
+    "Sayısal verilerden yararlanma"
+   ],
+   "d": 0,
+   "a": "Defne kendi zihninde kendine sorup yanıt verir."
+  },
+  {
+   "s": "Eleştiri metnine göre “Rüzgârın Defteri” bölümünün en başarılı yönü nedir?",
+   "c": [
+    "Duygunun adının sona saklanması",
+    "Olayın çok karmaşık olması",
+    "Kişi sayısının fazlalığı",
+    "Mekânın ayrıntılı anlatılması",
+    "Tarihî bilgiler vermesi"
+   ],
+   "d": 0,
+   "a": "Eleştirmen, özlem sözcüğünün son cümlede geçmesini över."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi nesnel eleştirinin özelliğidir?",
+   "c": [
+    "Ölçütlere ve kanıtlara dayanması",
+    "Yalnızca beğeni bildirmesi",
+    "Yazarın kişiliğini hedef alması",
+    "Kanıt içermemesi",
+    "Şiir biçiminde yazılması"
+   ],
+   "d": 0,
+   "a": "Nesnel eleştiri kişisel zevkten çok ölçüte dayanır."
+  },
+  {
+   "s": "“Peron” metninde “soğan doğruyorsun” sözü hangi örtük anlamı taşır?",
+   "c": [
+    "Annenin ağladığını gizlemesi",
+    "Akşam yemeğinin hazırlanması",
+    "Annenin aşçı olması",
+    "Defne'nin acıkması",
+    "Evin uzak olması"
+   ],
+   "d": 0,
+   "a": "Gözyaşı soğana bağlanarak saklanmaktadır."
+  },
+  {
+   "s": "Biyografi ile otobiyografiyi ayıran temel ölçüt hangisidir?",
+   "c": [
+    "Yazan kişi ile anlatılan kişinin aynı olup olmaması",
+    "Uzunluğu",
+    "Fotoğraf içermesi",
+    "Zaman sırası izlemesi",
+    "Gerçek olaylara dayanması"
+   ],
+   "d": 0,
+   "a": "Otobiyografide kişi kendini, biyografide başkasını yazar."
+  },
+  {
+   "s": "“İstasyon, bavulunu toplayan bir ihtiyar gibi ağır ağır geriye çekildi.” cümlesinde hangi söz sanatı vardır?",
+   "c": [
+    "Benzetme",
+    "Tevriye",
+    "Tezat",
+    "Kinaye",
+    "Seci"
+   ],
+   "d": 0,
+   "a": "İstasyon, “gibi” sözcüğüyle ihtiyara benzetilmiştir."
+  },
+  {
+   "s": "Aynı ayrılık sahnesinin roman ve tiyatroda farklı verilmesinin nedeni nedir?",
+   "c": [
+    "Romanın anlatmaya, tiyatronun göstermeye dayanması",
+    "Tiyatronun gerçek olması",
+    "Romanda diyalog bulunmaması",
+    "Tiyatronun yazılı olmaması",
+    "Romanın daha eski olması"
+   ],
+   "d": 0,
+   "a": "Türlerin anlatım yolu farklıdır."
+  }
+ ],
+ "acik": [
+  {
+   "s": "“Rüzgârın Defteri” bölümünün üslubunu üç özelliğiyle açıklayın.",
+   "o": "Kısa ve kesik cümleler telaşı yansıtır; iç konuşma okuru Defne'nin zihnine sokar; gündelik hayattan alınan benzetmeler (musluk sesi, bavul toplayan ihtiyar) anlatımı özgün kılar. Her özellik için metinden örnek verilir.",
+   "z": [
+    "Üç özellik yazdım.",
+    "Her birine örnek verdim.",
+    "Özelliğin etkisini açıkladım."
+   ]
+  },
+  {
+   "s": "Eleştiri yazarının olumsuz görüşüne katılıyor musunuz? Gerekçelendirin.",
+   "o": "Katılan, sözün günlük konuşmaya göre fazla düzenli olduğunu söyler. Katılmayan, yaşlı ve deneyimli yolcuların böyle konuşabileceğini ya da sözün temayı güçlendirdiğini savunur. Görüş metne dayandırılır.",
+   "z": [
+    "Görüşümü açıkça yazdım.",
+    "Metinden kanıt gösterdim.",
+    "Saygılı bir dil kullandım."
+   ]
+  },
+  {
+   "s": "Konuşma: Sosyal medyada kullanılan dili, edebî dilin özellikleri açısından değerlendiren bir sunum yapın.",
+   "o": "Kısaltmalar, simgeler ve yazım yanlışları örneklenir. Hız ve kısalık gibi olumlu yönler ile söz varlığını daraltma gibi olumsuz yönler karşılaştırılır. Kimsenin adı verilmeden örnek kullanılır, öneriyle bitirilir.",
+   "z": [
+    "Olumlu ve olumsuz yönleri verdim.",
+    "Örnekleri kişisel bilgi vermeden kullandım.",
+    "Bir öneri sundum."
+   ]
+  },
+  {
+   "s": "Yazma: Kendi otobiyografinizi yazın.",
+   "o": "Bütün hayat sıralanmaz; sizi siz yapan üç dört dönüm noktası seçilir. Birinci kişi kullanılır. Doğum bilgisiyle başlamak zorunlu değildir; ilgi çekici bir anıyla da başlanabilir. Kendi üslubunuzu yansıtan en az bir benzetme kullanın. Adres ve telefon gibi özel bilgileri yazmayın.",
+   "z": [
+    "Dönüm noktaları seçtim.",
+    "Birinci kişiyle yazdım.",
+    "Kendi üslubumu yansıttım.",
+    "Yazım ve noktalamayı kontrol ettim."
+   ]
+  }
+ ]
+}

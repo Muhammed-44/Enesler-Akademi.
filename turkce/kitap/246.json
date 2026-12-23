@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Kerem",
+"t": "Merhaba Zeynep, şu an İzmir yakınlarındaki antik Efes şehrindeyiz.",
+"ar": "أَهْلًا يَا زَيْنَبُ، نَحْنُ الْآنَ فِي مَدِينَةِ أَفَسُسَ الْأَثَرِيَّةِ قُرْبَ إِزْمِيرَ."
+},
+{
+"k": "Zeynep",
+"t": "Mermer cadde uzun ve düzenli; sanki tarih bizimle konuşuyor.",
+"ar": "الشَّارِعُ الرُّخَامِيُّ طَوِيلٌ وَمُنَظَّمٌ، وَكَأَنَّ التَّارِيخَ يَتَحَدَّثُ إِلَيْنَا."
+},
+{
+"k": "Kerem",
+"t": "Önümüzdeki şu görkemli cepheye bak, o meşhur Celsus Kütüphanesi'dir.",
+"ar": "انْظُرِي إِلَى هَذِهِ الْوَاجِهَةِ الْفَخْمَةِ أَمَامَنَا، إِنَّهَا مَكْتَبَةُ سِيلْسُوسَ الشَّهِيرَةُ."
+},
+{
+"k": "Zeynep",
+"t": "Mermer sütunları uyumlu ve süslemeleri çok ince.",
+"ar": "أَعْمِدَتُهَا الْمَرْمَرِيَّةُ مُتَنَاسِقَةٌ وَزَخَارِفُهَا دَقِيقَةٌ جِدًّا."
+},
+{
+"k": "Kerem",
+"t": "Binlerce el yazmasını barındırırdı ve antik dünyanın en büyük kütüphanelerinden sayılırdı.",
+"ar": "كَانَتْ تَضُمُّ آلَافَ الْمَخْطُوطَاتِ وَتُعَدُّ مِنْ أَكْبَرِ مَكْتَبَاتِ الْعَالَمِ الْقَدِيمِ."
+},
+{
+"k": "Zeynep",
+"t": "O dönemde el yazmalarını nemden nasıl korumuşlar?",
+"ar": "كَيْفَ حَمَوُا الْمَخْطُوطَاتِ مِنَ الرُّطُوبَةِ فِي ذَلِكَ الزَّمَنِ؟"
+},
+{
+"k": "Kerem",
+"t": "İçeriyi kuru ve ılıman sıcaklıkta tutmak için çift duvarlar inşa etmişler.",
+"ar": "بَنَوْا جُدْرَانًا مُزْدَوَجَةً لِتَحْفَظَ الدَّاخِلَ جَافًّا وَمُعْتَدِلَ الْحَرَارَةِ."
+},
+{
+"k": "Zeynep",
+"t": "Harika bir mimari deha! Peki büyük tiyatro hakkında ne dersin?",
+"ar": "عَبْقَرِيَّةٌ مِعْمَارِيَّةٌ رَائِعَةٌ! وَمَاذَا عَنِ الْمَسْرَحِ الْكَبِيرِ؟"
+},
+{
+"k": "Kerem",
+"t": "Yaklaşık yirmi beş bin seyirci alıyor ve içinde ses tamamen nettir.",
+"ar": "يَتَّسِعُ لِنَحْوِ خَمْسَةٍ وَعِشْرِينَ أَلْفَ مُتَفَرِّجٍ، وَالصَّوْتُ فِيهِ وَاضِحٌ تَمَامًا."
+},
+{
+"k": "Zeynep",
+"t": "Sahnede biri konuşsa en üst sırada oturan bile onu duyar!",
+"ar": "حَتَّى إِذَا تَحَدَّثَ شَخْصٌ عَلَى الْمَسْرَحِ يَسْمَعُهُ الْجَالِسُ فِي أَعْلَى صَفٍّ!"
+},
+{
+"k": "Kerem",
+"t": "Evet, yazın orada bazen klasik müzik konserleri de düzenlenir.",
+"ar": "نَعَمْ، وَتُقَامُ فِيهِ أَحْيَانًا حَفَلَاتٌ مُوسِيقِيَّةٌ كَلَاسِيكِيَّةٌ فِي الصَّيْفِ."
+},
+{
+"k": "Zeynep",
+"t": "Şehir selvi, incir ve zeytin ağaçlarıyla çevrili.",
+"ar": "الْمَدِينَةُ مُحَاطَةٌ بِأَشْجَارِ السَّرْوِ وَالتِّينِ وَالزَّيْتُونِ."
+},
+{
+"k": "Kerem",
+"t": "İzmir'de hava güneşli ve sıcak, bu yüzden şapkaya ve suya ihtiyacımız var.",
+"ar": "الْجَوُّ فِي إِزْمِيرَ مُشْمِسٌ وَدَافِئٌ، لِذَلِكَ نَحْتَاجُ إِلَى قُبَّعَةٍ وَمَاءٍ."
+},
+{
+"k": "Zeynep",
+"t": "Yanımda soğuk su şişesi ve resimli bir gezi rehberi var.",
+"ar": "لَدَيَّ زُجَاجَةُ مَاءٍ بَارِدٍ وَدَلِيلٌ سِيَاحِيٌّ مُصَوَّرٌ."
+},
+{
+"k": "Kerem",
+"t": "Efes'ten sonra yakındaki Şirince dağ köyünü ziyaret edelim mi?",
+"ar": "بَعْدَ أَفَسُسَ هَلْ نَزُورُ قَرْيَةَ شِيرِينْجَةَ الْجَبَلِيَّةَ الْقَرِيبَةَ؟"
+},
+{
+"k": "Zeynep",
+"t": "Evet, beyaz evleri ve taze zeytinyağı çok iyi bilinir.",
+"ar": "نَعَمْ، بُيُوتُهَا الْبَيْضَاءُ وَزَيْتُ الزَّيْتُونِ الطَّازَجُ مَعْرُوفَانِ جِدًّا."
+},
+{
+"k": "Kerem",
+"t": "Orada büyük bir dut ağacının gölgesinde öğle yemeği yiyeceğiz.",
+"ar": "سَنَتَنَاوَلُ هُنَاكَ الْغَدَاءَ تَحْتَ ظِلِّ شَجَرَةِ تُوتٍ كَبِيرَةٍ."
+},
+{
+"k": "Zeynep",
+"t": "Eserler ile doğayı birleştiren eksiksiz bir kültür programı.",
+"ar": "إِنَّهُ بَرْنَامَجٌ ثَقَافِيٌّ مُتَكَامِلٌ يَجْمَعُ بَيْنَ الْآثَارِ وَالطَّبِيعَةِ."
+},
+{
+"k": "Kerem",
+"t": "Haydi tur otobüsleri gelmeden büyük tiyatroya doğru yürüyelim.",
+"ar": "هَيَّا نَمْشِ نَحْوَ الْمَسْرَحِ الْكَبِيرِ قَبْلَ وُصُولِ الْحَافِلَاتِ السِّيَاحِيَّةِ."
+},
+{
+"k": "Zeynep",
+"t": "İyi fikir, haydi turumuza sakince devam edelim.",
+"ar": "فِكْرَةٌ جَيِّدَةٌ، هَيَّا نُتَابِعْ جَوْلَتَنَا بِهُدُوءٍ."
+}
+]
+}

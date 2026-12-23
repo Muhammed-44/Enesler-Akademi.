@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Mustafa",
+"t": "Merhaba Elif, burası Lefkoşa'nın kalbindeki Büyük Han.",
+"ar": "مَرْحَبًا يَا أَلِيفُ، هَذَا هُوَ الْخَانُ الْكَبِيرُ فِي قَلْبِ لَفْكُوشَا."
+},
+{
+"k": "Elif",
+"t": "İç avlu geniş ve güzel taş kemerlerle süslü.",
+"ar": "الْفِنَاءُ الدَّاخِلِيُّ وَاسِعٌ وَتُزَيِّنُهُ الْأَقْوَاسُ الْحَجَرِيَّةُ الْجَمِيلَةُ."
+},
+{
+"k": "Mustafa",
+"t": "Bu han on altıncı yüzyılda Osmanlı döneminde inşa edildi.",
+"ar": "بُنِيَ هَذَا الْخَانُ فِي الْقَرْنِ السَّادِسَ عَشَرَ فِي الْعَهْدِ الْعُثْمَانِيِّ."
+},
+{
+"k": "Elif",
+"t": "Bugün meydanın etrafındaki küçük odalarda ne var?",
+"ar": "مَاذَا يُوجَدُ فِي الْغُرَفِ الصَّغِيرَةِ حَوْلَ السَّاحَةِ الْيَوْمَ؟"
+},
+{
+"k": "Mustafa",
+"t": "Kafeler ve el sanatları ile hediyelik eşya dükkanları var.",
+"ar": "تُوجَدُ مَقَاهٍ وَدَكَاكِينُ لِلْفُنُونِ الْيَدَوِيَّةِ وَالْهَدَايَا."
+},
+{
+"k": "Elif",
+"t": "Kuzey Kıbrıs'ta hava çoğu gün sıcak ve güneşli.",
+"ar": "الطَّقْسُ فِي شِمَالِ قُبْرُصَ دَافِئٌ وَمُشْمِسٌ فِي مُعْظَمِ الْأَيَّامِ."
+},
+{
+"k": "Mustafa",
+"t": "Evet, Türk kahvesi içmek için ağacın gölgesine oturalım.",
+"ar": "نَعَمْ، هَيَّا نَجْلِسْ تَحْتَ ظِلِّ الشَّجَرَةِ لِشُرْبِ الْقَهْوَةِ التُّرْكِيَّةِ."
+},
+{
+"k": "Elif",
+"t": "Yanında meşhur bir Kıbrıs tatlısı sipariş edelim mi?",
+"ar": "هَلْ نَطْلُبُ مَعَهَا حَلْوَى قُبْرُصِيَّةً مَشْهُورَةً؟"
+},
+{
+"k": "Mustafa",
+"t": "Elbette, yeşil ceviz macunu var ve çok lezzetlidir.",
+"ar": "بِالتَّأْكِيدِ، يُوجَدُ مَعْجُونُ الْجَوْزِ الْأَخْضَرِ وَهُوَ لَذِيذٌ جِدًّا."
+},
+{
+"k": "Elif",
+"t": "İlk kez yeşil ceviz macunu duyuyorum, memnuniyetle deneyeceğim.",
+"ar": "أَوَّلُ مَرَّةٍ أَسْمَعُ بِمَعْجُونِ الْجَوْزِ الْأَخْضَرِ، سَأُجَرِّبُهُ بِسُرُورٍ."
+},
+{
+"k": "Mustafa",
+"t": "Dinlendikten sonra yakındaki Selimiye Camii'ne yürüyeceğiz.",
+"ar": "وَبَعْدَ الِاسْتِرَاحَةِ سَنَمْشِي إِلَى مَسْجِدِ السَّلِيمِيَّةِ الْقَرِيبِ."
+},
+{
+"k": "Elif",
+"t": "Bu hana yakın mı?",
+"ar": "هَلْ هُوَ قَرِيبٌ مِنْ هَذَا الْخَانِ؟"
+},
+{
+"k": "Mustafa",
+"t": "Evet, yürüyerek sadece beş dakika uzaklıkta.",
+"ar": "نَعَمْ، لَا يَبْعُدُ سِوَى خَمْسِ دَقَائِقَ مَشْيًا عَلَى الْأَقْدَامِ."
+},
+{
+"k": "Elif",
+"t": "Kapalı çarşı (Bandabulya) hala ziyaretçilere açık mı?",
+"ar": "أَلَا يَزَالُ السُّوقُ الْمَسْقُوفُ مَفْتُوحًا لِلزُّوَّارِ؟"
+},
+{
+"k": "Mustafa",
+"t": "Evet, oradan taze hellim peyniri ve zeytin alabiliriz.",
+"ar": "نَعَمْ، نَسْتَطِيعُ شِرَاءَ جُبْنِ الْحَلُّومِ الطَّازَجِ وَالزَّيْتُونِ مِنْ هُنَاكَ."
+},
+{
+"k": "Elif",
+"t": "Izgara hellim peyniri kahvaltıda en sevdiğim yiyecektir.",
+"ar": "جُبْنُ الْحَلُّومِ الْمَشْوِيُّ هُوَ طَعَامِي الْمُفَضَّلُ فِي الْفَطُورِ."
+},
+{
+"k": "Mustafa",
+"t": "En kaliteli çeşitlerini Lefkoşa ve Girne'de bulacaksın.",
+"ar": "سَتَجِدِينَ أَجْوَدَ أَنْوَاعِهِ فِي لَفْكُوشَا وَغِيرْنَةَ."
+},
+{
+"k": "Elif",
+"t": "Adanın sakinliğini ve halkının nezaketini seviyorum.",
+"ar": "أُحِبُّ هُدُوءَ الْجَزِيرَةِ وَلُطْفَ أَهْلِهَا."
+},
+{
+"k": "Mustafa",
+"t": "Kuzey Kıbrıs'ta bulunmandan dolayı çok mutluyuz.",
+"ar": "نَحْنُ سُعَدَاءُ جِدًّا بِوُجُودِكِ فِي شِمَالِ قُبْرُصَ."
+},
+{
+"k": "Elif",
+"t": "Teşekkürler Mustafa, bu kahve çok lezzetli.",
+"ar": "شُكْرًا يَا مُصْطَفَى، هَذِهِ الْقَهْوَةُ لَذِيذَةٌ جِدًّا."
+}
+]
+}

@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Ferruh",
+"t": "Merhaba Timur, şu an Semerkant'ta büyük alim ve gökbilimci Uluğ Bey'in rasathanesindeyiz.",
+"ar": "أَهْلًا يَا تَيْمُورُ، نَحْنُ الْآنَ فِي مَرْصَدِ الْعَالِمِ وَالْفَلَكِيِّ الْكَبِيرِ أُولُوغْ بِيْكَ بِسَمَرْقَنْدَ."
+},
+{
+"k": "Timur",
+"t": "Hocam, yerin altına uzanan bu devasa mermer yay nedir?",
+"ar": "مَا هَذَا الْقَوْسُ الرُّخَامِيُّ الضَّخْمُ الْمَمْتَدُّ تَحْتَ الْأَرْضِ يَا أُسْتَاذُ؟"
+},
+{
+"k": "Ferruh",
+"t": "O Fahri Sekstantı'nın bir parçasıdır; güneşi ve yıldızları gözlemlemek için hassas bir astronomi aletidir.",
+"ar": "إِنَّهُ جُزْءٌ مِنَ السُّدْسِ الْفَخْرِيِّ، وَهُوَ أَدَاةٌ فَلَكِيَّةٌ دَقِيقَةٌ لِرَصْدِ الشَّمْسِ وَالنُّجُومِ."
+},
+{
+"k": "Timur",
+"t": "Uluğ Bey 15. yüzyılda güneş yılının uzunluğunu bu hassasiyetle nasıl ölçebilmiş?",
+"ar": "كَيْفَ تَمَكَّنَ أُولُوغْ بِيْكَ فِي الْقَرْنِ الْخَامِسَ عَشَرَ مِنْ قِيَاسِ طُولِ السَّنَةِ الشَّمْسِيَّةِ بِهَذِهِ الدِّقَّةِ؟"
+},
+{
+"k": "Ferruh",
+"t": "Bu gelişmiş rasathane ve döneminin büyük matematikçileriyle iş birliği sayesinde.",
+"ar": "بِفَضْلِ هَذَا الْمَرْصَدِ الْمُتَقَدِّمِ وَتَعَاوُنِهِ مَعَ كِبَارِ عُلَمَاءِ الرِّيَاضِيَّاتِ فِي عَصْرِهِ."
+},
+{
+"k": "Timur",
+"t": "Zic-i Sultani'nin gökyüzündeki binden fazla yıldızın konumunu içerdiğini okudum.",
+"ar": "قَرَأْتُ أَنَّ زِيْجَ السُّلْطَانِ يَضُمُّ مَوَاقِعَ أَكْثَرَ مِنْ أَلْفِ نَجْمٍ فِي السَّمَاءِ."
+},
+{
+"k": "Ferruh",
+"t": "Evet, o dönemin en doğru astronomik cetveliydi; Doğu'da ve Avrupa'da alimler ona dayandı.",
+"ar": "نَعَمْ، كَانَ أَدَقَّ جَدْوَلٍ فَلَكِيٍّ فِي ذَلِكَ الْعَصْرِ، وَاعْتَمَدَ عَلَيْهِ الْعُلَمَاءُ فِي الشَّرْقِ وَأُورُوبَّا."
+},
+{
+"k": "Timur",
+"t": "Masadaki bu pirinç usturlabın temel işlevi nedir?",
+"ar": "وَهَذَا الْأَسْطُرْلَابُ النُّحَاسِيُّ عَلَى الطَّاوِلَةِ، مَا وَظِيفَتُهُ الْأَسَاسِيَّةُ؟"
+},
+{
+"k": "Ferruh",
+"t": "Gök cisimlerinin yüksekliğini belirlemek, vakti ve kıbleyi bilmek için kullanılırdı.",
+"ar": "كَانَ يُسْتَخْدَمُ لِتَحْدِيدِ ارْتِفَاعِ الْأَجْرَامِ السَّمَاوِيَّةِ وَمَعْرِفَةِ الْوَقْتِ وَالْقِبْلَةِ."
+},
+{
+"k": "Timur",
+"t": "Uluğ Bey sadece bir hükümdar değil, aynı zamanda Registan Medresesi'nde ders veren bir hocaydı.",
+"ar": "لَمْ يَكُنْ أُولُوغْ بِيْكَ حَاكِمًا فَقَطْ، بَلْ كَانَ أُسْتَاذًا يُدَرِّسُ فِي مَدْرَسَةِ رِيجِيسْتَانَ."
+},
+{
+"k": "Ferruh",
+"t": "Doğru; ilim öğrenmenin her Müslüman erkek ve kadına farz olduğunu söylerdi.",
+"ar": "صَحِيحٌ، كَانَ يَقُولُ إِنَّ طَلَبَ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ وَمُسْلِمَةٍ."
+},
+{
+"k": "Timur",
+"t": "Bu sözün Buhara'daki medresesinin kapısına da işlendiğini görüyoruz.",
+"ar": "نَرَى هَذِهِ الْعِبَارَةَ مَنْقُوشَةً عَلَى بَوَّابَةِ مَدْرَسَتِهِ فِي بُخَارَى أَيْضًا."
+},
+{
+"k": "Ferruh",
+"t": "Bilimleri, sanatları ve mimariyi canlandıran Timurlu dönemi ne kadar görkemliydi!",
+"ar": "مَا أَعْظَمَ الْعَصْرَ التَّيْمُورِيَّ الَّذِي أَحْيَا الْعُلُومَ وَالْفُنُونَ وَالْمِعْمَارَ!"
+},
+{
+"k": "Timur",
+"t": "Rasathaneye bağlı büyük bir kütüphane var mıydı?",
+"ar": "هَلْ كَانَتْ هُنَاكَ مَكْتَبَةٌ ضَخْمَةٌ مُلْحَقَةٌ بِالْمَرْصَدِ؟"
+},
+{
+"k": "Ferruh",
+"t": "Evet, astronomi, geometri, cebir ve tıp alanlarında binlerce el yazmasını barındırıyordu.",
+"ar": "نَعَمْ، ضَمَّتْ آلَافَ الْمَخْطُوطَاتِ فِي الْفَلَكِ وَالْهَنْدَسَةِ وَالْجَبْرِ وَالطِّبِّ."
+},
+{
+"k": "Timur",
+"t": "Kadızade-i Rumi ve Ali Kuşçu'nun onunla iş birliği yapması alimlerin birliğini gösteriyor.",
+"ar": "إِنَّ تَعَاوُنَ قَاضِي زَادَهْ الرُّومِيِّ وَعَلِيِّ الْقُوشْجِيِّ مَعَهُ يُظْهِرُ وَحْدَةَ الْعُلَمَاءِ."
+},
+{
+"k": "Ferruh",
+"t": "Gerçekten de o altın çağda bilim Semerkant ile İstanbul'u bir araya getirdi.",
+"ar": "فِعْلًا، فَقَدْ جَمَعَ الْعِلْمُ بَيْنَ سَمَرْقَنْدَ وَإِسْطَنْبُولَ فِي تِلْكَ الْحِقْبَةِ الذَّهَبِيَّةِ."
+},
+{
+"k": "Timur",
+"t": "Üniversitede Uluğ Bey'in astronomi üzerindeki etkisi hakkında bir sunum yapacağım.",
+"ar": "سَأُقَدِّمُ عَرْضًا فِي الْجَامِعَةِ عَنْ أَثَرِ أُولُوغْ بِيْكَ فِي عِلْمِ الْفَلَكِ."
+},
+{
+"k": "Ferruh",
+"t": "Mükemmel bir konu, sunumda göstermek için buradaki gök haritalarının birkaç fotoğrafını çek.",
+"ar": "مَوْضُوعٌ مُمْتَازٌ، خُذْ بَعْضَ الصُّوَرِ لِلْخَرَائِطِ السَّمَاوِيَّةِ هُنَا لِتَعْرِضَهَا."
+},
+{
+"k": "Timur",
+"t": "Teşekkürler hocam, bunu memnuniyetle yapacağım.",
+"ar": "شُكْرًا يَا أُسْتَاذُ، سَأَفْعَلُ ذَلِكَ بِسُرُورٍ."
+}
+]
+}

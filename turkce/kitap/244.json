@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Timur",
+"t": "Merhaba Leyla, şu an Hakasya bozkırlarındaki açık hava müzesindeyiz.",
+"ar": "أَهْلًا يَا لَيْلَى، نَحْنُ الْآنَ فِي مَتْحَفٍ مَفْتُوحٍ بِسُهُوبِ خَاكَاسْيَا."
+},
+{
+"k": "Leyla",
+"t": "Bakın hocam! Bu uzun taşta oyulmuş ilginç harfler var.",
+"ar": "انْظُرْ يَا أُسْتَاذُ! هَذَا الْحَجَرُ الطَّوِيلُ يَحْمِلُ حُرُوفًا مَنْحُوتَةً غَرِيبَةً."
+},
+{
+"k": "Timur",
+"t": "Bunlar eski Türkçe Yenisey yazıtlarıdır ve bin yıldan fazla öncesine dayanır.",
+"ar": "هَذِهِ هِيَ كِتَابَاتُ يِينِيسِي التُّرْكِيَّةُ الْقَدِيمَةُ، وَتَعُودُ إِلَى أَكْثَرَ مِنْ أَلْفِ عَامٍ."
+},
+{
+"k": "Leyla",
+"t": "Moğolistan'daki Orhun yazıtlarına yakın mı?",
+"ar": "هَلْ هِيَ قَرِيبَةٌ مِنْ كِتَابَاتِ أُورْخُونَ فِي مَنْغُولْيَا؟"
+},
+{
+"k": "Timur",
+"t": "Evet, her ikisindeki eski Türk alfabesi büyük ölçüde benzerlik gösterir.",
+"ar": "نَعَمْ، تَتَشَابَهُ الْأَبْجَدِيَّةُ التُّرْكِيَّةُ الْقَدِيمَةُ فِيهِمَا بِشَكْلٍ كَبِيرٍ."
+},
+{
+"k": "Leyla",
+"t": "Atalar bu taş dikilitaşların üzerine ne yazardı?",
+"ar": "وَمَاذَا كَانَ يَكْتُبُ الْأَجْدَادُ عَلَى هَذِهِ الشَّوَاهِدِ الْحَجَرِيَّةِ؟"
+},
+{
+"k": "Timur",
+"t": "Kahramanların adlarını ve gelecek nesillere vasiyetlerini kaydederlerdi.",
+"ar": "كَانُوا يُسَجِّلُونَ أَسْمَاءَ الْأَبْطَالِ وَوَصَايَاهُمْ لِلْأَجْيَالِ الْقَادِمَةِ."
+},
+{
+"k": "Leyla",
+"t": "Bilim insanları bu yazıtların tamamını okuyabildi mi?",
+"ar": "هَلْ تَمَّكَّنَ الْعُلَمَاءُ مِنْ قِرَاءَةِ جَمِيعِ هَذِهِ النُّقُوشِ؟"
+},
+{
+"k": "Timur",
+"t": "Evet, 19. yüzyılın sonlarında şifreleri çözüldü ve birçok dile çevrildi.",
+"ar": "نَعَمْ، فُكَّتْ رُمُوزُهَا فِي أَوَاخِرِ الْقَرْنِ التَّاسِعَ عَشَرَ وَتُرْجِمَتْ إِلَى لُغَاتٍ عَدِيدَةٍ."
+},
+{
+"k": "Leyla",
+"t": "Taşın üstündeki ve altındaki sade çizimlere bakın.",
+"ar": "انْظُرْ إِلَى الرُّسُومِ الْبَسِيطَةِ فِي أَعْلَى الْحَجَرِ وَأَسْفَلِهِ."
+},
+{
+"k": "Timur",
+"t": "Onlar bozkırdaki süvarilerin hayatını, avı ve hayvanları betimliyor.",
+"ar": "إِنَّهَا تَصِفُ حَيَاةَ الْفُرْسَانِ وَالصَّيْدَ وَالْحَيَوَانَاتِ فِي السَّهْبِ."
+},
+{
+"k": "Leyla",
+"t": "Etrafımızdaki manzaralar geniş ve açık; yeşil tepeler uzanıyor.",
+"ar": "الْمَنَاظِرُ حَوْلَنَا وَاسِعَةٌ وَمُفْتُوحَةٌ، تَمْتَدُّ فِيهَا التِّلَالُ الْخَضْرَاءُ."
+},
+{
+"k": "Timur",
+"t": "Bu yüzden buraya gökyüzü altındaki müze diyorlar.",
+"ar": "لِذَلِكَ يُسَمُّونَ هَذَا الْمَكَانَ مَتْحَفًا تَحْتَ السَّمَاءِ."
+},
+{
+"k": "Leyla",
+"t": "Yetkililer bu eserleri rüzgardan ve yağmurdan nasıl koruyor?",
+"ar": "كَيْفَ تَحْمِي السُّلُطَاتُ هَذِهِ الْآثَارَ مِنَ الرِّيَاحِ وَالْأَمْطَارِ؟"
+},
+{
+"k": "Timur",
+"t": "Bazı nadir taşlar Abakan şehrindeki kapalı salonlara taşındı.",
+"ar": "بَعْضُ الْأَحْجَارِ النَّادِرَةِ نُقِلَتْ إِلَى قَاعَاتٍ مُغْلَقَةٍ فِي مَدِينَةِ أَبَاكَانَ."
+},
+{
+"k": "Leyla",
+"t": "Diğerleri ise buradaki özgün yerlerinde izlenip korunuyor.",
+"ar": "وَالْبَقِيَّةُ تُرَاقَبُ وَتُحْفَظُ فِي مَوَاقِعِهَا الْأَصْلِيَّةِ هُنَا."
+},
+{
+"k": "Timur",
+"t": "Bir sonraki tepeye geçmeden önce notlarını araştırma defterine yaz.",
+"ar": "دَوِّنِي مُلَاحَظَاتِكِ فِي دَفْتَرِ الْبَحْثِ قَبْلَ أَنْ نَنْتَقِلَ إِلَى التَّلِّ التَّالِي."
+},
+{
+"k": "Leyla",
+"t": "Hayhay hocam, yazıtın şeklini çizdim ve tarihini yazdım.",
+"ar": "حَاضِرٌ يَا أُسْتَاذُ، لَقَدْ رَسَمْتُ شَكْلَ النَّقْشِ وَكَتَبْتُ التَّارِيخَ."
+},
+{
+"k": "Timur",
+"t": "Türk dili tarihi hakkındaki araştırman çok seçkin olacak.",
+"ar": "بَحْثُكِ عَنْ تَارِيخِ اللُّغَةِ التُّرْكِيَّةِ سَيَكُونُ مُتَمَيِّزًا جِدًّا."
+},
+{
+"k": "Leyla",
+"t": "Teşvikiniz ve açık anlatımınız için teşekkürler hocam.",
+"ar": "شُكْرًا لِتَشْجِيعِكَ وَشَرْحِكَ الْوَاضِحِ يَا أُسْتَاذُ."
+}
+]
+}

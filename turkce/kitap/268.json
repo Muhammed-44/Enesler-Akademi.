@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Döwlet",
+"t": "Aşkabat yakınlarındaki Arkadağ akıllı şehrindeki saha turumuza hoş geldin Maral.",
+"ar": "أَهْلًا بِكِ يَا مَارَالُ فِي جَوْلَتِنَا الْمَيْدَانِيَّةِ حَوْلَ مَدِينَةِ أَرْقَدَاغْ الذَّكِيَّةِ بِالْقُرْبِ مِنْ عَشْقَ آبَادَ."
+},
+{
+"k": "Maral",
+"t": "Teşekkürler Döwlet, güneş panellerinin beyaz binaların mimari tasarımına entegre edilmesi gerçekten dikkat çekici.",
+"ar": "شُكْراً يَا دَوْلَتُ، إِنَّ دَمْجَ الْأَلْوَاحِ الشَّمْسِيَّةِ فِي التَّصْمِيمِ الْمِعْمَارِيِّ لِلْمَبَانِي الْبَيْضَاءِ لَافِتٌ لِلنَّظَرِ."
+},
+{
+"k": "Döwlet",
+"t": "Türkmenistan yılda üç yüz günden fazla güneşli güne sahip; bu da güneş enerjisini gelecek için stratejik bir kaynak kılıyor.",
+"ar": "فَتُرْكْمَانِسْتَانُ تَتَمَتَّعُ بِأَكْثَرَ مِنْ ثَلَاثِمِئَةِ يَوْمٍ مُشْمِسٍ فِي السَّنَةِ، مِمَّا يَجْعَلُ الطَّاقَةَ الشَّمْسِيَّةَ مَوْرِداً اسْتِرَاتِيجِيّاً لِلْمُسْتَقْبَلِ."
+},
+{
+"k": "Maral",
+"t": "Şehri çevreleyen çöl ikliminde su kıtlığı meselesini nasıl çözüyorsunuz?",
+"ar": "وَكَيْفَ تُعَالِجُونَ مَسْأَلَةَ شُحِّ الْمِيَاهِ فِي الْمُنَاخِ الصَّحْرَاوِيِّ الْمُحِيطِ بِالْمَدِينَةِ؟"
+},
+{
+"k": "Döwlet",
+"t": "Gri suların geri dönüştürülmesi ve yeşil alanların damlama yöntemiyle sulanmasında kullanılması için akıllı bir sistem benimsedik.",
+"ar": "اعْتَمَدْنَا نِظَاماً ذَكِيّاً لِإِعَادَةِ تَدْوِيرِ الْمِيَاهِ الرَّمَادِيَّةِ وَاسْتِخْدَامِهَا فِي رَيِّ الْمُسَطَّحَاتِ الْخَضْرَاءِ بِالتَّنْقِيطِ."
+},
+{
+"k": "Maral",
+"t": "Plan çevre dostu toplu taşıma araçlarını da kapsıyor mu?",
+"ar": "وَهَلْ تَشْمَلُ الْخُطَّةُ وَسَائِلَ النَّقْلِ الْعَامِّ الصَّدِيقَةَ لِلْبِيئَةِ؟"
+},
+{
+"k": "Döwlet",
+"t": "Evet, emisyonları azaltmak amacıyla bu şehir içindeki otobüsler ve taksiler tamamen elektrikle çalışıyor.",
+"ar": "نَعَمْ، تَعْمَلُ الْحَافِلَاتُ وَسَيَّارَاتُ الْأُجْرَةِ دَاخِلَ هَذِهِ الْمَدِينَةِ بِالْكَهْرَبَاءِ بِشَكْلٍ كَامِلٍ لِلْحَدِّ مِنَ الِانْبِعَاثَاتِ."
+},
+{
+"k": "Maral",
+"t": "Dijital kontrol merkezleri de enerji tasarrufu için sokak aydınlatmasını ve trafik akışını otomatik olarak yönetiyor.",
+"ar": "وَتَتَحَكَّمُ مَرَاكِزُ الْمُرَاقَبَةِ الرَّقْمِيَّةُ فِي إِنَارَةِ الشَّوَارِعِ وَحَرَكَةِ الْمُرُورِ تِلْقَائِيّاً لِتَوْفِيرِ الطَّاقَةِ."
+},
+{
+"k": "Döwlet",
+"t": "Şehri, her mahallede hava kalitesini ve su tüketimini ölçen bir sensör ağı kaplıyor.",
+"ar": "وَتُغَطِّي الْمَدِينَةَ شَبَكَةٌ مِنْ أَجْهِزَةِ الِاسْتِشْعَارِ تَقِيسُ جَوْدَةَ الْهَوَاءِ وَاسْتِهْلَاكَ الْمَاءِ فِي كُلِّ حَيٍّ."
+},
+{
+"k": "Maral",
+"t": "Bu kadar çok veriyle ne yapıyorsunuz?",
+"ar": "وَمَاذَا تَفْعَلُونَ بِهَذِهِ الْبَيَانَاتِ الْكَثِيرَةِ؟"
+},
+{
+"k": "Döwlet",
+"t": "Akıllı sistemler bunları analiz ediyor ve borulardaki her sızıntıyı ya da havadaki kirliliği belediyeye anında bildiriyor.",
+"ar": "تُحَلِّلُهَا أَنْظِمَةٌ ذَكِيَّةٌ وَتُنَبِّهُ الْبَلَدِيَّةَ فَوْرًا إِلَى أَيِّ تَسَرُّبٍ فِي الْأَنَابِيبِ أَوْ تَلَوُّثٍ فِي الْهَوَاءِ."
+},
+{
+"k": "Maral",
+"t": "Bu sıcak iklimde parklar için hangi ağaçları seçiyorsunuz?",
+"ar": "وَمَا الْأَشْجَارُ الَّتِي تَخْتَارُونَهَا لِلْحَدَائِقِ فِي هَذَا الْمُنَاخِ الْحَارِّ؟"
+},
+{
+"k": "Döwlet",
+"t": "Kuraklığa dayanıklı yabani fıstık ve saksavul gibi yerel türleri seçiyoruz; bunlar az suya ihtiyaç duyar.",
+"ar": "نَخْتَارُ أَنْوَاعًا مَحَلِّيَّةً تَتَحَمَّلُ الْجَفَافَ كَالْفُسْتُقِ الْبَرِّيِّ وَالسَّكْسَوْلِ، فَهِيَ تَحْتَاجُ إِلَى مَاءٍ قَلِيلٍ."
+},
+{
+"k": "Maral",
+"t": "Bu ağaçlar Karakum Çölü rüzgârlarının taşıdığı kumları durdurmaya da yardım ediyor.",
+"ar": "وَتُسَاعِدُ هَذِهِ الْأَشْجَارُ أَيْضًا عَلَى صَدِّ الرِّمَالِ الَّتِي تَحْمِلُهَا رِيَاحُ صَحْرَاءِ قَرَه قُومْ."
+},
+{
+"k": "Döwlet",
+"t": "Doğru; şehrin çevresindeki yeşil kuşak yazın sıcaklığı belirgin şekilde düşürüyor.",
+"ar": "صَحِيحٌ، فَالْحِزَامُ الْأَخْضَرُ حَوْلَ الْمَدِينَةِ يُخَفِّضُ دَرَجَةَ الْحَرَارَةِ صَيْفًا بِشَكْلٍ مَلْحُوظٍ."
+},
+{
+"k": "Maral",
+"t": "Sakinler enerji tüketimini azaltmaya katılıyor mu?",
+"ar": "وَهَلْ يُشَارِكُ السُّكَّانُ فِي تَرْشِيدِ اسْتِهْلَاكِ الطَّاقَةِ؟"
+},
+{
+"k": "Döwlet",
+"t": "Evet; her aile günlük tüketimini telefondaki bir uygulamada görüyor ve tasarruf önerileri alıyor.",
+"ar": "نَعَمْ، فَكُلُّ أُسْرَةٍ تَرَى اسْتِهْلَاكَهَا الْيَوْمِيَّ عَلَى تَطْبِيقٍ فِي الْهَاتِفِ، وَتَحْصُلُ عَلَى نَصَائِحَ لِلتَّوْفِيرِ."
+},
+{
+"k": "Maral",
+"t": "Bu, çevre bilincini günlük bir alışkanlığa dönüştürmenin akıllıca bir yolu.",
+"ar": "هَذِهِ طَرِيقَةٌ ذَكِيَّةٌ لِتَحْوِيلِ الْوَعْيِ الْبِيئِيِّ إِلَى عَادَةٍ يَوْمِيَّةٍ."
+},
+{
+"k": "Döwlet",
+"t": "Gerçekten öyle; amaç modern kentsel gelişim ile çevresel sürdürülebilirlik arasında bir denge kurmaktır.",
+"ar": "بِالْفِعْلِ، فَالْهَدَفُ هُوَ تَحْقِيقُ تَوَازُنٍ بَيْنَ التَّطَوُّرِ الْعُمْرَانِيِّ الْحَدِيثِ وَالِاسْتِدَامَةِ الْبِيئِيَّةِ."
+},
+{
+"k": "Maral",
+"t": "Bu deneyimin Orta Asya'daki diğer çöl şehirlerine de aktarılmasını umuyorum.",
+"ar": "وَأَتَمَنَّى أَنْ تَنْتَقِلَ هَذِهِ التَّجْرِبَةُ إِلَى مُدُنٍ صَحْرَاوِيَّةٍ أُخْرَى فِي آسِيَا الْوُسْطَى."
+}
+]
+}

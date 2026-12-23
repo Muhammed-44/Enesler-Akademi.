@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Samira",
+"t": "Nahçıvan Cumhuriyeti'ndeki Duzdağ Fizik Tedavi Merkezi'ne hoş geldin Cavid; şu an kaya tuzu tünellerinin içindeyiz.",
+"ar": "أَهْلًا بِكَ يَا جَاوِيدُ فِي مَرْكَزِ »دُوزْدَاغْ« لِلْعِلَاجِ الطَّبِيعِيِّ بِجُمْهُورِيَّةِ نَخْجِوَانْ؛ نَحْنُ الْآنَ دَاخِلَ أَنْفَاقِ الْمِلْحِ الصَّخْرِيِّ."
+},
+{
+"k": "Cavid",
+"t": "Merhaba Dr. Samira, buradaki hava ne kadar temiz! Bu tedavi galerileri kaç metre derinlikte yer alıyor?",
+"ar": "مَرْحَباً يَا دُكْتُورَةُ سَمِيرَةُ، مَا أَنقَى الْهَوَاءَ هُنَا! عَلَى أَيِّ عُمْقٍ تَقَعُ هَذِهِ الرَّدْهَاتُ الْعِلَاجِيَّةُ؟"
+},
+{
+"k": "Samira",
+"t": "Dağın içinde yaklaşık üç yüz metre mesafedeyiz; iç iklim sabit sıcaklığı ve alerjenlerden arınmış olmasıyla öne çıkıyor.",
+"ar": "نَحْنُ عَلَى بُعْدِ ثَلَاثِمِئَةِ مِتْرٍ تَقْرِيباً دَاخِلَ الْجَبَلِ، وَيَتَمَيَّزُ الْمَنَاخُ الدَّاخِلِيُّ بِثَبَاتِ دَرَجَةِ الْحَرَارَةِ وَخُلُوِّهِ مِنَ الْمُسَبِّبَاتِ الْحَسَّاسِيَّةِ."
+},
+{
+"k": "Cavid",
+"t": "İnce tuz parçacıklarını solumak astım ve solunum yolu hastalıklarının tedavisinde nasıl yardımcı oluyor?",
+"ar": "كَيْفَ يُسَاعِدُ اسْتِنْشَاقُ ذَرَّاتِ الْمِلْحِ الدَّقِيقَةِ فِي عِلَاجِ الرَّبْوِ وَأَمْرَاضِ الْجِهَازِ التَّنَفُّسِيِّ؟"
+},
+{
+"k": "Samira",
+"t": "İyonize sodyum klorür aerosolleri bronşları temizler ve iltihapları doğal bir şekilde azaltır.",
+"ar": "تَعْمَلُ هَبَاءَاتُ كُلُورِيدِ الصُّودْيُومِ الْمُتَأَيِّنَةُ عَلَى تَنْقِيَةِ الشُّعَبِ الْهَوَائِيَّةِ وَتَخْفِيفِ الِالْتِهَابَاتِ بِشَكْلٍ طَبِيعِيٍّ."
+},
+{
+"k": "Cavid",
+"t": "Hastaların seansları genellikle ne zaman başlıyor ve tedavi süresi ne kadar sürüyor?",
+"ar": "وَمَتَى تَبْدَأُ جَلَسَاتُ الْمَرْضَى عَادَةً، وَكَمْ تَسْتَغْرِقُ فَتْرَةُ الْعِلَاجِ؟"
+},
+{
+"k": "Samira",
+"t": "Hastalar sürekli tıbbi gözetim altında yaklaşık iki hafta boyunca gece uyku saatlerini bu sakin koğuşlarda geçiriyorlar.",
+"ar": "يَقْضِي الْمَرْضَى سَاعَاتِ النَّوْمِ اللَّيْلِيَّةَ فِي هَذِهِ الْأَجْنِحَةِ الْهَادِئَةِ لِمُدَّةِ أُسْبُوعَيْنِ تَقْرِيباً تَحْتَ إِشْرَافٍ طِبِّيٍّ مُسْتَمِرٍّ."
+},
+{
+"k": "Cavid",
+"t": "Görünüşe göre Nahçıvan'daki sağlık turizmi bu eşsiz deneyim sayesinde farklı ülkelerden ziyaretçiler çekiyor.",
+"ar": "يَبْدُو أَنَّ السِّيَاحَةَ الصِّحِّيَّةَ فِي نَخْجِوَانْ تَسْتَقْطِبُ زُوَّاراً مِنْ مُخْتَلِفِ الدُّوَلِ بِفَضْلِ هَذِهِ التَّجْرِبَةِ الْفَرِيدَةِ."
+},
+{
+"k": "Samira",
+"t": "Kronik alerjisi olan çocuklar da bize geliyor ve nefes alışlarında belirgin bir iyileşme görüyoruz.",
+"ar": "وَيَأْتِي إِلَيْنَا أَيْضًا أَطْفَالٌ يُعَانُونَ مِنَ الْحَسَاسِيَةِ الْمُزْمِنَةِ، وَنَرَى تَحَسُّنًا وَاضِحًا فِي تَنَفُّسِهِمْ."
+},
+{
+"k": "Cavid",
+"t": "Bu tedavi herkese uygun mu, yoksa tıbbi engelleri var mı?",
+"ar": "وَهَلْ هَذَا الْعِلَاجُ مُنَاسِبٌ لِلْجَمِيعِ، أَمْ لَهُ مَوَانِعُ طِبِّيَّةٌ؟"
+},
+{
+"k": "Samira",
+"t": "Ağır kalp hastalarına ve akut ateşi olanlara önerilmez; bu yüzden başlamadan önce her hastayı muayene ediyoruz.",
+"ar": "لَا يُنْصَحُ بِهِ لِمَرْضَى الْقَلْبِ الشَّدِيدِ وَلِمَنْ يُعَانُونَ مِنْ حُمًّى حَادَّةٍ، وَلِذَلِكَ نَفْحَصُ كُلَّ مَرِيضٍ قَبْلَ الْبَدْءِ."
+},
+{
+"k": "Cavid",
+"t": "Bu devasa tuz dağı aslında nasıl oluştu?",
+"ar": "وَكَيْفَ تَكَوَّنَ هَذَا الْجَبَلُ الْمِلْحِيُّ الضَّخْمُ أَصْلًا؟"
+},
+{
+"k": "Samira",
+"t": "Milyonlarca yıl önce eski bir deniz kuruyunca tuzlarının üst üste katmanlar halinde birikmesiyle oluştu.",
+"ar": "تَكَوَّنَ قَبْلَ مَلَايِينِ السِّنِينَ حِينَ جَفَّ بَحْرٌ قَدِيمٌ وَتَرَاكَمَتْ أَمْلَاحُهُ طَبَقَاتٍ بَعْضُهَا فَوْقَ بَعْضٍ."
+},
+{
+"k": "Cavid",
+"t": "İnsanların burada eski çağlardan beri tuz çıkardığı doğru mu?",
+"ar": "وَهَلْ صَحِيحٌ أَنَّ النَّاسَ اسْتَخْرَجُوا الْمِلْحَ مِنْ هُنَا مُنْذُ الْعُصُورِ الْقَدِيمَةِ؟"
+},
+{
+"k": "Samira",
+"t": "Evet; arkeologlar burada binlerce yıllık taş tuz çıkarma aletleri buldu.",
+"ar": "نَعَمْ، فَقَدْ وَجَدَ عُلَمَاءُ الْآثَارِ هُنَا أَدَوَاتٍ حَجَرِيَّةً لِاسْتِخْرَاجِ الْمِلْحِ يَعُودُ عُمْرُهَا إِلَى آلَافِ السِّنِينَ."
+},
+{
+"k": "Cavid",
+"t": "Demek ki bu yer tarihi, doğayı ve tıbbı bir araya getiriyor.",
+"ar": "إِذَنْ هَذَا الْمَكَانُ يَجْمَعُ بَيْنَ التَّارِيخِ وَالطَّبِيعَةِ وَالطِّبِّ مَعًا."
+},
+{
+"k": "Samira",
+"t": "Bu yüzden girişte Nahçıvan'daki tuzun tarihini anlatan küçük bir müze açmayı planlıyoruz.",
+"ar": "وَلِذَلِكَ نُخَطِّطُ لِافْتِتَاحِ مَتْحَفٍ صَغِيرٍ عِنْدَ الْمَدْخَلِ يَشْرَحُ تَارِيخَ الْمِلْحِ فِي نَخْجِوَانْ."
+},
+{
+"k": "Cavid",
+"t": "Astımı olan arkadaşlarıma bu merkezi ziyaret etmelerini kesinlikle tavsiye edeceğim.",
+"ar": "سَأَنْصَحُ أَصْدِقَائِي الَّذِينَ يُعَانُونَ مِنَ الرَّبْوِ بِزِيَارَةِ هَذَا الْمَرْكَزِ بِالتَّأْكِيدِ."
+},
+{
+"k": "Samira",
+"t": "Evet; modern tıp ile nadir doğal kaynakların birleşimi somut olumlu sonuçlar veriyor.",
+"ar": "نَعَمْ، فَالْمَزْجُ بَيْنَ الطِّبِّ الْحَدِيثِ وَالْمَوَارِدِ الطَّبِيعِيَّةِ النَّادِرَةِ يُحَقِّقُ نَتَائِجَ إِيجَابِيَّةً مَلْمُوسَةً."
+},
+{
+"k": "Cavid",
+"t": "Bu faydalı tur için teşekkürler doktor hanım; bugün çok şey öğrendim.",
+"ar": "شُكْرًا لَكِ يَا دُكْتُورَةُ عَلَى هَذِهِ الْجَوْلَةِ الْمُفِيدَةِ، لَقَدْ تَعَلَّمْتُ الْيَوْمَ الْكَثِيرَ."
+}
+]
+}

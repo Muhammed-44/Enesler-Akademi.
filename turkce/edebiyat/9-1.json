@@ -1,0 +1,606 @@
+{
+ "konu": [
+  {
+   "b": "Edebiyat nedir?",
+   "i": [
+    {
+     "p": "Edebiyat; duygu, düşünce ve hayallerin dil aracılığıyla güzel ve etkili biçimde anlatılması sanatıdır. Malzemesi dildir. Bu yönüyle sesi kullanan müzikten, rengi kullanan resimden, taşı ve mermeri kullanan heykelden ayrılır."
+    },
+    {
+     "tablo": [
+      [
+       "Sanat grubu",
+       "Örnekler",
+       "Neyle ifade edilir?"
+      ],
+      [
+       "İşitsel (fonetik)",
+       "Edebiyat, müzik",
+       "Ses ve söz"
+      ],
+      [
+       "Görsel (plastik)",
+       "Resim, heykel, mimari, hat",
+       "Renk, çizgi, biçim"
+      ],
+      [
+       "Hareketli (ritmik)",
+       "Tiyatro, dans, sinema",
+       "Hareket, söz, görüntü"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Günlük dil ve edebî dil",
+   "i": [
+    {
+     "p": "Günlük dilde amaç anlaşmaktır; edebî dilde amaç anlaşmanın yanında estetik etki uyandırmaktır."
+    },
+    {
+     "tablo": [
+      [
+       "Ölçüt",
+       "Günlük dil",
+       "Edebî dil"
+      ],
+      [
+       "Amaç",
+       "İletişim kurmak",
+       "Estetik etki uyandırmak"
+      ],
+      [
+       "Anlam",
+       "Çoğunlukla gerçek anlam",
+       "Mecaz, çağrışım, çok anlamlılık"
+      ],
+      [
+       "Söz seçimi",
+       "Kendiliğinden",
+       "Özenli"
+      ],
+      [
+       "Örnek",
+       "Hava kararıyor.",
+       "Gün, son ışığını cebine koyup gidiyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "İmge, sembol ve çağrışım",
+   "i": [
+    {
+     "liste": [
+      "İmge (hayal): Şairin zihninde kurduğu, gerçeği değiştirerek yansıtan özgün görüntü: “Gece, şehrin üstüne örtülen lacivert bir yorgan.”",
+      "Sembol (simge): Soyut bir kavramı somut bir varlıkla göstermek: güvercin barışı, terazi adaleti simgeler.",
+      "Çağrışım: Bir sözün zihinde başka duygu ve düşünceler uyandırması: “Liman” sözü ayrılık, yolculuk ya da kavuşma duygusu uyandırabilir."
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Gerçeklik ve kurmaca",
+   "i": [
+    {
+     "p": "Yazar gerçek hayattan yararlanır ama onu olduğu gibi kopyalamaz. Seçer, ekler, çıkarır, yeniden düzenler. Böylece kurmaca gerçeklik ortaya çıkar. Kurmacadaki kişiler yaşamamış olabilir; duyguları ise bize gerçek gelir."
+    }
+   ]
+  },
+  {
+   "b": "Edebiyatın bilimlerle ilişkisi",
+   "i": [
+    {
+     "liste": [
+      "Tarih: Tarihî romanlar geçmişten yararlanır; eski metinler de tarihçiye kaynak olur.",
+      "Psikoloji: Yazar, insanın iç dünyasını anlatırken psikolojiden yararlanır.",
+      "Sosyoloji: Edebî eser, yazıldığı toplumun izlerini taşır.",
+      "Coğrafya: Mekân, kişilerin yaşayışını ve ruh hâlini etkiler."
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Mülakat",
+   "i": [
+    {
+     "p": "Mülakat (görüşme), alanında tanınmış bir kişiyle önceden hazırlanan sorular üzerinden yapılan konuşmanın yazıya ya da yayına aktarılmasıdır. Sorular açık olmalı, kişinin sözleri değiştirilmemelidir."
+    }
+   ]
+  }
+ ],
+ "kavram": [
+  [
+   "Edebî dil",
+   "Estetik etki uyandırmak için özenle kurulan dil."
+  ],
+  [
+   "Günlük dil",
+   "Anlaşmak için kullanılan doğal dil."
+  ],
+  [
+   "İmge",
+   "Gerçeği değiştirerek yansıtan özgün hayal."
+  ],
+  [
+   "Sembol",
+   "Soyut bir kavramı temsil eden somut varlık."
+  ],
+  [
+   "Çağrışım",
+   "Bir sözün zihinde uyandırdığı başka anlam ve duygular."
+  ],
+  [
+   "Kurmaca",
+   "Yazarın hayal gücüyle yeniden kurduğu gerçeklik."
+  ],
+  [
+   "Yaratıcılık",
+   "Bilinen ögelerden yeni ve özgün bir bütün oluşturma."
+  ],
+  [
+   "Açık ileti",
+   "Metinde doğrudan söylenen düşünce."
+  ],
+  [
+   "Örtük ileti",
+   "Metinde sezdirilen, okurun çıkardığı düşünce."
+  ]
+ ],
+ "metin": [
+  {
+   "tur": "okuma",
+   "ad": "Pencere",
+   "cins": "Şiir",
+   "c": [
+    {
+     "t": "Akşam, cama yaslanmış yorgun bir misafir,"
+    },
+    {
+     "t": "İçeri girmeye çekiniyor."
+    },
+    {
+     "t": "Annem lambayı yakıyor usulca,"
+    },
+    {
+     "t": "Karanlık bir adım geri çekiliyor."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Sokakta bir çocuk uçurtmasını arıyor,"
+    },
+    {
+     "t": "Gökyüzü cebine koymuş, vermiyor."
+    },
+    {
+     "t": "Ben defterimi açıyorum,"
+    },
+    {
+     "t": "Kelimeler ayakkabısız koşuyor."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Küçücük bir pencere bu,"
+    },
+    {
+     "t": "Bir yanı ev, bir yanı dünya."
+    },
+    {
+     "t": "Hangi yandan baksam"
+    },
+    {
+     "t": "Öbür yanı rüya."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Bir çocuğun akşam vakti pencereden evi ve sokağı izlemesi."
+    ],
+    [
+     "Tema",
+     "Ev sıcaklığı ile dış dünyaya duyulan merak."
+    ],
+    [
+     "İmge",
+     "“Akşam, cama yaslanmış yorgun bir misafir”; “Kelimeler ayakkabısız koşuyor.”"
+    ],
+    [
+     "Söz sanatı",
+     "Kişileştirme: Akşamın çekinmesi, karanlığın geri çekilmesi, gökyüzünün uçurtmayı vermemesi."
+    ],
+    [
+     "Sembol",
+     "Pencere, ev ile dünya arasındaki sınırı ve hayal gücünü simgeler. Lamba, güveni simgeler."
+    ],
+    [
+     "Ahenk",
+     "Ölçüsüz, serbest bir şiirdir; ahenk ses tekrarları ve “dünya / rüya” gibi ses benzerlikleriyle sağlanır."
+    ],
+    [
+     "Açık ileti",
+     "Pencerenin bir yanında ev, bir yanında dünya vardır."
+    ],
+    [
+     "Örtük ileti",
+     "İnsan nerede olursa olsun uzaktakini hayal eder; hayal gücü sınırları aşar."
+    ]
+   ],
+   "siir": true
+  },
+  {
+   "tur": "okuma",
+   "ad": "Kelimenin Ağırlığı",
+   "cins": "Deneme",
+   "c": [
+    {
+     "t": "Bazı kelimeler tüy gibidir; söylersin, uçar gider. Bazılarıysa taş gibidir, düştüğü yerde iz bırakır. “Tamam” deriz günde elli kez, hiçbirini hatırlamayız. Ama yıllar önce bir öğretmenimizin söylediği tek bir “Sana güveniyorum.” cümlesini ömür boyu taşırız."
+    },
+    {
+     "t": "Peki kelimeyi ağır yapan nedir? Sözlükteki anlamı mı? Sanmıyorum. Sözlükte “güvenmek” iki satırdır. Onu ağırlaştıran söyleyen, söylendiği an ve söyleyiştir. Bir şair de bunu bilir galiba; bu yüzden aynı kelimeyi alır, başka bir kelimenin yanına koyar ve onu ilk kez duyuyormuşuz gibi şaşırtır bizi."
+    },
+    {
+     "t": "Kuyumcular altını tartarken nefeslerini tutarmış, teraziyi yanıltmasın diye. Söz söylerken de biraz böyle olsak… Nefesimizi tutup tartsak: Bu kelime kırar mı, onarır mı?"
+    },
+    {
+     "t": "Belki o zaman daha az konuşurduk. Ama daha çok anlaşırdık."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Kelimelerin insan üzerindeki etkisi."
+    ],
+    [
+     "Ana düşünce",
+     "Sözün değeri; kimin, ne zaman ve nasıl söylediğine bağlıdır; bu yüzden özenle seçilmelidir."
+    ],
+    [
+     "Düşünceyi geliştirme",
+     "Benzetme (tüy, taş), karşılaştırma (“tamam” ile “sana güveniyorum”), örneklendirme (kuyumcu), soru sorma."
+    ],
+    [
+     "Üslup",
+     "İçten, düşündürücü; “sanmıyorum, galiba, belki” sözleriyle kesin yargıdan kaçınılır."
+    ],
+    [
+     "Açık ileti",
+     "Kelimeleri kullanmadan önce tartmalıyız."
+    ],
+    [
+     "Örtük ileti",
+     "Edebiyat, kelimeleri tartarak kullanma sanatıdır."
+    ]
+   ]
+  },
+  {
+   "tur": "dinleme",
+   "ad": "Bir Şairle On Dakika",
+   "cins": "Mülakat",
+   "c": [
+    {
+     "k": "Sunucu",
+     "t": "Bugünkü konuğumuz kurmaca bir şair: Nehir Aksu. Hoş geldiniz. İlk şiirinizi ne zaman yazdınız?"
+    },
+    {
+     "k": "Nehir Aksu",
+     "t": "On üç yaşımdaydım. Dedemin boş kalan sandalyesine yazmıştım. Aslında sandalyeyi değil, yokluğu anlatmak istiyordum."
+    },
+    {
+     "k": "Sunucu",
+     "t": "Demek somut bir eşyadan soyut bir duyguya geçtiniz."
+    },
+    {
+     "k": "Nehir Aksu",
+     "t": "Evet. “Özledim” demek kolaydır, herkes der. Ama “Sandalyesi hâlâ pencereye dönük.” dediğinizde okur özlemi kendisi bulur."
+    },
+    {
+     "k": "Sunucu",
+     "t": "Günlük hayat şiirinize nasıl giriyor?"
+    },
+    {
+     "k": "Nehir Aksu",
+     "t": "Kapıdan değil, bacadan giriyor diyelim! Otobüste duyduğum bir söz, pazarda gördüğüm bir el… Hepsi gerçek. Ama şiirde yerleri değişiyor, birbirleriyle hiç tanışmamış şeyler yan yana geliyor."
+    },
+    {
+     "k": "Sunucu",
+     "t": "Genç yazarlara ne önerirsiniz?"
+    },
+    {
+     "k": "Nehir Aksu",
+     "t": "Çok okusunlar, az beğensinler. Yazdıklarını bir hafta çekmecede bekletsinler. Kelime de ekmek gibidir, dinlenince kabarır."
+    },
+    {
+     "k": "Sunucu",
+     "t": "Çok teşekkür ederiz."
+    },
+    {
+     "k": "Nehir Aksu",
+     "t": "Ben teşekkür ederim."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Bir şairin yazma serüveni ve şiire bakışı."
+    ],
+    [
+     "Ana düşünce",
+     "Şiir, gerçek hayattan alınan ayrıntıların yeni bir düzenle ve sezdirerek anlatılmasıdır."
+    ],
+    [
+     "Türün özellikleri",
+     "Soru-cevap düzeni, konuğun kendi sözlerinin aktarılması, giriş ve teşekkür bölümleri."
+    ],
+    [
+     "Sembol",
+     "Boş sandalye yokluğu ve özlemi simgeler."
+    ],
+    [
+     "Benzetme",
+     "“Kelime de ekmek gibidir, dinlenince kabarır.”"
+    ],
+    [
+     "Örtük ileti",
+     "İyi yazmak sabır ve emek ister."
+    ]
+   ]
+  }
+ ],
+ "esle": [
+  [
+   "İmge",
+   "Gerçeği değiştiren özgün hayal"
+  ],
+  [
+   "Sembol",
+   "Güvercinin barışı göstermesi"
+  ],
+  [
+   "Çağrışım",
+   "Bir sözün başka duygular uyandırması"
+  ],
+  [
+   "Plastik sanat",
+   "Heykel"
+  ],
+  [
+   "Fonetik sanat",
+   "Müzik"
+  ],
+  [
+   "Mülakat",
+   "Hazırlanmış sorularla görüşme"
+  ]
+ ],
+ "bosluk": [
+  {
+   "s": "Edebiyatın malzemesi ___.",
+   "c": [
+    "dildir",
+    "renktir",
+    "mermerdir"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Terazinin adaleti göstermesi bir ___ örneğidir.",
+   "c": [
+    "sembol",
+    "kafiye",
+    "mülakat"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Yazarın gerçeği seçip yeniden düzenlemesiyle ___ gerçeklik oluşur.",
+   "c": [
+    "kurmaca",
+    "bilimsel",
+    "resmî"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Günlük dilde temel amaç ___ kurmaktır.",
+   "c": [
+    "iletişim",
+    "imge",
+    "ritim"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Metinde sezdirilen düşünceye ___ ileti denir.",
+   "c": [
+    "örtük",
+    "açık",
+    "nesnel"
+   ],
+   "d": 0
+  },
+  {
+   "s": "“Gece lacivert bir yorgan” sözü bir ___ örneğidir.",
+   "c": [
+    "imge",
+    "tanım",
+    "tarih"
+   ],
+   "d": 0
+  }
+ ],
+ "dogruYanlis": [
+  {
+   "s": "Edebiyat, plastik sanatlardan biridir.",
+   "d": false,
+   "a": "Edebiyat, ses ve söze dayanan fonetik (işitsel) sanatlardandır."
+  },
+  {
+   "s": "Edebî dilde mecaz ve çağrışımlardan yararlanılır.",
+   "d": true,
+   "a": "Bunlar anlatımı zenginleştirir."
+  },
+  {
+   "s": "Kurmaca metinlerin gerçek hayatla hiçbir ilgisi yoktur.",
+   "d": false,
+   "a": "Yazar gerçek hayattan yararlanır, onu yeniden kurar."
+  },
+  {
+   "s": "Mülakatta sorular önceden hazırlanır.",
+   "d": true,
+   "a": "Hazırlık, görüşmenin verimli geçmesini sağlar."
+  },
+  {
+   "s": "“Pencere” şiirinde akşam kişileştirilmiştir.",
+   "d": true,
+   "a": "Akşam, çekingen ve yorgun bir misafir gibi gösterilir."
+  },
+  {
+   "s": "“Kelimenin Ağırlığı” metnine göre sözün etkisi yalnızca sözlük anlamına bağlıdır.",
+   "d": false,
+   "a": "Yazar; söyleyenin, anın ve söyleyişin etkili olduğunu belirtir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Aşağıdaki cümlelerin hangisinde edebî dil kullanılmıştır?",
+   "c": [
+    "Sokak lambaları geceye tek tek düğme dikiyordu.",
+    "Toplantı saat onda başlayacak.",
+    "Su yüz derecede kaynar.",
+    "Markete gidip ekmek aldım.",
+    "Otobüs durağı köşededir."
+   ],
+   "d": 0,
+   "a": "Lambalar düğmeye benzetilmiş, özgün bir imge kurulmuştur."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi sembol kullanımına örnektir?",
+   "c": [
+    "Zeytin dalının barışı göstermesi",
+    "Kitabın iki yüz sayfa olması",
+    "Kapının tahtadan yapılması",
+    "Yağmurun toprağı ıslatması",
+    "Saatin beşi göstermesi"
+   ],
+   "d": 0,
+   "a": "Somut bir varlık soyut bir kavramı temsil eder."
+  },
+  {
+   "s": "“Annem lambayı yakıyor usulca, / Karanlık bir adım geri çekiliyor.” dizelerindeki söz sanatı hangisidir?",
+   "c": [
+    "Kişileştirme",
+    "Abartma",
+    "Kinaye",
+    "Konuşturma",
+    "Tevriye"
+   ],
+   "d": 0,
+   "a": "Karanlığa insana özgü “geri çekilme” davranışı verilmiştir."
+  },
+  {
+   "s": "Edebiyatı öteki güzel sanatlardan ayıran en temel özellik nedir?",
+   "c": [
+    "Malzemesinin dil olması",
+    "Güzellik amacı taşıması",
+    "Yaratıcılık gerektirmesi",
+    "İnsanı anlatması",
+    "Özgün olması"
+   ],
+   "d": 0,
+   "a": "Diğer özellikler bütün güzel sanatlarda ortaktır."
+  },
+  {
+   "s": "“Bir Şairle On Dakika” metninde şair, “Sandalyesi hâlâ pencereye dönük.” örneğiyle neyi anlatır?",
+   "c": [
+    "Duyguyu doğrudan söylemek yerine sezdirmenin etkisini",
+    "Eşyaların pahalı olduğunu",
+    "Şiirde eşya adı kullanılmaması gerektiğini",
+    "Dedesinin mesleğini",
+    "Odanın düzenini"
+   ],
+   "d": 0,
+   "a": "Okur özlemi somut ayrıntıdan kendisi çıkarır."
+  },
+  {
+   "s": "“Kelimenin Ağırlığı” metninin ana düşüncesi hangisidir?",
+   "c": [
+    "Söz, etkisi düşünülerek özenle seçilmelidir.",
+    "Az kelime bilmek yeterlidir.",
+    "Sözlükler gereksizdir.",
+    "Şairler çok konuşur.",
+    "Kuyumculuk zor bir meslektir."
+   ],
+   "d": 0,
+   "a": "Son paragraflarda sözü tartarak söyleme isteği dile getirilir."
+  },
+  {
+   "s": "Bir romancının kahramanının iç çatışmalarını inandırıcı anlatabilmesi için en çok hangi bilimden yararlanması beklenir?",
+   "c": [
+    "Psikoloji",
+    "Coğrafya",
+    "Kimya",
+    "Astronomi",
+    "Matematik"
+   ],
+   "d": 0,
+   "a": "Psikoloji insanın ruhsal yapısını ve davranışlarını inceler."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi görsel (plastik) sanatlardandır?",
+   "c": [
+    "Mimari",
+    "Müzik",
+    "Edebiyat",
+    "Dans",
+    "Tiyatro"
+   ],
+   "d": 0,
+   "a": "Mimari; biçim, çizgi ve malzemeyle oluşur."
+  }
+ ],
+ "acik": [
+  {
+   "s": "“Hangi yandan baksam / Öbür yanı rüya.” dizelerinden ne anlıyorsunuz?",
+   "o": "Dizeler, insanın bulunduğu yerden hep ötekini hayal ettiğini anlatır: Evdeki dışarıyı, dışarıdaki evi özler. Pencere iki dünya arasında bir sınırdır; hayal gücü bu sınırı aşar. Kendi yaşantınızdan bir örnek eklenebilir.",
+   "z": [
+    "Pencerenin sembol anlamını açıkladım.",
+    "Örtük iletiyi yazdım.",
+    "Kendi yaşantımdan örnek verdim."
+   ]
+  },
+  {
+   "s": "“Hava soğuktu.” cümlesini edebî dille yeniden yazın ve yaptığınız değişikliği açıklayın.",
+   "o": "Örnek: “Ayaz, paltosuz bir yolcu gibi kapımıza dayandı.” Burada ayaz bir yolcuya benzetilmiş ve kişileştirilmiştir. Gerçek anlam yerine imge kullanılmıştır.",
+   "z": [
+    "En az bir söz sanatı kullandım.",
+    "İmge özgün.",
+    "Değişikliği açıkladım."
+   ]
+  },
+  {
+   "s": "Konuşma: “Söz mü daha etkilidir, sessizlik mi?” konusunda iki dakikalık bir konuşma hazırlayın.",
+   "o": "Görüş belirtilir. Tanımlama, karşılaştırma ve örneklendirme gibi en az iki düşünceyi geliştirme yolu kullanılır. “Kelimenin Ağırlığı” metninden bir cümleyle desteklenebilir. Etkili bir kapanış cümlesi söylenir.",
+   "z": [
+    "En az iki düşünceyi geliştirme yolu kullandım.",
+    "Akıcı ve anlaşılır konuştum.",
+    "Etkili bir sonuçla bitirdim."
+   ]
+  },
+  {
+   "s": "Yazma: “Pencere” şiirini bir betimleme paragrafına dönüştürün.",
+   "o": "Akşam vakti, oda, lamba, sokak ve çocuk ayrıntıları duyulara seslenen sıfatlarla anlatılır. Şiirdeki en az iki imge korunur. Paragraf tek bir ana görüntü etrafında kurulur.",
+   "z": [
+    "Duyulara seslenen ayrıntılar kullandım.",
+    "Şiirdeki imgelerden yararlandım.",
+    "Yazım ve noktalamayı kontrol ettim."
+   ]
+  }
+ ]
+}

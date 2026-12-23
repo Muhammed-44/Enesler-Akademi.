@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "İlham",
+"t": "İyi akşamlar Tarık, burayı çok sakin görüyorum.",
+"ar": "مَسَاءُ الْخَيْرِ يَا طَارِقُ، أَرَى هَذَا الْمَكَانَ هَادِئًا."
+},
+{
+"k": "Tarık",
+"t": "İyi akşamlar, burası Nahçıvan'daki Mümine Hatun Türbesi bahçesidir.",
+"ar": "مَسَاءُ النُّورِ، هَذِهِ حَدِيقَةُ مَقَامِ مُؤْمِنَةَ خَاتُونَ فِي نَخْجِوَانَ."
+},
+{
+"k": "İlham",
+"t": "Tuğla kule çok eski ve süslemeleri çok güzel.",
+"ar": "الْبُرْجُ الْآجُرِيُّ قَدِيمٌ وَزَخَارِفُهُ جَمِيلَةٌ جِدًّا."
+},
+{
+"k": "Tarık",
+"t": "Evet, bu yapı yaklaşık sekiz yüz yıl önce inşa edildi.",
+"ar": "نَعَمْ، بُنِيَ هَذَا الصَّرْحُ مُنْذُ ثَمَانِمِائَةِ عَامٍ تَقْرِيبًا."
+},
+{
+"k": "İlham",
+"t": "Çay içmek için şu büyük ağacın altına oturalım mı?",
+"ar": "هَلْ نَجْلِسُ تَحْتَ هَذِهِ الشَّجَرَةِ الْكَبِيرَةِ لِشُرْبِ الشَّايِ؟"
+},
+{
+"k": "Tarık",
+"t": "Elbette, günün bu saatinde gölge harika.",
+"ar": "طَبْعًا، الظِّلُّ مُمْتَازٌ فِي هَذَا الْوَقْتِ مِنَ الْيَوْمِ."
+},
+{
+"k": "İlham",
+"t": "Nahçıvan'da çayın yanında genellikle ne ikram edilir?",
+"ar": "مَاذَا يُقَدِّمُونَ مَعَ الشَّايِ فِي نَخْجِوَانَ عَادَةً؟"
+},
+{
+"k": "Tarık",
+"t": "Küçük bardakta çayı ceviz reçeliyle içeriz.",
+"ar": "نَشْرَبُ الشَّايَ فِي كُوبٍ صَغِيرٍ مَعَ مُرَبَّى الْجَوْزِ."
+},
+{
+"k": "İlham",
+"t": "Ceviz reçeli! Daha önce hiç denemedim.",
+"ar": "مُرَبَّى الْجَوْزِ! لَمْ أُجَرِّبْهُ مِنْ قَبْلُ."
+},
+{
+"k": "Tarık",
+"t": "Çok beğeneceksin, yanında şeker ve geleneksel tatlı da var.",
+"ar": "سَيُعْجِبُكَ كَثِيرًا، وَمَعَهُ السُّكَّرُ وَالْحَلْوَى التَّقْلِيدِيَّةُ."
+},
+{
+"k": "İlham",
+"t": "Buyur, bakır demlik sıcak, haydi çayı dolduralım.",
+"ar": "تَفَضَّلْ، الْإِبْرِيقُ النُّحَاسِيُّ سَاخِنٌ، هَيَّا نَصُبُّ الشَّايَ."
+},
+{
+"k": "Tarık",
+"t": "Teşekkürler, bu tatlı ceviz parçasından tat.",
+"ar": "شُكْرًا، تَذَوَّقْ هَذِهِ الْقِطْعَةَ مِنَ الْجَوْزِ الْمُحَلَّى."
+},
+{
+"k": "İlham",
+"t": "Harika! Tadı gerçekten eşsiz ve lezzetli.",
+"ar": "يَا سَلَامُ! طَعْمُهُ فَرِيدٌ وَلَذِيذٌ حَقًّا."
+},
+{
+"k": "Tarık",
+"t": "Nahçıvan kaya tuzu ve maden sularıyla da meşhurdur.",
+"ar": "تَشْتَهِرُ نَخْجِوَانُ بِالْمِلْحِ الصَّخْرِيِّ وَالْمِيَاهِ الْمَعْدِنِيَّةِ أَيْضًا."
+},
+{
+"k": "İlham",
+"t": "Uzaktan dağların şehri çevrelediğini görüyorum.",
+"ar": "وَأَرَى الْجِبَالَ تَحِيطُ بِالْمَدِينَةِ مِنْ بَعِيدٍ."
+},
+{
+"k": "Tarık",
+"t": "Evet, dağ havası bedeni ve ruhu dinlendiriyor.",
+"ar": "نَعَمْ، هَوَاءُ الْجِبَالِ يُنْعِشُ الْجِسْمَ وَالرُّوحَ."
+},
+{
+"k": "İlham",
+"t": "Buradan Türkiye sınırına mesafe yakın mı?",
+"ar": "هَلِ الْمَسَافَةُ قَرِيبَةٌ مِنْ هُنَا إِلَى الْحُدُودِ التُّرْكِيَّةِ؟"
+},
+{
+"k": "Tarık",
+"t": "Evet, arabayla Dilucu sınır kapısına bir saat.",
+"ar": "نَعَمْ، سَاعَةٌ وَاحِدَةٌ بِالسَّيَّارَةِ إِلَى مَعْبَرِ دِيلُوجُو."
+},
+{
+"k": "İlham",
+"t": "Öyleyse hafta sonları sizi sık sık ziyaret ederim.",
+"ar": "إِذَنْ أَزُورُكُمْ دَائِمًا فِي نِهَايَةِ الْأُسْبُوعِ."
+},
+{
+"k": "Tarık",
+"t": "Her zaman beklerim kardeşim.",
+"ar": "أَهْلًا بِكَ فِي كُلِّ وَقْتٍ يَا أَخِي."
+}
+]
+}

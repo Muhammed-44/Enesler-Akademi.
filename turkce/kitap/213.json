@@ -1,0 +1,104 @@
+{
+"c": [
+{
+"k": "Sare",
+"t": "Selamün aleyküm, buradaki baharat kokusu çok hoş!",
+"ar": "السَّلَامُ عَلَيْكُمْ، رَائِحَةُ التَّوَابِلِ هُنَا زَكِيَّةٌ جِدًّا!"
+},
+{
+"k": "Tüccar",
+"t": "Aleyküm selam, Buhara'nın eski çarşısına hoş geldiniz.",
+"ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا بِكِ فِي سُوقِ بُخَارَى الْقَدِيمِ."
+},
+{
+"k": "Sare",
+"t": "Çarşının üzerindeki tuğla kubbeler güneşten koruyor.",
+"ar": "الْقِبَابُ الْآجُرِيَّةُ فَوْقَ السُّوقِ تَحْمِي مِنَ الشَّمْسِ."
+},
+{
+"k": "Tüccar",
+"t": "Evet, atalarımız yüzyıllar önce İpek Yolu üzerine inşa etti.",
+"ar": "نَعَمْ، بَنَاهَا الْأَجْدَادُ عَلَى طَرِيقِ الْحَرِيرِ مُنْذُ قُرُونٍ."
+},
+{
+"k": "Sare",
+"t": "Kaselerdeki şu kırmızı ve sarı toz nedir?",
+"ar": "مَا هَذَا الْمَسْحُوقُ الْأَحْمَرُ وَالْأَصْفَرُ فِي الْأَوْعِيَةِ؟"
+},
+{
+"k": "Tüccar",
+"t": "Bu hakiki safran, zerdeçal ve taze kimyondur.",
+"ar": "هَذَا زَعْفَرَانٌ أَصْلِيٌّ وَكُرْكُمٌ وَكَمُّونٌ طَازَجٌ."
+},
+{
+"k": "Sare",
+"t": "Yemek pişirmek için yüz gram safran istiyorum.",
+"ar": "أُرِيدُ مِائَةَ غِرَامٍ مِنَ الزَّعْفَرَانِ لِلطَّبْخِ."
+},
+{
+"k": "Tüccar",
+"t": "Buyurun, Özbek pilavı için kimyon da ister misiniz?",
+"ar": "تَفَضَّلِي، هَلْ تُرِيدِينَ الْكَمُّونَ لِلْأَرُزِّ الْأُوزْبَكِيِّ أَيْضًا؟"
+},
+{
+"k": "Sare",
+"t": "Evet, bana küçük bir paket kimyon ve biraz kuru üzüm verin.",
+"ar": "نَعَمْ، أَعْطِنِي كِيسًا صَغِيرًا مِنَ الْكَمُّونِ وَبَعْضَ الزَّبِيبِ."
+},
+{
+"k": "Tüccar",
+"t": "Bizdeki siyah kuru üzüm ve badem çok tatlıdır.",
+"ar": "الزَّبِيبُ الْأَسْوَدُ وَاللَّوْزُ عِنْدَنَا حُلْوَانِ جِدًّا."
+},
+{
+"k": "Sare",
+"t": "Harika, biraz badem ve kuru incir de ekleyin.",
+"ar": "مُمْتَازٌ، أَضِفْ قَلِيلًا مِنَ اللَّوْزِ وَالتِّينِ الْمُجَفَّفِ."
+},
+{
+"k": "Tüccar",
+"t": "Memnuniyetle, önce kakuleli çay içer misiniz?",
+"ar": "بِكُلِّ سُرُورٍ، هَلْ تَشْرَبِينَ الشَّايَ بِالْهَيْلِ أَوَّلًا؟"
+},
+{
+"k": "Sare",
+"t": "Teşekkür ederim, eski medreseyi ziyaret etmek için acelem var.",
+"ar": "شُكْرًا لَكَ، أَنَا عَلَى عَجَلٍ لِزِيَارَةِ الْمَدْرَسَةِ الْقَدِيمَةِ."
+},
+{
+"k": "Tüccar",
+"t": "Anladım, toplam elli bin som.",
+"ar": "فَهِمْتُ، الْمَجْمُوعُ خَمْسُونَ أَلْفَ سُومٍ."
+},
+{
+"k": "Sare",
+"t": "Buyurun parayı, hediye için bir kutu var mı?",
+"ar": "تَفَضَّلِ النُّقُودَ، هَلْ هُنَاكَ عُلْبَةٌ لِلْهَدَايَا؟"
+},
+{
+"k": "Tüccar",
+"t": "Evet, buyurun bu süslü kutuyu.",
+"ar": "نَعَمْ، تَفَضَّلِي هَذِهِ الْعُلْبَةَ الْمُزَخْرَفَةَ."
+},
+{
+"k": "Sare",
+"t": "Çok güzel, nezaketiniz için teşekkürler beyefendi.",
+"ar": "جَمِيلَةٌ جِدًّا، شُكْرًا عَلَى لُطْفِكَ يَا سَيِّدِي."
+},
+{
+"k": "Tüccar",
+"t": "Rica ederim, Buhara'yı ziyaretinizden her zaman mutluluk duyarız.",
+"ar": "عَفْوًا، نَسْعَدُ بِزِيَارَتِكِ لِبُخَارَى دَائِمًا."
+},
+{
+"k": "Sare",
+"t": "Size hayırlı kazançlar dilerim, görüşmek üzere.",
+"ar": "أَتَمَنَّى لَكَ تِجَارَةً رَابِحَةً، إِلَى اللِّقَاءِ."
+},
+{
+"k": "Tüccar",
+"t": "Güle güle, iyi yolculuklar.",
+"ar": "مَعَ السَّلَامَةِ، رِحْلَةٌ طَيِّبَةٌ."
+}
+]
+}
