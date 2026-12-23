@@ -239,3 +239,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Kaydırma çubukları: tek kural `*{scrollbar-color}` `--ink` %22 (silik); açılış ekranı (`#fxSplash`) varken sayfa kaydırması kapalı.
 - Sol sure listesinde arama: `#qrSq` + `sqAra()` (Türkçe harf farkı yok sayılır, numara ve `2:255` çalışır, takma adlar `SQA`). Dar ekranda bu liste yok; "‹ Sureler" sayfasındaki `#qrQ` kullanılır.
 - Okuma Kütüphanesi konuşma kartları (ak.html `.ln`): renkler `akRenk` (`--k1..--k6`, tek/çift = iki yakın ton) ve `eaKart`. Koyu temada kartlar koyu kalır (fildişi kart kullanıcı isteğiyle kaldırıldı); Gün Batımı'nda mor/bordo yok, yalnız kiremit + kehribar.
+- Mor (seker) temanın vurgu rengi lila (TH hue 268; `vivid` içinde seker için ayrı parlaklık). Camgöbeği/pembe geri gelmesin.
