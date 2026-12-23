@@ -7787,7 +7787,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223002831';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223003335';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8659,7 +8659,12 @@ function esle(){var M=document.querySelector('#qrRoot .qr-mus');if(!M)return;var
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('#qrRoot .qr-mus .qr-ma,#qrRoot .qr-mus .qr-mtr li');if(!t||String(getSelection()||''))return;var M=t.closest('.qr-mus'),a=t.dataset.a,ar=t.classList.contains('qr-ma'),o=M.querySelector((ar?'.qr-mtr li':'.qr-ma')+'[data-a="'+a+'"]');M.querySelectorAll('.sec').forEach(function(e){e.classList.remove('sec')});t.classList.add('sec');if(!o)return;o.classList.add('sec');var P=o.closest('.qr-mar,.qr-mtr'),R=P.getBoundingClientRect(),q=o.getClientRects()[0];if(!q)return;var z=R.height/P.offsetHeight||1,h=o.getBoundingClientRect().height/z,y=(q.top-R.top)/z,w=innerWidth<900?12:Math.max(12,Math.min((ev.clientY-R.top)/z-20,P.clientHeight-h-16));P.scrollTop+=y-w;P.__e=P.scrollTop});
 addEventListener('resize',function(){if(innerWidth!==ESW||innerWidth>900)esBoy()});
 function side(s){var r=root();if(!r)return;var sd=$('qrSide');if(!sd){sd=document.createElement('aside');sd.id='qrSide';sd.className='qr-side';r.appendChild(sd)}
- sd.innerHTML='<div class="qr-sdh">Sureler</div>'+SR.map(function(x){return '<button data-open="'+x[0]+'" class="'+(x[0]===s?'on':'')+'"><i>'+x[0]+'</i>'+esc(x[1])+'</button>'}).join('');var on=sd.querySelector('.on');if(on)sd.scrollTop=on.offsetTop-120}
+ sd.innerHTML='<div class="qr-sdt"><div class="qr-srch">'+ico('search')+'<input id="qrSq" type="search" placeholder="Sure ara" aria-label="Sure ara" autocomplete="off" enterkeyhint="go"></div><div class="qr-sdh">Sureler</div></div>'+SR.map(function(x){return '<button data-open="'+x[0]+'" class="'+(x[0]===s?'on':'')+'"><i>'+x[0]+'</i>'+esc(x[1])+'</button>'}).join('');var on=sd.querySelector('.on');if(on)sd.scrollTop=on.offsetTop-170}
+function sad(x){return trl(x).replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ö/g,'o').replace(/ı/g,'i')}
+var SQA={9:'berae',40:'gafir',76:'dehr',94:'insirah serh',111:'tebbet mesed leheb'};
+function sqAra(){var i=$('qrSq'),sd=$('qrSide');if(!i||!sd)return;var m=i.value.trim().match(/^(\d{1,3})\s*[:.\/ ]\s*\d{0,3}$/),q=m?m[1]:sad(i.value.trim()),n=0;sd.querySelectorAll('button[data-open]').forEach(function(b){var s=+b.dataset.open,g=!q||(m?s===+q:/^\d+$/.test(q)?String(s).indexOf(q)===0:(sad(name(s))+' '+(SQA[s]||'')).indexOf(q)>-1);b.hidden=!g;if(g)n++});var y=sd.querySelector('.qr-sdy');if(!n&&!y){y=document.createElement('p');y.className='qr-sdy';y.textContent='Sure bulunamadı.';sd.appendChild(y)}if(y)y.hidden=!!n;var on=!q&&sd.querySelector('.on');sd.scrollTop=on?on.offsetTop-170:0}
+document.addEventListener('input',function(e){if(e.target.id==='qrSq')sqAra()});
+document.addEventListener('keydown',function(e){if(e.target.id!=='qrSq')return;if(e.key==='Escape'){e.target.value='';sqAra();return}if(e.key!=='Enter')return;e.preventDefault();var m=e.target.value.trim().match(/^(\d{1,3})\s*[:.\/ ]\s*(\d{1,3})$/);if(m){if(SR[m[1]-1]&&+m[2]>0&&+m[2]<=SR[m[1]-1][3])open(+m[1],+m[2]);return}var b=e.target.value.trim()&&document.querySelector('#qrSide button[data-open]:not([hidden])');if(b)open(+b.dataset.open)});
 /* ---------- kelime penceresi ---------- */
 var POPS={s:0,a:0,i:0};
 function popClose(){var p=$('qrPop');if(p)p.remove();document.querySelectorAll('#qrRoot .qr-wd.on').forEach(function(e){e.classList.remove('on')})}
@@ -9338,5 +9343,15 @@ html body #qrRoot .qr-kart:not(.dar) .qr-set{right:0;top:calc(100% + 2px)}
 @media(max-width:899px){html body #qrRoot .qr-besm{padding:8px 0 12px}html body #qrRoot .qr-info{padding-bottom:4px}html body #qrRoot .qr-bar{margin-bottom:12px}}
 html body #qrRoot .qr-kart.dar .qr-bar>:is(.qr-btn,.qr-seg,.qr-tools){flex:1 1 auto;justify-content:center}html body #qrRoot .qr-kart.dar .qr-seg button,html body #qrRoot .qr-kart.dar .qr-tools>*,html body #qrRoot .qr-kart.dar .qr-fs button{flex:1;justify-content:center}
 html body #qrRoot .qr-kart.dar .qr-besm{padding:4px 0 10px}html body #qrRoot .qr-kart.dar .qr-bar{padding:8px 0;margin-bottom:12px}
+/* sol listede sure arama; liste kayarken ustte kalir */
+html body #qrRoot #qrSide{padding-top:0}
+html body #qrRoot .qr-sdt{position:sticky;top:0;z-index:2;margin:0 -6px;padding:8px 8px 0;background-color:var(--bg);background-image:linear-gradient(var(--qc),var(--qc))}
+html body #qrRoot .qr-sdt .qr-srch{height:36px;box-sizing:border-box;padding:0 10px;gap:7px;border-radius:10px;background:color-mix(in srgb,var(--ink) 5%,transparent)}
+html body #qrRoot .qr-sdt .qr-srch:focus-within{border-color:color-mix(in srgb,var(--gold) 55%,transparent)}
+html body #qrRoot .qr-sdt .qr-srch svg{width:15px;height:15px;flex:none;opacity:.7}
+html body #page-mushaf #qrRoot .qr-sdt input#qrSq{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;height:100%!important;font-size:13.5px!important}
+html body #page-mushaf #qrRoot .qr-sdt input#qrSq::placeholder{color:var(--muted)!important;opacity:.9!important}
+html body #qrRoot #qrSide button[hidden]{display:none!important}
+.qr-sdy{margin:4px 10px 10px;font-size:13px;color:var(--muted)}
 </style>
 </body></html>
