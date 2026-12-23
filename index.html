@@ -1590,11 +1590,11 @@ draw();hook();
  setInterval(show,30000);
 })();
 </script>
-<style>@media(min-width:761px){.topbar .menu-toggle{display:inline-grid!important;place-items:center;margin-right:10px}body.sbhide .sidebar{display:none}body.sbhide .main{margin-left:0}}</style>
+<style>@media(min-width:761px){.topbar .menu-toggle{display:inline-grid!important;place-items:center;margin-right:10px}}@media(min-width:1051px){body.sbhide .sidebar{display:none}body.sbhide .main{margin-left:0}}</style>
 <script>
 (function(){
  var st=document.getElementById('streak'),ub=document.querySelector('.userbox');ub.parentNode.insertBefore(st,ub);
- var btn=document.querySelector('.topbar .menu-toggle'),mob=btn.onclick,wide=matchMedia('(min-width:761px)');
+ var btn=document.querySelector('.topbar .menu-toggle'),mob=btn.onclick,wide=matchMedia('(min-width:1051px)');
  btn.setAttribute('aria-label','Yan paneli aç veya kapat');
  try{if(localStorage.getItem('enesler_sb')=='1')document.body.classList.add('sbhide')}catch(e){}
  btn.onclick=function(e){if(!wide.matches)return mob.call(this,e);var h=document.body.classList.toggle('sbhide');try{localStorage.setItem('enesler_sb',h?'1':'0')}catch(e){}};
@@ -5042,7 +5042,7 @@ var EXTRA={profil:[{l:'Dürtme ve sessize alma',p:'dashboard',f:'Arkadaşını �
 var RN={'Geri bildirimler':'Geri bildirimler','Puanım ve çerçevelerim':'Puan ve çerçeveler','Cihaz bağla':'Cihaz bağla (QR ile giriş)'};
 var open=null;
 function sb(){return document.getElementById('sidebar')}
-function mobile(){return matchMedia('(max-width:760px)').matches}
+function mobile(){return matchMedia('(max-width:1050px)').matches}
 function clean(h){var c=h.cloneNode(true);c.querySelectorAll('em,small,.badge,.tag,.new,.pill,.fb-new,svg').forEach(function(x){x.remove()});return c.textContent.replace(/\s+/g,' ').trim()}
 function heads(id){var pg=document.getElementById('page-'+id);if(!pg)return[];var out=[],seen={};
  pg.querySelectorAll('h3').forEach(function(h){if(!h.offsetParent||h.closest('[role=dialog],.modal,.ea-modal,.ov,.sidebar'))return;var t=clean(h);if(!t||t.length>48||seen[t])return;
@@ -7017,7 +7017,7 @@ html body .sidebar .navlabel.ea-ar{color:#e11d2a!important;letter-spacing:.14em}
 html body .sidebar .nav a[data-page="profil"],html body .sidebar .nav a[data-page="profil"]+.ns-sub{display:none!important}
 </style>
 <script id="eaNavReorg">(function(){function run(){try{var sb=document.getElementById('sidebar');if(!sb)return;var L=sb.querySelectorAll('.navlabel'),ar=null,ke=null;L.forEach(function(l){var t=(l.textContent||'').trim().toLocaleUpperCase('tr');if(t.indexOf('ARAPÇA')===0)ar=l;if(t.indexOf('KEŞİF')===0)ke=l});if(ar){if(!ar.classList.contains('ea-ar'))ar.classList.add('ea-ar');var an=ar.nextElementSibling;var g=sb.querySelector('.nav a[data-page="oyunlar"]');if(an&&an.tagName=='NAV'&&g&&g.parentNode!==an){var sub=g.nextElementSibling&&g.nextElementSibling.classList.contains('ns-sub')?g.nextElementSibling:null;an.appendChild(g);if(sub)an.appendChild(sub)}}if(ke&&!ke.classList.contains('ea-kesif')){ke.classList.add('ea-kesif');var kn=ke.nextElementSibling;if(kn&&kn.tagName=='NAV')kn.classList.add('ea-kesif')}var k=0;sb.querySelectorAll('.nav>a').forEach(function(a){if(a.closest('nav.ea-kesif')||getComputedStyle(a).display==='none')return;var c=k++%2?'1':'0';if(a.getAttribute('data-ton')!==c)a.setAttribute('data-ton',c)})}catch(e){}}run();document.addEventListener('DOMContentLoaded',run);setInterval(run,1500)})();</script>
-<style id="eaSwipeCss">@media(max-width:760px){html body .sidebar{z-index:10100!important;touch-action:pan-y}html body .sidebar.open~.scrim,html body .scrim{z-index:10090!important}}</style><script id="eaSwipeMenu">(function(){var sb,sx=0,sy=0,mode=0,w=0,dx=0,lock=0,t0=0;function mob(){return innerWidth<=760}
+<style id="eaSwipeCss">@media(max-width:1050px){html body .sidebar{z-index:10100!important;touch-action:pan-y}html body .sidebar.open~.scrim,html body .scrim{z-index:10090!important}}</style><script id="eaSwipeMenu">(function(){var sb,sx=0,sy=0,mode=0,w=0,dx=0,lock=0,t0=0;function mob(){return innerWidth<=1050}
 function op(){return sb.classList.contains('open')}
 document.addEventListener('touchstart',function(e){if(!mob()||e.touches.length!==1)return;sb=document.getElementById('sidebar');if(!sb)return;var t=e.touches[0];sx=t.clientX;sy=t.clientY;dx=0;lock=0;t0=Date.now();w=sb.offsetWidth||270;if(!op()&&sx<=30)mode=1;else if(op()&&(sb.contains(e.target)||sx>w))mode=2;else mode=0},{passive:true});
 document.addEventListener('touchmove',function(e){if(!mode)return;var t=e.touches[0],mx=t.clientX-sx,my=t.clientY-sy;if(!lock){if(Math.abs(mx)<8&&Math.abs(my)<8)return;if(Math.abs(my)>Math.abs(mx)){mode=0;return}lock=1;sb.style.transition='none'}dx=mx;var x=mode==1?Math.min(0,-w+Math.max(0,dx)):Math.min(0,Math.min(0,dx));sb.style.transform='translateX('+x+'px)'},{passive:true});
@@ -7785,7 +7785,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223163212';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223164717';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8790,7 +8790,8 @@ html body #sidebar #streak .btn{background:transparent!important;border:1px soli
 html body #sidebar #streak .btn:disabled{border-color:color-mix(in srgb,var(--ink) 14%,transparent)!important;color:color-mix(in srgb,var(--ink) 60%,transparent)!important;opacity:1!important}
 html[data-tema=beyaz] body #sidebar .nav a.active{background:color-mix(in srgb,var(--gold) 10%,transparent)!important}
 </style><style id="eaNavPro2">
-@media (min-width:761px) and (max-width:1050px){html body .sidebar{width:262px!important}html body .main{margin-left:262px!important}html body #sidebar .nav a{font-size:13px!important}}
+/* tablet: panel telefondaki gibi ustten acilir, sayfa tam genislik */
+@media (min-width:761px) and (max-width:1050px){html body .sidebar{width:280px!important;transform:translateX(-100%);transition:transform .2s}html body .sidebar.open{transform:translateX(0)}html body .main{margin-left:0!important}html body .scrim{position:fixed;inset:0;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.2s;display:block}html body .sidebar.open~.scrim{opacity:1;pointer-events:auto}html body .topbar .crumb{display:none}html body .topbar .tbrand b{white-space:nowrap}}
 html body #sidebar{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 16%,transparent) transparent}
 html body #sidebar::-webkit-scrollbar{width:5px}html body #sidebar::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--ink) 16%,transparent);border-radius:5px}html body #sidebar::-webkit-scrollbar-track{background:transparent}
 html body #sidebar .brand>span{min-width:0;display:flex;flex-direction:column}
