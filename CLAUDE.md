@@ -235,3 +235,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - **Sure başlığı (`eaOkumaBas`):** üstte çerçevesiz "‹ Sureler" (`.qr-geri`), altında tek kart: `.qr-info` + yapışkan `.qr-bar` (Dinle, Ayet ayet/Okuma, A−/A+, Ayarlar). Ayarlar `#qrSet` açılır pencere (`setAc()`). Besmele `besmele.svg` (Scheherazade New U+FDFD, OFL) maskesi; değişirse `?v=` güncelle.
 - Testte: ilk girişteki tanıtım (`#eaIntro`) açıkken html/body overflow:hidden olur, yapışkan öğeler kaybolur; hata değildir.
 - Panel ana başlık rengi `--hb` (temaya göre); `#streak` üstünde ayırma çizgisi, kutu altın tonlu.
+- `.qr-kart` (≥900px): kartın tamamı yapışkan, düğmeler sağda iki sıra; kart 800px'ten darsa (`.dar`, Tahta modu) Arapça ad gizlenir. <900px'te `display:contents`, yalnız `.qr-bar` yapışkan. Yapışkan öğe için `stk()` kullan. Ayar penceresi 300px, kaydırma çubuğu gizli (kullanıcı isteği).
