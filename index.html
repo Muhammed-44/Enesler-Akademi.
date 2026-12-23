@@ -7786,7 +7786,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223001651';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223001823';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9194,6 +9194,7 @@ html body .topbar #thBtn#thBtn:hover{background:color-mix(in srgb,var(--ink) 8%,
 <style id="eaPanel">
 /* panel ve ust cubuk: sayfadan ayri, sakin zemin */
 html{--pz:color-mix(in srgb,var(--c0) 58%,#08090b);--ta:#e0605a;--tb:#d9b15a}
+html{--hb:#ff9a90}html[data-tema=zumrut]{--hb:#8cf0b4}html[data-tema=turkuaz]{--hb:#7ff0e4}html[data-tema=gunbatimi]{--hb:#ffb27a}html[data-tema=seker]{--hb:#d4b5ff}html[data-tema=beyaz]{--hb:#1c6a47}
 html[data-tema=zumrut]{--ta:#5fd38d;--tb:#e3c169}
 html[data-tema=turkuaz]{--ta:#4fd1c5;--tb:#e6c36a}
 html[data-tema=gunbatimi]{--ta:#fb8c3c;--tb:#f0d9a8}
@@ -9207,14 +9208,14 @@ html[data-tema=beyaz] body .main .topbar.topbar.topbar{box-shadow:none!important
 html body #sidebar#sidebar .brand b{font-family:Georgia,"Times New Roman",serif!important;font-size:15px!important;letter-spacing:.07em!important;line-height:1.25;color:#ecc873!important}
 html[data-tema=beyaz] body #sidebar#sidebar .brand b{color:#8a5d0c!important}
 /* ana basliklar */
-html body #sidebar#sidebar.sidebar .navlabel.navlabel{display:flex;align-items:center;gap:9px;font-size:12px!important;font-weight:800!important;letter-spacing:.07em!important;opacity:1!important;color:var(--ink)!important;margin:22px 8px 9px!important;white-space:nowrap}
-html body #sidebar#sidebar.sidebar .navlabel.navlabel:after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--ink) 20%,transparent)}
+html body #sidebar#sidebar.sidebar .navlabel.navlabel{display:flex;align-items:center;gap:9px;font-size:12px!important;font-weight:800!important;letter-spacing:.07em!important;opacity:1!important;color:var(--hb)!important;margin:22px 8px 9px!important;white-space:nowrap}
+html body #sidebar#sidebar.sidebar .navlabel.navlabel:after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--hb) 32%,transparent)}
 /* satirlar: sirayla iki ton */
-html body #sidebar#sidebar .nav>a[data-ton]{--tn:var(--ta);background:color-mix(in srgb,var(--tn) 8%,transparent)!important;border:1px solid color-mix(in srgb,var(--tn) 7%,transparent)!important;color:var(--ink)!important;margin:0 0 5px!important;padding:0 9px 0 7px!important;gap:10px!important}
+html body #sidebar#sidebar .nav>a[data-ton]{--tn:var(--ta);background:color-mix(in srgb,var(--tn) 4%,transparent)!important;border:1px solid transparent!important;color:var(--ink)!important;margin:0 0 5px!important;padding:0 9px 0 7px!important;gap:10px!important}
 html body #sidebar#sidebar .nav>a[data-ton="1"]{--tn:var(--tb)}
-html body #sidebar#sidebar .nav>a[data-ton]>span:first-child{width:28px!important;height:28px;align-items:center;border-radius:8px;opacity:1!important;background:color-mix(in srgb,var(--tn) 13%,transparent);color:var(--tn)}
-html body #sidebar#sidebar .nav>a[data-ton]:hover{background:color-mix(in srgb,var(--tn) 15%,transparent)!important}
-html body #sidebar#sidebar .nav>a[data-ton].active{background:color-mix(in srgb,var(--tn) 22%,transparent)!important;border-color:color-mix(in srgb,var(--tn) 28%,transparent)!important;font-weight:700!important}
+html body #sidebar#sidebar .nav>a[data-ton]>span:first-child{width:28px!important;height:28px;align-items:center;border-radius:8px;opacity:1!important;background:color-mix(in srgb,var(--tn) 7%,transparent);color:var(--tn)}
+html body #sidebar#sidebar .nav>a[data-ton]:hover{background:color-mix(in srgb,var(--tn) 10%,transparent)!important}
+html body #sidebar#sidebar .nav>a[data-ton].active{background:color-mix(in srgb,var(--tn) 14%,transparent)!important;border-color:color-mix(in srgb,var(--tn) 14%,transparent)!important;font-weight:700!important}
 html body #sidebar#sidebar .nav>a[data-ton].active:before{background:var(--tn)!important}
 html body #sidebar#sidebar .nav>a.featured[data-ton]>em{background:var(--tn)!important;color:var(--tn)!important}
 /* genis ekran: icerik ortada */
@@ -9223,6 +9224,11 @@ html body .content>.page.active:not(#page-sohbet):not(#page-asistan):not(#page-a
 html body.sbhide .content>.page.active:not(#page-sohbet):not(#page-asistan):not(#page-akademi){max-width:1520px!important}
 html body .page :is(.ebx,#qrRoot,#qfRoot,#qrRoot.qr-read){max-width:none!important}
 }
+/* seri kutusu ve ustundeki ayirma cizgisi */
+html body #sidebar#sidebar #streak #stPress:not(:disabled){background:color-mix(in srgb,var(--tb) 30%,transparent)!important;border-color:color-mix(in srgb,var(--tb) 60%,transparent)!important;font-weight:700!important}
+html body #sidebar#sidebar #streak #stTxt{color:var(--ink)!important;font-weight:700!important;opacity:1!important}
+html body #sidebar#sidebar #streak{position:relative;margin-top:31px!important;border:1px solid color-mix(in srgb,var(--tb) 42%,transparent)!important;background:color-mix(in srgb,var(--tb) 13%,transparent)!important;color:var(--ink)!important;font-weight:700!important;overflow:visible!important}
+html body #sidebar#sidebar #streak:before{content:"";position:absolute;left:-1px;right:-1px;top:-17px;height:1px;background:color-mix(in srgb,var(--ink) 16%,transparent)}
 </style>
 <style id="eaOkumaEs">
 html body #qrRoot .qr-mus{display:grid;gap:12px;align-items:stretch}
