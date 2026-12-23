@@ -87,7 +87,7 @@ body.emb h2{display:flex;align-items:center;gap:10px}body.emb h2:before{content:
 body.emb button{border-radius:14px}body.emb .sh{border-bottom:1px dashed var(--bd);padding-bottom:4px}
 @media print{.nop,.bar{display:none!important}body{background:#fff!important;color:#111!important}:root,[data-t]{--bg:#fff;--cd:#fff;--tx:#111;--mu:#555;--bd:#bbb}.hero{background:#fff!important;color:#111!important}.hero:after{display:none}.cd,.st,.pb{break-inside:avoid}}
 .tabs{display:flex;border-bottom:2px solid var(--bd);margin:12px 0}.tabs button{flex:1;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:11px 6px;font-weight:700;color:var(--mu);border-radius:0!important}.tabs button.on{color:var(--ac);border-bottom-color:var(--ac2)}
-.rh{border:1px solid var(--bd);border-left:6px solid var(--ac2);border-radius:16px;padding:12px 16px;background:linear-gradient(135deg,var(--cd),transparent);margin:8px 0}.rh h2{margin:2px 0 6px;font-size:1.6rem;color:var(--ac2)}
+.rh{border:1px solid var(--bd);border-radius:16px;padding:12px 16px;background:linear-gradient(135deg,var(--cd),transparent);margin:8px 0}.rh h2{margin:2px 0 6px;font-size:1.6rem;color:var(--ac2)}
 #tx .ar{font-size:min(var(--rf,1.55rem),45vw);line-height:1.9}.w.rw{background:var(--ac2);color:var(--on);border-radius:6px}
 .xo{display:block;width:100%;text-align:start;margin:8px 0;padding:12px}.xo.ok{border-color:#3fb67f!important;background:#3fb67f33!important}.xo.no{border-color:#e0524d!important;background:#e0524d33!important}
 #tabE .ar,#tabE .xo.ar,#tabW .ar{color:var(--ac2);font-weight:700}#tabE .xo.ar{border-color:var(--ac2)}#tabW .cd{border-left:4px solid var(--ac2)}
@@ -2494,6 +2494,11 @@ html:not([data-tm=beyaz]) body:not(.kq) .ln .sp button{background:color-mix(in s
 html:not([data-tm=beyaz]) body:not(.kq) .ln.pl{outline:2px solid var(--glow)!important;box-shadow:none!important}
 html[data-tm=seker] .hero{background:linear-gradient(135deg,#3b1a70,#6d3bbd)!important}
 html[data-tm=gunbatimi] .hero{background:linear-gradient(135deg,#6b2a0c,#b4491a)!important}
+/* metin basligi: kenar seridi ve baslik cubugu yok, baslik sade */
+html body.emb .rh h2:before{display:none!important}
+html body.emb .rh h2{color:var(--tx)!important;padding-left:0!important}
+html[data-tm=turkuaz] .hero{background:linear-gradient(135deg,#0a4a4d,#0f7c78)!important}
+html[data-tm=zumrut] .hero{background:linear-gradient(135deg,#07452f,#0c7a55)!important}
 </style><style id=eaNoSpav>.spav{display:none!important}.sphint{display:none!important}</style><script id=wqzJs>(function(){
 QM.wa='Kelime: Arapça → Türkçe';QM.wt='Kelime: Türkçe → Arapça';
 const t1=v=>String(v||'').split(/[;,(\/]/)[0].trim();
