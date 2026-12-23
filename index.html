@@ -7785,7 +7785,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223161717';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223163212';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9363,7 +9363,7 @@ html body #page-mushaf #qrRoot .qr-sdt input#qrSq::placeholder{color:var(--muted
 html body #qrRoot #qrSide button[hidden]{display:none!important}
 .qr-sdy{margin:4px 10px 10px;font-size:13px;color:var(--muted)}
 </style>
-<style id="eaAkSh">@media(max-width:700px){html body.ak-sh #nuri{visibility:hidden!important;pointer-events:none!important}}</style><style id="eaSeriOk">html body #streak #stPress#stPress:disabled{opacity:1!important;filter:none!important;color:var(--ink)!important}</style><style id="eaVsCss">#page-verse iframe{display:block;width:1px;min-width:100%;border:0;border-radius:18px;background:#0d0a2b}html.ea-oyun,html.ea-oyun body{overflow:hidden!important}html.ea-oyun #vsF{position:fixed;inset:0;z-index:2147483000;width:100%;min-width:0;height:100%!important;border-radius:0}</style><script id="eaVerse">(function(){
+<style id="eaAkSh">@media(max-width:700px){html body.ak-sh #nuri{visibility:hidden!important;pointer-events:none!important}}</style><style id="eaSeriOk">html body #streak #stPress#stPress:disabled{opacity:1!important;filter:none!important;color:var(--ink)!important}</style><style id="eaVsCss">html.ea-vs body #nuri,html.ea-vs body #eaEdBtn{display:none!important}#page-verse iframe{display:block;width:1px;min-width:100%;border:0;border-radius:18px;background:#0d0a2b}html.ea-oyun,html.ea-oyun body{overflow:hidden!important}html.ea-oyun #vsF{position:fixed;inset:0;z-index:2147483000;width:100%;min-width:0;height:100%!important;border-radius:0}</style><script id="eaVerse">(function(){
 /* ENESLER VERSE: Oyunlar icindeki bolum (page-verse, cerceve icinde verse.html). QR/baglanti: ./?verse=PIN -> giris -> oyun. */
 var K='ea_vs_pin',ok=0,H=document.documentElement,pg=document.getElementById('page-verse'),oy=document.getElementById('page-oyunlar'),ek='';
 try{var m=/[?&]verse=(\d{6})/.exec(location.search);if(m){localStorage.setItem(K,m[1]+'|'+Date.now());history.replaceState(history.state,'',location.pathname+location.hash)}}catch(e){}
@@ -9381,7 +9381,8 @@ function bak(){var g=oy.querySelector('.grid');if(ok||!g||!window.EA_SB)return;o
 g.insertAdjacentHTML('afterbegin','<div class="card" id="eaVs"><img src="verse/logo.svg" alt="ENESLER VERSE" width="200" height="109" style="display:block;border-radius:12px;margin-bottom:10px;max-width:100%;height:auto"><p>Canlı bilgi yarışması: sorular büyük ekranda, cevaplar telefonda. 4–75 oyuncu, bireysel ya da takım.</p><button class="btn small" type="button">Oyna</button> <button class="btn small" type="button">QR kodu tara</button></div>');
 var b=document.querySelectorAll('#eaVs button');b[0].onclick=function(){eaVerseAc()};b[1].onclick=function(){eaVerseAc('tara=1')}},function(){ok=0})}
 new MutationObserver(function(){if(oy.classList.contains('active'))bak()}).observe(oy,{attributes:true,attributeFilter:['class']});
-new MutationObserver(function(){pg.classList.contains('active')?window.EA_ME&&kur():F()&&sok()}).observe(pg,{attributes:true,attributeFilter:['class']});
+function vs(){H.classList.toggle('ea-vs',pg.classList.contains('active'))}vs();
+new MutationObserver(function(){vs();pg.classList.contains('active')?window.EA_ME&&kur():F()&&sok()}).observe(pg,{attributes:true,attributeFilter:['class']});
 if(location.hash==='#oyunlar')setTimeout(bak,1500);
 var n=0,iv=setInterval(function(){if(!window.EA_ME){if(++n>240)clearInterval(iv);return}clearInterval(iv);var a=(localStorage.getItem(K)||'').split('|');localStorage.removeItem(K);if(a[1]&&Date.now()-a[1]<72e5)eaVerseAc('pin='+a[0]);else if(pg.classList.contains('active'))kur()},500)
 })();</script>

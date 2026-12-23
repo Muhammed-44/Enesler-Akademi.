@@ -262,5 +262,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - QR tarama: `BarcodeDetector`, yoksa `js/jsqr.js` (yalnız taramada yüklenir), kamera yoksa fotoğraf.
 - Tepkiler: telefon → realtime `qve-<oda>` yayını → yalnız sunucu ekranı; soru sırasında kapalı. Yorumlar `yorum()`, puan farkı `fark()`.
 - v38.sql: eşit puanda doğru cevapların toplam süresine göre sıra, `qv_me` içinde `ms/up/dw`, `qv_leave` (lobiden çıkma). v36b yeniden çalışırsa v37 ve v38 de çalıştırılmalı.
+- v39.sql: `qv_code` (oda sahibine 8 haneli yönetim kodu) + `qv_board` (kodu yazan cihaz `qv_cohosts` ile ortak yönetici, 10 dk'da 8 yanlış sınırı), `cfg.auto` otomatik geçiş (`oto()`; sonuç 7/10 sn, sıralama 6 sn). En az oyuncu kuralı odayı AÇAN kişiye göre. Kodu alan cihaz dinleme sesini çalmaz (`qv_tah`). v36b yeniden çalışırsa v37-v39 da.
+- Yöneten telefonda da tepki düğmeleri var; `#page-verse` açıkken Bilge ve yönetici kalemi gizli (`html.ea-vs`).
 - Logo: kullanıcının EneslerVerse logosu (`QV_LOGO('simge'|'yazi'|'')`, `verse/logo.svg`). Tema 8/9 = marka sahnesi koyu/açık; menü ve varsayılan oyun teması bunlar.
 - Henüz yok: süreli ödev yarışması, turnuva.
