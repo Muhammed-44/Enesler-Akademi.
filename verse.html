@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#140f33">
-<meta name="referrer" content="no-referrer"><title>ENESLER VERSE – Enesler Dil Akademisi</title><link rel="icon" href="icon-192.png">
+<script>/* ayri uygulama degil: dogrudan acilirsa Enesler Dil Akademisi icine yonlendir */if(window.top===window.self){var p=/[?&]pin=(\d{6})/.exec(location.search);location.replace("./"+(p?"?verse="+p[1]:"#verse"))}</script><meta name="referrer" content="no-referrer"><title>ENESLER VERSE – Enesler Dil Akademisi</title><link rel="icon" href="icon-192.png">
 <style>
 @font-face{font-family:Nsk;src:url(fonts/naskh-ar.woff2) format('woff2');font-display:swap}
 :root{--bg:#120d2e;--b1:#2a1a6b;--b2:#123a86;--cd:#1f1850;--c2:#2a2168;--tx:#f5f3ff;--mu:#bcb4e6;--bd:#43379a;--ac:#8b5cf6;--a2:#4f8cff;--ok:#22c55e;--no:#f0506a}
@@ -66,16 +66,21 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 7px;b
 .pc{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:20px;overflow:auto}.pc .big{font-size:33px;font-weight:800;line-height:1.15}.pc .huge{font-size:92px;font-weight:800;line-height:1}
 .pc:not([style])>*:not(.rd):not(.av):not(.b){background:var(--cd);border-radius:14px;padding:5px 16px;max-width:100%}.pc:not([style])>.st{background:none;padding:0}
 .rd{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:60px;font-weight:800;animation:pop .35s}.rd svg{width:58px;height:58px;fill:#fff}
+.tp{display:flex;justify-content:center;gap:clamp(4px,1.8vw,12px);padding:9px 8px 12px;background:var(--cd)}.tp button{flex:0 1 54px;aspect-ratio:1;border:0;border-radius:50%;background:var(--c2);padding:8px;touch-action:manipulation}.tp svg{display:block;width:100%;height:100%}.tp .zp{animation:zp .35s}@keyframes zp{40%{transform:scale(1.35) translateY(-8px)}}
+.yr{font-size:22px;font-weight:800}.pc[style] .yr{background:#fff;color:#1b1440;border-radius:14px;padding:5px 18px}
+#uc{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden}#uc i{position:absolute;bottom:-90px;width:clamp(44px,4.6vw,84px);animation:uc 3s ease-out both}#uc svg{display:block;width:100%}@keyframes uc{0%{transform:translate(0,0) scale(.5)}15%{opacity:1}30%{transform:translate(2vw,-28vh) scale(1.1)}60%{transform:translate(-2vw,-58vh)}85%{opacity:1}100%{transform:translate(1vw,-92vh) scale(.9);opacity:0}}
+@media(orientation:landscape) and (max-height:480px){.tp{padding:4px}.tp button{flex-basis:42px;padding:5px}.pc{gap:6px;padding:8px}.pc .big{font-size:23px}.rd{width:56px;height:56px;font-size:32px}.rd svg{width:30px;height:30px}}
+.lgo{display:block;overflow:visible}.lgo .lw{fill:var(--tx)}.lg>.lgo{width:66px;height:44px}.lg span .lgo{width:170px;height:23px;margin-bottom:3px}.mk{padding:6px 14px!important}.mk .lgo{width:clamp(120px,11vw,200px);height:auto}
 .ov{position:fixed;inset:0;background:#0a0720cc;z-index:20;display:grid;place-items:center;padding:14px;overflow:auto}.ov>div{background:var(--cd);border:1px solid var(--bd);border-radius:20px;padding:18px;width:min(620px,100%);max-height:94vh;overflow:auto}
 #ts{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#1c1446;color:#fff;border:1px solid #6d5fd0;border-radius:13px;padding:11px 18px;z-index:40;max-width:92vw;width:max-content;text-align:center;font-weight:600}
 @media(min-width:900px){.g{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:380px){#top{padding:10px;gap:6px}#top b{font-size:14px!important;letter-spacing:.02em}#top .lg svg{width:34px;height:34px}}
+@media(max-width:380px){#top{padding:10px;gap:6px}#top b{font-size:14px!important;letter-spacing:0}#top .lg>svg{width:44px;height:30px}#top .lg span svg{width:112px;height:16px}#top .lg{gap:6px}#top .ik{padding:0 7px}}
 @media(max-width:560px){.g{grid-template-columns:1fr}.t{min-height:72px;padding:12px}.o4{gap:8px}.q{flex-wrap:wrap}.q>div{flex-basis:80%}.q .row{margin-left:36px}#top small{display:none}#top b{font-size:16px}.ib{padding:0 10px}.hs .hide{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
 </style></head><body>
 <div id="top"></div><main id="m"><p class="mu">Yükleniyor…</p></main>
 <script src="js/supabase.js?v=e9332a55"></script>
 <script src="js/qrcode.js?v=1d948d60"></script>
-<script src="js/verse-tema.js?v=21b24c63"></script>
-<script src="js/verse.js?v=474d73cd"></script>
+<script src="js/verse-tema.js?v=718caa1e"></script>
+<script src="js/verse.js?v=85c0013b"></script>
 </body></html>

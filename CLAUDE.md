@@ -258,4 +258,9 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Arapça sorular tarayıcıda `kurucu()` ile seçilen 3-5 diyalogdan kurulur; kimlik `kavram:biçim`. Zorluk `ZR` (kullanıcı: öğrenciler 13-15 yaş, A0 çok kolay olmalı): cümle uzunluğu, kelime sıklığı, izinli biçimler. Uzun paragraf sorusu ekleme.
 - Telefonda soru/cevap metni ASLA gösterilmez, yalnız dört renk. Puan, süre, doğru cevap yalnız sunucuda.
 - v37.sql: yöneticiler (`ea_any_admin_id`) 1 oyuncuyla başlatabilir ve kendi odasına girebilir; 4'ten az kişilik oyun liderlik tablosuna sayılmaz. v36b/v36c yeniden çalıştırılırsa v37 de tekrar çalıştırılmalı.
+- Ayrı uygulama DEĞİL: `#page-verse` içindeki çerçevede (`#vsF`) açılır; oyun sırasında `html.ea-oyun` ile tam ekran. QR/bağlantı `./?verse=PIN` → giriş → oyun. `verse.html` doğrudan açılırsa uygulamaya yönlenir. Misafir girişi kapalı.
+- QR tarama: `BarcodeDetector`, yoksa `js/jsqr.js` (yalnız taramada yüklenir), kamera yoksa fotoğraf.
+- Tepkiler: telefon → realtime `qve-<oda>` yayını → yalnız sunucu ekranı; soru sırasında kapalı. Yorumlar `yorum()`, puan farkı `fark()`.
+- v38.sql: eşit puanda doğru cevapların toplam süresine göre sıra, `qv_me` içinde `ms/up/dw`, `qv_leave` (lobiden çıkma). v36b yeniden çalışırsa v37 ve v38 de çalıştırılmalı.
+- Logo: kullanıcının EneslerVerse logosu (`QV_LOGO('simge'|'yazi'|'')`, `verse/logo.svg`). Tema 8/9 = marka sahnesi koyu/açık; menü ve varsayılan oyun teması bunlar.
 - Henüz yok: süreli ödev yarışması, turnuva.
