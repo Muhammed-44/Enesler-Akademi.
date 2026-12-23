@@ -231,3 +231,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Geniş ekranda sayfalar ortada: en çok 1400px, panel kapalıyken (`body.sbhide`) 1520px.
 - **Kur'an Okuma görünümü (`esle()`, `eaOkumaEs`):** Arapça (`.qr-mar`) ve meal (`.qr-mtr`) en çok bir ekran boyunda iki pencere; kaydırma orana göre değil AYETE göre eşlenir (iki yönlü). Ses takibi ve ayete gitme pencere içinde `paneTo()` ile kayar. Kısa sureler içeriği kadar yer kaplar.
 - Panel satırlarının çerçevesi bilerek çok silik (`--tn` %7, dolgu %8): kullanıcı "hayalet" istedi, koyulaştırma.
+- **Okuma'da işaretleme:** ayete/meale dokununca ikisi de `.sec` olur ve karşı pencere oraya gelir (ses çalarken `.play`). Kelime penceresi yalnız İŞARETLİ ayette ikinci dokunuşta açılır (meali kapatmasın diye); meal kapalıysa ilk dokunuşta. Ayet numarası `.qr-end>i`, 3 haneli için `data-n="3"`.
