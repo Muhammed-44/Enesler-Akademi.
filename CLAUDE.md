@@ -230,3 +230,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - **Yan panel (`eaPanel`, 2026-12-23):** panel ve üst çubuk zemini `--pz` (sayfadan koyu; Açık'ta hafif yeşil-gri), ESKİ "hepsi aynı renk" kuralının yerine geçti (kullanıcı ayrışmasını istedi). Satırlar sırayla iki ton: `data-ton` 0/1 (eaNavReorg atar, gizli satırları saymaz), renkler `--ta/--tb`. Üçüncü renk ekleme. Logo yazısı altın serif, ana başlıklar 12px/800.
 - Geniş ekranda sayfalar ortada: en çok 1400px, panel kapalıyken (`body.sbhide`) 1520px.
 - **Kur'an Okuma görünümü (`esle()`, `eaOkumaEs`):** Arapça (`.qr-mar`) ve meal (`.qr-mtr`) en çok bir ekran boyunda iki pencere; kaydırma orana göre değil AYETE göre eşlenir (iki yönlü). Ses takibi ve ayete gitme pencere içinde `paneTo()` ile kayar. Kısa sureler içeriği kadar yer kaplar.
+- Panel satırlarının çerçevesi bilerek çok silik (`--tn` %7, dolgu %8): kullanıcı "hayalet" istedi, koyulaştırma.
