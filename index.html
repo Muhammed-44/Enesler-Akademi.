@@ -2778,7 +2778,8 @@ html.sekme-gizli *,html.sekme-gizli *::before,html.sekme-gizli *::after{animatio
 @keyframes cilaPop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
 .modal .box,.mh>div{overscroll-behavior:contain}
 /* ince kaydırma çubuğu */
-*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--c10,#cdb88c) 55%,transparent) transparent}
+*{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink,#999) 22%,transparent) transparent}
+html:has(#fxSplash),html:has(#fxSplash) body{overflow:hidden!important}
 /* toast ekran okuyucuya duyurulur, mobilde alt ortada */
 @media(max-width:760px){}
 </style>
@@ -7786,7 +7787,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223002254';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223002427';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9213,11 +9214,11 @@ html[data-tema=beyaz] body #sidebar#sidebar .brand b{color:#8a5d0c!important}
 html body #sidebar#sidebar.sidebar .navlabel.navlabel{display:flex;align-items:center;gap:9px;font-size:12px!important;font-weight:800!important;letter-spacing:.07em!important;opacity:1!important;color:var(--hb)!important;margin:22px 8px 9px!important;white-space:nowrap}
 html body #sidebar#sidebar.sidebar .navlabel.navlabel:after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--hb) 32%,transparent)}
 /* satirlar: sirayla iki ton */
-html body #sidebar#sidebar .nav>a[data-ton]{--tn:var(--ta);background:color-mix(in srgb,var(--tn) 4%,transparent)!important;border:1px solid transparent!important;color:var(--ink)!important;margin:0 0 5px!important;padding:0 9px 0 7px!important;gap:10px!important}
+html body #sidebar#sidebar .nav>a[data-ton]{--tn:var(--ta);background:color-mix(in srgb,var(--tn) 6%,transparent)!important;border:1px solid color-mix(in srgb,var(--tn) 5%,transparent)!important;color:var(--ink)!important;margin:0 0 5px!important;padding:0 9px 0 7px!important;gap:10px!important}
 html body #sidebar#sidebar .nav>a[data-ton="1"]{--tn:var(--tb)}
-html body #sidebar#sidebar .nav>a[data-ton]>span:first-child{width:28px!important;height:28px;align-items:center;border-radius:8px;opacity:1!important;background:color-mix(in srgb,var(--tn) 7%,transparent);color:var(--tn)}
+html body #sidebar#sidebar .nav>a[data-ton]>span:first-child{width:28px!important;height:28px;align-items:center;border-radius:8px;opacity:1!important;background:color-mix(in srgb,var(--tn) 9%,transparent);color:var(--tn)}
 html body #sidebar#sidebar .nav>a[data-ton]:hover{background:color-mix(in srgb,var(--tn) 10%,transparent)!important}
-html body #sidebar#sidebar .nav>a[data-ton].active{background:color-mix(in srgb,var(--tn) 14%,transparent)!important;border-color:color-mix(in srgb,var(--tn) 14%,transparent)!important;font-weight:700!important}
+html body #sidebar#sidebar .nav>a[data-ton].active{background:color-mix(in srgb,var(--tn) 17%,transparent)!important;border-color:color-mix(in srgb,var(--tn) 14%,transparent)!important;font-weight:700!important}
 html body #sidebar#sidebar .nav>a[data-ton].active:before{background:var(--tn)!important}
 html body #sidebar#sidebar .nav>a.featured[data-ton]>em{background:var(--tn)!important;color:var(--tn)!important}
 /* genis ekran: icerik ortada */
