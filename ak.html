@@ -2468,7 +2468,7 @@ html body #rdU .tabs button{min-height:0!important;height:36px!important;padding
 html body #rdU .rdc{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px!important;margin:0!important}
 html body #rdU .rdc.gz{display:none!important}
 html body #rdU .rdc>*{width:auto!important;margin:0!important}
-html body #rdU .rdp{flex:1 1 330px;flex-wrap:nowrap;padding:0!important;border:0!important;background:none!important}
+html body #rdU .rdp{flex:1 1 240px;flex-wrap:nowrap;padding:0!important;border:0!important;background:none!important}
 html body #rdU .rdp .rdj{flex:none;height:30px!important;min-height:0!important;padding:0 8px!important;border-color:transparent!important}
 html body #rdU .rdpp #pa{height:32px!important;min-height:0!important;padding:0 14px!important;font-size:.8rem!important;white-space:nowrap}
 html body #rdU .rdtl{flex:1 1 60px;min-width:0;gap:6px}html body #rdU .rdtl small{flex:none;min-width:26px}html body #rdU .rdtl input{min-width:0;width:0}
@@ -2484,8 +2484,30 @@ html body #rdU #sk{background:linear-gradient(90deg,var(--ac) var(--p,0%),color-
 html{overflow-x:hidden}html body.emb{overflow:visible!important}
 @media(max-width:699px){html body #rdU{padding:0 8px 8px}html body #rdU .rdc{gap:5px!important}html body #rdU .rdp{flex-basis:100%;gap:4px!important}html body #rdU .rdp .rdj{padding:0 4px!important}html body #rdU .rdpp #pa{padding:0 11px!important}html body #rdU .rdpu{flex:1 1 58px;gap:5px!important}html body #rdU .rdpu button{min-width:0;padding:0 5px!important}html body #rdU #rt,html body #rdU .vosel,html body #rdU [data-hk],html body #rdU #tg{padding:0 5px!important;font-size:.72rem!important}html body #rdU #rt{width:48px!important;flex-basis:48px!important}html body #rdU #tg svg{display:none}}
 @media(min-width:700px){html body #rdU #rt,html body #rdU .rdc>.vosel,html body #rdU .rdc>[data-hk],html body #rdU .rdc>.rdpu,html body #rdU .rdc>#tg#tg{flex:0 0 auto!important}html body #rdU #rt{width:72px!important}}
+
+/* telefonda kelime penceresi: kucuk alt kart */
+@media(max-width:700px){
+html body #sh#sh{height:auto;max-height:46vh;background:none}
+html body #sh#sh .sc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:14px;align-items:center;max-height:46vh;padding:10px 12px 12px;border:1px solid var(--bd);border-bottom:0;border-radius:18px 18px 0 0;box-shadow:0 -12px 28px -14px #000a}
+html body #sh#sh .sc>*{grid-column:1/-1}
+html body #sh#sh .sc>.bar:first-child{position:static;grid-column:3;grid-row:1/span 2;align-self:start;margin:0;padding:0;border:0;background:none}
+html body #sh#sh .sc .x{position:relative;width:30px;height:30px;min-height:0;padding:0;display:grid;place-items:center;font-size:0;border-radius:50%;border:0;background:color-mix(in srgb,var(--tx) 10%,var(--cd));color:var(--tx);box-shadow:none}
+html body #sh#sh .sc .x:before{content:"\2715";position:absolute;inset:0;text-align:center;font-size:13px;line-height:30px}
+html body #sh#sh .big{grid-column:1;grid-row:1/span 2;max-width:44vw;font-size:1.75rem;line-height:1.7;overflow-wrap:anywhere}
+html body #sh#sh .sc>h3{grid-column:2;grid-row:1;align-self:end;margin:0;font-size:1rem;line-height:1.3}
+html body #sh#sh .tp{grid-column:2;grid-row:2;align-self:start;justify-self:start;margin-top:3px;padding:0 7px;font-size:.68rem;line-height:1.7;border-radius:6px}
+html body #sh#sh .ash{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:0 14px;font-size:.8rem;line-height:1.6}html body #sh#sh .ash .ar{font-size:1.1rem}
+html body #sh#sh .ex{margin:8px 0 0;padding:7px 11px 8px;border-radius:12px;box-shadow:none;font-size:.82rem;line-height:1.45}
+html body #sh#sh .ex small{font-size:.68rem}html body #sh#sh .ex .ar{font-size:1.15rem;line-height:1.85}
+html body #sh#sh .sc>.bar:last-child{margin:9px 0 0;gap:7px;flex-wrap:nowrap}
+html body #sh#sh .sc>.bar:last-child button{flex:1 1 auto;justify-content:center;height:34px;min-height:0;padding:0 10px;font-size:.78rem;border-radius:10px;box-shadow:none;white-space:nowrap}
+body:has(#sh.on){padding-bottom:46vh}
+}
 </style><script>
 /* okuma ust cubugu: sekmeler + oynatici, kaydirinca ustte kalir */
+/* pencere acikken: dokunulan kelime altta kalmasin, telefonda Bilge dugmesi ustune binmesin */
+addEventListener('click',e=>{const w=e.target.closest('#tx .w');if(!w||innerWidth>700)return;setTimeout(()=>{const p=document.querySelector('#sh.on .sc');if(!p)return;const d=w.getBoundingClientRect().bottom+14-p.getBoundingClientRect().top;if(d>0)scrollBy({top:d,behavior:'smooth'})},60)});
+try{new MutationObserver(()=>parent.document.body.classList.toggle('ak-sh',document.getElementById('sh').classList.contains('on'))).observe(document.getElementById('sh'),{attributes:true,attributeFilter:['class']})}catch(e){}
 (function(){let io=null,y=0;const G=()=>document.getElementById('rdU');
 const hk=()=>{const b=document.querySelector('#rdU [data-hk]');if(b){b.textContent='Hareke';b.setAttribute('aria-pressed',!S.hko);b.title=S.hko?'Harekeleri aç':'Harekeleri kapat'}};
 window.rdUst=u=>{y=0;if(io)io.disconnect();const n=document.createElement('i');n.id='rdN';n.style.cssText='display:block;height:1px;margin-bottom:-1px';u.before(n);hk();if(window.IntersectionObserver){io=new IntersectionObserver(e=>{const r=e[e.length-1];u.classList.toggle('yp',!r.isIntersecting&&r.boundingClientRect.top<0)});io.observe(n)}};
