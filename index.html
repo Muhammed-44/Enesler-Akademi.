@@ -5869,7 +5869,7 @@ document.addEventListener('click',function(e){var g=document.getElementById('v3G
 #kvCard .kv-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 </style>
 <script id="eaGuideJs">(function(){
-var N=15,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
+var N=16,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
 function $(i){return document.getElementById(i)}
 function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
 var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp'+VV+'">';
@@ -7807,7 +7807,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223192146';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223192245';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
