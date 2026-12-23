@@ -1,0 +1,426 @@
+{
+ "kelime": {
+  "her": {
+   "o": "Her öğrenci bir kitap okudu."
+  },
+  "saat": {
+   "o": "Saat şimdi dokuz."
+  },
+  "yedi": {
+   "o": "Haftada yedi gün var."
+  },
+  "kalkmak": {
+   "o": "Erken kalkmak zor."
+  },
+  "el": {
+   "o": "Sağ elimle yazarım."
+  },
+  "yüz": {
+   "o": "Bebeğin yüzü gülüyor."
+  },
+  "yıkamak": {
+   "o": "Bulaşıkları babam yıkıyor."
+  },
+  "giyinmek": {
+   "o": "Çabuk giyin, geç kaldık."
+  },
+  "sekiz": {
+   "o": "Sekiz kişi bekliyor."
+  },
+  "otobüs": {
+   "o": "Otobüs durakta bekliyor."
+  },
+  "gitmek": {
+   "o": "Yarın köye gidiyoruz."
+  },
+  "ders": {
+   "o": "Türkçe dersi çok eğlenceli."
+  },
+  "üç": {
+   "o": "Üç arkadaş geldi."
+  },
+  "bitmek": {
+   "o": "Film saat onda bitti."
+  },
+  "akşam": {
+   "o": "Akşam yıldızlar görünür."
+  },
+  "yemek#ad": {
+   "o": "Annemin yemeği çok lezzetli."
+  },
+  "sonra": {
+   "o": "Önce çalış, sonra oyna."
+  },
+  "okumak": {
+   "o": "Dedem gazete okuyor."
+  },
+  "erken": {
+   "o": "Bugün erken geldin."
+  },
+  "yatmak": {
+   "o": "Çocuklar saat dokuzda yatar."
+  },
+  "bugün": {
+   "o": "Bugün hava çok güzel."
+  },
+  "pazar": {
+   "o": "Cumartesi günü pazar kurulur."
+  },
+  "kalabalık": {
+   "o": "Otobüs çok kalabalık."
+  },
+  "kilo": {
+   "o": "Karpuz beş kilo geldi."
+  },
+  "elma": {
+   "o": "Ağaçta yeşil elma var."
+  },
+  "domates": {
+   "o": "Salataya domates koydum."
+  },
+  "almak": {
+   "o": "Yeni bir çanta almak istiyorum."
+  },
+  "taze": {
+   "o": "Bu ekmek taze değil."
+  },
+  "ucuz": {
+   "o": "Bu mağaza çok ucuz."
+  },
+  "satıcı": {
+   "o": "Satıcı güler yüzlü."
+  },
+  "biz": {
+   "o": "Biz Türkçe öğreniyoruz."
+  },
+  "portakal": {
+   "o": "Kışın portakal suyu içerim."
+  },
+  "vermek": {
+   "o": "Kalemini bana verir misin?"
+  },
+  "yürümek": {
+   "o": "Sahilde yürümek güzel."
+  },
+  "dönmek": {
+   "o": "Babam işten döndü."
+  },
+  "dört": {
+   "o": "Arabanın dört tekeri var."
+  },
+  "mevsim": {
+   "o": "En sevdiğin mevsim hangisi?"
+  },
+  "ilkbahar": {
+   "o": "İlkbahar mart ayında başlar."
+  },
+  "çiçek": {
+   "o": "Anneme çiçek aldım."
+  },
+  "açmak": {
+   "o": "Kapıyı açar mısın?"
+  },
+  "yaz": {
+   "o": "Yaz tatili uzun."
+  },
+  "hava": {
+   "o": "Hava bugün rüzgârlı."
+  },
+  "sıcak": {
+   "o": "Çorba çok sıcak."
+  },
+  "insan": {
+   "o": "Her insan bir şey öğrenir."
+  },
+  "deniz": {
+   "o": "Deniz bugün dalgalı."
+  },
+  "sonbahar": {
+   "o": "Sonbahar eylülde başlar."
+  },
+  "yağmur": {
+   "o": "Yağmur başladı, şemsiyeni al."
+  },
+  "yağmak": {
+   "o": "Dün gece dolu yağdı."
+  },
+  "yaprak": {
+   "o": "Yaprak sarardı."
+  },
+  "düşmek": {
+   "o": "Bardak yere düştü."
+  },
+  "kış": {
+   "o": "Kış bu yıl uzun sürdü."
+  },
+  "soğuk": {
+   "o": "Soğuk su içme."
+  },
+  "bazen": {
+   "o": "Bazen sinemaya gideriz."
+  },
+  "kar": {
+   "o": "Kar her yeri beyaz yaptı."
+  },
+  "en": {
+   "o": "En uzun nehir hangisi?"
+  },
+  "sevmek": {
+   "o": "Hayvanları çok severim."
+  },
+  "geçen": {
+   "o": "Geçen yıl çok çalıştım."
+  },
+  "hafta": {
+   "o": "Bir hafta tatil yaptık."
+  },
+  "İstanbul": {
+   "o": "İstanbul iki kıtada yer alır."
+  },
+  "şehir": {
+   "o": "Bu şehir çok sakin."
+  },
+  "eski": {
+   "o": "Eski fotoğraflara baktık."
+  },
+  "cami": {
+   "o": "Köyün camisi taştan yapılmış."
+  },
+  "ziyaret etmek": {
+   "o": "Bayramda büyükleri ziyaret ederiz."
+  },
+  "öğle": {
+   "o": "Öğle yemeği saat on ikide."
+  },
+  "vapur": {
+   "o": "Vapur iskeleye yaklaştı."
+  },
+  "binmek": {
+   "o": "Trene binmek için acele et."
+  },
+  "martı": {
+   "o": "Bir martı simidi kaptı."
+  },
+  "izlemek": {
+   "o": "Akşam maç izledik."
+  },
+  "gelecek": {
+   "o": "Gelecek ay sınav var."
+  },
+  "yıl": {
+   "o": "Bir yılda on iki ay var."
+  },
+  "tekrar": {
+   "o": "Lütfen tekrar söyle."
+  },
+  "istemek": {
+   "o": "Bir bardak su istedi."
+  },
+  "affedersiniz": {
+   "o": "Affedersiniz, saat kaç?"
+  },
+  "kütüphane": {
+   "o": "Kütüphanede sessiz olmalıyız."
+  },
+  "nerede": {
+   "o": "Anahtarım nerede?"
+  },
+  "düz": {
+   "o": "Bu yol çok düz."
+  },
+  "sağ": {
+   "o": "Sağ tarafta bir park var."
+  },
+  "uzak": {
+   "o": "Evim okula uzak."
+  },
+  "yakın": {
+   "o": "Bize en yakın market köşede."
+  },
+  "dakika": {
+   "o": "On dakika bekledim."
+  },
+  "rica ederim": {
+   "o": "Rica ederim, bir şey değil."
+  },
+  "alo": {
+   "o": "Alo, kim arıyor?"
+  },
+  "ödev": {
+   "o": "Ödevimi bitirdim."
+  },
+  "yarın": {
+   "o": "Yarın bayram."
+  },
+  "sinema": {
+   "o": "Bu sinema çok büyük."
+  },
+  "olur": {
+   "o": "Olur, beraber gidelim."
+  },
+  "ön": {
+   "o": "Evin önü çok geniş."
+  },
+  "buluşmak": {
+   "o": "Durakta buluşmak kolay olur."
+  },
+  "tamam": {
+   "o": "Tamam, anladım."
+  },
+  "teşekkür ederim": {
+   "o": "Yardımın için teşekkür ederim."
+  }
+ },
+ "bicim": {
+  "her": "her",
+  "saat": "saat",
+  "yedide": "yedi",
+  "yedi": "yedi",
+  "kalkıyorum": "kalkmak",
+  "kalkmak": "kalkmak",
+  "elimi": "el",
+  "el": "el",
+  "yüzümü": "yüz",
+  "yüz": "yüz",
+  "yıkıyorum": "yıkamak",
+  "yıkamak": "yıkamak",
+  "giyiniyorum": "giyinmek",
+  "giyinmek": "giyinmek",
+  "sekizde": "sekiz",
+  "sekiz": "sekiz",
+  "otobüsle": "otobüs",
+  "otobüs": "otobüs",
+  "gidiyorum": "gitmek",
+  "gittik": "gitmek",
+  "gider": "gitmek",
+  "gittim": "gitmek",
+  "gidin": "gitmek",
+  "gidelim": "gitmek",
+  "gitmek": "gitmek",
+  "dersler": "ders",
+  "ders": "ders",
+  "üçte": "üç",
+  "üç": "üç",
+  "bitiyor": "bitmek",
+  "bitmek": "bitmek",
+  "akşam": "akşam",
+  "yemek": "yemek#ad",
+  "sonra": "sonra",
+  "okuyorum": "okumak",
+  "okumak": "okumak",
+  "erken": "erken",
+  "yatıyorum": "yatmak",
+  "yatmak": "yatmak",
+  "bugün": "bugün",
+  "pazara": "pazar",
+  "pazar": "pazar",
+  "kalabalıktı": "kalabalık",
+  "kalabalık": "kalabalık",
+  "kilo": "kilo",
+  "elmalar": "elma",
+  "elma": "elma",
+  "domates": "domates",
+  "aldık": "almak",
+  "almak": "almak",
+  "taze": "taze",
+  "ucuzdu": "ucuz",
+  "ucuz": "ucuz",
+  "satıcı": "satıcı",
+  "bize": "biz",
+  "biz": "biz",
+  "portakal": "portakal",
+  "verdi": "vermek",
+  "vermek": "vermek",
+  "yürüyerek": "yürümek",
+  "yürümek": "yürümek",
+  "döndük": "dönmek",
+  "dönün": "dönmek",
+  "dönmek": "dönmek",
+  "dörtte": "dört",
+  "dört": "dört",
+  "mevsim": "mevsim",
+  "ilkbaharda": "ilkbahar",
+  "ilkbaharı": "ilkbahar",
+  "ilkbahar": "ilkbahar",
+  "çiçekler": "çiçek",
+  "çiçek": "çiçek",
+  "açar": "açmak",
+  "açmak": "açmak",
+  "yazın": "yaz",
+  "yaz": "yaz",
+  "hava": "hava",
+  "sıcaktır": "sıcak",
+  "sıcak": "sıcak",
+  "insanlar": "insan",
+  "insan": "insan",
+  "denize": "deniz",
+  "denizi": "deniz",
+  "deniz": "deniz",
+  "sonbaharda": "sonbahar",
+  "sonbahar": "sonbahar",
+  "yağmur": "yağmur",
+  "yağar": "yağmak",
+  "yağmak": "yağmak",
+  "yapraklar": "yaprak",
+  "yaprak": "yaprak",
+  "düşer": "düşmek",
+  "düşmek": "düşmek",
+  "kışın": "kış",
+  "kış": "kış",
+  "soğuktur": "soğuk",
+  "soğuk": "soğuk",
+  "bazen": "bazen",
+  "kar": "kar",
+  "en": "en",
+  "seviyorum": "sevmek",
+  "sevmek": "sevmek",
+  "geçen": "geçen",
+  "hafta": "hafta",
+  "istanbul'a": "İstanbul",
+  "istanbul": "İstanbul",
+  "şehir": "şehir",
+  "eski": "eski",
+  "camiyi": "cami",
+  "cami": "cami",
+  "ziyaret": "ziyaret etmek",
+  "ettim": "ziyaret etmek",
+  "öğleden": "öğle",
+  "öğle": "öğle",
+  "vapura": "vapur",
+  "vapur": "vapur",
+  "bindim": "binmek",
+  "binmek": "binmek",
+  "martıları": "martı",
+  "martı": "martı",
+  "izledim": "izlemek",
+  "izlemek": "izlemek",
+  "gelecek": "gelecek",
+  "yıl": "yıl",
+  "tekrar": "tekrar",
+  "istiyorum": "istemek",
+  "istemek": "istemek",
+  "affedersiniz": "affedersiniz",
+  "kütüphane": "kütüphane",
+  "nerede": "nerede",
+  "düz": "düz",
+  "sağa": "sağ",
+  "sağ": "sağ",
+  "uzak": "uzak",
+  "yakın": "yakın",
+  "dakika": "dakika",
+  "rica": "rica ederim",
+  "ederim": "rica ederim",
+  "alo": "alo",
+  "ödev": "ödev",
+  "yarın": "yarın",
+  "sinemaya": "sinema",
+  "sinema": "sinema",
+  "olur": "olur",
+  "önünde": "ön",
+  "ön": "ön",
+  "buluşalım": "buluşmak",
+  "buluşmak": "buluşmak",
+  "tamam": "tamam",
+  "teşekkür": "teşekkür ederim"
+ }
+}

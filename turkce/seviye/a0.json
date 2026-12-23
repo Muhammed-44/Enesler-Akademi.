@@ -1,0 +1,536 @@
+{
+ "seviye": "A0",
+ "sozluk": [
+  "a0"
+ ],
+ "okuma": [
+  {
+   "id": "o1",
+   "ad": "Merhaba!",
+   "c": [
+    {
+     "t": "Merhaba! Benim adım Elif."
+    },
+    {
+     "t": "Ben öğrenciyim."
+    },
+    {
+     "t": "Ben Türkiye'de yaşıyorum."
+    },
+    {
+     "t": "Bu benim arkadaşım Yusuf."
+    },
+    {
+     "t": "Yusuf da öğrenci."
+    },
+    {
+     "t": "Biz aynı okuldayız."
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "ad": "Benim Ailem",
+   "c": [
+    {
+     "t": "Bu benim ailem."
+    },
+    {
+     "t": "Annem öğretmen."
+    },
+    {
+     "t": "Babam doktor."
+    },
+    {
+     "t": "Bir kardeşim var."
+    },
+    {
+     "t": "Kardeşim küçük."
+    },
+    {
+     "t": "Evimiz büyük ve güzel."
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "ad": "Sınıfımız",
+   "c": [
+    {
+     "t": "Burası bizim sınıfımız."
+    },
+    {
+     "t": "Sınıfta on masa var."
+    },
+    {
+     "t": "Masada bir kitap ve bir kalem var."
+    },
+    {
+     "t": "Kitap mavi, kalem kırmızı."
+    },
+    {
+     "t": "Pencere açık."
+    },
+    {
+     "t": "Öğretmen tahtaya yazıyor."
+    }
+   ]
+  },
+  {
+   "id": "o4",
+   "ad": "Kahvaltı",
+   "c": [
+    {
+     "t": "Sabah oldu."
+    },
+    {
+     "t": "Ben kahvaltı yapıyorum."
+    },
+    {
+     "t": "Ekmek, peynir ve zeytin yiyorum."
+    },
+    {
+     "t": "Çay içiyorum."
+    },
+    {
+     "t": "Su da içiyorum."
+    },
+    {
+     "t": "Kahvaltı çok güzel!"
+    }
+   ]
+  }
+ ],
+ "dinleme": [
+  {
+   "id": "d1",
+   "ad": "Tanışma",
+   "c": [
+    {
+     "k": "Zeynep",
+     "t": "Merhaba! Senin adın ne?"
+    },
+    {
+     "k": "Ömer",
+     "t": "Benim adım Ömer. Senin adın ne?"
+    },
+    {
+     "k": "Zeynep",
+     "t": "Benim adım Zeynep. Nasılsın?"
+    },
+    {
+     "k": "Ömer",
+     "t": "İyiyim, teşekkür ederim. Sen nasılsın?"
+    },
+    {
+     "k": "Zeynep",
+     "t": "Ben de iyiyim."
+    },
+    {
+     "k": "Zeynep",
+     "t": "Görüşürüz, Ömer!"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "ad": "Markette",
+   "c": [
+    {
+     "k": "Müşteri",
+     "t": "İyi günler! Ekmek var mı?"
+    },
+    {
+     "k": "Satıcı",
+     "t": "Evet, var. Kaç tane?"
+    },
+    {
+     "k": "Müşteri",
+     "t": "İki ekmek ve bir su, lütfen."
+    },
+    {
+     "k": "Satıcı",
+     "t": "Elli lira."
+    },
+    {
+     "k": "Müşteri",
+     "t": "Buyurun. Teşekkür ederim."
+    },
+    {
+     "k": "Satıcı",
+     "t": "İyi günler!"
+    }
+   ]
+  }
+ ],
+ "konu": [
+  {
+   "ad": "Tanışma",
+   "k": [
+    "merhaba",
+    "ben",
+    "sen",
+    "ad",
+    "ne",
+    "nasıl",
+    "iyi",
+    "teşekkür ederim",
+    "görüşürüz",
+    "evet",
+    "hayır",
+    "lütfen",
+    "buyurun"
+   ]
+  },
+  {
+   "ad": "Aile ve kişiler",
+   "k": [
+    "aile",
+    "anne",
+    "baba",
+    "kardeş",
+    "arkadaş",
+    "öğretmen",
+    "öğrenci",
+    "doktor",
+    "biz"
+   ]
+  },
+  {
+   "ad": "Sınıf ve ev",
+   "k": [
+    "okul",
+    "sınıf",
+    "masa",
+    "kitap",
+    "kalem",
+    "defter",
+    "çanta",
+    "tahta",
+    "pencere",
+    "kapı",
+    "ev",
+    "kedi"
+   ]
+  },
+  {
+   "ad": "Yiyecek ve içecek",
+   "k": [
+    "kahvaltı",
+    "ekmek",
+    "peynir",
+    "zeytin",
+    "çay",
+    "su",
+    "süt",
+    "yemek",
+    "içmek"
+   ]
+  },
+  {
+   "ad": "Sayılar",
+   "k": [
+    "bir",
+    "iki",
+    "üç",
+    "dört",
+    "beş",
+    "on",
+    "elli",
+    "kaç",
+    "tane",
+    "lira"
+   ]
+  },
+  {
+   "ad": "Renkler ve özellikler",
+   "k": [
+    "mavi",
+    "kırmızı",
+    "büyük",
+    "küçük",
+    "güzel",
+    "açık",
+    "aynı",
+    "çok"
+   ]
+  },
+  {
+   "ad": "Diğer sözcükler",
+   "k": [
+    "bu",
+    "burası",
+    "var",
+    "ve",
+    "da / de",
+    "mı / mi",
+    "gün",
+    "sabah",
+    "olmak",
+    "yapmak",
+    "yazmak",
+    "yaşamak",
+    "Türkiye"
+   ]
+  }
+ ],
+ "alistirma": {
+  "bosluk": [
+   {
+    "s": "Benim ___ Elif.",
+    "c": [
+     "adım",
+     "evim",
+     "kalem"
+    ],
+    "d": 0
+   },
+   {
+    "s": "Ben Türkiye'de ___.",
+    "c": [
+     "yaşıyorum",
+     "içiyorum",
+     "yazıyor"
+    ],
+    "d": 0
+   },
+   {
+    "s": "Annem ___. Okulda çalışıyor.",
+    "c": [
+     "öğretmen",
+     "peynir",
+     "pencere"
+    ],
+    "d": 0
+   },
+   {
+    "s": "Sınıfta on ___ var.",
+    "c": [
+     "masa",
+     "sabah",
+     "iyi"
+    ],
+    "d": 0
+   },
+   {
+    "s": "Ben çay ___.",
+    "c": [
+     "içiyorum",
+     "yiyorum",
+     "yazıyorum"
+    ],
+    "d": 0
+   },
+   {
+    "s": "Ekmek ve peynir ___.",
+    "c": [
+     "yiyorum",
+     "içiyorum",
+     "yaşıyorum"
+    ],
+    "d": 0
+   },
+   {
+    "s": "— Nasılsın? — ___, teşekkür ederim.",
+    "c": [
+     "İyiyim",
+     "Elif",
+     "Evet var"
+    ],
+    "d": 0
+   },
+   {
+    "s": "İki ekmek ve bir su, ___.",
+    "c": [
+     "lütfen",
+     "merhaba",
+     "görüşürüz"
+    ],
+    "d": 0
+   }
+  ],
+  "dogruYanlis": [
+   {
+    "s": "Elif öğrenci.",
+    "d": true,
+    "a": "Elif “Ben öğrenciyim.” diyor."
+   },
+   {
+    "s": "Yusuf doktor.",
+    "d": false,
+    "a": "Yusuf da öğrenci."
+   },
+   {
+    "s": "Elif'in annesi öğretmen.",
+    "d": true,
+    "a": "“Annem öğretmen.”"
+   },
+   {
+    "s": "Sınıfta beş masa var.",
+    "d": false,
+    "a": "Sınıfta on masa var."
+   },
+   {
+    "s": "Kitap mavi.",
+    "d": true,
+    "a": "“Kitap mavi, kalem kırmızı.”"
+   },
+   {
+    "s": "Pencere kapalı.",
+    "d": false,
+    "a": "“Pencere açık.”"
+   },
+   {
+    "s": "Müşteri iki ekmek alıyor.",
+    "d": true,
+    "a": "“İki ekmek ve bir su, lütfen.”"
+   },
+   {
+    "s": "Ömer iyi değil.",
+    "d": false,
+    "a": "Ömer “İyiyim, teşekkür ederim.” diyor."
+   }
+  ],
+  "sirala": [
+   "Benim adım Elif.",
+   "Bu benim ailem.",
+   "Evimiz büyük ve güzel.",
+   "Ben kahvaltı yapıyorum.",
+   "Yusuf da öğrenci."
+  ]
+ },
+ "test": [
+  {
+   "s": "Biriyle tanışırken ne sorarız?",
+   "c": [
+    "Senin adın ne?",
+    "Kaç lira?",
+    "Pencere açık mı?",
+    "Ekmek var mı?"
+   ],
+   "d": 0,
+   "a": "“Senin adın ne?” sorusu birinin adını öğrenmek için sorulur."
+  },
+  {
+   "s": "“Nasılsın?” sorusunun cevabı hangisi?",
+   "c": [
+    "İyiyim, teşekkür ederim.",
+    "Benim adım Ömer.",
+    "Evet, var.",
+    "Elli lira."
+   ],
+   "d": 0,
+   "a": "“Nasılsın?” hâl hatır sorusudur; “İyiyim.” diye cevap verilir."
+  },
+  {
+   "s": "Hangisi yiyecektir?",
+   "c": [
+    "peynir",
+    "kalem",
+    "masa",
+    "tahta"
+   ],
+   "d": 0,
+   "a": "Peynir yenir. Kalem, masa ve tahta sınıf eşyasıdır."
+  },
+  {
+   "s": "Hangisi içecektir?",
+   "c": [
+    "zeytin",
+    "çay",
+    "ekmek",
+    "kitap"
+   ],
+   "d": 1,
+   "a": "Çay içilir; zeytin ve ekmek yenir."
+  },
+  {
+   "s": "“Ben öğrenci___.” Boşluğa hangisi gelir?",
+   "c": [
+    "-yim",
+    "-sin",
+    "-dir",
+    "-ler"
+   ],
+   "d": 0,
+   "a": "“Ben” ile -(y)im eki kullanılır: Ben öğrenciyim."
+  },
+  {
+   "s": "“Benim ev___ büyük.” Boşluğa hangisi gelir?",
+   "c": [
+    "-im",
+    "-in",
+    "-ler",
+    "-de"
+   ],
+   "d": 0,
+   "a": "“Benim” ile -im eki gelir: benim evim."
+  },
+  {
+   "s": "Kitap nerede? Masa___.",
+   "c": [
+    "-da",
+    "-ı",
+    "-yım",
+    "-lar"
+   ],
+   "d": 0,
+   "a": "Yer bildirirken -da / -de eki gelir: masada."
+  },
+  {
+   "s": "“büyük” kelimesinin zıddı hangisi?",
+   "c": [
+    "küçük",
+    "güzel",
+    "açık",
+    "aynı"
+   ],
+   "d": 0,
+   "a": "Büyük ile küçük zıt anlamlıdır."
+  },
+  {
+   "s": "Hangisi renktir?",
+   "c": [
+    "mavi",
+    "sabah",
+    "iki",
+    "anne"
+   ],
+   "d": 0,
+   "a": "Mavi bir renktir. İki sayıdır."
+  },
+  {
+   "s": "“Ekmek var ___?” Doğru soru hangisi?",
+   "c": [
+    "mı",
+    "de",
+    "ve",
+    "çok"
+   ],
+   "d": 0,
+   "a": "Evet-hayır sorusu mı / mi ile sorulur: Ekmek var mı?"
+  },
+  {
+   "s": "Birinden ayrılırken ne deriz?",
+   "c": [
+    "Görüşürüz!",
+    "Buyurun!",
+    "Kaç tane?",
+    "Lütfen!"
+   ],
+   "d": 0,
+   "a": "“Görüşürüz!” ayrılırken söylenir."
+  },
+  {
+   "s": "“Yusuf öğrenci. Elif ___ öğrenci.” Boşluğa hangisi gelir?",
+   "c": [
+    "de",
+    "mı",
+    "ve",
+    "on"
+   ],
+   "d": 0,
+   "a": "“Ayrıca, o da” anlamı veren da / de ayrı yazılır: Elif de öğrenci."
+  }
+ ]
+}

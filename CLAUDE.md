@@ -268,3 +268,10 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Yan panel: 1050 px ve altı (telefon + dik tablet) üstten açılan çekmece, 1051 ve üstü sabit panel + `body.sbhide`. Sınır CSS ve JS'te aynı kalmalı (`wide`, `mobile()`, `mob()`).
 - Logo: kullanıcının EneslerVerse logosu (`QV_LOGO('simge'|'yazi'|'')`, `verse/logo.svg`). Tema 8/9 = marka sahnesi koyu/açık; menü ve varsayılan oyun teması bunlar.
 - Henüz yok: süreli ödev yarışması, turnuva.
+
+## Türkçe Akademisi (`#turkce`, `#edebiyat`)
+- index.html'de yalnız sondaki `<script id="eaTurkceKur">` bloğu var (panel başlığı, iki sayfa, ilk açılışta yükleme). Arayüz `js/turkce.js` + `js/turkce.css`. Bunlardan biri ya da `turkce/**` değişince `python3 araclar/turkce_surum.py` çalıştır.
+- Veri: `turkce/index.json` (diller, seviyeler, sınıflar, kaynakça; `hazir:true` olan açılır), `seviye/<a0>.json`, `sozluk/<a0>.json` (kök + çekimli biçimler), `dil/<en>/<a0>.json` (anlam + cümle çevirileri), `edebiyat/<sinif>-<tema>.json`. Yeni seviyede `hazir:true` ve `metin:[id…]` gerekir. Doğru şık veride 0. sıradadır, arayüz karıştırır.
+- İçerikler özgün; ders kitabından/telifli eserden alıntı yok. Temalar 2026 TDE programından (mufredat.meb.gov.tr, 202651815… PDF).
+- İlerleme `ea_tr_<kullanıcı>` anahtarında (hesapla eşitlenir). Dinleme cihazın Türkçe sesiyle; ses yoksa metin açılır.
+- Dolu: A0, A1, Hazırlık (4 tema). Eksik: A2–C2, 9–12 (program çerçevesi görünüyor).

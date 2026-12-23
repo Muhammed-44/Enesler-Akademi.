@@ -1,0 +1,628 @@
+{
+ "konu": [
+  {
+   "b": "Söz varlığı ve sözün gücü",
+   "i": [
+    {
+     "p": "Bir dildeki bütün kelimeler, deyimler, atasözleri, terimler ve kalıp sözler o dilin söz varlığını oluşturur. Yunus Emre'nin “Söz ola kese savaşı, söz ola kestire başı” dizeleri sözün hem barıştırabileceğini hem kırabileceğini anlatır. Söz varlığımız zenginleştikçe duygularımızı daha doğru ve daha etkili anlatırız."
+    },
+    {
+     "liste": [
+      "Deyim: Gerçek anlamından uzaklaşmış kalıplaşmış söz: “Etekleri zil çalmak.”",
+      "Atasözü: Öğüt veren, genel yargı bildiren kalıplaşmış cümle: “Damlaya damlaya göl olur.”",
+      "Terim: Bir alana özgü kelime: perde, sahne, dekor.",
+      "Kalıp söz: Belirli durumlarda söylenen söz: “Geçmiş olsun.”"
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Tiyatro ve temel terimleri",
+   "i": [
+    {
+     "p": "Tiyatro, sahnede oyuncular tarafından canlandırılmak üzere yazılan edebî türdür. Hikâye ve romanda olay anlatılır, tiyatroda ise gösterilir. Metin büyük ölçüde konuşmalardan oluşur; yazarın oyunculara verdiği bilgiler ayraç içinde yazılır."
+    },
+    {
+     "tablo": [
+      [
+       "Terim",
+       "Anlamı"
+      ],
+      [
+       "Diyalog",
+       "İki veya daha çok kişinin karşılıklı konuşması"
+      ],
+      [
+       "Monolog",
+       "Tek kişinin uzun konuşması"
+      ],
+      [
+       "Tirat",
+       "Bir oyuncunun sahnede bir solukta söylediği uzun söz"
+      ],
+      [
+       "Replik",
+       "Oyuncunun söylediği sözlerin her biri"
+      ],
+      [
+       "Dekor",
+       "Olayın geçtiği yeri canlandıran sahne düzeni"
+      ],
+      [
+       "Kostüm",
+       "Oyuncunun rol gereği giydiği giysi"
+      ],
+      [
+       "Perde",
+       "Oyunun büyük bölümlerinden her biri"
+      ],
+      [
+       "Sahne",
+       "Oyunun oynandığı yer; perdenin içindeki küçük bölüm"
+      ],
+      [
+       "Suflör",
+       "Oyuncuya unuttuğu sözü fısıldayan kişi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Gezi yazısı",
+   "i": [
+    {
+     "p": "Gezip görülen yerlerin gözleme dayanarak anlatıldığı türe gezi yazısı (seyahatname) denir. Yazar gördüklerini bilgiyle ve kendi izlenimleriyle birleştirir. Türk edebiyatında türün en ünlü eseri, Evliya Çelebi'nin 17. yüzyılda yazdığı Seyahatname'dir."
+    }
+   ]
+  },
+  {
+   "b": "Anlatım biçimleri",
+   "i": [
+    {
+     "tablo": [
+      [
+       "Anlatım biçimi",
+       "Amacı",
+       "Örnek cümle"
+      ],
+      [
+       "Öyküleme",
+       "Olay anlatmak",
+       "Kapıyı açtı, merdivenleri koşarak indi."
+      ],
+      [
+       "Betimleme",
+       "Sözle resim çizmek",
+       "Dar sokağın iki yanında cumbalı evler sıralanıyordu."
+      ],
+      [
+       "Açıklama",
+       "Bilgi vermek",
+       "Cumba, evin sokağa doğru çıkıntı yapan bölümüdür."
+      ],
+      [
+       "Tartışma",
+       "Bir görüşü savunup inandırmak",
+       "Eski evleri yıkmak çözüm sanılıyor; oysa onarmak daha doğru."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Düşünceyi geliştirme yolları",
+   "i": [
+    {
+     "liste": [
+      "Tanımlama: Bir kavramın ne olduğunu söylemek.",
+      "Karşılaştırma: Benzer ve farklı yönleri göstermek.",
+      "Örneklendirme: Düşünceyi örnekle somutlaştırmak.",
+      "Tanık gösterme: Alanında güvenilir birinin sözünden yararlanmak.",
+      "Sayısal verilerden yararlanma: Rakamlarla desteklemek.",
+      "Benzetme: Bir şeyi başka bir şeye benzeterek anlatmak."
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Etkili anlatımın özellikleri",
+   "i": [
+    {
+     "p": "İyi bir anlatım açık, duru, akıcı ve yalındır. Açık cümleden tek anlam çıkar. Duru cümlede gereksiz söz bulunmaz. Akıcı cümle takılmadan okunur. Yalın anlatım süsten uzaktır."
+    }
+   ]
+  }
+ ],
+ "kavram": [
+  [
+   "Söz varlığı",
+   "Bir dildeki kelime, deyim, atasözü, terim ve kalıp sözlerin tümü."
+  ],
+  [
+   "Diyalog",
+   "Karşılıklı konuşma."
+  ],
+  [
+   "Monolog",
+   "Tek kişinin konuşması."
+  ],
+  [
+   "Dekor",
+   "Olay yerini canlandıran sahne düzeni."
+  ],
+  [
+   "Betimleme",
+   "Varlıkları ve yerleri sözle resmetme."
+  ],
+  [
+   "Öyküleme",
+   "Olayı oluş sırası içinde anlatma."
+  ],
+  [
+   "Duruluk",
+   "Cümlede gereksiz söz bulunmaması."
+  ],
+  [
+   "Tanık gösterme",
+   "Düşünceyi güvenilir birinin sözüyle destekleme."
+  ]
+ ],
+ "metin": [
+  {
+   "tur": "okuma",
+   "ad": "Yarım Kalan Cümle",
+   "cins": "Tiyatro",
+   "c": [
+    {
+     "t": "(Eski bir kitapçı dükkânı. Raflar tozlu. Masada bir lamba yanmaktadır. Kitapçı Nuri Bey gözlüğünü siler. Kapı zili çalar, içeri Defne girer.)"
+    },
+    {
+     "k": "Defne",
+     "t": "İyi akşamlar. Kapatıyor muydunuz?"
+    },
+    {
+     "k": "Nuri Bey",
+     "t": "(Gülümseyerek) Kitapçı kapanmaz kızım, yalnızca lambası söner. Buyur."
+    },
+    {
+     "k": "Defne",
+     "t": "Bir özür dilemem gerek de… Nasıl söyleyeceğimi bulamadım. Belki bir kitapta vardır dedim."
+    },
+    {
+     "k": "Nuri Bey",
+     "t": "(Rafa yönelir, durur) Kimden özür dileyeceksin?"
+    },
+    {
+     "k": "Defne",
+     "t": "En yakın arkadaşımdan. Öfkeyle ağır bir söz söyledim. Üç gündür konuşmuyoruz."
+    },
+    {
+     "k": "Nuri Bey",
+     "t": "(Boş bir defter uzatır) Aradığın kitap bu."
+    },
+    {
+     "k": "Defne",
+     "t": "(Sayfaları çevirir) Ama bunun içi boş!"
+    },
+    {
+     "k": "Nuri Bey",
+     "t": "Öyle. Çünkü başkasının sözüyle özür dilenmez."
+    },
+    {
+     "t": "(Defne bir süre deftere bakar, masaya oturur, kalemi alır.)"
+    },
+    {
+     "k": "Defne",
+     "t": "“Seni kırdım.” diye başlasam?"
+    },
+    {
+     "k": "Nuri Bey",
+     "t": "(Lambayı ona doğru çevirir) Gördün mü? Cümle senin içindeymiş, yarım kalmış yalnızca."
+    },
+    {
+     "t": "(Işık yavaşça kararır. Yalnız defterin üzeri aydınlık kalır.)"
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Arkadaşını kıran bir gencin özür dileme isteği."
+    ],
+    [
+     "Ana düşünce",
+     "İçten söylenen kendi sözümüz, ödünç alınmış süslü sözden daha değerlidir."
+    ],
+    [
+     "Çatışma",
+     "Defne'nin özür dilemek istemesi ama doğru sözü bulamaması."
+    ],
+    [
+     "Kişiler",
+     "Defne: pişman, çekingen. Nuri Bey: bilge, sabırlı."
+    ],
+    [
+     "Mekân ve dekor",
+     "Tozlu raflı eski kitapçı dükkânı, masa ve lamba."
+    ],
+    [
+     "Örtük ileti",
+     "Boş defter, sözün sorumluluğunun insanın kendisinde olduğunu simgeler."
+    ],
+    [
+     "Tiyatro özelliği",
+     "Olay konuşmalarla ilerler; ayraç içindeki bölümler hareketi, ışığı ve dekoru bildirir."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "Taşın Hatırladığı Şehir",
+   "cins": "Gezi yazısı",
+   "c": [
+    {
+     "t": "Mardin'e akşamüstü vardık. Şehir, bir tepenin yamacına yaslanmış, yüzünü uçsuz bucaksız ovaya dönmüştü. Güneş alçaldıkça sarı taş evler önce bala, sonra bakıra kesti."
+    },
+    {
+     "t": "Ertesi sabah dar sokaklarda yürüdük. Buradaki bazı sokaklar evlerin altından geçer; bu geçitlere abbara denir. Yazın en sıcak saatinde bile abbaranın altı serindir. Yaşlı bir taş ustası bize pencere kenarındaki oymaları gösterdi. “Taş yumuşakken işlenir.” dedi. “Sonra havayla sertleşir. İnsan da öyledir, küçükken işlenir.”"
+    },
+    {
+     "t": "Öğleye doğru bir terasa çıktık. Bir yanda minareler, bir yanda çan kuleleri vardı; ikisi de aynı taştan yapılmıştı. Ovaya bakarken rehberimizin sözünü hatırladım: “Geceleri ovanın ışıkları denize benzer.”"
+    },
+    {
+     "t": "Dönüş yolunda cebimde küçük bir taş parçası buldum. Bir şehri anlatmak için bazen bir taş yeter."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Mardin'e yapılan bir gezi ve şehrin taş mimarisi."
+    ],
+    [
+     "Ana düşünce",
+     "Bir şehrin hafızası ve kültürü, taşında ve insanında yaşar."
+    ],
+    [
+     "Anlatım biçimleri",
+     "Betimleme (“sarı taş evler önce bala, sonra bakıra kesti”), öyküleme (“sokaklarda yürüdük”), açıklama (“bu geçitlere abbara denir”)."
+    ],
+    [
+     "Düşünceyi geliştirme",
+     "Benzetme (ovanın ışıkları denize benzer) ve tanımlama (abbara)."
+    ],
+    [
+     "Açık ileti",
+     "Abbaranın altı yazın bile serindir; taş yumuşakken işlenir."
+    ],
+    [
+     "Örtük ileti",
+     "Aynı taştan yapılan minareler ve çan kuleleri, birlikte yaşama kültürünü sezdirir."
+    ]
+   ]
+  },
+  {
+   "tur": "dinleme",
+   "ad": "Bir Söz Söyle",
+   "cins": "Şiir",
+   "c": [
+    {
+     "t": "Bir söz söyle, küçük olsun,"
+    },
+    {
+     "t": "Avucuma sığsın yeter."
+    },
+    {
+     "t": "Kışın ortasında bir kibrit gibi"
+    },
+    {
+     "t": "Yanıversin, ısıtsın yeter."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Bir söz söyle, eğrisi doğrusu senin,"
+    },
+    {
+     "t": "Ödünç alma kimseden."
+    },
+    {
+     "t": "Süslü sözler gördüm ben,"
+    },
+    {
+     "t": "İçi boş evler gibi, geçilir önünden."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Bir söz söyle, sonra sus."
+    },
+    {
+     "t": "Bırak, yürüsün aramızda."
+    },
+    {
+     "t": "Bir köprü nedir ki zaten,"
+    },
+    {
+     "t": "İki susan kıyı arasında?"
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "İçten söylenmiş bir sözün değeri."
+    ],
+    [
+     "Tema",
+     "Samimiyete ve yakınlığa duyulan özlem."
+    ],
+    [
+     "Etki uyandıran sözler",
+     "“Kışın ortasında bir kibrit”, “içi boş evler”, “iki susan kıyı”."
+    ],
+    [
+     "Örtük ileti",
+     "Az ama içten söz, insanlar arasında köprü kurar."
+    ],
+    [
+     "Ahenk",
+     "“Bir söz söyle” ve “yeter” tekrarları, dize sonlarındaki ses benzerlikleri."
+    ]
+   ],
+   "siir": true
+  }
+ ],
+ "esle": [
+  [
+   "Diyalog",
+   "Karşılıklı konuşma"
+  ],
+  [
+   "Dekor",
+   "Olay yerini canlandıran sahne düzeni"
+  ],
+  [
+   "Suflör",
+   "Oyuncuya sözünü fısıldayan kişi"
+  ],
+  [
+   "Betimleme",
+   "Sözle resim çizme"
+  ],
+  [
+   "Tanımlama",
+   "Bir kavramın ne olduğunu söyleme"
+  ],
+  [
+   "Deyim",
+   "“Etekleri zil çalmak”"
+  ]
+ ],
+ "bosluk": [
+  {
+   "s": "Tiyatroda olay anlatılmaz, ___.",
+   "c": [
+    "gösterilir",
+    "özetlenir",
+    "okunur"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Gezilip görülen yerlerin anlatıldığı türe ___ denir.",
+   "c": [
+    "gezi yazısı",
+    "deneme",
+    "mektup"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Cümlede gereksiz söz bulunmamasına ___ denir.",
+   "c": [
+    "duruluk",
+    "akıcılık",
+    "tartışma"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Tek kişinin sahnedeki uzun konuşmasına ___ denir.",
+   "c": [
+    "monolog",
+    "diyalog",
+    "kostüm"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Bir olayı oluş sırasıyla anlatmaya ___ denir.",
+   "c": [
+    "öyküleme",
+    "betimleme",
+    "açıklama"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Türk edebiyatının en ünlü seyahatnamesini ___ yazmıştır.",
+   "c": [
+    "Evliya Çelebi",
+    "Yunus Emre",
+    "Karacaoğlan"
+   ],
+   "d": 0
+  }
+ ],
+ "dogruYanlis": [
+  {
+   "s": "Tiyatro metninde ayraç içindeki bölümler oyuncunun sesli okuduğu repliklerdir.",
+   "d": false,
+   "a": "Ayraç içindeki bölümler hareketi, ışığı ve dekoru bildirir; okunmaz."
+  },
+  {
+   "s": "Atasözleri genel yargı bildirir ve öğüt verir.",
+   "d": true,
+   "a": "“Damlaya damlaya göl olur.” gibi."
+  },
+  {
+   "s": "Gezi yazısında yazarın kendi izlenimleri yer almaz.",
+   "d": false,
+   "a": "Gözlem ile kişisel izlenim birlikte bulunur."
+  },
+  {
+   "s": "“Yarım Kalan Cümle”de Nuri Bey, Defne'ye boş bir defter verir.",
+   "d": true,
+   "a": "Çünkü “Başkasının sözüyle özür dilenmez.”"
+  },
+  {
+   "s": "Abbara, Mardin'de evlerin altından geçen geçittir.",
+   "d": true,
+   "a": "Metinde böyle tanımlanır."
+  },
+  {
+   "s": "“Dar sokağın iki yanında cumbalı evler sıralanıyordu.” cümlesi tartışma örneğidir.",
+   "d": false,
+   "a": "Sözle görüntü çizildiği için betimlemedir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Tiyatroyu hikâye ve romandan ayıran temel özellik hangisidir?",
+   "c": [
+    "Sahnede canlandırılmak için yazılması",
+    "Kişilerinin olması",
+    "Bir olaya dayanması",
+    "Zaman ve mekân içermesi",
+    "Kurmaca olması"
+   ],
+   "d": 0,
+   "a": "Kişi, olay, zaman ve mekân üç türde de bulunur; sahnelenmek tiyatroya özgüdür."
+  },
+  {
+   "s": "“Yarım Kalan Cümle” adlı oyunda boş defter neyi simgeler?",
+   "c": [
+    "Kişinin kendi sözünü kendisinin bulması gerektiğini",
+    "Kitapçının yoksulluğunu",
+    "Defne'nin unutkanlığını",
+    "Dükkânın kapanacağını",
+    "Arkadaşlığın bittiğini"
+   ],
+   "d": 0,
+   "a": "Nuri Bey “Başkasının sözüyle özür dilenmez.” diyerek bunu açıklar."
+  },
+  {
+   "s": "“Güneş alçaldıkça sarı taş evler önce bala, sonra bakıra kesti.” cümlesinde hangi anlatım biçimi ağır basar?",
+   "c": [
+    "Betimleme",
+    "Tartışma",
+    "Açıklama",
+    "Tanımlama",
+    "Özetleme"
+   ],
+   "d": 0,
+   "a": "Renk değişimi sözle resmedilmiştir."
+  },
+  {
+   "s": "“Kitap, insanın en sessiz öğretmenidir; ünlü bir düşünürün dediği gibi okumak, başkasının aklıyla düşünmektir.” cümlesinde hangi yola başvurulmuştur?",
+   "c": [
+    "Tanık gösterme",
+    "Sayısal verilerden yararlanma",
+    "Karşılaştırma",
+    "Öyküleme",
+    "Betimleme"
+   ],
+   "d": 0,
+   "a": "Düşünce, bir düşünürün sözüyle desteklenmiştir."
+  },
+  {
+   "s": "Aşağıdaki cümlelerin hangisinde gereksiz söz kullanılmıştır?",
+   "c": [
+    "Karşılıklı olarak birbirleriyle selamlaştılar.",
+    "Akşam erken yattı.",
+    "Kapıyı yavaşça kapattı.",
+    "Çocuklar bahçede oynuyor.",
+    "Kitabı bir günde bitirdim."
+   ],
+   "d": 0,
+   "a": "“Selamlaşmak” zaten karşılıklı yapılır; “karşılıklı olarak birbirleriyle” gereksizdir. Cümle duru değildir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi deyimdir?",
+   "c": [
+    "Göz kulak olmak",
+    "Sakla samanı, gelir zamanı.",
+    "Geçmiş olsun.",
+    "Sahne ışığı",
+    "Üzüm üzüme baka baka kararır."
+   ],
+   "d": 0,
+   "a": "“Göz kulak olmak” gözetmek anlamında kalıplaşmıştır. İkinci ve beşinci seçenek atasözü, üçüncüsü kalıp sözdür."
+  },
+  {
+   "s": "“Bir Söz Söyle” şiirinde “içi boş evler gibi” benzetmesi neyi anlatır?",
+   "c": [
+    "Süslü ama içten olmayan sözleri",
+    "Terk edilmiş bir mahalleyi",
+    "Yoksulluğu",
+    "Kış mevsimini",
+    "Uzun yolculukları"
+   ],
+   "d": 0,
+   "a": "Bir önceki dizede “Süslü sözler gördüm ben” denir."
+  },
+  {
+   "s": "“Taşın Hatırladığı Şehir” metninde abbara ile ilgili cümle hangi amaçla yazılmıştır?",
+   "c": [
+    "Bilgi vermek",
+    "Bir görüşü çürütmek",
+    "Okuru güldürmek",
+    "Olayı hızlandırmak",
+    "Kişiyi tanıtmak"
+   ],
+   "d": 0,
+   "a": "Bilinmeyen bir kavram tanımlanarak açıklama yapılmıştır."
+  }
+ ],
+ "acik": [
+  {
+   "s": "Defne'nin yerinde olsaydınız deftere ne yazardınız? Üç dört cümleyle yazın.",
+   "o": "İçten bir özür; yapılan yanlışı açıkça kabul eder (“Seni kırdım.”), karşıdakinin duygusunu anladığını gösterir ve ilişkiyi onarma isteğini belirtir. Bahane ileri sürmez.",
+   "z": [
+    "Hatamı açıkça söyledim.",
+    "Karşımdakinin duygusuna yer verdim.",
+    "Kendi sözlerimle yazdım."
+   ]
+  },
+  {
+   "s": "Taş ustasının “İnsan da öyledir, küçükken işlenir.” sözünü açıklayın.",
+   "o": "Söz, eğitimin küçük yaşta daha kolay ve etkili olduğunu anlatır. Taşın önce yumuşak olup sonra sertleşmesi ile insanın alışkanlıklarının yerleşmesi arasında benzerlik kurulur. “Ağaç yaşken eğilir.” atasözüyle ilişkilendirilebilir.",
+   "z": [
+    "Benzetmenin iki yönünü gösterdim.",
+    "Kendi cümlelerimle açıkladım.",
+    "Bir örnek ya da atasözü ekledim."
+   ]
+  },
+  {
+   "s": "Konuşma: Gezip gördüğünüz bir yeri üç dakikalık bir sunumla tanıtın.",
+   "o": "Girişte yerin adı ve oraya ne zaman gidildiği söylenir. Gelişmede en az bir betimleme, bir bilgi ve bir kültürel özellik anlatılır. Sonuçta yerin sizde bıraktığı iz belirtilir. Fotoğraf kullanılabilir.",
+   "z": [
+    "Gözlem ve izlenimlerimi paylaştım.",
+    "Kültürel bir özelliğe yer verdim.",
+    "Beden dilimi ve sesimi iyi kullandım.",
+    "Görsel kullandım."
+   ]
+  },
+  {
+   "s": "Yazma: “Bir söz” ifadesiyle başlayan en az sekiz dizelik bir şiir yazın.",
+   "o": "Şiirde tek bir duyguya odaklanın. En az bir benzetme ya da imge kurun, bir sözü tekrar ederek ahenk sağlayın. Yazdıktan sonra sesli okuyup takılan dizeleri düzeltin.",
+   "z": [
+    "En az sekiz dize yazdım.",
+    "Bir imge ya da benzetme kurdum.",
+    "Tekrar veya ses benzerliğiyle ahenk sağladım.",
+    "Sesli okuyup düzelttim."
+   ]
+  }
+ ]
+}

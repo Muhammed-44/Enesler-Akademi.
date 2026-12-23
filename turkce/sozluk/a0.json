@@ -1,0 +1,339 @@
+{
+ "kelime": {
+  "merhaba": {
+   "o": "Merhaba, hoş geldin!"
+  },
+  "ben": {
+   "o": "Ben buradayım."
+  },
+  "ad": {
+   "o": "Onun adı Ali."
+  },
+  "öğrenci": {
+   "o": "Sınıfta yirmi öğrenci var."
+  },
+  "Türkiye": {
+   "o": "Türkiye güzel bir ülke."
+  },
+  "yaşamak": {
+   "o": "Dedem köyde yaşıyor."
+  },
+  "bu": {
+   "o": "Bu ne?"
+  },
+  "arkadaş": {
+   "o": "Arkadaşlar parkta oynuyor."
+  },
+  "da / de": {
+   "o": "Sen de gel."
+  },
+  "biz": {
+   "o": "Biz Türkçe öğreniyoruz."
+  },
+  "aynı": {
+   "o": "İki kalem aynı renk."
+  },
+  "okul": {
+   "o": "Okul saat dokuzda açılıyor."
+  },
+  "aile": {
+   "o": "Kalabalık bir aileyiz."
+  },
+  "anne": {
+   "o": "Annesi yemek yapıyor."
+  },
+  "öğretmen": {
+   "o": "Öğretmen soru soruyor."
+  },
+  "baba": {
+   "o": "Babası arabayı yıkıyor."
+  },
+  "doktor": {
+   "o": "Doktor hastanede çalışıyor."
+  },
+  "bir": {
+   "o": "Bir çay, lütfen."
+  },
+  "kardeş": {
+   "o": "Onun iki kardeşi var."
+  },
+  "var": {
+   "o": "Bahçede bir ağaç var."
+  },
+  "küçük": {
+   "o": "Küçük kedi uyuyor."
+  },
+  "ev": {
+   "o": "Ev iki katlı."
+  },
+  "büyük": {
+   "o": "Fil büyük bir hayvan."
+  },
+  "ve": {
+   "o": "Ali ve Ayşe geldi."
+  },
+  "güzel": {
+   "o": "Ne güzel bir gün!"
+  },
+  "burası": {
+   "o": "Burası çok sessiz."
+  },
+  "sınıf": {
+   "o": "Sınıf temiz."
+  },
+  "on": {
+   "o": "On parmağım var."
+  },
+  "masa": {
+   "o": "Masa yuvarlak."
+  },
+  "kitap": {
+   "o": "Yeni kitap çantada."
+  },
+  "kalem": {
+   "o": "Kalemini alabilir miyim?"
+  },
+  "mavi": {
+   "o": "Gökyüzü mavi."
+  },
+  "kırmızı": {
+   "o": "Kırmızı elma tatlı."
+  },
+  "pencere": {
+   "o": "Pencereyi kapat, lütfen."
+  },
+  "açık": {
+   "o": "Dükkân bugün açık."
+  },
+  "tahta": {
+   "o": "Tahta beyaz."
+  },
+  "yazmak": {
+   "o": "Adını buraya yaz."
+  },
+  "sabah": {
+   "o": "Sabah erken kalkarım."
+  },
+  "olmak": {
+   "o": "Doktor olmak istiyorum."
+  },
+  "kahvaltı": {
+   "o": "Kahvaltı hazır."
+  },
+  "yapmak": {
+   "o": "Kardeşim resim yapıyor."
+  },
+  "ekmek": {
+   "o": "Fırından ekmek aldım."
+  },
+  "peynir": {
+   "o": "Peynir buzdolabında."
+  },
+  "zeytin": {
+   "o": "Yeşil zeytin seviyorum."
+  },
+  "yemek": {
+   "o": "Elma yemek sağlıklıdır."
+  },
+  "çay": {
+   "o": "Sıcak çay iç."
+  },
+  "içmek": {
+   "o": "Her gün süt içerim."
+  },
+  "su": {
+   "o": "Su çok soğuk."
+  },
+  "çok": {
+   "o": "Bugün çok yorgunum."
+  },
+  "sen": {
+   "o": "Sen nerelisin?"
+  },
+  "ne": {
+   "o": "Ne istiyorsun?"
+  },
+  "nasıl": {
+   "o": "Yemek nasıl?"
+  },
+  "iyi": {
+   "o": "Bu iyi bir fikir."
+  },
+  "teşekkür ederim": {
+   "o": "Yardımın için teşekkür ederim."
+  },
+  "görüşürüz": {
+   "o": "Akşam görüşürüz!"
+  },
+  "gün": {
+   "o": "Bir hafta yedi gündür."
+  },
+  "mı / mi": {
+   "o": "Bu senin mi?"
+  },
+  "evet": {
+   "o": "Evet, biliyorum."
+  },
+  "kaç": {
+   "o": "Kaç yaşındasın?"
+  },
+  "tane": {
+   "o": "Üç tane yumurta aldım."
+  },
+  "iki": {
+   "o": "İki gözümüz var."
+  },
+  "lütfen": {
+   "o": "Lütfen otur."
+  },
+  "elli": {
+   "o": "Dedem elli yaşında."
+  },
+  "lira": {
+   "o": "Bu kalem yirmi lira."
+  },
+  "buyurun": {
+   "o": "Buyurun, oturun."
+  },
+  "hayır": {
+   "o": "Hayır, istemiyorum."
+  },
+  "üç": {
+   "o": "Üç arkadaş geldi."
+  },
+  "dört": {
+   "o": "Arabanın dört tekeri var."
+  },
+  "beş": {
+   "o": "Bir elde beş parmak var."
+  },
+  "defter": {
+   "o": "Defterime yazıyorum."
+  },
+  "çanta": {
+   "o": "Çantam ağır."
+  },
+  "kapı": {
+   "o": "Kapı kapalı."
+  },
+  "süt": {
+   "o": "Kedi süt içiyor."
+  },
+  "kedi": {
+   "o": "Kedi koltukta uyuyor."
+  }
+ },
+ "bicim": {
+  "merhaba": "merhaba",
+  "benim": "ben",
+  "ben": "ben",
+  "adım": "ad",
+  "adın": "ad",
+  "ad": "ad",
+  "öğrenciyim": "öğrenci",
+  "öğrenci": "öğrenci",
+  "türkiye'de": "Türkiye",
+  "türkiye": "Türkiye",
+  "yaşıyorum": "yaşamak",
+  "yaşamak": "yaşamak",
+  "bu": "bu",
+  "arkadaşım": "arkadaş",
+  "arkadaş": "arkadaş",
+  "da": "da / de",
+  "de": "da / de",
+  "bizim": "biz",
+  "biz": "biz",
+  "aynı": "aynı",
+  "okuldayız": "okul",
+  "okula": "okul",
+  "okulun": "okul",
+  "okul": "okul",
+  "ailem": "aile",
+  "ailemle": "aile",
+  "aile": "aile",
+  "annem": "anne",
+  "annemle": "anne",
+  "anne": "anne",
+  "öğretmen": "öğretmen",
+  "babam": "baba",
+  "baba": "baba",
+  "doktor": "doktor",
+  "bir": "bir",
+  "kardeşim": "kardeş",
+  "kardeş": "kardeş",
+  "var": "var",
+  "küçük": "küçük",
+  "evimiz": "ev",
+  "eve": "ev",
+  "ev": "ev",
+  "büyük": "büyük",
+  "ve": "ve",
+  "güzel": "güzel",
+  "burası": "burası",
+  "sınıfımız": "sınıf",
+  "sınıfta": "sınıf",
+  "sınıf": "sınıf",
+  "on": "on",
+  "masada": "masa",
+  "masa": "masa",
+  "kitap": "kitap",
+  "kalem": "kalem",
+  "mavi": "mavi",
+  "kırmızı": "kırmızı",
+  "pencere": "pencere",
+  "açık": "açık",
+  "tahtaya": "tahta",
+  "tahta": "tahta",
+  "yazıyor": "yazmak",
+  "yazmak": "yazmak",
+  "sabah": "sabah",
+  "oldu": "olmak",
+  "olmak": "olmak",
+  "kahvaltı": "kahvaltı",
+  "yapıyorum": "yapmak",
+  "yapıyorsun": "yapmak",
+  "yapmak": "yapmak",
+  "ekmek": "ekmek",
+  "peynir": "peynir",
+  "zeytin": "zeytin",
+  "yiyorum": "yemek",
+  "yemek": "yemek",
+  "çay": "çay",
+  "içiyorum": "içmek",
+  "içmek": "içmek",
+  "su": "su",
+  "çok": "çok",
+  "senin": "sen",
+  "sen": "sen",
+  "ne": "ne",
+  "nasılsın": "nasıl",
+  "nasıl": "nasıl",
+  "iyiyim": "iyi",
+  "iyi": "iyi",
+  "teşekkür": "teşekkür ederim",
+  "ederim": "teşekkür ederim",
+  "görüşürüz": "görüşürüz",
+  "günler": "gün",
+  "gün": "gün",
+  "mı": "mı / mi",
+  "mi": "mı / mi",
+  "evet": "evet",
+  "kaçta": "kaç",
+  "kaç": "kaç",
+  "tane": "tane",
+  "iki": "iki",
+  "lütfen": "lütfen",
+  "elli": "elli",
+  "lira": "lira",
+  "buyurun": "buyurun",
+  "hayır": "hayır",
+  "üç": "üç",
+  "dört": "dört",
+  "beş": "beş",
+  "defter": "defter",
+  "çanta": "çanta",
+  "kapı": "kapı",
+  "süt": "süt",
+  "kedi": "kedi"
+ }
+}

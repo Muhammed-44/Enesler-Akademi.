@@ -7785,7 +7785,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223164717';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223181142';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9387,4 +9387,19 @@ new MutationObserver(function(){vs();pg.classList.contains('active')?window.EA_M
 if(location.hash==='#oyunlar')setTimeout(bak,1500);
 var n=0,iv=setInterval(function(){if(!window.EA_ME){if(++n>240)clearInterval(iv);return}clearInterval(iv);var a=(localStorage.getItem(K)||'').split('|');localStorage.removeItem(K);if(a[1]&&Date.now()-a[1]<72e5)eaVerseAc('pin='+a[0]);else if(pg.classList.contains('active'))kur()},500)
 })();</script>
+<script id="eaTurkceKur">/* Turkce Akademisi: panel, sayfalar ve gerektiginde yukleme (js/turkce.js, turkce/*.json) */
+(function(){var TKV='da225d97',m=document.querySelector('#sidebar .nav a[data-page="mushaf"]'),tp=document.getElementById('page-tecvid'),D=0;if(!m||!tp)return;
+var L={turkce:['Türkçe (A0–C2)','chat'],edebiyat:['Edebiyat','file']},nv=document.createElement('nav'),lb=document.createElement('div');
+lb.className='navlabel';lb.textContent='TÜRKÇE AKADEMİSİ';nv.className='nav';m.closest('nav').after(lb,nv);
+function yuk(p){if(window.eaTurkce)return eaTurkce.ac(p);var pg=document.getElementById('page-'+p);if(!pg.firstChild)pg.innerHTML='<p class="muted">Yükleniyor…</p>';if(D)return;D=1;
+var c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='js/turkce.css?v='+TKV;document.head.appendChild(c);j.src='js/turkce.js?v='+TKV;
+j.onload=bak;j.onerror=function(){D=0;j.remove();c.remove();pg.innerHTML='<p class="muted">Yüklenemedi. İnternet bağlantını kontrol edip sayfayı yeniden aç.</p>'};document.body.appendChild(j)}
+function bak(){var a=null;Object.keys(L).forEach(function(k){if(document.getElementById('page-'+k).classList.contains('active'))a=k});if(a)yuk(a);else if(window.eaTurkce)eaTurkce.kapan()}
+Object.keys(L).forEach(function(k){try{titles[k]=L[k][0]}catch(e){}
+var s=document.createElement('section'),a=document.createElement('a');s.className='page';s.id='page-'+k;tp.parentNode.appendChild(s);
+a.href='#'+k;a.dataset.page=k;a.innerHTML='<span><svg class=ic><use href=#i-'+L[k][1]+'></use></svg></span>'+L[k][0];nv.appendChild(a);
+a.addEventListener('click',function(e){e.preventDefault();if(window.eaTurkce)eaTurkce.bas(k);showPage(k)});
+new MutationObserver(bak).observe(s,{attributes:true,attributeFilter:['class']})});
+var g=window.eaVsGeri;window.eaVsGeri=function(){if(g&&g())return true;var a=document.querySelector('.page.active');return !!(a&&L[a.id.slice(5)]&&window.eaTurkce&&eaTurkce.geri())};
+var h=location.hash.slice(1);if(L[h])setTimeout(function(){showPage(h)},0)})();</script>
 </body></html>

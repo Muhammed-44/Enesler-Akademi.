@@ -1,0 +1,612 @@
+{
+ "konu": [
+  {
+   "b": "Yazar, eser ve okur",
+   "i": [
+    {
+     "p": "Bir kitap yazıldığında yarımdır; okunduğunda tamamlanır. Yazar duygu ve düşüncelerini esere taşır, okur ise esere kendi yaşantısını ekler. Bu yüzden aynı hikâyeyi okuyan iki kişi farklı yerlerinden etkilenebilir. Edebiyat, insanı ve toplumu bu etkileşimle değiştirir."
+    },
+    {
+     "liste": [
+      "Yazar: Duygu, düşünce ve gözlemlerini kurguya dönüştürür.",
+      "Eser: Yazar ile okur arasındaki ortak alandır.",
+      "Okur: Metni kendi bilgisi ve yaşantısıyla anlamlandırır."
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Hikâye ve yapı unsurları",
+   "i": [
+    {
+     "p": "Hikâye; yaşanmış ya da yaşanabilir olayların kişi, yer ve zamana bağlanarak anlatıldığı kısa edebî türdür. Yapısı dört unsurdan oluşur."
+    },
+    {
+     "tablo": [
+      [
+       "Unsur",
+       "Sorusu",
+       "“Çantadaki Şemsiye”de karşılığı"
+      ],
+      [
+       "Olay",
+       "Ne oldu?",
+       "Bir şemsiyenin elden ele dolaşması"
+      ],
+      [
+       "Kişiler",
+       "Kim?",
+       "Zehra, durakta bekleyen yaşlı kadın, genç bir çocuk"
+      ],
+      [
+       "Mekân",
+       "Nerede?",
+       "Otobüs durağı ve sokak"
+      ],
+      [
+       "Zaman",
+       "Ne zaman?",
+       "Yağmurlu bir sonbahar akşamı ve sonraki hafta"
+      ]
+     ]
+    },
+    {
+     "p": "Olay hikâyesinde olaylar merak uyandıran bir düğüme doğru ilerler ve çözülür. Durum hikâyesinde ise büyük bir olay yoktur; hayattan bir kesit, bir an anlatılır. Türk edebiyatında olay hikâyesinin öncüsü Ömer Seyfettin, durum hikâyesinin öncüleri Memduh Şevket Esendal ve Sait Faik Abasıyanık'tır."
+    }
+   ]
+  },
+  {
+   "b": "Deneme",
+   "i": [
+    {
+     "p": "Deneme, yazarın herhangi bir konudaki görüşlerini kesin yargılara varmadan, kendi kendisiyle konuşur gibi anlattığı türdür. Kanıtlama amacı yoktur. Türün dünyadaki kurucusu Montaigne'dir; Türk edebiyatında Nurullah Ataç önemli deneme yazarlarındandır."
+    },
+    {
+     "tablo": [
+      [
+       "Ölçüt",
+       "Hikâye",
+       "Deneme"
+      ],
+      [
+       "Temel öge",
+       "Olay veya durum",
+       "Düşünce"
+      ],
+      [
+       "Gerçeklik",
+       "Kurmaca",
+       "Yazarın gerçek görüşü"
+      ],
+      [
+       "Anlatım biçimi",
+       "Öyküleme, betimleme",
+       "Açıklama, tartışma"
+      ],
+      [
+       "Amaç",
+       "Estetik etki uyandırmak",
+       "Düşündürmek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Belgesel",
+   "i": [
+    {
+     "p": "Belgesel, gerçek bir konuyu görüntü, ses ve metinle anlatan öğretici türdür. Bilgi araştırmaya dayanır; sayısal verilerden, uzman görüşlerinden ve belgelerden yararlanılır. İzlerken “Bu bilgi nereden geliyor?” sorusunu sormak gerekir."
+    }
+   ]
+  },
+  {
+   "b": "Anlatımın özellikleri",
+   "i": [
+    {
+     "liste": [
+      "Duruluk: Cümlede gereksiz söz bulunmaması.",
+      "Akıcılık: Metnin takılmadan okunması.",
+      "Yalınlık: Anlatımın süsten ve gösterişten uzak olması.",
+      "Özgünlük: Anlatımın başkasına benzememesi."
+     ]
+    }
+   ]
+  }
+ ],
+ "kavram": [
+  [
+   "Kurmaca",
+   "Yazarın hayal gücüyle yeniden kurduğu gerçeklik."
+  ],
+  [
+   "Olay hikâyesi",
+   "Merak unsuru taşıyan, serim-düğüm-çözüm düzeniyle ilerleyen hikâye."
+  ],
+  [
+   "Durum hikâyesi",
+   "Hayattan bir kesiti anlatan, belirgin bir sonuca bağlanmayan hikâye."
+  ],
+  [
+   "Deneme",
+   "Kesin yargıya varmadan, içten bir dille düşünceleri anlatan yazı."
+  ],
+  [
+   "Belgesel",
+   "Gerçek bir konuyu görüntü ve sesle anlatan öğretici tür."
+  ],
+  [
+   "Özgünlük",
+   "Anlatımın kendine özgü olması."
+  ],
+  [
+   "Yalınlık",
+   "Süsten uzak, sade anlatım."
+  ]
+ ],
+ "metin": [
+  {
+   "tur": "okuma",
+   "ad": "Çantadaki Şemsiye",
+   "cins": "Hikâye",
+   "c": [
+    {
+     "t": "Yağmur birden bastırdı. Zehra otobüs durağına sığındığında saçlarından su damlıyordu. Durakta yaşlı bir kadın vardı. Kadın çantasından küçük, lacivert bir şemsiye çıkardı ve Zehra'ya uzattı."
+    },
+    {
+     "t": "— Al kızım, benim otobüsüm geldi sayılır."
+    },
+    {
+     "t": "— Peki nasıl geri vereceğim?"
+    },
+    {
+     "t": "— Geri verme, dedi kadın. Bir gün ıslanan birini görürsün."
+    },
+    {
+     "t": "Otobüs geldi, kadın bindi. Camın arkasından el salladı."
+    },
+    {
+     "t": "Zehra şemsiyeyi bir hafta çantasında taşıdı. Her gün durağa baktı, kadını göremedi. Şemsiyeyi eve bırakmaya da içi elvermedi."
+    },
+    {
+     "t": "Ertesi hafta yağmur yine başladı. Bu kez durakta, kitaplarını ceketinin altına saklamaya çalışan bir çocuk vardı. Zehra bir an duraksadı. Şemsiyeye alışmıştı. Sapındaki küçük çiziğe parmağını sürdü."
+    },
+    {
+     "t": "Sonra uzattı."
+    },
+    {
+     "t": "— Al, dedi. Ama geri verme."
+    },
+    {
+     "t": "Çocuk anlamadan baktı. Zehra yağmurun içine yürüdü. Islanıyordu ama nedense hiç üşümüyordu."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Bir şemsiyenin tanımadık insanlar arasında dolaşması."
+    ],
+    [
+     "Ana düşünce",
+     "İyilik, karşılık beklenmeden aktarıldıkça çoğalır."
+    ],
+    [
+     "Çatışma",
+     "Zehra'nın alıştığı şemsiyeyi vermekle vermemek arasında kalması."
+    ],
+    [
+     "Yapı",
+     "Serim: durakta karşılaşma. Düğüm: şemsiyenin geri verilememesi. Çözüm: başkasına verilmesi."
+    ],
+    [
+     "Anlatıcı",
+     "Olayın dışındaki, Zehra'nın içinden geçenleri de bilen anlatıcı."
+    ],
+    [
+     "Açık ileti",
+     "Kadın, şemsiyeyi ıslanan başka birine vermesini ister."
+    ],
+    [
+     "Örtük ileti",
+     "“Islanıyordu ama hiç üşümüyordu.” cümlesi iyiliğin insanın içini ısıttığını sezdirir."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "Kitabın Kenarına Yazmak",
+   "cins": "Deneme",
+   "c": [
+    {
+     "t": "Kitapların kenarına not alanlar ile almayanlar arasında eski bir anlaşmazlık vardır. Almayanlar kitabı bir vitrin eşyası gibi korur. Alanlar ise onu bir masa arkadaşı sayar. Ben ikincilerdenim galiba."
+    },
+    {
+     "t": "Geçen gün yıllar önce okuduğum bir romanı yeniden açtım. Bir sayfanın kenarına “Haksızlık bu!” yazmışım. Kime kızdığımı hatırlamak için bölümü baştan okudum. Bu kez kızmadım. Kahraman aynı kahramandı, cümle aynı cümleydi. Demek ki değişen bendim."
+    },
+    {
+     "t": "Belki de kitaplar bu yüzden iyi birer aynadır. Kendi yüzünü göstermez, senin nereden geçtiğini gösterir. Yanılıyor da olabilirim. Ama kenarında tek çizik olmayan bir kitap gördüğümde içimden hep aynı soruyu sorarım: Acaba bu kitap hiç okundu mu?"
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Kitap kenarına not alma alışkanlığı."
+    ],
+    [
+     "Ana düşünce",
+     "Kitap aynı kalır, okur değişir; her okuma yeni bir anlam kurar."
+    ],
+    [
+     "Düşünceyi geliştirme",
+     "Karşılaştırma (not alanlar ve almayanlar), örneklendirme (yazarın kendi notu), benzetme (kitapların aynaya benzetilmesi)."
+    ],
+    [
+     "Deneme özelliği",
+     "“Galiba”, “belki de”, “yanılıyor da olabilirim” sözleri kesin yargıdan kaçınıldığını gösterir."
+    ],
+    [
+     "Dil ve anlatım",
+     "İçten, yalın ve akıcı."
+    ],
+    [
+     "Örtük ileti",
+     "Gerçek okuma, okurun metinle konuşmasıdır."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "Okur",
+   "cins": "Ara metin: Şiir",
+   "c": [
+    {
+     "t": "Aynı kitabı açtık ikimiz,"
+    },
+    {
+     "t": "Sen yağmurda kaldın, ben yolda."
+    },
+    {
+     "t": "Aynı cümlede durduk belki,"
+    },
+    {
+     "t": "Başka başka bir duygu sol yanımızda."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Kapadık sonra kapağını,"
+    },
+    {
+     "t": "Kitap sustu, biz konuştuk."
+    },
+    {
+     "t": "Bir hikâyeden iki kişi girip"
+    },
+    {
+     "t": "Dört kişi çıktık dışarı."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Aynı kitabı okuyan iki kişi."
+    ],
+    [
+     "Tema",
+     "Okumanın zenginleştirici etkisi."
+    ],
+    [
+     "Örtük ileti",
+     "Okuma insanı değiştirir ve çoğaltır; “Dört kişi çıktık” sözü eski ve yeni hâlimizi anlatır."
+    ],
+    [
+     "Metinler arası ilişki",
+     "“Kitabın Kenarına Yazmak” denemesiyle aynı düşünceyi paylaşır: Anlamı okur tamamlar."
+    ]
+   ],
+   "siir": true
+  },
+  {
+   "tur": "dinleme",
+   "ad": "Kâğıdın Yolculuğu",
+   "cins": "Belgesel",
+   "c": [
+    {
+     "k": "Anlatıcı",
+     "t": "Elinizdeki kitabın sayfası, iki bin yıla yaklaşan bir yolculuğun sonunda size ulaştı."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Bugünkü anlamda kâğıdın yapımı, 105 yılında Çin sarayında görevli Cai Lun'un adıyla anılır. Ağaç kabuğu, eski kumaş ve balık ağları dövülüp hamur yapılır, ince tabakalar hâlinde kurutulurdu."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Sekizinci yüzyılda kâğıt yapımı Semerkant'a ulaştı. Şehir kısa sürede kâğıdıyla ün kazandı. Bu bilgi oradan Bağdat'a, Kahire'ye, sonra Endülüs üzerinden Avrupa'ya geçti."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Kâğıttan önce yazı; kile, papirüse ve hayvan derisinden yapılan parşömene yazılıyordu. Bunların kimi ağırdı, kimi pahalıydı. Kâğıt ise hafif ve ucuzdu. Böylece kitaplar çoğaldı, kütüphaneler büyüdü."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Bugün bir ekranda okuyor olsanız bile hâlâ “sayfa” diyoruz. Çünkü kâğıt yalnızca bir malzeme değil, düşüncenin yüzyıllardır konakladığı evdir."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Kâğıdın ortaya çıkışı ve dünyaya yayılışı."
+    ],
+    [
+     "Ana düşünce",
+     "Kâğıt, bilginin ucuza çoğalmasını sağlayarak kültürü değiştirmiştir."
+    ],
+    [
+     "Anlatım biçimi",
+     "Açıklama ağır basar; son cümlede edebî bir söyleyiş vardır."
+    ],
+    [
+     "Düşünceyi geliştirme",
+     "Sayısal verilerden yararlanma (105 yılı, sekizinci yüzyıl), karşılaştırma (kâğıt ile parşömen), örneklendirme."
+    ],
+    [
+     "Nesnel ve öznel",
+     "Tarihler ve yerler nesnel bilgidir. “Düşüncenin konakladığı ev” sözü öznel bir yorumdur."
+    ]
+   ]
+  }
+ ],
+ "esle": [
+  [
+   "Olay hikâyesi",
+   "Ömer Seyfettin"
+  ],
+  [
+   "Durum hikâyesi",
+   "Sait Faik Abasıyanık"
+  ],
+  [
+   "Deneme türünün kurucusu",
+   "Montaigne"
+  ],
+  [
+   "Belgesel",
+   "Araştırmaya dayalı öğretici tür"
+  ],
+  [
+   "Yalınlık",
+   "Süsten uzak anlatım"
+  ],
+  [
+   "Kurmaca",
+   "Hayal gücüyle yeniden kurulan gerçeklik"
+  ]
+ ],
+ "bosluk": [
+  {
+   "s": "Hikâyenin yapı unsurları olay, kişiler, mekân ve ___.",
+   "c": [
+    "zamandır",
+    "kafiyedir",
+    "dekordur"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Kesin yargıya varmadan düşünceleri anlatan türe ___ denir.",
+   "c": [
+    "deneme",
+    "belgesel",
+    "hikâye"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Hayattan bir kesiti anlatan hikâyeye ___ hikâyesi denir.",
+   "c": [
+    "durum",
+    "olay",
+    "halk"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Metnin takılmadan okunmasına ___ denir.",
+   "c": [
+    "akıcılık",
+    "özgünlük",
+    "tanımlama"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Belgeselde “105 yılı” gibi bilgilerin kullanılması ___ yararlanmadır.",
+   "c": [
+    "sayısal verilerden",
+    "benzetmeden",
+    "tanıktan"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Eser, yazar ile ___ arasında bir etkileşim kurar.",
+   "c": [
+    "okur",
+    "dekor",
+    "suflör"
+   ],
+   "d": 0
+  }
+ ],
+ "dogruYanlis": [
+  {
+   "s": "Deneme yazarı düşüncesini kanıtlamak zorundadır.",
+   "d": false,
+   "a": "Denemede kanıtlama amacı yoktur; yazar içten bir dille düşüncesini paylaşır."
+  },
+  {
+   "s": "Aynı metin farklı okurlarda farklı etki bırakabilir.",
+   "d": true,
+   "a": "Okur metni kendi yaşantısıyla anlamlandırır."
+  },
+  {
+   "s": "Durum hikâyesinde merak unsuru her zaman öndedir.",
+   "d": false,
+   "a": "Merak unsuru olay hikâyesinde öndedir."
+  },
+  {
+   "s": "“Çantadaki Şemsiye”de Zehra şemsiyeyi yaşlı kadına geri verir.",
+   "d": false,
+   "a": "Şemsiyeyi durakta ıslanan bir çocuğa verir."
+  },
+  {
+   "s": "Belgeselde öznel cümlelere hiç rastlanmaz.",
+   "d": false,
+   "a": "Bilgi ağır basar ama yorum içeren cümleler de bulunabilir."
+  },
+  {
+   "s": "“Yanılıyor da olabilirim.” sözü deneme türünün üslubuna uygundur.",
+   "d": true,
+   "a": "Kesin yargıdan kaçınma denemenin özelliğidir."
+  }
+ ],
+ "test": [
+  {
+   "s": "Aşağıdakilerden hangisi olay hikâyesinin özelliğidir?",
+   "c": [
+    "Olayların serim, düğüm ve çözüm düzeniyle ilerlemesi",
+    "Kanıtlama amacı taşıması",
+    "Yalnızca konuşmalardan oluşması",
+    "Bilimsel veriler içermesi",
+    "Yazarın kendi yaşamını anlatması"
+   ],
+   "d": 0,
+   "a": "Olay hikâyesi merak uyandıran bir düğüme bağlanır ve çözülür."
+  },
+  {
+   "s": "“Çantadaki Şemsiye” hikâyesinin ana düşüncesi hangisidir?",
+   "c": [
+    "İyilik karşılık beklenmeden aktarıldıkça çoğalır.",
+    "Yağmurda dışarı çıkılmamalıdır.",
+    "Eşyalarımıza sahip çıkmalıyız.",
+    "Yabancılarla konuşulmamalıdır.",
+    "Otobüsler zamanında gelmelidir."
+   ],
+   "d": 0,
+   "a": "“Geri verme. Bir gün ıslanan birini görürsün.” sözü bu düşünceyi taşır."
+  },
+  {
+   "s": "Hikâyede Zehra'nın duraksaması hangi yapı unsurunu güçlendirir?",
+   "c": [
+    "Çatışmayı",
+    "Mekânı",
+    "Zamanı",
+    "Dekoru",
+    "Kafiyeyi"
+   ],
+   "d": 0,
+   "a": "Şemsiyeyi vermek ile alıkoymak arasında yaşanan iç çatışmadır."
+  },
+  {
+   "s": "“Demek ki değişen bendim.” cümlesiyle denemenin yazarı ne anlatmak ister?",
+   "c": [
+    "Okurun zamanla farklılaştığını ve metni yeniden anlamlandırdığını",
+    "Romanın yeni baskısının yapıldığını",
+    "Kitabı yanlış anladığını",
+    "Artık roman okumadığını",
+    "Notlarını sildiğini"
+   ],
+   "d": 0,
+   "a": "Kitap aynı kalmış, okurun tepkisi değişmiştir."
+  },
+  {
+   "s": "“Kitabın Kenarına Yazmak” metninde kitabın aynaya benzetilmesi hangi düşünceyi geliştirme yoludur?",
+   "c": [
+    "Benzetme",
+    "Tanık gösterme",
+    "Sayısal verilerden yararlanma",
+    "Tanımlama",
+    "Soru sorma"
+   ],
+   "d": 0,
+   "a": "Kitap ile ayna arasında ortak özellik kurulmuştur."
+  },
+  {
+   "s": "“Kâğıdın Yolculuğu” metnine göre kâğıdın yayılmasının en önemli sonucu hangisidir?",
+   "c": [
+    "Kitapların çoğalması ve kütüphanelerin büyümesi",
+    "Parşömenin ucuzlaması",
+    "Balıkçılığın gelişmesi",
+    "Yazının unutulması",
+    "Çin'in ticareti bırakması"
+   ],
+   "d": 0,
+   "a": "Hafif ve ucuz olması kitap üretimini kolaylaştırmıştır."
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisi özneldir?",
+   "c": [
+    "Kâğıt, insanlığın en zarif buluşudur.",
+    "Kâğıt yapımı Semerkant'a sekizinci yüzyılda ulaştı.",
+    "Parşömen hayvan derisinden yapılırdı.",
+    "Papirüs bir bitkidir.",
+    "Kil tabletlere yazı yazılmıştır."
+   ],
+   "d": 0,
+   "a": "“En zarif” sözü kişiden kişiye değişen bir değerlendirmedir."
+  },
+  {
+   "s": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+   "c": [
+    "Memduh Şevket Esendal – durum hikâyesi",
+    "Ömer Seyfettin – durum hikâyesi",
+    "Montaigne – belgesel",
+    "Nurullah Ataç – tiyatro",
+    "Sait Faik Abasıyanık – destan"
+   ],
+   "d": 0,
+   "a": "Esendal, Türk edebiyatında durum hikâyesinin öncülerindendir."
+  }
+ ],
+ "acik": [
+  {
+   "s": "“Bir hikâyeden iki kişi girip / Dört kişi çıktık dışarı.” dizelerini açıklayın.",
+   "o": "Okuma, kişiye yeni bir bakış kazandırır. Kitaba giren iki kişi, okuduktan sonra hem eski hem yeni hâlleriyle çıkar. Böylece “iki kişi” anlam bakımından çoğalır. Düşünce, okuduğunuz bir kitabın sizde yarattığı değişimle örneklenebilir.",
+   "z": [
+    "Dizelerin mecaz anlamını açıkladım.",
+    "Kendi okuma deneyimimden örnek verdim.",
+    "Tema ile bağlantı kurdum."
+   ]
+  },
+  {
+   "s": "“Çantadaki Şemsiye” hikâyesini olay ve durum hikâyesi özellikleri bakımından değerlendirin.",
+   "o": "Olay hikâyesine yakındır: karşılaşma, merak (kadın bulunacak mı?), karar ve çözüm vardır. Bununla birlikte küçük bir anı ve duyguyu öne çıkarması durum hikâyesini andırır. Görüş, metinden örneklerle desteklenir.",
+   "z": [
+    "İki türün özelliklerini belirttim.",
+    "Metinden örnek gösterdim.",
+    "Kendi sonucumu yazdım."
+   ]
+  },
+  {
+   "s": "Konuşma: “Kâğıdın Yolculuğu” belgeselini dinledikten sonra “Kâğıt kitap mı, dijital kitap mı?” konusunda görüşünüzü iki dakikada anlatın.",
+   "o": "Önce görüş tek cümleyle söylenir. Sonra en az iki gerekçe verilir ve biri belgeselden bir bilgiyle desteklenir. Karşı görüşe de saygılı bir dille yer verilir. Sonuç cümlesiyle bitirilir.",
+   "z": [
+    "Görüşümü açıkça söyledim.",
+    "En az iki gerekçe sundum.",
+    "Belgeselden bir bilgi kullandım.",
+    "Karşı görüşe saygılı davrandım."
+   ]
+  },
+  {
+   "s": "Yazma: “Çantadaki Şemsiye” hikâyesinin son bölümünü çocuğun gözünden yeniden yazın.",
+   "o": "Anlatıcı artık çocuktur (“Durakta bekliyordum…”). Olay aynı kalır ama çocuk şemsiyenin geçmişini bilmez; şaşkınlığı ve merakı anlatılır. En az bir betimleme ve bir diyalog kullanılır.",
+   "z": [
+    "Anlatıcıyı değiştirdim.",
+    "Olay hikâyeyle tutarlı.",
+    "Betimleme ve diyalog kullandım.",
+    "Yazım ve noktalamayı kontrol ettim."
+   ]
+  }
+ ]
+}

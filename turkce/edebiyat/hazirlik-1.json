@@ -1,0 +1,599 @@
+{
+ "konu": [
+  {
+   "b": "Sanat ve edebiyat",
+   "i": [
+    {
+     "p": "Sanat; insanın duygu, düşünce ve hayallerini etkileyici ve güzel bir biçimde dışa vurmasıdır. Ressam bunu renkle, müzisyen sesle, heykeltıraş taşla yapar. Edebiyatın malzemesi ise dildir. Hepimizin her gün kullandığı kelimeler, edebiyatçının elinde yeni bir düzen ve yeni bir anlam kazanır."
+    },
+    {
+     "p": "Bir eserin sanat eseri sayılması için özgün olması, estetik bir zevk uyandırması ve kişisel bir bakış taşıması beklenir. Bir kullanma kılavuzu bilgi verir ama bizde estetik bir etki bırakmak için yazılmaz. Aynı nesneyi anlatan bir şiir ise o nesneye ilk kez bakıyormuşuz gibi hissettirebilir."
+    },
+    {
+     "tablo": [
+      [
+       "Sanat dalı",
+       "Malzemesi",
+       "Örnek ürün"
+      ],
+      [
+       "Resim",
+       "Renk, çizgi",
+       "Tablo"
+      ],
+      [
+       "Müzik",
+       "Ses, ritim",
+       "Beste"
+      ],
+      [
+       "Heykel",
+       "Taş, metal, kil",
+       "Heykel"
+      ],
+      [
+       "Edebiyat",
+       "Dil",
+       "Şiir, hikâye, roman"
+      ],
+      [
+       "Tiyatro, sinema",
+       "Söz, hareket, görüntü",
+       "Oyun, film"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Edebiyatın diğer bilimlerle ilişkisi",
+   "i": [
+    {
+     "p": "Edebiyat insanı anlattığı için insanla ilgilenen bütün alanlardan beslenir. Bir roman kahramanının korkularını anlamak için psikolojiden, anlatılan toplumu kavramak için sosyolojiden, eserin geçtiği dönemi tanımak için tarihten yararlanırız."
+    },
+    {
+     "liste": [
+      "Psikoloji: Kişilerin duygu ve davranışlarını açıklamaya yardım eder.",
+      "Sosyoloji: Eserdeki aileyi, mahalleyi, toplumsal ilişkileri anlamamızı sağlar.",
+      "Tarih: Eserin yazıldığı ve anlattığı dönemi aydınlatır."
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Günlük dil ve edebî dil",
+   "i": [
+    {
+     "p": "Günlük dilde amaç anlaşmaktır; söz kısa ve doğrudandır. Edebî dilde ise sözün nasıl söylendiği de en az ne söylendiği kadar önemlidir. Kelimeler mecaz anlam kazanır, çağrışım uyandırır, ahenk oluşturur."
+    },
+    {
+     "tablo": [
+      [
+       "Özellik",
+       "Günlük dil",
+       "Edebî dil"
+      ],
+      [
+       "Amaç",
+       "İletişim kurmak, bilgi vermek",
+       "Estetik etki uyandırmak"
+      ],
+      [
+       "Anlam",
+       "Çoğunlukla gerçek anlam",
+       "Mecaz, imge ve çağrışım zengin"
+      ],
+      [
+       "Örnek",
+       "Akşam oldu.",
+       "Akşam, şehrin omzuna gri bir şal bıraktı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Şiir, anı ve söyleşi",
+   "i": [
+    {
+     "p": "Şiirde konuşan sese söyleyici denir. Söyleyici şairin kendisi olmayabilir; bir ağaç, bir çocuk ya da bir şehir de konuşabilir. Şiirin konusu üzerinde söz söylenen şeydir, teması ise şiire hâkim olan duygudur. Ses tekrarları, kafiye ve ritim şiirde ahengi kurar."
+    },
+    {
+     "p": "Anı (hatıra), kişinin yaşadığı ya da tanık olduğu olayları sonradan anlattığı yazıdır. Yaşanmış olana dayanır ama anlatan kişinin duygularını taşıdığı için öznellik içerir."
+    },
+    {
+     "p": "Söyleşi (sohbet), yazarın bir konudaki görüşlerini karşısında biri varmış gibi, samimi bir dille anlattığı türdür. Bir konuk ile soru-cevap biçiminde yapılan konuşmalara da söyleşi denir."
+    }
+   ]
+  },
+  {
+   "b": "Açık ileti ve örtük ileti",
+   "i": [
+    {
+     "p": "Metinde doğrudan söylenen düşünceye açık ileti, söylenmeyip sezdirilene örtük ileti denir. “Dedem her sabah iki bardak çay koyar, birini karşısındaki boş sandalyenin önüne bırakırdı.” cümlesinde açık ileti dedenin iki bardak çay koymasıdır. Örtük ileti ise kaybettiği birini özlemesidir."
+    }
+   ]
+  }
+ ],
+ "kavram": [
+  [
+   "Estetik",
+   "Güzelle ve güzelin insanda uyandırdığı etkiyle ilgili olan."
+  ],
+  [
+   "İmge",
+   "Duyularla algılananın zihinde yeniden ve özgün biçimde canlandırılması."
+  ],
+  [
+   "Mecaz",
+   "Bir sözün gerçek anlamı dışında kullanılması."
+  ],
+  [
+   "Çağrışım",
+   "Bir sözün akla başka duygu, düşünce ve görüntüler getirmesi."
+  ],
+  [
+   "Ahenk",
+   "Sözün kulağa uyumlu gelmesini sağlayan ses düzeni."
+  ],
+  [
+   "Simge",
+   "Bir düşünceyi veya duyguyu temsil eden somut varlık; güvercinin barışı temsil etmesi gibi."
+  ],
+  [
+   "Söyleyici",
+   "Şiirde konuşan ses."
+  ],
+  [
+   "Nesnellik",
+   "Kişisel duygu katmadan, kanıtlanabilir biçimde anlatma."
+  ],
+  [
+   "Öznellik",
+   "Kişisel duygu ve görüşe dayanarak anlatma."
+  ]
+ ],
+ "metin": [
+  {
+   "tur": "okuma",
+   "ad": "Defterin İlk Sayfası",
+   "cins": "Şiir",
+   "c": [
+    {
+     "t": "Bir kelime bıraktım beyaz sayfaya,"
+    },
+    {
+     "t": "Kanadı ıslak bir serçe gibi."
+    },
+    {
+     "t": "Üşüdü önce, sustu,"
+    },
+    {
+     "t": "Sonra ısındı elimin gölgesinde."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Bir kelime daha geldi yanına,"
+    },
+    {
+     "t": "Sonra bir başkası, bir başkası…"
+    },
+    {
+     "t": "Baktım, sayfa bir dal olmuş,"
+    },
+    {
+     "t": "Dal, sabaha uzanmış."
+    },
+    {
+     "t": ""
+    },
+    {
+     "t": "Şimdi kim açsa bu defteri"
+    },
+    {
+     "t": "Bir kanat sesi duyar;"
+    },
+    {
+     "t": "Ben sustum, onlar uçtu,"
+    },
+    {
+     "t": "Gök, bir satır daha geniş artık."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Şiir yazmak, kelimelerin sayfada bir araya gelmesi."
+    ],
+    [
+     "Tema",
+     "Yazmanın verdiği özgürlük ve sevinç."
+    ],
+    [
+     "Söyleyici",
+     "Defterine ilk kelimelerini yazan biri."
+    ],
+    [
+     "Açık ileti",
+     "Söyleyici beyaz sayfaya arka arkaya kelimeler yazmıştır."
+    ],
+    [
+     "Örtük ileti",
+     "Yazılan söz, yazanından bağımsızlaşır ve okuyanın dünyasını genişletir."
+    ],
+    [
+     "İmgeler",
+     "Kelimenin ıslak bir serçeye, sayfanın dala benzetilmesi; göğün “bir satır daha geniş” olması."
+    ],
+    [
+     "Ahenk",
+     "“Bir kelime”, “bir başkası” tekrarları ve kısa dizeler ritmi oluşturur; şiir serbest ölçüyle yazılmıştır."
+    ]
+   ],
+   "siir": true
+  },
+  {
+   "tur": "okuma",
+   "ad": "Ustanın Kalemi",
+   "cins": "Anı",
+   "c": [
+    {
+     "t": "İlkokul üçüncü sınıfa gidiyordum. Yaz tatilinde öğleden sonraları dedemin marangoz dükkânında otururdum. Dükkân talaş ve cila kokardı. Dedem az konuşurdu; onun yerine rendesi, testeresi konuşurdu."
+    },
+    {
+     "t": "Bir gün önüme kısa, ucu körelmiş bir marangoz kalemi koydu. “Bununla ne yaparsın?” diye sordu. “Yazı yazarım.” dedim. Gülümsedi. Kalemi aldı, tahtanın üzerine tek bir çizgi çekti. “Ben bununla kapı yaparım.” dedi. “Her kapı önce bir çizgidir.”"
+    },
+    {
+     "t": "O gün bu sözü pek anlamamıştım. Yıllar sonra ilk hikâyemi yazmak için boş sayfanın karşısına oturduğumda o çizgi aklıma geldi. Ben de bir çizgi çektim. Altına ilk cümlemi yazdım."
+    },
+    {
+     "t": "Kalem hâlâ masamda durur. Artık yazmıyor. Ama ne zaman başlamaktan korksam ona bakarım."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Yazarın dedesinden aldığı bir öğüdün hayatındaki yeri."
+    ],
+    [
+     "Ana düşünce",
+     "Büyük işler küçük bir başlangıçla olur; önemli olan ilk adımı atmaktır."
+    ],
+    [
+     "Anlatıcı",
+     "Olayı yaşayan kişi (birinci kişi: “gidiyordum”, “sordum”)."
+    ],
+    [
+     "Açık ileti",
+     "Dede, bir çizgiyle başlayarak kapı yaptığını söyler."
+    ],
+    [
+     "Örtük ileti",
+     "Yazmak da ustalık isteyen bir zanaattır; cesaretle başlamak gerekir."
+    ],
+    [
+     "Gerçeklik ve öznellik",
+     "Olay yaşanmış gibi aktarılır; anlatanın duygusu metne sinmiştir."
+    ],
+    [
+     "Mecaz",
+     "“Rendesi, testeresi konuşurdu.” sözüyle dedenin çok çalışıp az konuştuğu anlatılır."
+    ]
+   ]
+  },
+  {
+   "tur": "dinleme",
+   "ad": "Kelimelerle Resim Yapmak",
+   "cins": "Söyleşi",
+   "c": [
+    {
+     "k": "Sunucu",
+     "t": "Bugünkü konuğumuz genç bir şair. Hoş geldiniz. Şiire nasıl başladınız?"
+    },
+    {
+     "k": "Konuk",
+     "t": "Hoş bulduk. Aslında resim yapmak istiyordum ama elim hiç yatkın değildi. Çizemediğim şeyleri yazmaya başladım."
+    },
+    {
+     "k": "Sunucu",
+     "t": "Yani kelimelerle resim yaptınız, öyle mi?"
+    },
+    {
+     "k": "Konuk",
+     "t": "Evet, öyle diyebiliriz. Ressam mavi boyayı sürer, ben “deniz” derim. Herkes kendi denizini görür. Bence şiirin gücü burada."
+    },
+    {
+     "k": "Sunucu",
+     "t": "Peki ilham gelmesini bekler misiniz?"
+    },
+    {
+     "k": "Konuk",
+     "t": "Beklemem, çalışırım. Bir dizeyi bazen yirmi kez değiştiririm. Yalnızca duygu yetmez; emek de gerekir."
+    },
+    {
+     "k": "Sunucu",
+     "t": "Yazmak isteyen gençlere ne söylersiniz?"
+    },
+    {
+     "k": "Konuk",
+     "t": "Çok okusunlar ve çevrelerine dikkatle baksınlar. Bir de sildiklerine üzülmesinler. Silmek de yazmanın bir parçasıdır."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Şiir yazma süreci ve şiirin resimle ilişkisi."
+    ],
+    [
+     "Ana düşünce",
+     "Şiir, duygu kadar emek ve dikkat de isteyen bir sanattır."
+    ],
+    [
+     "Açık ileti",
+     "Şair ilham beklemediğini, bir dizeyi defalarca değiştirdiğini söyler."
+    ],
+    [
+     "Örtük ileti",
+     "Aynı kelime her okurda farklı bir görüntü uyandırır; okur da anlamın kurulmasına katılır."
+    ],
+    [
+     "Dil ve anlatım",
+     "Soru-cevap düzeni vardır. Dil samimi, cümleler kısadır."
+    ]
+   ]
+  }
+ ],
+ "esle": [
+  [
+   "Resim",
+   "Renk ve çizgi"
+  ],
+  [
+   "Müzik",
+   "Ses ve ritim"
+  ],
+  [
+   "Edebiyat",
+   "Dil"
+  ],
+  [
+   "Söyleyici",
+   "Şiirde konuşan ses"
+  ],
+  [
+   "Anı",
+   "Yaşanmış olayların sonradan anlatılması"
+  ],
+  [
+   "Mecaz",
+   "Sözün gerçek anlamı dışında kullanılması"
+  ]
+ ],
+ "bosluk": [
+  {
+   "s": "Edebiyatın malzemesi ___.",
+   "c": [
+    "dildir",
+    "renktir",
+    "sestir"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Metinde söylenmeyip sezdirilen düşünceye ___ ileti denir.",
+   "c": [
+    "örtük",
+    "açık",
+    "nesnel"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Şiire hâkim olan duyguya ___ denir.",
+   "c": [
+    "tema",
+    "dize",
+    "kafiye"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Güvercinin barışı temsil etmesi bir ___ örneğidir.",
+   "c": [
+    "simge",
+    "ahenk",
+    "anı"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Kişisel duygu katmadan anlatmaya ___ denir.",
+   "c": [
+    "nesnellik",
+    "öznellik",
+    "çağrışım"
+   ],
+   "d": 0
+  },
+  {
+   "s": "“Akşam, şehrin omzuna gri bir şal bıraktı.” cümlesi ___ dile örnektir.",
+   "c": [
+    "edebî",
+    "günlük",
+    "bilimsel"
+   ],
+   "d": 0
+  }
+ ],
+ "dogruYanlis": [
+  {
+   "s": "Şiirdeki söyleyici her zaman şairin kendisidir.",
+   "d": false,
+   "a": "Söyleyici bir ağaç, bir çocuk ya da hayalî biri de olabilir."
+  },
+  {
+   "s": "Anı türü yaşanmış olaylara dayanır.",
+   "d": true,
+   "a": "Anıda kişi yaşadıklarını veya tanık olduklarını sonradan anlatır."
+  },
+  {
+   "s": "Günlük dilin temel amacı estetik etki uyandırmaktır.",
+   "d": false,
+   "a": "Günlük dilde temel amaç iletişim kurmaktır."
+  },
+  {
+   "s": "Edebiyat; psikoloji, sosyoloji ve tarihten yararlanır.",
+   "d": true,
+   "a": "İnsanı ve toplumu anlattığı için bu alanlarla ilişkilidir."
+  },
+  {
+   "s": "“Defterin İlk Sayfası” şiirinde kelime bir serçeye benzetilmiştir.",
+   "d": true,
+   "a": "“Kanadı ıslak bir serçe gibi” dizesinde bu benzetme yapılır."
+  },
+  {
+   "s": "“Ustanın Kalemi” metninde olayı dışarıdan biri anlatır.",
+   "d": false,
+   "a": "Olayı yaşayan kişi birinci ağızdan anlatır."
+  }
+ ],
+ "test": [
+  {
+   "s": "Edebiyatı diğer güzel sanatlardan ayıran temel özellik hangisidir?",
+   "c": [
+    "Malzemesinin dil olması",
+    "Duyguları anlatması",
+    "Estetik zevk vermesi",
+    "Özgün olması",
+    "Yaratıcılık istemesi"
+   ],
+   "d": 0,
+   "a": "Diğer özellikler bütün sanatlarda ortaktır; dili malzeme olarak kullanmak edebiyata özgüdür."
+  },
+  {
+   "s": "Aşağıdaki cümlelerden hangisi edebî dile örnektir?",
+   "c": [
+    "Rüzgâr, sokağın eski şarkısını mırıldanıyordu.",
+    "Toplantı saat onda başlayacak.",
+    "Su yüz derecede kaynar.",
+    "Otobüs iki durak sonra bozuldu.",
+    "Kütüphane pazar günleri kapalıdır."
+   ],
+   "d": 0,
+   "a": "Rüzgâra insana ait bir özellik verilmiş, söz mecazlı kullanılmıştır."
+  },
+  {
+   "s": "“Yıllardır kullanmadığı oltayı her bahar yine de temizlerdi.” cümlesinin örtük iletisi hangisidir?",
+   "c": [
+    "Balığa çıktığı günleri özlemektedir.",
+    "Oltası çok kirlidir.",
+    "Balık yemeyi sevmez.",
+    "Bahar temizliği yapmaktadır.",
+    "Yeni bir olta alacaktır."
+   ],
+   "d": 0,
+   "a": "Kullanmadığı hâlde özenle bakması, eski günlere duyduğu özlemi sezdirir."
+  },
+  {
+   "s": "“Ustanın Kalemi” metninin ana düşüncesi hangisidir?",
+   "c": [
+    "Büyük işler küçük bir başlangıçla olur.",
+    "Marangozluk zor bir meslektir.",
+    "Kalemler saklanmalıdır.",
+    "Yaz tatilleri çalışarak geçmelidir.",
+    "Az konuşan insanlar mutsuzdur."
+   ],
+   "d": 0,
+   "a": "“Her kapı önce bir çizgidir.” sözü ilk adımın değerini anlatır."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi nesnel bir cümledir?",
+   "c": [
+    "Eser 124 sayfadan oluşuyor.",
+    "Eserin dili çok akıcı.",
+    "Kapağı insanı büyülüyor.",
+    "Yazarın en güzel kitabı bu.",
+    "Son bölüm biraz sıkıcı."
+   ],
+   "d": 0,
+   "a": "Sayfa sayısı kişiden kişiye değişmez, kanıtlanabilir."
+  },
+  {
+   "s": "“Kelimelerle Resim Yapmak” söyleşisinde şair, şiirin gücünü neye bağlar?",
+   "c": [
+    "Herkesin aynı kelimede kendi görüntüsünü bulmasına",
+    "Çok uzun yazılmasına",
+    "Resimden daha kolay olmasına",
+    "İlhamın beklenmesine",
+    "Dizelerin hiç değiştirilmemesine"
+   ],
+   "d": 0,
+   "a": "“Ressam mavi boyayı sürer, ben ‘deniz’ derim. Herkes kendi denizini görür.” sözü bunu anlatır."
+  },
+  {
+   "s": "Bir şiirde “bir kelime” sözünün tekrar edilmesi en çok neyi sağlar?",
+   "c": [
+    "Ahengi",
+    "Nesnelliği",
+    "Olay örgüsünü",
+    "Kaynak göstermeyi",
+    "Kronolojiyi"
+   ],
+   "d": 0,
+   "a": "Söz tekrarı ritim ve ses uyumu, yani ahenk oluşturur."
+  },
+  {
+   "s": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+   "c": [
+    "Heykel – ses",
+    "Resim – renk",
+    "Müzik – ritim",
+    "Edebiyat – dil",
+    "Sinema – görüntü"
+   ],
+   "d": 0,
+   "a": "Heykelin malzemesi ses değil; taş, metal ve kil gibi maddelerdir."
+  }
+ ],
+ "acik": [
+  {
+   "s": "“Defterin İlk Sayfası” şiirinde kelimelerin kuşa benzetilmesi size ne düşündürüyor?",
+   "o": "Benzetmenin iki yönü bulunur: kelime ile kuşun ortak özellikleri (küçük olmaları, bir araya gelmeleri, uçup gitmeleri). Ardından bu benzetmenin uyandırdığı duygu (özgürlük, sevinç) şiirden bir dizeyle desteklenir.",
+   "z": [
+    "Şiirden en az bir dizeyi örnek verdim.",
+    "Benzetmenin nedenini açıkladım.",
+    "Kendi yorumumu ekledim."
+   ]
+  },
+  {
+   "s": "Aynı olayı önce günlük dille, sonra edebî dille birer cümleyle anlatın. İki cümle arasındaki farkı açıklayın.",
+   "o": "Örnek: “Yağmur yağdı.” / “Gökyüzü, bütün gün içinde tuttuğunu akşama anlattı.” İkinci cümlede kişileştirme ve çağrışım vardır; amaç bilgi vermek değil, etki uyandırmaktır.",
+   "z": [
+    "İki cümle aynı olayı anlatıyor.",
+    "Edebî cümlemde mecaz ya da imge var.",
+    "Farkı amaç ve anlam yönünden açıkladım."
+   ]
+  },
+  {
+   "s": "Konuşma: Sizin için özel bir fotoğraf seçin ve o fotoğrafın anısını iki dakikada anlatın.",
+   "o": "Önce fotoğrafın nerede, ne zaman çekildiği söylenir. Sonra yaşanan olay sırasıyla anlatılır. En sonda bu anın neden önemli olduğu belirtilir.",
+   "z": [
+    "Yer, zaman ve kişileri belirttim.",
+    "Olayı sırasıyla anlattım.",
+    "Duygumu ifade ettim.",
+    "Süreye uydum."
+   ]
+  },
+  {
+   "s": "Yazma: “Kelimelerle Resim Yapmak” söyleşisine üç yeni soru ekleyin ve bu soruları konuk şairin ağzından cevaplayın.",
+   "o": "Sorular söyleşinin konusuyla ilgili olmalı (okuma alışkanlığı, sevilen şairler, ilk şiir gibi). Cevaplar şairin metindeki görüşleriyle çelişmemeli; samimi ve kısa cümleler kullanılmalıdır.",
+   "z": [
+    "Sorularım metnin bağlamına uygun.",
+    "Cevaplar konuğun görüşleriyle tutarlı.",
+    "Yazım ve noktalamaya dikkat ettim."
+   ]
+  }
+ ]
+}

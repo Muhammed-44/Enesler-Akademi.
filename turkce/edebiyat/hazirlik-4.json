@@ -1,0 +1,586 @@
+{
+ "konu": [
+  {
+   "b": "Sözün ebrusu",
+   "i": [
+    {
+     "p": "Ebru sanatında renkler suyun üzerinde birbirine karışmadan yan yana durur ve yepyeni bir desen oluşturur. Edebî metinde de kelimeler böyledir: Gerçek anlam, mecaz anlam, deyimler ve çağrışımlar bir arada yeni bir anlam kurar. Gerçek hayat, yazarın elinde kurmacaya dönüşür."
+    }
+   ]
+  },
+  {
+   "b": "Roman ve yapı unsurları",
+   "i": [
+    {
+     "p": "Roman; yaşanmış ya da yaşanabilir olayların geniş bir zaman, mekân ve kişi kadrosu içinde ayrıntılı biçimde anlatıldığı türdür. Hikâyeye göre daha uzundur; kişiler daha derin işlenir ve ana olayın yanında yan olaylar bulunur."
+    },
+    {
+     "tablo": [
+      [
+       "Ölçüt",
+       "Hikâye",
+       "Roman"
+      ],
+      [
+       "Uzunluk",
+       "Kısa",
+       "Uzun"
+      ],
+      [
+       "Olay",
+       "Çoğunlukla tek olay",
+       "Ana olay ve yan olaylar"
+      ],
+      [
+       "Kişi",
+       "Az sayıda, kısa tanıtım",
+       "Geniş kadro, ayrıntılı tanıtım"
+      ],
+      [
+       "Mekân ve zaman",
+       "Sınırlı",
+       "Geniş"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Anlatıcı ve bakış açısı",
+   "i": [
+    {
+     "liste": [
+      "Kahraman anlatıcı: Olayı yaşayan kişi anlatır: “Kapıyı açtım.”",
+      "Gözlemci anlatıcı: Kamera gibi yalnız gördüğünü anlatır: “Kapıyı açtı.”",
+      "Hâkim (ilahi) anlatıcı: Kişilerin aklından geçeni, geçmişi ve geleceği bilir: “Kapıyı açarken pişman olacağını biliyordu.”"
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Anlatım teknikleri",
+   "i": [
+    {
+     "liste": [
+      "Anlatma: Olayı anlatıcının aktarması.",
+      "Diyalog: Kişilerin karşılıklı konuşturulması.",
+      "Geriye dönüş: Olayın akışını kesip geçmişe gitmek.",
+      "Özetleme: Uzun bir zamanı birkaç cümleyle geçmek."
+     ]
+    }
+   ]
+  },
+  {
+   "b": "Fıkra (köşe yazısı)",
+   "i": [
+    {
+     "p": "Gazete ve dergilerde güncel bir konuyu kişisel görüşle, kısa ve etkili biçimde ele alan yazıya fıkra ya da köşe yazısı denir. Yazar düşüncesini kanıtlamaya girişmez; okuru düşündürmek ister. Güldürü amaçlı anlatılan fıkra ile karıştırılmamalıdır."
+    }
+   ]
+  },
+  {
+   "b": "Mektup",
+   "i": [
+    {
+     "p": "Mektup, birinden uzakta olan birine duygu, düşünce ve haberleri iletmek için yazılan metindir. Tarih ve yer, hitap, giriş, gelişme, sonuç ve imza bölümlerinden oluşur."
+    },
+    {
+     "tablo": [
+      [
+       "Mektup türü",
+       "Kime yazılır?",
+       "Dili"
+      ],
+      [
+       "Özel mektup",
+       "Aile, arkadaş",
+       "Samimi"
+      ],
+      [
+       "Edebî mektup",
+       "Sanatçılar arasında veya okura",
+       "Sanatlı, düşündürücü"
+      ],
+      [
+       "Resmî mektup",
+       "Kurumlar",
+       "Resmî, kısa"
+      ],
+      [
+       "İş mektubu",
+       "İş yerleri",
+       "Açık, resmî"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "kavram": [
+  [
+   "Olay örgüsü",
+   "Olayların neden-sonuç ilişkisiyle sıralanışı."
+  ],
+  [
+   "Anlatıcı",
+   "Metinde olayı aktaran ses."
+  ],
+  [
+   "Geriye dönüş",
+   "Anlatımın akışını kesip geçmişteki bir olaya gitme."
+  ],
+  [
+   "Özetleme",
+   "Uzun bir süreyi birkaç cümleyle anlatma."
+  ],
+  [
+   "Diyalog",
+   "Kişilerin karşılıklı konuşması."
+  ],
+  [
+   "Edebî metin",
+   "Estetik etki uyandırmak için yazılan metin."
+  ],
+  [
+   "Öğretici metin",
+   "Bilgi vermek, açıklamak veya düşündürmek için yazılan metin."
+  ],
+  [
+   "Hitap",
+   "Mektupta seslenme sözü: “Sevgili Ada,”"
+  ]
+ ],
+ "metin": [
+  {
+   "tur": "okuma",
+   "ad": "Saatçinin Çırağı – Birinci Bölüm",
+   "cins": "Roman bölümü",
+   "c": [
+    {
+     "t": "Kerem, dükkânın önünde üç kez durdu, üç kez vazgeçti. Dördüncüde kapıyı itti."
+    },
+    {
+     "t": "İçeride yüzlerce saat vardı ve hiçbiri aynı zamanı göstermiyordu. Kimi öğleyi, kimi geceyi, kimi de çoktan geçmiş bir ikindiyi gösteriyordu. Tezgâhın arkasında, gözünde büyüteciyle ufak tefek bir adam oturuyordu."
+    },
+    {
+     "t": "— Hangisi doğru, diye sordu Kerem."
+    },
+    {
+     "t": "— Hepsi, dedi Usta İdris başını kaldırmadan. Her biri, sahibinin onu en son sevdiği saatte durmuş."
+    },
+    {
+     "t": "Kerem cebindeki saati avucunda sıktı. O saati babası, limandan ayrılacağı sabah vermişti. O sabahı bütün ayrıntılarıyla hatırlıyordu: ıslak iskele, martı sesleri, babasının paltosundaki tütün kokusu. “Ben dönene kadar buna sen bak.” demişti babası. Kerem o gün dokuz yaşındaydı."
+    },
+    {
+     "t": "Aradan altı yıl geçti. Altı kış, altı yaz… Saat ikinci kışın sonunda durdu. Kerem kimseye söylemedi."
+    },
+    {
+     "t": "— Tamir edilir mi, dedi şimdi, saati tezgâha bırakarak."
+    },
+    {
+     "t": "Usta İdris saati aldı, kapağını açtı, uzun uzun baktı. Sonra büyütecini çıkarıp ilk kez çocuğun yüzüne baktı."
+    },
+    {
+     "t": "— Edilir, dedi. Ama ben etmem. Sen edersin. Yarın sabah yedide gel."
+    },
+    {
+     "t": "Kerem dışarı çıktığında yağmur dinmişti. Altı yıldır ilk kez, bir sabahı bekleyecek nedeni vardı."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Babasından kalan saati tamir ettirmek isteyen Kerem'in bir ustayla tanışması."
+    ],
+    [
+     "Tema",
+     "Özlem ve umut."
+    ],
+    [
+     "Kişiler",
+     "Kerem: on beş yaşında, içine kapanık, babasını özlüyor. Usta İdris: bilge, az konuşan, öğreten bir usta."
+    ],
+    [
+     "Mekân",
+     "Yüzlerce saatin bulunduğu dükkân; anılarda ise liman."
+    ],
+    [
+     "Anlatıcı",
+     "Hâkim anlatıcı: Kerem'in hatırladıklarını ve hissettiklerini bilir."
+    ],
+    [
+     "Teknikler",
+     "Diyalog (Kerem ile usta), geriye dönüş (limandaki sabah), özetleme (“Aradan altı yıl geçti. Altı kış, altı yaz…”)."
+    ],
+    [
+     "Örtük ileti",
+     "Durmuş saat, Kerem'in babasını beklerken duran hayatını simgeler. Saati kendisinin tamir edecek olması iyileşmenin emekle geleceğini sezdirir."
+    ]
+   ]
+  },
+  {
+   "tur": "okuma",
+   "ad": "Sıradaki Lütfen",
+   "cins": "Fıkra (köşe yazısı)",
+   "c": [
+    {
+     "t": "Geçen gün bankada numaramı aldım, önümde otuz iki kişi vardı. Neredeyse hepsi telefonuna bakıyordu. Bakmayan iki kişiydik: ben ve karşımda oturan yaşlı bir bey."
+    },
+    {
+     "t": "Göz göze geldik. “Eskiden sırada tanışırdık.” dedi. “Komşumu ekmek kuyruğunda tanıdım, kırk yıllık dostum oldu.”"
+    },
+    {
+     "t": "Düşündüm de haklı galiba. Beklemek eskiden ortak bir işti, şimdi herkes tek başına bekliyor. Teknoloji zamanımızı kısalttı; doğru. Ama kısalan zamanın içine ne koyduğumuzu soran yok."
+    },
+    {
+     "t": "Telefonu suçlayacak değilim, benim cebimde de var. Yalnızca şunu soruyorum: Yarın bir sırada başımızı kaldırsak kiminle göz göze gelirdik?"
+    },
+    {
+     "t": "Numaram yandı. Kalktım. Yaşlı bey el salladı. Adını sormayı unutmuşum."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Sıra beklerken insanların birbiriyle iletişim kurmaması."
+    ],
+    [
+     "Ana düşünce",
+     "Teknoloji kolaylık sağlasa da insanları birbirinden uzaklaştırabilir; başımızı kaldırıp birbirimizi görmeliyiz."
+    ],
+    [
+     "Türün özellikleri",
+     "Günlük hayattan alınan konu, kişisel görüş, kısa ve samimi anlatım, kanıtlama amacı taşımaması."
+    ],
+    [
+     "Düşünceyi geliştirme",
+     "Karşılaştırma (eskiden ve şimdi), örneklendirme (bankadaki sıra)."
+    ],
+    [
+     "Örtük ileti",
+     "“Adını sormayı unutmuşum.” cümlesiyle yazar eleştirdiği duruma kendisinin de düştüğünü sezdirir."
+    ],
+    [
+     "Dil ve anlatım",
+     "Konuşma havasında, yalın; okura soru yöneltir."
+    ]
+   ]
+  },
+  {
+   "tur": "dinleme",
+   "ad": "2073'teki Arkadaşıma",
+   "cins": "Mektup",
+   "c": [
+    {
+     "k": "Anlatıcı",
+     "t": "Ankara, 29 Ekim 2026."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Sevgili Ada,"
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Bu mektubu açtığında Cumhuriyet'imiz yüz elli yaşında olacak. Ben altmış yaşımı geçmiş olacağım. Belki bu satırları birlikte okur, el yazıma güleriz."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Bugün okulda tören vardı. Hani sen şiir okurken rüzgâr kâğıdını uçurmuştu da ezberden devam etmiştin… Bütün bahçe seni alkışladı. O an, insanın kendine güvenmesinin ne demek olduğunu anladım."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Sana birkaç sorum var. Kütüphaneler hâlâ sessiz mi? İnsanlar birbirine mektup yazıyor mu? Okulun arkasına diktiğimiz çınar ne kadar büyüdü?"
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Ben o gün için bir söz veriyorum: Öğrendiklerimi kendime saklamayacağım. Sen de bana, umudunu koruyacağına söz ver."
+    },
+    {
+     "k": "Anlatıcı",
+     "t": "Çınarın altında buluşmak üzere. Arkadaşın Mert."
+    }
+   ],
+   "tahlil": [
+    [
+     "Konu",
+     "Bir öğrencinin, 2073'te okunmak üzere arkadaşına yazdığı mektup."
+    ],
+    [
+     "Ana duygu",
+     "Dostluk, umut ve sorumluluk."
+    ],
+    [
+     "Bölümler",
+     "Yer ve tarih, hitap (“Sevgili Ada,”), giriş, gelişme (tören anısı, sorular), sonuç (söz), imza."
+    ],
+    [
+     "Teknik",
+     "Törenin anlatıldığı bölümde geriye dönüş vardır."
+    ],
+    [
+     "Açık ileti",
+     "Mert, öğrendiklerini paylaşacağına söz verir."
+    ],
+    [
+     "Örtük ileti",
+     "Çınar; dostluğun, Cumhuriyet'in ve emeğin büyümesini simgeler."
+    ],
+    [
+     "Dil ve anlatım",
+     "Samimi bir özel mektup dilidir; soru cümleleri yakınlık kurar."
+    ]
+   ]
+  }
+ ],
+ "esle": [
+  [
+   "Kahraman anlatıcı",
+   "“Kapıyı açtım.”"
+  ],
+  [
+   "Gözlemci anlatıcı",
+   "“Kapıyı açtı, içeri baktı.”"
+  ],
+  [
+   "Geriye dönüş",
+   "Akışı kesip geçmişe gitme"
+  ],
+  [
+   "Özetleme",
+   "“Aradan altı yıl geçti.”"
+  ],
+  [
+   "Hitap",
+   "“Sevgili Ada,”"
+  ],
+  [
+   "Köşe yazısı",
+   "Güncel konuda kişisel görüş yazısı"
+  ]
+ ],
+ "bosluk": [
+  {
+   "s": "Olayların neden-sonuç ilişkisiyle sıralanmasına olay ___ denir.",
+   "c": [
+    "örgüsü",
+    "dekoru",
+    "hitabı"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Kişilerin aklından geçenleri bilen anlatıcıya ___ anlatıcı denir.",
+   "c": [
+    "hâkim",
+    "gözlemci",
+    "kahraman"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Romanda ana olayın yanında ___ olaylar da bulunur.",
+   "c": [
+    "yan",
+    "nesnel",
+    "resmî"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Mektupta seslenme sözüne ___ denir.",
+   "c": [
+    "hitap",
+    "replik",
+    "dipnot"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Aileye ve arkadaşlara yazılan mektuba ___ mektup denir.",
+   "c": [
+    "özel",
+    "resmî",
+    "iş"
+   ],
+   "d": 0
+  },
+  {
+   "s": "Gazetede güncel konuları kişisel görüşle ele alan kısa yazıya ___ denir.",
+   "c": [
+    "köşe yazısı",
+    "roman",
+    "belgesel"
+   ],
+   "d": 0
+  }
+ ],
+ "dogruYanlis": [
+  {
+   "s": "Roman, hikâyeye göre daha geniş bir kişi kadrosuna sahiptir.",
+   "d": true,
+   "a": "Romanda kişiler, mekân ve zaman daha geniştir."
+  },
+  {
+   "s": "Gözlemci anlatıcı kişilerin içinden geçenleri bilir.",
+   "d": false,
+   "a": "Gözlemci anlatıcı yalnızca dışarıdan görüneni aktarır."
+  },
+  {
+   "s": "Köşe yazısında yazar görüşünü bilimsel olarak kanıtlamak zorundadır.",
+   "d": false,
+   "a": "Amaç kanıtlamak değil, düşündürmektir."
+  },
+  {
+   "s": "“Saatçinin Çırağı”nda limandaki sabahın anlatılması geriye dönüştür.",
+   "d": true,
+   "a": "Olay akışı kesilip altı yıl öncesine gidilir."
+  },
+  {
+   "s": "Mektupta tarih, hitap ve imza bölümleri bulunur.",
+   "d": true,
+   "a": "Bunlar mektubun temel bölümleridir."
+  },
+  {
+   "s": "Kerem saati Usta İdris'e bırakıp bir daha dönmeyecektir.",
+   "d": false,
+   "a": "Usta ondan ertesi sabah yedide gelmesini ister; saati Kerem tamir edecektir."
+  }
+ ],
+ "test": [
+  {
+   "s": "“Aradan altı yıl geçti. Altı kış, altı yaz…” cümlelerinde hangi anlatım tekniği kullanılmıştır?",
+   "c": [
+    "Özetleme",
+    "Diyalog",
+    "Monolog",
+    "Betimleme",
+    "Tanık gösterme"
+   ],
+   "d": 0,
+   "a": "Uzun bir süre birkaç kelimeyle geçilmiştir."
+  },
+  {
+   "s": "“Saatçinin Çırağı” bölümünde durmuş saat neyi simgeler?",
+   "c": [
+    "Kerem'in babasını beklerken duran hayatını",
+    "Ustanın tembelliğini",
+    "Dükkânın kapanacağını",
+    "Zamanın değersizliğini",
+    "Kerem'in okula geç kaldığını"
+   ],
+   "d": 0,
+   "a": "Saat, babasının emanetidir ve o gittikten sonra durmuştur."
+  },
+  {
+   "s": "Aşağıdaki cümlelerin hangisinde hâkim anlatıcı vardır?",
+   "c": [
+    "Gülümsedi ama içinden bu işin yürümeyeceğini geçiriyordu.",
+    "Kapıyı açtım, kimse yoktu.",
+    "Adam ceketini aldı, çıktı.",
+    "O gün okula yürüyerek gittim.",
+    "Çocuk sıraya oturdu, kitabını açtı."
+   ],
+   "d": 0,
+   "a": "Kişinin içinden geçeni yalnızca hâkim anlatıcı bilebilir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi köşe yazısının özelliklerinden değildir?",
+   "c": [
+    "Düşüncelerin bilimsel yöntemle kanıtlanması",
+    "Güncel bir konuyu ele alması",
+    "Kısa olması",
+    "Kişisel görüş içermesi",
+    "Samimi bir dille yazılabilmesi"
+   ],
+   "d": 0,
+   "a": "Bilimsel kanıtlama makalenin özelliğidir."
+  },
+  {
+   "s": "“Sıradaki Lütfen” yazısının son cümlesi (“Adını sormayı unutmuşum.”) neyi sezdirir?",
+   "c": [
+    "Yazarın da eleştirdiği ilgisizlikten payını aldığını",
+    "Yaşlı beyin yazarı tanıdığını",
+    "Bankanın çok kalabalık olduğunu",
+    "Yazarın işini bitiremediğini",
+    "Yazarın unutkan bir hasta olduğunu"
+   ],
+   "d": 0,
+   "a": "Yazar öz eleştiri yaparak düşüncesini güçlendirir."
+  },
+  {
+   "s": "Aşağıdakilerden hangisi mektubun bölümlerinden biri değildir?",
+   "c": [
+    "Perde",
+    "Tarih",
+    "Hitap",
+    "İmza",
+    "Sonuç"
+   ],
+   "d": 0,
+   "a": "Perde tiyatro terimidir."
+  },
+  {
+   "s": "“2073'teki Arkadaşıma” mektubunda çınar ağacının anılması en çok hangi duyguyu güçlendirir?",
+   "c": [
+    "Geleceğe duyulan umut ve bağlılık",
+    "Korku",
+    "Öfke",
+    "Pişmanlık",
+    "Yalnızlık"
+   ],
+   "d": 0,
+   "a": "Birlikte dikilen ağaç, büyüyen dostluğu ve geleceği temsil eder."
+  },
+  {
+   "s": "Roman ile hikâye karşılaştırıldığında hangisi söylenebilir?",
+   "c": [
+    "Romanda kişiler daha ayrıntılı işlenir.",
+    "Hikâyede yan olaylar daha çoktur.",
+    "Romanda mekân bulunmaz.",
+    "Hikâye yalnızca gerçek olayları anlatır.",
+    "Romanda diyalog kullanılmaz."
+   ],
+   "d": 0,
+   "a": "Roman uzun olduğu için kişi tanıtımına daha çok yer verir."
+  }
+ ],
+ "acik": [
+  {
+   "s": "Usta İdris saati neden kendisi tamir etmeyip Kerem'in tamir etmesini istiyor? Metinden hareketle açıklayın.",
+   "o": "Usta, saatin Kerem için ne anlama geldiğini anlamıştır. Tamiri Kerem'in yapması, onun beklemekten çıkıp harekete geçmesini sağlayacaktır. “Bir sabahı bekleyecek nedeni vardı.” cümlesi bu değişimin başladığını gösterir.",
+   "z": [
+    "Metinden bir cümleyi kanıt gösterdim.",
+    "Ustanın amacını açıkladım.",
+    "Kerem'deki değişimi belirttim."
+   ]
+  },
+  {
+   "s": "“Sıradaki Lütfen” yazısındaki görüşe katılıyor musunuz? Gerekçenizi yazın.",
+   "o": "Görüş açıkça belirtilir (katılıyorum / kısmen katılıyorum / katılmıyorum). En az iki gerekçe sunulur ve günlük hayattan bir örnek verilir. Karşı düşünceye de değinilir.",
+   "z": [
+    "Görüşümü açıkça söyledim.",
+    "İki gerekçe yazdım.",
+    "Günlük hayattan örnek verdim."
+   ]
+  },
+  {
+   "s": "Konuşma: Kerem'i ya da Usta İdris'i sınıfa iki dakikada tanıtın.",
+   "o": "Önce kişinin adı ve romandaki yeri söylenir. Sonra dış görünüşü ve kişiliği metinden ipuçlarıyla anlatılır. En sonda bu kişiyi neden etkileyici bulduğunuz belirtilir.",
+   "z": [
+    "Kişinin özelliklerini metne dayandırdım.",
+    "Davranışlarından kişiliğine ulaştım.",
+    "Kendi yorumumu ekledim."
+   ]
+  },
+  {
+   "s": "Yazma: Bir arkadaşınıza, Cumhuriyet'in 150. yılı olan 2073'te okunmak üzere bir mektup yazın.",
+   "o": "Yer ve tarih, hitap, giriş, gelişme, sonuç ve imza bölümleri bulunur. Bugünden bir anı, geleceğe dair en az iki soru ve bir dilek ya da söz yazılır. Dil samimi olmalıdır.",
+   "z": [
+    "Mektubun bütün bölümleri var.",
+    "Bugünden bir anıya yer verdim.",
+    "Geleceğe dair soru ve dilek yazdım.",
+    "Yazım ve noktalamaya uydum."
+   ]
+  }
+ ]
+}
