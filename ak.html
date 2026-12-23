@@ -2610,11 +2610,11 @@ var lastV=null;setInterval(function(){var x=document.querySelector('.trx[data-pr
 #sh .sc{scrollbar-width:none}#sh .sc::-webkit-scrollbar{display:none}
 #tx .w{cursor:pointer}
 #sh .ash{margin:8px 0 2px;color:var(--mu);line-height:1.7}#sh .ash .ar{font-size:1.45rem;color:var(--tx);vertical-align:-3px}
-</style><style id=ylnS>#sh .yln{display:flex;flex-direction:column;align-items:center;gap:2px;margin:2px auto 14px;padding:8px 20px 12px;width:fit-content;max-width:100%;border:1px solid var(--line,#8885);border-radius:14px}#sh .yln span{font-size:12.5px;opacity:.75}#sh .yln b.ar{font-size:32px;line-height:1.6;font-weight:400}</style><script id=wSoz>(function(){
+</style><script id=wSoz>(function(){
 /* asil anlam sozlugu (soz.json): metindeki her bicim -> asil hali, asil anlami, turu. Yuklenmezse eski look() calisir */
 let Z=null,YK=null;const H=/[\u064B-\u0652\u0670\u0640]/g,TM=/[،؟.!?,:؛«»"“”()…]/g;
 const sr=w=>w.replace(/[\u064B-\u0652]+/g,m=>[...m].sort((a,b)=>(a=='\u0651'?-1:b=='\u0651'?1:a<b?-1:1)).join(''));
-const yk=()=>YK||(YK=fetch('soz.json?v=95501fed').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{const f=new Map(),a=d.l.split('\n').map((x,i)=>{const q=x.split('|');q[3].split(' ').forEach(b=>b&&f.set(b,i));return[q[1],d.t[q[2]],q[0]]});Z={a,f,h:d.h}}).catch(()=>{YK=null}));
+const yk=()=>YK||(YK=fetch('soz.json?v=49c7660f').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{const f=new Map(),a=d.l.split('\n').map((x,i)=>{const q=x.split('|');q[3].split(' ').forEach(b=>b&&f.set(b,i));return[q[1],d.t[q[2]],q[0]]});Z={a,f,h:d.h}}).catch(()=>{YK=null}));
 const bul=w=>{if(!Z)return null;const t=w.replace(TM,'').replace(/ٱ/g,'ا').replace(/ـ/g,''),b=t.replace(H,'');let i=Z.h[sr(t)];if(i===undefined)i=Z.f.get(b);return i===undefined?null:Z.a[i]};
 const bk=x=>x[2].replace(H,'');
 const tw0=tWords;tWords=function(d){if(!Z)return tw0(d);const g=new Set(),r=[];d.L.forEach((l,i)=>l[1].split(/\s+/).forEach(w=>{const c=cl(w),x=c&&bul(w);if(!x||g.has(x[2]+x[0]))return;g.add(x[2]+x[0]);r.push({w:c,tr:x[0],tp:x[1],key:bk(x),i,b:x[2]})}));return r};
@@ -2623,7 +2623,7 @@ const sh0=sheet;sheet=function(w,i){const x=bul(w);if(!x){if(Z)return sh0(w,i);c
  const e=look(w),ow=x[1]=='özel ad'||/zamir|edat|bağlaç|soru/.test(x[1]);sh0(w,i);W.k=bk(x);W.g=[x[0],x[1],W.k];W.b=x[2];
  const s=$('#sh'),h=s.querySelector('h3');h.id='';h.className='';h.textContent=x[0];let t=s.querySelector('.tp');if(!t){t=document.createElement('span');t.className='tp';h.after(t)}t.textContent=x[1];
  const ay=x[2].replace(H,'')==w.replace(TM,'').replace(H,'');let m='';
- if(x[1]!='özel ad')h.insertAdjacentHTML('beforebegin','<div class=yln><span>Yalın hâli</span><b class=ar dir=rtl lang=ar>'+x[2]+'</b></div>');
+ if(!ay&&x[1]!='özel ad')m+='<div>Asıl hâli: <b class=ar dir=rtl lang=ar>'+x[2]+'</b></div>';
  const sz=v=>v.toLowerCase().split(/[ ,]+/).sort().join();if(e&&!ow&&!ay&&!sz(e[0]).split(',').every(v=>sz(x[0]).split(',').includes(v)))m+='<div>Bu metinde: '+e[0]+'</div>';
  if(m)t.insertAdjacentHTML('afterend','<div class=ash>'+m+'</div>');
  const b=s.querySelector('#ad');if(b)b.hidden=false};
