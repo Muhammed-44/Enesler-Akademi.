@@ -7783,7 +7783,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261223132755';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261223132944';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -8544,7 +8544,7 @@ var pad=function(n){return ('00'+n).slice(-3)};
 var name=function(n){return SR[n-1]?SR[n-1][1]:''};
 var trl=function(s){return s.toLocaleLowerCase('tr').replace(/[âàá]/g,'a').replace(/[îì]/g,'i').replace(/[ûù]/g,'u').replace(/[ôò]/g,'o').replace(/['’`\-\s.]/g,'')};
 var ST={};try{ST=JSON.parse(LS('ea_qr_set')||'{}')||{}}catch(e){}
-if(ST.meal==null)ST.meal=1;if(ST.wbw==null)ST.wbw=0;if(ST.tl==null)ST.tl=0;if(!ST.fs)ST.fs=1;if(!ST.ed||!EDS.some(function(e){return e[0]===ST.ed}))ST.ed='tr.diyanet';if(!ST.rc)ST.rc=RCT[0][0];if(!ST.mode)ST.mode='a';
+if(ST.meal==null)ST.meal=1;if(ST.wbw==null)ST.wbw=0;if(ST.tl==null)ST.tl=0;if(!ST.fs)ST.fs=1;if(!ST.ed||!EDS.some(function(e){return e[0]===ST.ed}))ST.ed='tr.diyanet';if(!ST.rc)ST.rc=RCT[0][0];if(!ST.mode)ST.mode='a';if(!ST.v2){ST.v2=1;ST.mode='a';LS('ea_qr_set',JSON.stringify(ST))}/* tum cihazlar bir kez telefondaki gibi ayet ayet gorunume gecer; sonraki secim hatirlanir */
 function saveST(){LS('ea_qr_set',JSON.stringify(ST))}
 var READ={};try{READ=JSON.parse(LS('ea_qr_read')||'{}')||{}}catch(e){}
 function readCount(){return Object.keys(READ).length}
