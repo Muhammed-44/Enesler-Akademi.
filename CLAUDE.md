@@ -289,4 +289,6 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - `window.OYD` (index.html, `#eaOyd`): oyunların ortak ders/seviye katmanı (Arapça, Kur'an, Türkçe, Edebiyat, İngilizce; `localStorage.enesler_oyun_ders`). Arapça `js/tabu.js` DKW'den, diğerleri `oyun/<ders>.json`'dan gelir. Kaynak metin `araclar/oyun/*.txt`; değişince `python3 araclar/oyun_veri.py` çalıştır, index.html'deki `.json?v=` değerini de değiştir. `js/tabu.js` değişince `?v=` özeti elle güncellenir.
 - Oyun görünümü tek yerde: `#eaOyCss` (body sonunda, eski oyun stillerini bilerek ezer). Sade: tema vurgusu + `--ink` tonları, renk cümbüşü yok.
 - Çeviri (ak.html): Google `dt=bd,at` ile numaralı/gizlenebilir anlamlar, Latin okunuş (zh, hi, bn, ru, ur; Arapça bilerek yok), küçük mikrofonlar. Çerçeve (`#akFrame`) ekrandan uzunsa `ea-ak-lock` kalkmalı ve çerçevenin `overscroll-behavior`u boş olmalı; yoksa telefonda sayfa kaymaz.
+- Kelime Düellosu: dersi davet eden seçer (`OYD.bar()`), soruları o kurar ve `ready` yayınıyla rakibe gönderir; SQL gerekmez. Paket gelmezse iki taraf da eski `qs(seed)` Arapça listesine döner.
+- Hafıza Kartları (`HZ`): 6/8/10 çift, rekor anahtarı `enesler_hafiza_best`+çift; `sigdir()` uzun yazıyı karta sığdırır.
 - `araclar/verse_ders/*.txt`: ENESLER VERSE için sınıf/dönem soruları (henüz oyuna bağlı değil).
