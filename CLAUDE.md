@@ -319,3 +319,8 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - `chat_got_push(ep)`: bildirim cihaza ulaşınca `sw.js` çağırır, "iletildi" yazılır; anon açıktır, yalnız kayıtlı bildirim adresiyle çalışır.
 - Grup ayarları `grp()`, sınıflar `gx-*`. `eaGrpSheet` dışarı dokununca kapatır; ayarlardan açılan pencereler (`#v3Rd`, `#eaTs`) hariç tutulmalı. Geri tuşu yığını `SUBS`/`K`.
 - `eaGizJs`: başkasının profili açıkken pencere odağı gidince siyah ekran. Telefonda ekran görüntüsünü web sayfası ya da TWA engelleyemez.
+- `v45.sql` tek dosyadır: v43 + v44 + v45 içinde (`v43_44_45_kurulum_tamam`).
+
+## "Sade" teması (anahtar `akademi`)
+- `data-tema=beyaz` + `html.tema-akd`: Açık Tema'nın bütün kurallarını kullanır, renkleri `<style id="eaAkd">` ezer. Bu blok üretilir: elle değiştirme, `araclar/tema_akademi.css` ya da Açık Tema kuralları değişince `python3 araclar/tema_akademi.py`.
+- Zemin fildişi #F6F1E6, kart #FFFCF5, lacivert #21407A; mat altın #B38B43 yalnız seri, rozet ve başarılarda. Panel ve logo alanı fildişi (kullanıcı lacivert kutuyu istemedi), lacivert yalnız yazı ve seçili satır.
