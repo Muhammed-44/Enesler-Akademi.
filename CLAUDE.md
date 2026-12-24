@@ -336,3 +336,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Seri: yalnız sunucudan (`eaStreakSrv`), son değer `ea_seri_<kullanıcı>`; tarayıcı sayacı kaldırıldı (yavaş ağda yanlış sayı gösteriyordu). `enesler_streak_*` bugüne aitse bir kez hesaba işlenir ve silinir. Görünüm `eaSeriCss`, kutlama `#eaSeriK`. Sade teması animasyonu `yildiz()` (ENG.akademi).
 - Seri alevi `seri-alev.webp`: `python3 araclar/seri_alev.py seri-alev.webp` ile üretilir (kendi çizimimiz, 3B ışıklandırma); değişince index.html içindeki `?1` sayısını artır.
 - Seri kutlama kartı (`#eaSeriK`) ve paneldeki seri düğmesi her temada o temanın kart/vurgu rengini kullanır; tek sabit renkli (kahverengi/altın) kart yapma, kullanıcı "arka plandan alakasız" dedi.
+- VERSE katılma ekranı: `.kt0/.kt1`, QR alanı `.qv` her cihazda KARE (en çok 340px / 46vh), geniş ekranda QR solda PIN sağda; durumlar `ac` (açılıyor) ve `on` (canlı), `#jx` kamerayı kapatır.
