@@ -1296,7 +1296,7 @@ rec.salt=rs(16);rec.ph=hp(pw,rec.salt);r[k]=rec;
  function yazim(t){return String(t).split(/(```[\s\S]*?```|`[^`\n]+`)/).map(function(x,i){if(i%2)return x;
   return x.replace(/[\uD83C-\uD83E][\uDC00-\uDFFF]|[\u2600-\u27BF]|[\uFE0F\u200D]/g,'')
    .replace(new RegExp('(^|[^A-Za-zÇĞİÖŞÜçğıöşüâîû])('+CINS+')(lar|ler)?[\'’]([a-zçğıöşü]{1,6})(?![A-Za-zÇĞİÖŞÜçğıöşüâîû])','g'),'$1$2$3$4')
-   .replace(/\b(Kur)[ '’]?(an)(?=[ '’.,;:!?)]|$)/g,'Kur’an').replace(/[ \t]+([,.;!?])(?=\s|$)/g,'$1').replace(/[ \t]{2,}/g,' ').replace(/[ \t]+(?=\n)/g,'')}).join('').trim()}
+   .replace(/\b(Kur)[ '’]?(an)(?=[ '’.,;:!?)*\n]|$)/g,'Kur’an').replace(/[ \t]+([,.;!?])(?=\s|$)/g,'$1').replace(/[ \t]{2,}/g,' ').replace(/[ \t]+(?=\n)/g,'')}).join('').trim()}
  function yarim(q){var w=String(q).trim().split(/\s+/),l=w[w.length-1];return w.length>1&&w.length<5&&/^[bcçdfgğhjklmnprsştvyz]$/i.test(l)&&/^(sana|bana|bir|ne|bu|şu|ben|sen|nasıl|nasil|soru|bunu|beni|seni)$/i.test(w[w.length-2])}
  function online(q){return chain(q,null,true,22000)}
  function fmt(t){var h=esc(t).replace(/```[\w+-]*\n([\s\S]*?)```/g,function(m,c){return '<pre style="white-space:pre-wrap;background:rgba(127,127,127,.15);padding:8px 10px;border-radius:8px;margin:6px 0;font-size:12.5px;direction:ltr;text-align:left">'+c.replace(/\n$/,'')+'</pre>'});
@@ -8077,7 +8077,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261224200052';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261224200150';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
