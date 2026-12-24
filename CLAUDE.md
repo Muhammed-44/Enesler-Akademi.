@@ -324,3 +324,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 ## "Sade" teması (anahtar `akademi`)
 - `data-tema=beyaz` + `html.tema-akd`: Açık Tema'nın bütün kurallarını kullanır, renkleri `<style id="eaAkd">` ezer. Bu blok üretilir: elle değiştirme, `araclar/tema_akademi.css` ya da Açık Tema kuralları değişince `python3 araclar/tema_akademi.py`.
 - Zemin fildişi #F6F1E6, kart #FFFCF5, lacivert #21407A; mat altın #B38B43 yalnız seri, rozet ve başarılarda. Panel ve logo alanı fildişi (kullanıcı lacivert kutuyu istemedi), lacivert yalnız yazı ve seçili satır.
+- Kullanıcının telefonu panodan yaklaşık 20000 karakterden sonrasını kesiyor: SQL dosyaları 12 000 karakteri geçmemeli. v45 bu yüzden `v45_1..5.sql` olarak kurulur.
