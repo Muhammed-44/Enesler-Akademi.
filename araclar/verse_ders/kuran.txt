@@ -325,3 +325,134 @@ k|Saf suresi|“Sıra” anlamına gelen sure
 k|Mücadele suresi|Eşi için Hz. Peygamber’e başvuran kadını anlatan sure
 k|Mümtehine suresi|“İmtihan edilen kadın” anlamına gelen sure
 k|Tahrim suresi|“Haram kılma” anlamına gelen sure
+#9.1
+g|“#” hangi harekenin sesidir?|“#” harekesi hangi sesi verir?|Sesleri harekelerle eşleştir.
+p|Harfi “e/a” okutma|Üstün
+p|Harfi “i/ı” okutma|Esre
+p|Harfi “ü/u” okutma|Ötre
+p|Harfi iki kez okutma|Şedde
+p|Harfi harekesiz okutma|Cezm
+#9.2
+g|“#” ne anlama gelir?|“#” anlamına gelen tecvit terimi hangisidir?|Tecvit terimlerini anlamlarıyla eşleştir.
+p|İzhar|Açıklamak
+p|İhfa|Gizlemek
+p|İdgam|Katmak
+p|İklab|Dönüştürmek
+p|Gunne|Genizden ses getirmek
+#10.1
+g|“#” suresinin adı ne anlama gelir?|Adı “#” anlamına gelen sure hangisidir?|Sureleri adlarının anlamlarıyla eşleştir.
+p|İhlas|Samimiyet, içtenlik
+p|Felak|Sabah aydınlığı
+p|Nas|İnsanlar
+p|Kevser|Çok hayır, bolluk
+p|Nasr|Yardım
+p|Kâfirun|İnkâr edenler
+p|Mesed|Bükülmüş ip
+#10.2
+g|“#” suresinin adı ne anlama gelir?|Adı “#” anlamına gelen sure hangisidir?|Sureleri adlarının anlamlarıyla eşleştir.
+p|Duha|Kuşluk vakti
+p|İnşirah|Genişlik, ferahlık
+p|Tin|İncir
+p|Alak|Aşılanmış yumurta, pıhtı
+p|Zilzal|Sarsıntı
+p|Âdiyat|Koşan atlar
+p|Asr|Zaman, çağ
+p|Şems|Güneş
+p|Leyl|Gece
+p|Fecr|Tan yeri
+p|Nebe|Haber
+#11.1
+g|“#” suresinin adı ne anlama gelir?|Adı “#” anlamına gelen sure hangisidir?|Sureleri adlarının anlamlarıyla eşleştir.
+p|Bakara|Sığır
+p|Nisa|Kadınlar
+p|Maide|Sofra
+p|En’am|Hayvanlar
+p|Ra’d|Gök gürültüsü
+p|Nahl|Bal arısı
+p|Neml|Karınca
+p|Ankebut|Örümcek
+g|“#” suresi kaçıncı suredir?|Kur’an’ın “#” sırasındaki sure hangisidir?|Sureleri sıra numaralarıyla eşleştir.
+p|Fatiha|1.
+p|Bakara|2.
+p|Yasin|36.
+p|İhlas|112.
+p|Nas|114.
+#11.2
+g|“#” kıssası hangi surede ayrıntılı anlatılır?|“#” suresinde hangi kıssa anlatılır?|Kıssaları anlatıldıkları surelerle eşleştir.
+p|Ashab-ı Kehf|Kehf
+p|Yusuf ile kardeşleri|Yusuf
+p|Hz. İsa’nın doğumu|Meryem
+p|Hz. Süleyman ve Belkıs|Neml
+p|Hz. Lokman’ın oğluna öğütleri|Lokman
+p|Ebrehe’nin ordusu|Fil
+#12.1
+g|“#” kaç ayettir?|“#” ayetten oluşan sure hangisidir?|Sureleri ayet sayılarıyla eşleştir.
+p|Fatiha|7
+p|Bakara|286
+p|Yasin|83
+p|Mülk|30
+p|İhlas|4
+p|Kevser|3
+p|Rahman|78
+p|Yusuf|111
+#12.2
+g|“#” suresinin adı ne anlama gelir?|Adı “#” anlamına gelen sure hangisidir?|Sureleri adlarının anlamlarıyla eşleştir.
+p|Hucurat|Odalar
+p|Hadid|Demir
+p|Necm|Yıldız
+p|Kamer|Ay
+p|Münafikun|İkiyüzlüler
+p|Saf|Sıra, dizi
+p|Tahrim|Haram kılmak
+p|Fetih|Zafer, açılış
+p|Zariyat|Tozutan rüzgârlar
+#9.1
+k|Hareke|Harflerin nasıl okunacağını gösteren işaretlerin ortak adı
+k|Harf-i tarif|Arapçada ismin başına gelen “el” takısı
+k|Hemze|Boğazın en alt kısmından çıkan, harekeli elif biçiminde de yazılan harf
+k|Kur’an harfleri|Sağdan sola yazılan 28 temel harf
+k|Hâ (ح)|Boğazın ortasından hırıltısız, sürtünerek çıkan harf
+k|Hı (خ)|Boğazın ağza yakın yerinden hırıltılı çıkan kalın harf
+#9.2
+k|İklab harfi|Nun-u sakin ya da tenvinin mime dönüştüğü tek harf olan ب
+k|İhfa harfi sayısı|Nun-u sakinden sonra genizden gizli okumayı gerektiren 15 harf
+k|Nun-u sakin|Üzerinde cezm bulunan ن harfi
+k|Mim-i sakin|Üzerinde cezm bulunan م harfi
+k|İzharın okunuşu|Nun sesinin genizde tutulmadan açıkça çıkarılması
+#10.1
+k|Kalkale harfleri|ق ط ب ج د harfleri
+k|Nasr suresi|Mekke’nin fethini ve insanların akın akın dine girişini anan sure
+k|Kâfirun suresi|“Sizin dininiz size, benim dinim bana” ayetiyle biten sure
+k|Tebbet suresi|Ebu Leheb ve eşinden söz eden sure
+k|Muavvizeteyn|Felak ve Nas surelerinin ortak adı
+#10.2
+k|Âdiyat|Nefes nefese koşan atlara yeminle başlayan sure
+k|Karia|Kapı çalan büyük felaket anlamıyla kıyameti anlatan sure
+k|Beyyine|Adı “apaçık delil” anlamına gelen sure
+k|Fecr|Adını tan yerinin ağarmasından alan sure
+k|Beled|Mekke şehrine yeminle başlayan sure
+#11.1
+k|Aşr-ı şerif|Toplantı ya da namaz sonrasında okunan, yaklaşık on ayetlik bölüm
+k|Kur’an’ın sure sayısı|114
+k|Rûhu’l-Kudüs|Vahyi getiren Cebrail için Kur’an’da kullanılan ad
+k|Hafızlık|Kur’an’ın tamamını ezberleme eğitimi
+k|Nahl suresi|Adını bal arısından alan sure
+#11.2
+k|Hz. Eyyub kıssası|Hastalık karşısında gösterilen sabrı anlatan kıssa
+k|Hz. Yunus kıssası|Balığın karnında yapılan duayı anlatan kıssa
+k|Hz. Nuh kıssası|Gemi ve tufanın anlatıldığı kıssa
+k|Karun|Malıyla övünüp servetiyle birlikte yere geçirilen kişi
+k|Firavun|Hz. Musa’ya karşı çıkan Mısır hükümdarı
+k|Enbiya suresi|Adı “peygamberler” anlamına gelen sure
+#12.1
+k|Sahabe mushafları|Bazı sahabilerin kendileri için yazdığı Kur’an nüshaları
+k|Hz. Osman’ın çoğaltması|Mushafın birkaç nüsha yazdırılıp şehirlere gönderilmesi
+k|Talim|Harfleri doğru çıkarmak için yapılan okuma çalışması
+k|Arz|Okunan Kur’an’ın hocaya dinletilmesi
+k|Sema (kıraat)|Hocanın okuyuşunu dinleyerek öğrenme
+#12.2
+k|Zariyat suresi|Adını tozu dumana katan rüzgârlardan alan sure
+k|Kaf suresi|Adını başındaki mukattaa harfinden alan, dirilişi işleyen sure
+k|Tegabün suresi|Adı “aldanma” anlamına gelen, kıyamet gününü anan sure
+k|Talak suresi|Boşanma hükümlerini anlatan sure
+k|Haşr suresinin son ayetleri|Allah’ın güzel isimlerinin art arda sayıldığı ayetler

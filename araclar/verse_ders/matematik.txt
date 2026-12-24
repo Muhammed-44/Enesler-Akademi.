@@ -286,3 +286,115 @@ k|Koni|Tabanı daire, tepesi nokta olan cisim
 k|Küre|Merkeze eşit uzaklıktaki noktaların oluşturduğu cisim
 k|Prizma|Tabanları eş ve paralel çokgen olan cisim
 k|Piramit|Tabanı çokgen, yan yüzleri üçgen olan cisim
+#9.1
+k|Üslü ifade|Bir sayının kendisiyle tekrarlı çarpımının kısa gösterimi
+k|Köklü ifade|Bir sayının karekökü ya da küpkökü biçiminde yazılan ifade
+k|Doğal sayı|0, 1, 2, 3 diye süren sayılardan her biri
+k|Tam sayı|Negatif ve pozitif sayma sayıları ile sıfırdan oluşan küme elemanı
+k|Gerçek sayı|Rasyonel ve irrasyonel sayıların tümünü kapsayan sayı
+k|Denklem|İçinde bilinmeyen bulunan eşitlik
+k|Fonksiyon|Her girdiyi yalnız bir çıktıyla eşleyen bağıntı
+k|Boş küme|Hiç elemanı olmayan küme
+k|Alt küme|Bütün elemanları başka bir kümede bulunan küme
+g|“#” sayısının eşiti hangisidir?|“#” hangi ifadenin sonucudur?|Üslü ve köklü ifadeleri değerleriyle eşleştir.
+p|2⁵|32
+p|3⁴|81
+p|5³|125
+p|2⁻¹|1/2
+p|√169|13
+p|∛27|3
+p|7⁰|1
+#9.2
+k|Çeyrekler açıklığı|Üst çeyrek ile alt çeyreğin farkı
+k|Standart sapma|Verilerin ortalamadan ne kadar uzaklaştığını gösteren ölçü
+k|Deneysel olasılık|Deney sonuçlarına göre hesaplanan olasılık
+k|Teorik olasılık|İstenen durum sayısının tüm durumlara oranı
+k|Eşkenar üçgen|Üç kenarı ve üç açısı eşit olan üçgen
+k|İkizkenar üçgen|İki kenarı birbirine eşit olan üçgen
+k|Dik üçgen|Bir açısı 90 derece olan üçgen
+k|Pisagor bağıntısı|Dik kenar kareleri toplamını en uzun kenarın karesine eşitleyen kural
+k|Değil (olumsuz)|Doğru önermeyi yanlış, yanlışı doğru yapan işlem
+#10.1
+k|En büyük ortak bölen|İki sayıyı birlikte bölen en büyük sayı
+k|En küçük ortak kat|İki sayının ortak katlarının en küçüğü
+k|Bölünebilme kuralı|Bölme yapmadan kalanı bulmaya yarayan yöntem
+k|Sinüs teoremi|Kenarların karşı açılarının sinüsüne oranını eşitleyen teorem
+k|Çevrel çember|Üçgenin üç köşesinden geçen çember
+k|İç açıortay teoremi|Açıortayın karşı kenarı komşu kenarlar oranında böldüğünü söyleyen kural
+k|Euklid bağıntısı|Dik üçgende hipotenüse inen yükseklikle ilgili kural
+g|“#” ile bölünebilme kuralı hangisidir?|“#” kuralı hangi sayı içindir?|Sayıları bölünebilme kurallarıyla eşleştir.
+p|2|Son rakam çift olmalı
+p|3|Rakamlar toplamı 3’ün katı olmalı
+p|4|Son iki basamak 4’ün katı olmalı
+p|5|Son rakam 0 ya da 5 olmalı
+p|9|Rakamlar toplamı 9’un katı olmalı
+p|10|Son rakam 0 olmalı
+#10.2
+k|Binom açılımı|(a + b) ifadesinin n. kuvvetinin terimlere ayrılması
+k|Kök (denklem)|Denklemi sağlayan bilinmeyen değeri
+k|İkinci dereceden denklem|ax² + bx + c = 0 biçimindeki denklem
+k|Koşullu olasılık|Bir olayın gerçekleştiği bilinirken başka bir olayın olasılığı
+k|Bağımsız olaylar|Birinin gerçekleşmesi diğerini etkilemeyen olaylar
+k|Orta nokta|Doğru parçasını iki eş parçaya ayıran nokta
+k|Analitik düzlem|Dik kesişen iki sayı doğrusuyla noktaların gösterildiği düzlem
+k|Paralel doğrular (eğim)|Eğimleri eşit olan ve kesişmeyen doğrular
+k|Dik doğrular (eğim)|Eğimleri çarpımı −1 olan doğrular
+#11.1
+k|Dörtgen|Dört kenarı olan çokgen
+k|Dik yamuk|Yan kenarlarından biri tabanlara dik olan yamuk
+k|Orta taban|Yamukta yan kenarların orta noktalarını birleştiren doğru parçası
+k|İç açı|Çokgenin komşu iki kenarı arasında, içinde kalan açı
+k|Negatif korelasyon|Bir değişken artarken diğerinin azalması
+k|Pozitif korelasyon|İki değişkenin birlikte artıp azalması
+k|Eğilim çizgisi|Saçılım noktalarına en yakın geçen doğru
+g|“#” kaçtır?|“#” hangi ifadenin değeridir?|Trigonometrik ifadeleri değerleriyle eşleştir.
+p|sin 30°|1/2
+p|cos 30°|√3/2
+p|tan 45°|1
+p|sin 45°|√2/2
+p|tan 60°|√3
+p|cos 90°|0
+p|tan 30°|√3/3
+p|cos 180°|−1
+#11.2
+k|Logaritma tabanı|1’den farklı pozitif sayı olması gereken, kuvveti alınan sayı
+k|Üstel denklem|Bilinmeyenin kuvvet olarak bulunduğu denklem
+k|Yatay doğru testi|Fonksiyonun bire bir olup olmadığını grafikte gösteren yöntem
+k|Basit faiz|Yalnız anapara üzerinden hesaplanan faiz
+k|Maksimum değer|Fonksiyonun alabildiği en büyük değer
+k|Minimum değer|Fonksiyonun alabildiği en küçük değer
+g|“#” ifadesinin değeri kaçtır?|Değeri “#” olan ifade hangisidir?|Logaritmaları değerleriyle eşleştir.
+p|log₂ 8|3
+p|log 100|2
+p|log₃ 81|4
+p|log₂ 32|5
+p|log₅ 1|0
+p|log₂ (1/2)|−1
+p|ln e|1
+p|log₂ 64|6
+#12.1
+k|Dizi|Tanım kümesi pozitif tam sayılar olan fonksiyon
+k|Ortak fark|Aritmetik dizide ardışık terimler arasındaki sabit fark
+k|Ortak çarpan|Geometrik dizide ardışık terimlerin sabit oranı
+k|Genel terim|Dizinin n. terimini veren kural
+k|Sabit dizi|Bütün terimleri birbirine eşit olan dizi
+k|Çember|Bir noktaya eşit uzaklıktaki noktaların oluşturduğu eğri
+k|Daire|Çember ile iç bölgesinin birleşimi
+k|Yarıçap|Merkezi çember üzerindeki bir noktaya birleştiren doğru parçası
+k|Çarpan teoremi|P(a) = 0 ise x − a’nın polinomu böldüğünü söyleyen teorem
+#12.2
+k|Normal doğrusu|Eğriye değme noktasında teğete dik olan doğru
+k|Kritik nokta|Türevin sıfır olduğu ya da bulunmadığı nokta
+k|Sağdan limit|Noktaya büyük değerlerden yaklaşınca elde edilen limit
+k|Soldan limit|Noktaya küçük değerlerden yaklaşınca elde edilen limit
+k|Riemann toplamı|Alanı dikdörtgenlerin toplamıyla yaklaşık bulan yöntem
+k|İntegral sabiti|Belirsiz integralin sonuna eklenen c sayısı
+g|“#” fonksiyonunun türevi hangisidir?|Türevi “#” olan fonksiyon hangisidir?|Fonksiyonları türevleriyle eşleştir.
+p|x²|2x
+p|x³|3x²
+p|5x|5
+p|x⁴|4x³
+p|3x²|6x
+p|x² + x|2x + 1
+p|2x³|6x²
+p|7|0

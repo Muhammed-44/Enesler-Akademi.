@@ -1,0 +1,256 @@
+#A0
+one|bir|I have one brother.|Bir erkek kardeşim var.
+ten|on|There are ten students.|On öğrenci var.
+red|kırmızı|The apple is red.|Elma kırmızıdır.
+blue|mavi|The sky is blue.|Gökyüzü mavidir.
+green|yeşil|The grass is green.|Çimen yeşildir.
+black|siyah|He has a black bag.|Siyah bir çantası var.
+white|beyaz|Snow is white.|Kar beyazdır.
+dog|köpek|The dog is very big.|Köpek çok büyük.
+bird|kuş|A bird can fly.|Kuş uçabilir.
+fish|balık|A fish lives in water.|Balık suda yaşar.
+horse|at|The horse runs fast.|At hızlı koşar.
+bread|ekmek|I eat bread every morning.|Her sabah ekmek yerim.
+milk|süt|Babies drink milk.|Bebekler süt içer.
+egg|yumurta|I want one egg.|Bir yumurta istiyorum.
+tea|çay|My father drinks tea.|Babam çay içer.
+table|masa|The keys are on the table.|Anahtarlar masanın üstünde.
+chair|sandalye|Sit on this chair.|Bu sandalyeye otur.
+door|kapı|Please open the door.|Lütfen kapıyı aç.
+window|pencere|Close the window, please.|Pencereyi kapat lütfen.
+pen|tükenmez kalem|This pen is blue.|Bu tükenmez kalem mavi.
+bag|çanta|My bag is heavy.|Çantam ağır.
+car|araba|We go by car.|Arabayla gideriz.
+bus|otobüs|The bus is late today.|Otobüs bugün geç kaldı.
+hand|el|Wash your hand.|Elini yıka.
+eye|göz|Close one eye.|Bir gözünü kapat.
+nose|burun|My nose is cold.|Burnum üşüdü.
+head|baş|My head is on the pillow.|Başım yastıkta.
+sun|güneş|The sun is hot.|Güneş sıcaktır.
+moon|ay|The moon is bright tonight.|Ay bu gece parlak.
+star|yıldız|I see a star.|Bir yıldız görüyorum.
+rain|yağmur|I like the rain.|Yağmuru severim.
+snow|kar|Children love snow.|Çocuklar karı sever.
+tree|ağaç|There is a tree in the garden.|Bahçede bir ağaç var.
+flower|çiçek|This flower is for you.|Bu çiçek senin için.
+hot|sıcak|The soup is hot.|Çorba sıcak.
+cold|soğuk|The water is cold.|Su soğuk.
+new|yeni|I have a new phone.|Yeni bir telefonum var.
+old|eski|This is an old house.|Bu eski bir ev.
+happy|mutlu|I am happy today.|Bugün mutluyum.
+sad|üzgün|Why are you sad?|Neden üzgünsün?
+baby|bebek|The baby is sleeping.|Bebek uyuyor.
+sister|kız kardeş|My sister is five.|Kız kardeşim beş yaşında.
+brother|erkek kardeş|My brother is tall.|Erkek kardeşim uzun boylu.
+#A1
+breakfast|kahvaltı|We have breakfast at eight.|Saat sekizde kahvaltı ederiz.
+dinner|akşam yemeği|Dinner is ready.|Akşam yemeği hazır.
+kitchen|mutfak|My mother is in the kitchen.|Annem mutfakta.
+bedroom|yatak odası|My bedroom is small.|Yatak odam küçük.
+bathroom|banyo|The bathroom is upstairs.|Banyo üst katta.
+street|sokak|The street is quiet.|Sokak sessiz.
+shop|dükkân|The shop opens at nine.|Dükkân dokuzda açılır.
+money|para|I have no money.|Hiç param yok.
+job|iş, meslek|She has a new job.|Yeni bir işi var.
+nurse|hemşire|The nurse is very kind.|Hemşire çok nazik.
+farmer|çiftçi|The farmer has ten cows.|Çiftçinin on ineği var.
+driver|şoför|The driver is waiting.|Şoför bekliyor.
+cook|aşçı|The cook is making soup.|Aşçı çorba yapıyor.
+summer|yaz|Summer is hot here.|Burada yaz sıcaktır.
+winter|kış|Winter is my favourite season.|En sevdiğim mevsim kış.
+spring|ilkbahar|Flowers open in spring.|Çiçekler ilkbaharda açar.
+autumn|sonbahar|Leaves fall in autumn.|Yapraklar sonbaharda dökülür.
+morning|sabah|I run in the morning.|Sabahleyin koşarım.
+evening|akşam|We read in the evening.|Akşamleyin kitap okuruz.
+tomorrow|yarın|See you tomorrow.|Yarın görüşürüz.
+yesterday|dün|I saw him yesterday.|Onu dün gördüm.
+always|her zaman|She is always early.|O her zaman erken gelir.
+never|asla|He never eats meat.|Asla et yemez.
+often|sık sık|We often play chess.|Sık sık satranç oynarız.
+buy|satın almak|I want to buy a coat.|Bir palto satın almak istiyorum.
+sell|satmak|They sell fresh bread.|Taze ekmek satarlar.
+listen|dinlemek|Listen to your teacher.|Öğretmenini dinle.
+speak|konuşmak|Can you speak Arabic?|Arapça konuşabilir misin?
+write|yazmak|Write your name here.|Adını buraya yaz.
+swim|yüzmek|I can swim well.|İyi yüzebilirim.
+sleep|uyumak|Babies sleep a lot.|Bebekler çok uyur.
+begin|başlamak|Lessons begin at nine.|Dersler dokuzda başlar.
+finish|bitirmek|Finish your homework first.|Önce ödevini bitir.
+tall|uzun boylu|My uncle is tall.|Amcam uzun boylu.
+short|kısa|She has short hair.|Kısa saçları var.
+young|genç|Our teacher is young.|Öğretmenimiz genç.
+cheap|ucuz|This shirt is cheap.|Bu gömlek ucuz.
+expensive|pahalı|That watch is expensive.|O saat pahalı.
+clean|temiz|My room is clean.|Odam temiz.
+dirty|kirli|Your shoes are dirty.|Ayakkabıların kirli.
+hungry|aç|I am hungry now.|Şimdi açım.
+thirsty|susamış|The dog is thirsty.|Köpek susamış.
+near|yakın|The school is near my house.|Okul evime yakın.
+#A2
+weather|hava durumu|The weather is nice today.|Bugün hava güzel.
+station|istasyon|The train left the station.|Tren istasyondan ayrıldı.
+corner|köşe|Turn left at the corner.|Köşeden sola dön.
+bridge|köprü|We walked across the bridge.|Köprünün üzerinden yürüdük.
+island|ada|They live on an island.|Bir adada yaşıyorlar.
+forest|orman|There are bears in the forest.|Ormanda ayılar var.
+village|köy|My grandparents live in a village.|Büyükannemle dedem bir köyde yaşar.
+neighbour|komşu|Our neighbour is very friendly.|Komşumuz çok cana yakın.
+guest|misafir|We have a guest tonight.|Bu akşam bir misafirimiz var.
+gift|hediye|She gave me a gift.|Bana bir hediye verdi.
+holiday|tatil|Our holiday starts on Monday.|Tatilimiz pazartesi başlıyor.
+luggage|bagaj|My luggage is too heavy.|Bagajım çok ağır.
+medicine|ilaç|Take this medicine after meals.|Bu ilacı yemeklerden sonra al.
+fever|ateş (hastalık)|The child has a fever.|Çocuğun ateşi var.
+healthy|sağlıklı|Fruit is healthy food.|Meyve sağlıklı bir besindir.
+dangerous|tehlikeli|This road is dangerous.|Bu yol tehlikeli.
+famous|ünlü|He is a famous writer.|O, ünlü bir yazar.
+busy|meşgul|I am busy this week.|Bu hafta meşgulüm.
+empty|boş|The box was empty.|Kutu boştu.
+quiet|sessiz|The library is a quiet place.|Kütüphane sessiz bir yerdir.
+angry|kızgın|Why is he so angry?|Neden bu kadar kızgın?
+tired|yorgun|I was tired after the match.|Maçtan sonra yorgundum.
+useful|yararlı|This dictionary is useful.|Bu sözlük yararlı.
+difficult|zor|The exam was difficult.|Sınav zordu.
+different|farklı|We have different ideas.|Farklı fikirlerimiz var.
+borrow|ödünç almak|Can I borrow your pen?|Kalemini ödünç alabilir miyim?
+lend|ödünç vermek|Can you lend me a book?|Bana bir kitap ödünç verebilir misin?
+invite|davet etmek|I will invite all my friends.|Bütün arkadaşlarımı davet edeceğim.
+arrive|varmak|The plane will arrive at six.|Uçak altıda varacak.
+leave|ayrılmak|We must leave early.|Erken ayrılmalıyız.
+forget|unutmak|Do not forget your umbrella.|Şemsiyeni unutma.
+remember|hatırlamak|I remember her name.|Adını hatırlıyorum.
+choose|seçmek|You can choose any colour.|İstediğin rengi seçebilirsin.
+win|kazanmak|They hope to win the game.|Maçı kazanmayı umuyorlar.
+lose|kaybetmek|Do not lose your ticket.|Biletini kaybetme.
+build|inşa etmek|They will build a new school.|Yeni bir okul inşa edecekler.
+break|kırmak|Be careful not to break it.|Onu kırmamaya dikkat et.
+grow|büyümek|Plants grow in the sun.|Bitkiler güneşte büyür.
+catch|yakalamak|Try to catch the ball.|Topu yakalamaya çalış.
+carry|taşımak|I can carry this box.|Bu kutuyu taşıyabilirim.
+already|çoktan, zaten|I have already eaten.|Çoktan yemek yedim.
+maybe|belki|Maybe he is at home.|Belki evdedir.
+together|birlikte|We study together.|Birlikte ders çalışırız.
+#B1
+environment|çevre|We must protect the environment.|Çevreyi korumalıyız.
+pollution|kirlilik|Air pollution is a big problem.|Hava kirliliği büyük bir sorundur.
+opinion|görüş, fikir|In my opinion, he is right.|Bana göre o haklı.
+habit|alışkanlık|Reading is a good habit.|Okumak iyi bir alışkanlıktır.
+skill|beceri|Listening is an important skill.|Dinlemek önemli bir beceridir.
+advice|öğüt|She gave me good advice.|Bana iyi bir öğüt verdi.
+success|başarı|Success needs hard work.|Başarı çok çalışmayı gerektirir.
+failure|başarısızlık|Failure can teach us a lot.|Başarısızlık bize çok şey öğretebilir.
+purpose|amaç|What is the purpose of this meeting?|Bu toplantının amacı ne?
+truth|gerçek, doğru|Please tell me the truth.|Lütfen bana gerçeği söyle.
+trust|güven|Friendship is built on trust.|Arkadaşlık güven üzerine kurulur.
+courage|cesaret|It takes courage to say sorry.|Özür dilemek cesaret ister.
+patient|sabırlı|A good teacher is patient.|İyi bir öğretmen sabırlıdır.
+honest|dürüst|He is an honest man.|O dürüst bir adam.
+generous|cömert|My grandfather was very generous.|Dedem çok cömertti.
+curious|meraklı|Children are naturally curious.|Çocuklar doğal olarak meraklıdır.
+lazy|tembel|He is clever but lazy.|Zeki ama tembel.
+polite|kibar|Be polite to your guests.|Misafirlerine karşı kibar ol.
+proud|gururlu|Her parents are proud of her.|Anne babası onunla gururlu.
+ancient|çok eski, antik|We visited an ancient city.|Antik bir şehri gezdik.
+modern|çağdaş|This is a modern building.|Bu çağdaş bir bina.
+improve|geliştirmek|I want to improve my English.|İngilizcemi geliştirmek istiyorum.
+explain|açıklamak|Can you explain this rule?|Bu kuralı açıklayabilir misin?
+compare|karşılaştırmak|Compare the two pictures.|İki resmi karşılaştır.
+prevent|önlemek|Masks help prevent illness.|Maskeler hastalığı önlemeye yardım eder.
+protect|korumak|A helmet can protect your head.|Kask başını koruyabilir.
+produce|üretmek|Bees produce honey.|Arılar bal üretir.
+reduce|azaltmak|We should reduce waste.|Atıkları azaltmalıyız.
+increase|artırmak, artmak|Prices increase every year.|Fiyatlar her yıl artıyor.
+suggest|önermek|I suggest a short break.|Kısa bir ara öneriyorum.
+refuse|reddetmek|He may refuse our offer.|Teklifimizi reddedebilir.
+promise|söz vermek|I promise to help you.|Sana yardım etmeye söz veriyorum.
+celebrate|kutlamak|We celebrate the feast together.|Bayramı birlikte kutlarız.
+discover|keşfetmek|Scientists discover new species.|Bilim insanları yeni türler keşfeder.
+recognise|tanımak|I did not recognise his voice.|Sesini tanımadım.
+apologise|özür dilemek|You should apologise to her.|Ondan özür dilemelisin.
+complain|şikâyet etmek|They always complain about the noise.|Hep gürültüden şikâyet ederler.
+earn|para kazanmak|How much do they earn?|Ne kadar para kazanıyorlar?
+waste|israf etmek|Do not waste water.|Suyu israf etme.
+although|-e rağmen|Although it rained, we went out.|Yağmur yağmasına rağmen dışarı çıktık.
+suddenly|aniden|Suddenly the lights went out.|Işıklar aniden söndü.
+probably|muhtemelen|It will probably snow tonight.|Bu gece muhtemelen kar yağacak.
+#B2
+evidence|kanıt|There is no evidence against him.|Ona karşı hiçbir kanıt yok.
+consequence|sonuç|Every choice has a consequence.|Her seçimin bir sonucu vardır.
+responsibility|sorumluluk|Freedom brings responsibility.|Özgürlük sorumluluk getirir.
+community|topluluk|Our community helped the family.|Topluluğumuz aileye yardım etti.
+government|hükûmet|The government announced a new plan.|Hükûmet yeni bir plan duyurdu.
+economy|ekonomi|Tourism supports the economy.|Turizm ekonomiyi destekler.
+poverty|yoksulluk|Education can reduce poverty.|Eğitim yoksulluğu azaltabilir.
+justice|adalet|They are asking for justice.|Adalet istiyorlar.
+heritage|miras|This castle is part of our heritage.|Bu kale mirasımızın bir parçası.
+tradition|gelenek|It is a tradition in our village.|Bu, köyümüzde bir gelenektir.
+influence|etki|Friends have a great influence on us.|Arkadaşların üzerimizde büyük etkisi vardır.
+attitude|tutum|A positive attitude helps.|Olumlu bir tutum yardımcı olur.
+challenge|zorluk|Learning Arabic is a nice challenge.|Arapça öğrenmek güzel bir zorluktur.
+solution|çözüm|We need a quick solution.|Hızlı bir çözüme ihtiyacımız var.
+benefit|yarar|What is the benefit of this method?|Bu yöntemin yararı ne?
+disadvantage|dezavantaj|The main disadvantage is the price.|Asıl dezavantaj fiyatı.
+reliable|güvenilir|Use reliable sources.|Güvenilir kaynaklar kullan.
+efficient|verimli|This engine is more efficient.|Bu motor daha verimli.
+sufficient|yeterli|We have sufficient time.|Yeterli zamanımız var.
+essential|zorunlu, temel|Water is essential for life.|Su yaşam için temeldir.
+ambitious|hırslı|She is an ambitious student.|O hırslı bir öğrenci.
+reluctant|isteksiz|He was reluctant to speak.|Konuşmaya isteksizdi.
+grateful|minnettar|I am grateful for your help.|Yardımın için minnettarım.
+stubborn|inatçı|My brother is quite stubborn.|Erkek kardeşim oldukça inatçı.
+achieve|başarmak|You can achieve your goal.|Hedefini başarabilirsin.
+encourage|cesaretlendirmek|Teachers encourage their students.|Öğretmenler öğrencilerini cesaretlendirir.
+persuade|ikna etmek|I could not persuade him.|Onu ikna edemedim.
+investigate|araştırmak, soruşturmak|Police will investigate the case.|Polis olayı soruşturacak.
+contribute|katkıda bulunmak|Everyone can contribute to the project.|Herkes projeye katkıda bulunabilir.
+estimate|tahmin etmek|It is hard to estimate the cost.|Maliyeti tahmin etmek zor.
+abandon|terk etmek|They had to abandon the ship.|Gemiyi terk etmek zorunda kaldılar.
+postpone|ertelemek|We should postpone the meeting.|Toplantıyı ertelemeliyiz.
+replace|yerine koymak, değiştirmek|We must replace the old pipes.|Eski boruları değiştirmeliyiz.
+survive|hayatta kalmak|Few plants survive in the desert.|Çölde az bitki hayatta kalır.
+emphasise|vurgulamak|I want to emphasise this point.|Bu noktayı vurgulamak istiyorum.
+hesitate|tereddüt etmek|Do not hesitate to ask.|Sormaya tereddüt etme.
+eventually|sonunda|Eventually they found the way.|Sonunda yolu buldular.
+approximately|yaklaşık olarak|It takes approximately two hours.|Yaklaşık olarak iki saat sürer.
+despite|-e karşın|We continued despite the cold.|Soğuğa karşın devam ettik.
+therefore|bu nedenle|It was late; therefore, we left.|Geç olmuştu, bu nedenle ayrıldık.
+#C1
+ambiguous|belirsiz, çok anlamlı|His answer was ambiguous.|Cevabı belirsizdi.
+inevitable|kaçınılmaz|Change is inevitable.|Değişim kaçınılmazdır.
+profound|derin, köklü|The book had a profound effect on me.|Kitabın üzerimde derin bir etkisi oldu.
+subtle|ince, güç fark edilen|There is a subtle difference.|İnce bir fark var.
+coherent|tutarlı|Write a coherent paragraph.|Tutarlı bir paragraf yaz.
+arbitrary|keyfî|It was an arbitrary decision.|Keyfî bir karardı.
+obsolete|modası geçmiş|Such machines are now obsolete.|Böyle makineler artık modası geçmiş durumda.
+meticulous|titiz|She is meticulous in her work.|İşinde titizdir.
+resilient|dirençli, çabuk toparlanan|Children are often resilient.|Çocuklar çoğunlukla dirençlidir.
+notorious|kötü ünlü|He was a notorious thief.|Kötü ünlü bir hırsızdı.
+abundant|bol|Fish are abundant in this lake.|Bu gölde balık boldur.
+scarce|kıt|Water is scarce in the desert.|Çölde su kıttır.
+plausible|akla yatkın|That sounds like a plausible story.|Bu akla yatkın bir hikâyeye benziyor.
+prudent|ihtiyatlı|It is prudent to save money.|Para biriktirmek ihtiyatlı bir davranıştır.
+eloquent|güzel konuşan|She gave an eloquent speech.|Güzel ve etkili bir konuşma yaptı.
+dilemma|ikilem|He faced a moral dilemma.|Ahlaki bir ikilemle karşılaştı.
+prejudice|ön yargı|Travel helps us overcome prejudice.|Seyahat ön yargıyı aşmamıza yardım eder.
+integrity|dürüstlük, bütünlük|He is known for his integrity.|Dürüstlüğüyle tanınır.
+paradigm|değerler dizisi|This idea changed the whole paradigm.|Bu fikir bütün değerler dizisini değiştirdi.
+discrepancy|tutarsızlık, fark|There is a discrepancy between the reports.|Raporlar arasında bir tutarsızlık var.
+prosperity|refah|Peace brings prosperity.|Barış refah getirir.
+adversity|sıkıntı, zor durum|Friends are tested in adversity.|Dostlar zor durumda sınanır.
+alleviate|hafifletmek|This will alleviate the pain.|Bu, ağrıyı hafifletecek.
+exacerbate|kötüleştirmek|Stress can exacerbate the problem.|Stres sorunu kötüleştirebilir.
+mitigate|etkisini azaltmak|Trees mitigate the heat in cities.|Ağaçlar şehirlerde sıcağın etkisini azaltır.
+undermine|zayıflatmak, baltalamak|Lies undermine trust.|Yalanlar güveni zayıflatır.
+facilitate|kolaylaştırmak|Maps facilitate our journey.|Haritalar yolculuğumuzu kolaylaştırır.
+scrutinise|inceden inceye incelemek|They scrutinise every document.|Her belgeyi inceden inceye incelerler.
+advocate|savunmak|Many doctors advocate daily walks.|Birçok doktor günlük yürüyüşü savunur.
+relinquish|vazgeçmek, bırakmak|He refused to relinquish power.|Gücü bırakmayı reddetti.
+perceive|algılamak|We perceive colours differently.|Renkleri farklı algılarız.
+constitute|oluşturmak|Women constitute half of the team.|Takımın yarısını kadınlar oluşturur.
+disseminate|yaymak (bilgi)|Journals disseminate knowledge.|Dergiler bilgiyi yayar.
+comprise|içermek, -den oluşmak|The books comprise ten chapters.|Kitaplar on bölümden oluşur.
+refute|çürütmek|Nobody could refute his argument.|Kimse onun savını çürütemedi.
+nevertheless|yine de|It was hard; nevertheless, we succeeded.|Zordu, yine de başardık.
+whereas|oysa|He is tall, whereas I am short.|O uzun boylu, oysa ben kısayım.
+albeit|her ne kadar ... olsa da|It was a useful, albeit short, visit.|Her ne kadar kısa olsa da yararlı bir ziyaretti.
+presumably|tahminen, herhâlde|Presumably, they missed the train.|Herhâlde treni kaçırdılar.

@@ -375,3 +375,196 @@ k|Dörtlü Takrir|1945’te CHP içinde demokrasi isteyen önerge
 k|27 Mayıs|1960’taki askerî müdahale
 k|Dayton Antlaşması|1995’te Bosna Savaşı’nı bitiren antlaşma
 k|Karabağ Zaferi|2020’de Azerbaycan’ın topraklarını geri alması
+#9.1
+k|İkinci el kaynak|Dönemden sonra, eldeki belgelere dayanarak yazılan eser
+k|Tarihî olay|Yeri ve zamanı belli, bir kez yaşanmış gelişme
+k|Tarihî olgu|Uzun süreçte oluşan, genel nitelikli gelişme
+k|Sözlü kaynak|Destan, efsane ve mülakat gibi anlatıya dayanan kaynak
+k|Paleolitik Dönem|Avcılık ve toplayıcılıkla geçinilen eski çağ
+k|Koloni|Bir devletin ülkesi dışında kurduğu ticaret yerleşmesi
+k|Satrap|Perslerde eyalet valisi
+k|Tigin|Kök Türklerde hükümdar oğlu
+k|Şad|Kök Türklerde boyları yöneten hanedan üyesi
+k|Kağan|Eski Türk devletlerinde hükümdar unvanı
+g|“#” devletinin başkenti hangisidir?|Başkenti “#” olan uygarlık hangisidir?|Uygarlıkları başkentleriyle eşleştir.
+p|Hititler|Hattuşaş
+p|Frigler|Gordion
+p|Lidyalılar|Sardes
+p|Urartular|Tuşpa
+p|Asurlular|Ninova
+g|“#” buluşu hangi uygarlığa aittir?|Hangi buluş “#” uygarlığına aittir?|Buluşları uygarlıklarla eşleştir.
+p|Çivi yazısı|Sümerler
+p|İlk metal para|Lidyalılar
+p|Harf yazısı (alfabe)|Fenikeliler
+p|Papirüs|Mısırlılar
+#9.2
+k|Müellefe-i kulub|Kalpleri İslam’a ısındırılmak istenen kişiler
+k|Cizye|Gayrimüslim erkeklerden alınan koruma vergisi
+k|Haraç|Gayrimüslimlerden alınan toprak ürünü vergisi
+k|Ganimet|Savaşta düşmandan elde edilen mal
+k|Satuk Buğra Han|İslamiyet’i kabul eden Karahanlı hükümdarı
+k|İhşidiler|Mısır’da kurulan, Hicaz’a da egemen olan Türk devleti
+k|Şövalye|Feodal düzende senyöre bağlı atlı savaşçı
+k|Derebeylik|Toprağa dayalı yerel yönetim biçimi
+k|Töles boyları|Kök Türk egemenliğinde yaşayan kalabalık Türk boyları
+y|Kavimler Göçü’nün başlaması|375
+y|Roma’nın ikiye ayrılması|395
+y|Batı Roma’nın yıkılması|476
+y|I. Kök Türk Devleti’nin kurulması|552
+y|Hicret|622
+y|Bedir Savaşı|624
+y|Uhud Savaşı|625
+y|Hendek Savaşı|627
+y|Hudeybiye Antlaşması|628
+y|Mekke’nin Fethi|630
+y|Kerbela Olayı|680
+y|Talas Savaşı|751
+#10.1
+k|Sultan Alparslan|Malazgirt’te Bizans’ı yenen Selçuklu hükümdarı
+k|Tuğrul Bey|Büyük Selçuklu Devleti’nin kurucusu
+k|Melikşah|Büyük Selçuklu’nun en geniş sınırlara ulaştığı hükümdar
+k|Alâeddin Keykubad|Türkiye Selçuklu’nun en parlak dönemini yaşatan sultan
+k|Süleyman Şah|İznik’i başkent yaparak Türkiye Selçuklu’yu kuran bey
+k|Selahaddin Eyyubi|Kudüs’ü Haçlılardan geri alan hükümdar
+k|Künbet|Selçuklularda üzeri kubbe ya da külahla örtülü anıt mezar
+k|Hasan Sabbah|Alamut’ta Batınilik hareketini yöneten kişi
+k|Katvan Savaşı|Büyük Selçuklu’nun Karahitaylara yenildiği savaş
+y|Dandanakan Savaşı|1040
+y|Pasinler Savaşı|1048
+y|Malazgirt Savaşı|1071
+y|I. Haçlı Seferi’nin başlaması|1096
+y|Katvan Savaşı|1141
+y|Miryokefalon Savaşı|1176
+y|Kudüs’ün Selahaddin tarafından alınması|1187
+y|Yassıçemen Savaşı|1230
+y|Kösedağ Savaşı|1243
+y|Bağdat’ın Moğollarca alınması|1258
+y|Ayn Calut Savaşı|1260
+#10.2
+k|Osman Bey|Osmanlı Beyliği’nin kurucusu
+k|Orhan Bey|Bursa’yı alıp başkent yapan Osmanlı hükümdarı
+k|Fatih Sultan Mehmet|İstanbul’u alarak Bizans’a son veren padişah
+k|Yavuz Sultan Selim|Mısır Seferi’yle Memlüklere son veren padişah
+k|Kanuni Sultan Süleyman|Osmanlı’nın en uzun süre tahtta kalan padişahı
+k|Barbaros Hayrettin Paşa|Preveze’de Haçlı donanmasını yenen kaptanıderya
+k|Tekfur|Bizans’ta kale ya da şehir yöneticisi
+k|Rumeli Hisarı|İstanbul’un fethi öncesi Boğaz’a yaptırılan kale
+k|Akıncılar|Sınırlarda düşman topraklarına akın yapan atlılar
+k|Dirlik|Hizmet karşılığı verilen toprak geliri
+y|Koyunhisar Savaşı|1302
+y|Bursa’nın Fethi|1326
+y|I. Kosova Savaşı|1389
+y|Niğbolu Savaşı|1396
+y|Ankara Savaşı|1402
+y|Varna Savaşı|1444
+y|II. Kosova Savaşı|1448
+y|İstanbul’un Fethi|1453
+y|Otlukbeli Savaşı|1473
+y|Çaldıran Savaşı|1514
+y|Mercidabık Savaşı|1516
+y|Ridaniye Savaşı|1517
+y|Mohaç Savaşı|1526
+y|Preveze Deniz Savaşı|1538
+#11.1
+k|Pasarofça Antlaşması|Lale Devri’ni başlatan 1718 tarihli antlaşma
+k|Patrona Halil İsyanı|Lale Devri’ni sona erdiren ayaklanma
+k|Prut Antlaşması|Osmanlı’nın 1711’de Rusya’ya karşı kazancını belgeleyen antlaşma
+k|İbrahim Müteferrika|İlk Türk matbaasını kuran kişi
+k|III. Selim|Nizam-ı Cedit yeniliklerini başlatan padişah
+k|Koçi Bey|Devletin bozulma nedenlerini risaleyle padişaha sunan kişi
+k|Ekber ve erşed|Hanedanın en yaşlı ve olgun üyesinin tahta geçmesi
+k|Tersane Mühendishanesi|Denizcilik için 1770’lerde açılan teknik okul
+k|Köprülü Mehmet Paşa|Şartlar öne sürerek sadrazam olan devlet adamı
+y|Amerika’ya Kolomb’un ulaşması|1492
+y|Luther’in 95 tezini yayımlaması|1517
+y|Zitvatorok Antlaşması|1606
+y|Kasr-ı Şirin Antlaşması|1639
+y|Vestfalya Barışı|1648
+y|II. Viyana Kuşatması|1683
+y|Karlofça Antlaşması|1699
+y|Prut Antlaşması|1711
+y|Pasarofça Antlaşması|1718
+y|Patrona Halil İsyanı|1730
+y|Küçük Kaynarca Antlaşması|1774
+y|Fransız İhtilali|1789
+y|Yaş Antlaşması|1792
+#11.2
+k|Tanzimat Fermanı|Can, mal ve namus güvencesini 1839’da duyuran belge
+k|Kanunuesasi|1876’da ilan edilen ilk Osmanlı anayasası
+k|II. Mahmut|Yeniçeri Ocağı’nı kaldıran padişah
+k|II. Abdülhamit|93 Harbi sırasında tahtta olan, Hicaz Demiryolu’nu yaptıran padişah
+k|Mustafa Reşit Paşa|Gülhane’de Tanzimat Fermanı’nı okuyan devlet adamı
+k|Viyana Kongresi|Napolyon Savaşları sonrası Avrupa’yı düzenleyen toplantı
+k|Çanakkale Cephesi|İtilaf donanmasının Boğaz’ı geçemediği cephe
+k|Mondros Ateşkesi|Osmanlı’nın I. Dünya Savaşı’ndan çekildiği belge
+k|Fransız İhtilali’nin etkisi|Milliyetçilikle çok uluslu devletlerin sarsılması
+y|Sened-i İttifak|1808
+y|Viyana Kongresi|1815
+y|Yeniçeri Ocağı’nın kaldırılması|1826
+y|Navarin Olayı|1827
+y|Tanzimat Fermanı|1839
+y|Kırım Savaşı’nın başlaması|1853
+y|Islahat Fermanı|1856
+y|I. Meşrutiyet’in ilanı|1876
+y|Berlin Antlaşması|1878
+y|II. Meşrutiyet’in ilanı|1908
+y|31 Mart Vakası|1909
+y|Trablusgarp Savaşı’nın başlaması|1911
+y|I. Balkan Savaşı’nın başlaması|1912
+y|I. Dünya Savaşı’nın başlaması|1914
+y|Çanakkale Deniz Zaferi|1915
+y|Mondros Ateşkesi|1918
+#12.1
+k|Kâzım Karabekir|Doğu Cephesi’nde Ermenilere karşı başarı kazanan komutan
+k|İsmet İnönü|Lozan görüşmelerinde Türk heyetine başkanlık eden devlet adamı
+k|Lozan Barış Antlaşması|Yeni Türk devletinin bağımsızlığını dünyaya kabul ettiren antlaşma
+k|Milliyetçilik|Millî birliği esas alan Atatürk ilkesi
+k|Terakkiperver Cumhuriyet Fırkası|Cumhuriyet’in ilk muhalefet partisi
+k|Şeyh Sait İsyanı|1925’te doğuda çıkan ve Takrir-i Sükûn’a yol açan ayaklanma
+k|İzmir İktisat Kongresi|1923’te ekonomik hedeflerin belirlendiği toplantı
+k|İstiklal Mahkemeleri|Asker kaçaklarını önlemek için kurulan olağanüstü mahkemeler
+k|Millet Mektepleri|Yeni harfleri halka öğretmek için açılan kurslar
+y|Mustafa Kemal’in Samsun’a çıkışı|1919
+y|TBMM’nin açılışı|1920
+y|Sakarya Meydan Muharebesi|1921
+y|Büyük Taarruz|1922
+y|Cumhuriyet’in ilanı|1923
+y|Halifeliğin kaldırılması|1924
+y|Şapka Kanunu|1925
+y|Türk Medeni Kanunu|1926
+y|Yeni Türk harflerinin kabulü|1928
+y|Serbest Cumhuriyet Fırkası’nın kurulması|1930
+y|Türkiye’nin Milletler Cemiyetine girişi|1932
+y|Soyadı Kanunu|1934
+y|Montrö Boğazlar Sözleşmesi|1936
+y|Sadabat Paktı|1937
+y|Hatay’ın ana vatana katılması|1939
+#12.2
+k|Müttefik Devletler|II. Dünya Savaşı’nda İngiltere, Fransa, ABD ve SSCB’nin tarafı
+k|Demirperde|Avrupa’yı ikiye bölen siyasi sınır için kullanılan ad
+k|Çernobil Faciası|1986’da SSCB’de yaşanan nükleer santral kazası
+k|Kıbrıs Barış Harekâtı|1974’te Türkiye’nin Kıbrıs Türklerini korumak için yaptığı harekât
+k|Demokrat Parti|1950 seçimleriyle iktidara gelen parti
+k|Schuman Bildirisi|Avrupa’da kömür ve çelik iş birliğini öneren bildiri
+k|15 Temmuz|2016’da halkın direnişiyle önlenen darbe girişimi
+k|Hiroşima|Atom bombasının ilk atıldığı şehir
+k|Ekmek karnesi|II. Dünya Savaşı yıllarında Türkiye’de uygulanan dağıtım belgesi
+y|New York Borsası’nın çöküşü|1929
+y|II. Dünya Savaşı’nın başlaması|1939
+y|Pearl Harbor Baskını|1941
+y|Normandiya Çıkarması|1944
+y|Birleşmiş Milletlerin kurulması|1945
+y|Truman Doktrini|1947
+y|NATO’nun kurulması|1949
+y|Kore Savaşı’nın başlaması|1950
+y|Türkiye’nin NATO’ya girişi|1952
+y|Varşova Paktı’nın kurulması|1955
+y|Berlin Duvarı’nın yapılması|1961
+y|Küba Füze Krizi|1962
+y|İnsanın Ay’a ilk ayak basması|1969
+y|Kıbrıs Barış Harekâtı|1974
+y|Berlin Duvarı’nın yıkılması|1989
+y|SSCB’nin dağılması|1991
+#9.1
+k|Kadeş Antlaşması|Hititler ile Mısırlılar arasında yapılan yazılı antlaşma
+k|Kral Yolu|Lidyalıların Sardes’ten başlayan ticaret yolu

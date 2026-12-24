@@ -368,3 +368,143 @@ k|Kültür turizmi|Tarihî eserleri görmek için yapılan turizm
 k|Sağlık turizmi|Tedavi amacıyla yapılan seyahat
 k|Kış turizmi|Kayak merkezlerine yönelik turizm
 k|Montreal Protokolü|Ozon tabakasını koruyan sözleşme
+#9.1
+k|Beşerî coğrafya|Nüfus, yerleşme ve ekonomik etkinlikleri inceleyen dal
+k|Fiziki coğrafya|Yer şekilleri, iklim, su ve toprağı inceleyen dal
+k|Başlangıç meridyeni|Greenwich’ten geçen, 0° olan boylam
+k|Yerel saat|Güneş’in konumuna göre belirlenen saat
+k|Ortak saat|Bir ülkenin seçtiği meridyene göre kullandığı saat
+k|Dağılış|Coğrafi olayların yeryüzündeki yayılma düzeni
+k|Yıllık hareket|Dünya’nın Güneş çevresindeki dolanımı
+k|Eksen eğikliği|Mevsimlerin oluşmasına yol açan 23° 27′ lık durum
+k|Mutlak nem|Bir metreküp havadaki su buharının gram miktarı
+k|Karasal iklim|Yazı sıcak, kışı soğuk ve kar yağışlı olan iklim
+g|“#” hangi özellikteki iklimdir?|“#” hangi iklimin özelliğidir?|İklimleri özellikleriyle eşleştir.
+p|Ekvatoral iklim|Her mevsim sıcak ve yağışlı
+p|Muson iklimi|Yazı yağışlı, kışı kurak
+p|Çöl iklimi|Günlük sıcaklık farkı çok fazla
+p|Kutup iklimi|Sıcaklık bütün yıl 0 °C’nin altında
+p|Karadeniz iklimi|Her mevsim yağışlı ve ılıman
+#9.2
+k|Göç|İnsanların yaşadığı yeri sürekli ya da geçici değiştirmesi
+k|Seyrek nüfuslu alan|Çöl, kutup ve yüksek dağ gibi az insanın yaşadığı yer
+k|Zorunlu göç|Savaş, afet ya da sürgün nedeniyle yapılan göç
+k|Gönüllü göç|Kişinin kendi isteğiyle yaptığı göç
+k|Faal nüfus|15–64 yaş arasındaki çalışabilir nüfus
+k|Afet|Can ve mal kaybına yol açan olay
+k|Deprem|Yer kabuğundaki enerjinin ani boşalmasıyla oluşan sarsıntı
+k|Coğrafi bölge|Ortak özellikler taşıyan ve çevresinden ayrılan alan
+k|Tarım dışı nüfus|Sanayi ve hizmet işlerinde çalışan nüfus
+#10.1
+k|İç kuvvetler|Enerjisini mantodan alan yer şekillendirici etkenler
+k|Dış kuvvetler|Akarsu, rüzgâr ve buzul gibi aşındıran etkenler
+k|Çekirdek (yerküre)|Yer’in en iç ve en sıcak katmanı
+k|Tortul kayaç|Birikimle oluşan, içinde fosil bulunabilen kayaç
+k|Başkalaşım kayacı|Sıcaklık ve basınçla değişime uğrayan kayaç
+k|Magmatik kayaç|Mağmanın soğumasıyla oluşan kayaç
+k|Mağara|Karstik erimeyle oluşan yer altı boşluğu
+k|Sirk|Dağ buzulunun açtığı çanak biçimli çukur
+k|Fay hattı|Kırılan yer kabuğu parçalarının kaydığı çizgi
+k|Birikinti konisi|Eteklerde akarsuyun bıraktığı koni biçimli yığın
+g|“#” hangi etkenle oluşmuştur?|“#” etkisiyle oluşan yer şekli hangisidir?|Yer şekillerini oluşturan etkenlerle eşleştir.
+p|Menderes|Akarsu
+p|Barkan|Rüzgâr
+p|Moren|Buzul
+p|Falez|Dalga
+p|Dolin|Karstik erime
+p|Kaldera|Volkanizma
+#10.2
+k|Kır yerleşmesi|Nüfusun çoğunun tarımla geçindiği yerleşme
+k|Kent yerleşmesi|Nüfusun çoğunun sanayi ve hizmette çalıştığı yerleşme
+k|Çizgisel yerleşme|Yol ya da vadi boyunca uzanan yerleşme
+k|Kentsel dönüşüm|Eski ve riskli yapıların yenilenmesi
+k|Deprem tatbikatı|Sarsıntı anında yapılacakları önceden uygulama
+k|Çök–kapan–tutun|Sarsıntı sırasında uygulanan korunma hareketi
+k|Kültür|Bir toplumun yaşayış, inanç ve değerlerinin bütünü
+k|Türk kültür bölgesi|Orta Asya’dan Balkanlar’a uzanan ortak dil ve gelenek alanı
+k|Köy altı yerleşmesi|Köyden küçük, birkaç evden oluşan yerleşme
+g|Türkiye’de “#” hangi ilimizdedir?|“#” ilindeki değer hangisidir?|Değerleri bulundukları illerle eşleştir.
+p|Göbeklitepe|Şanlıurfa
+p|Sümela Manastırı|Trabzon
+p|Efes Antik Kenti|İzmir
+p|Pamukkale Travertenleri|Denizli
+p|Nemrut Dağı heykelleri|Adıyaman
+p|Ani Harabeleri|Kars
+p|Selimiye Camii|Edirne
+p|Çatalhöyük|Konya
+p|Safranbolu Evleri|Karabük
+p|İshak Paşa Sarayı|Ağrı
+#11.1
+k|Akarsu|Bir yatak içinde akan yeryüzü suyu
+k|Yer altı suyu|Yağışın sızıp geçirimsiz tabaka üzerinde birikmesi
+k|Hidrolojik döngü|Suyun yer ile atmosfer arasındaki dolaşımı
+k|Baraj gölü|Akarsu önüne yapılan setin ardında oluşan yapay göl
+k|Kaplıca|Sıcak ve mineralli kaynak suyu
+k|Dalga|Rüzgârın su yüzeyinde oluşturduğu salınım
+k|İç deniz|Okyanuslara dar boğazlarla bağlanan deniz
+k|Akım yönü|Akarsuyun yükseltinin azaldığı yöne ilerlemesi
+g|“#” hangi denize ya da körfeze dökülür?|“#” sularına dökülen akarsu hangisidir?|Akarsuları döküldükleri yerlerle eşleştir.
+p|Kızılırmak|Karadeniz
+p|Büyük Menderes|Ege Denizi
+p|Seyhan|Akdeniz
+p|Fırat|Basra Körfezi
+p|Aras|Hazar Denizi
+p|Susurluk|Marmara Denizi
+#11.2
+k|Tarım|Toprağı işleyerek ürün elde etme etkinliği
+k|Sanayi|Ham maddeyi işleyerek ürüne dönüştürme etkinliği
+k|Ham madde|İşlenmemiş, üretimde kullanılan madde
+k|Organik tarım|Yapay gübre ve ilaç kullanılmadan yapılan tarım
+k|Arıcılık|Bal ve balmumu elde etmek için yapılan etkinlik
+k|Kümes hayvancılığı|Et ve yumurta için tavuk, hindi yetiştirme
+k|Doğal gaz|Boru hatlarıyla taşınan, çoğu dışarıdan alınan yakıt
+g|“#” üretimiyle en çok hangi ilimiz öne çıkar?|“#” ili hangi ürünle öne çıkar?|Ürünleri öne çıkan illerle eşleştir.
+p|Çay|Rize
+p|Kayısı|Malatya
+p|İncir|Aydın
+p|Muz|Mersin
+p|Taş kömürü|Zonguldak
+p|Petrol|Batman
+p|Haşhaş|Afyonkarahisar
+p|Gül|Isparta
+#12.1
+k|İbreli orman|Çam, ladin ve köknar gibi iğne yapraklı ağaçların ormanı
+k|Yayvan yapraklı orman|Kayın, meşe gibi yaprak döken ağaçların ormanı
+k|Bitki örtüsü|Bir yerde kendiliğinden yetişen bitkilerin bütünü
+k|Çöl bitkisi|Kökü derin, su depolayan kaktüs benzeri bitki
+k|Toprak horizonu|Toprağın üst üste dizilmiş katmanlarından her biri
+k|Ana kaya|Ufalanarak toprağı oluşturan kaya
+k|Toprak erozyonu|Toprağın su ve rüzgârla taşınıp yok olması
+k|Biyolojik çeşitlilik sıcak noktası|Endemik türü çok, tehdit altındaki bölge
+k|Longoz|Mevsimlik su altında kalan orman
+g|“#” hangi iklimin bitki örtüsüdür?|“#” ikliminin bitki örtüsü hangisidir?|Bitki örtülerini iklimlerle eşleştir.
+p|Maki|Akdeniz
+p|Savan|Subtropikal
+p|Tundra|Kutup altı
+p|Yağmur ormanı|Ekvatoral
+p|Bozkır|Karasal
+#12.2
+k|Ticaret|Mal ve hizmetlerin alınıp satılması
+k|Serbest bölge|Gümrük vergisinin uygulanmadığı üretim ve ticaret alanı
+k|Dış ticaret fazlası|Satılan malın alınandan çok olması
+k|Lojistik|Malın depolanıp taşınmasını düzenleyen hizmet
+k|Boğaz|İki denizi birleştiren dar su yolu
+k|Bölgesel kalkınma projesi|Bir bölgenin gelişmesi için hazırlanan geniş plan
+k|Doğal kaynak|İnsanın doğada hazır bulduğu ham madde ve enerji
+g|“#” ülkesinin başkenti hangisidir?|Başkenti “#” olan ülke hangisidir?|Ülkeleri başkentleriyle eşleştir.
+p|Azerbaycan|Bakü
+p|Özbekistan|Taşkent
+p|Kazakistan|Astana
+p|Kırgızistan|Bişkek
+p|Türkmenistan|Aşkabat
+p|Mısır|Kahire
+p|Pakistan|İslamabad
+p|Endonezya|Cakarta
+p|Fas|Rabat
+p|Kanada|Ottawa
+p|Avustralya|Kanberra
+p|Brezilya|Brasilia
+p|Bosna-Hersek|Saraybosna
+p|Katar|Doha
+#9.2
+k|Afet riski|Tehlikenin insanlara ve yapılara zarar verme olasılığı

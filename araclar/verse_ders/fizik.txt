@@ -353,3 +353,120 @@ k|Gama ışıması|Yüksek enerjili foton salınan ışıma
 k|Lazer|Tek renkli, aynı fazlı ışık demeti
 k|Nanoteknoloji|Metrenin milyarda biri ölçeğinde çalışan teknoloji
 k|Higgs bozonu|Parçacıklara kütle kazandıran alanla ilişkili tanecik
+#9.1
+k|Işık şiddeti|SI’da birimi kandela olan temel büyüklük
+k|Madde miktarı|SI’da birimi mol olan temel büyüklük
+k|Atom fiziği|Atomun yapısını ve atomlar arası etkileşimi inceleyen alt dal
+k|Plazma fiziği|Maddenin iyonlaşmış gaz hâlini inceleyen alt dal
+k|Yüksek enerji fiziği|Atom altı parçacıkları hızlandırıcılarla inceleyen alt dal
+k|Referans noktası|Bir cismin konumunun kendisine göre belirlendiği nokta
+k|Konum|Cismin referans noktasına olan yönlü uzaklığı
+k|Bilim araştırma merkezi|CERN, NASA ve TÜBİTAK gibi bilimsel çalışma yürüten kurum
+g|“#” büyüklüğünün SI birimi hangisidir?|Birimi “#” olan büyüklük hangisidir?|Büyüklükleri SI birimleriyle eşleştir.
+p|Uzunluk|metre
+p|Kütle|kilogram
+p|Zaman|saniye
+p|Elektrik akımı|amper
+p|Kuvvet|newton
+p|Enerji|joule
+#9.2
+k|Açık hava basıncı|Atmosferdeki gazların ağırlığı nedeniyle yüzeylere yaptığı basınç
+k|Sıvı basıncı|Derinlik ve özkütle arttıkça artan, kabın biçimine bağlı olmayan basınç
+k|Termometre|Sıcaklığı ölçen alet
+k|Erime noktası|Katının sıvıya dönüşmeye başladığı sabit sıcaklık
+k|Donma|Sıvının ısı vererek katı hâle geçmesi
+k|Buharlaşma|Sıvının her sıcaklıkta yüzeyden gaz hâle geçmesi
+k|Mutlak sıfır|Kuramsal olarak ulaşılabilecek en düşük sıcaklık olan −273,15 °C
+k|Batimetre|Denizde derinlik ölçmeye yarayan alet
+g|“#” hangi aletle ölçülür?|“#” hangi büyüklüğü ölçer?|Büyüklükleri ölçü aletleriyle eşleştir.
+p|Sıcaklık|Termometre
+p|Açık hava basıncı|Barometre
+p|Kapalı kaptaki gaz basıncı|Manometre
+p|Isı miktarı|Kalorimetre
+p|Sıvı yoğunluğu|Areometre
+p|Ağırlık|Dinamometre
+#10.1
+k|İvmeli hareket|Hızın zamanla değiştiği hareket
+k|Düzgün hızlanan hareket|Hızın eşit zaman aralıklarında eşit miktarda arttığı hareket
+k|Hız–zaman grafiğinin alanı|Cismin yer değiştirmesini veren grafik özelliği
+k|Hız–zaman grafiğinin eğimi|Cismin ivmesini veren grafik özelliği
+k|Yenilenemez enerji|Kullanıldıkça tükenen, yeniden oluşması çok uzun süren enerji
+k|Güneş enerjisi|Fotovoltaik panellerle doğrudan elektriğe çevrilen yenilenebilir enerji
+k|Beygir gücü|Motorlarda kullanılan, yaklaşık 736 watt’a eşit güç birimi
+k|Net iş|Cisme etki eden bileşke kuvvetin yaptığı toplam iş
+g|“#” büyüklüğünün birimi hangisidir?|Birimi “#” olan büyüklük hangisidir?|Büyüklükleri birimleriyle eşleştir.
+p|Hız|m/s
+p|İvme|m/s²
+p|Güç|watt
+p|İş|joule
+p|Kuvvet|newton
+#10.2
+k|Elektromotor kuvveti|Üretecin birim yük başına devreye sağladığı enerji
+k|Elektrik enerjisi|Direnç üzerinden geçen akımın zamanla ısıya veya işe dönüşen enerjisi
+k|Dalga tepesi|Dalganın denge konumundan en yüksek noktası
+k|Dalga çukuru|Dalganın denge konumundan en alçak noktası
+k|Yankı|Sesin bir engele çarpıp yansıyarak yeniden duyulması
+k|Sonar|Ses dalgalarının yansımasıyla su altında uzaklık belirleyen düzenek
+k|İletken|Elektrik yüklerinin içinde kolayca hareket ettiği madde
+k|Yalıtkan|Elektrik akımını iletmeyen madde
+g|“#” büyüklüğünün birimi hangisidir?|Birimi “#” olan büyüklük hangisidir?|Büyüklükleri birimleriyle eşleştir.
+p|Elektrik akımı|amper
+p|Potansiyel fark|volt
+p|Direnç|ohm
+p|Frekans|hertz
+p|Elektriksel güç|watt
+p|Dalga boyu|metre
+#11.1
+k|Bileşen kuvvet|Bir kuvvetin seçilen eksenler üzerindeki parçası
+k|Tepki kuvveti|Yüzeyin, üzerindeki cisme dik olarak uyguladığı kuvvet
+k|Ağırlık|Cisme etki eden kütle çekim kuvveti
+k|Düzgün çembersel hareket|Çembersel yörüngede sabit süratle yapılan hareket
+k|Yer hızı|Hareketlinin yere göre ölçülen hızı
+k|Maksimum yükseklik|Düşey hızın sıfır olduğu, atış yolunun en üst noktası
+k|Sürtünme katsayısı|Yüzeylerin cinsine bağlı, birimsiz olan katsayı
+k|Referans sistemi|Hareketin kendisine göre tanımlandığı gözlem çerçevesi
+#11.2
+k|Elektriksel potansiyel|Birim yük başına düşen elektriksel potansiyel enerji
+k|Manyetik alan|Mıknatısın ya da akımın çevresinde manyetik kuvvetin etkili olduğu bölge
+k|Eş potansiyel yüzey|Üzerindeki tüm noktaların elektriksel potansiyeli eşit olan yüzey
+k|Odak noktası|Asal eksene paralel ışınların toplandığı nokta
+k|Yansıma kanunu|Gelme açısı ile yansıma açısının eşit olduğunu bildiren kural
+k|Düz ayna|Cisimle eşit boyda, sanal ve düz görüntü oluşturan ayna
+k|Prizma (ışık)|Beyaz ışığı renklerine ayıran saydam cisim
+k|Elektromıknatıs|Akım geçen bobinin mıknatıs özelliği kazanmasıyla çalışan düzenek
+g|“#” büyüklüğünün birimi hangisidir?|Birimi “#” olan büyüklük hangisidir?|Büyüklükleri birimleriyle eşleştir.
+p|Elektrik yükü|coulomb
+p|Sığa|farad
+p|Manyetik alan|tesla
+p|Manyetik akı|weber
+p|Potansiyel fark|volt
+p|Işık akısı|lümen
+#12.1
+k|Çıkrık|Aynı eksen etrafında dönen iki silindirden oluşan basit makine
+k|Vida|Eğik düzlemin silindire sarılmasıyla oluşan basit makine
+k|Dişli çark|Dönme hareketini başka bir çarka dişleriyle aktaran düzenek
+k|Yay sabiti|Yayı birim uzatmak için gereken kuvvet
+k|Yörünge|Gök cisminin çekim etkisiyle izlediği yol
+k|Uydu|Bir gezegenin çevresinde dolanan doğal ya da yapay cisim
+k|Kuvvet çifti|Eşit büyüklükte, zıt yönlü ve etki çizgileri farklı iki paralel kuvvet
+k|Denge konumu|Salınan cisme etki eden net kuvvetin sıfır olduğu yer
+#12.2
+k|Durdurma potansiyeli|Fotoelektronların akım oluşturmasını önleyen en küçük ters gerilim
+k|Beta ışıması|Çekirdekten elektron ya da pozitron salınmasıyla gerçekleşen bozunma
+k|Zincirleme tepkime|Fisyonda çıkan nötronların yeni fisyonlar başlatması
+k|Diyot|Akımı yalnız bir yönde ileten yarı iletken devre ögesi
+k|Transistör|Akımı yükseltmeye ya da anahtarlamaya yarayan yarı iletken öge
+k|LED|Üzerinden akım geçince ışık yayan diyot
+k|Lepton|Elektron ve nötrinonun içinde yer aldığı temel parçacık ailesi
+k|Boy kısalması|Işık hızına yakın hareket eden cismin boyunun kısa ölçülmesi
+g|“#” için hangi teknik kullanılır?|“#” hangi amaçla kullanılır?|Kullanım amaçlarını görüntüleme teknikleriyle eşleştir.
+p|Kemik kırıklarını X ışınıyla görmek|Röntgen
+p|Anne karnındaki bebeği ses dalgasıyla görmek|Ultrason
+p|Yumuşak dokuyu manyetik alanla görmek|MR
+p|Vücuttan yayılan ısıyı görmek|Termal kamera
+#11.1
+k|Dengelenmiş kuvvetler|Bileşkesi sıfır olan kuvvetler
+k|Atış menzili|Atılan cismin yatayda aldığı en uzun yol
+#12.1
+k|Periyodik hareket|Eşit zaman aralıklarında kendini yineleyen hareket
+k|Jeosabit uydu|Dünya’nın dönüşüyle aynı hızda dolanan uydu

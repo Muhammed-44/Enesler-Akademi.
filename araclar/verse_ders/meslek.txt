@@ -345,3 +345,82 @@ k|Şintoizm|Japonların geleneksel dini
 k|Yehova Şahitleri|Teslisi reddeden Hristiyan kökenli hareket
 k|Moksha|Hinduizm’de yeniden doğuş döngüsünden kurtuluş
 k|Stupa|Budistlerin kutsal emanet yapısı
+#9.1
+g|“#” namazının farzı kaç rekâttır?|Farzı “#” olan vakit hangisidir?|Vakitleri farz rekâtlarıyla eşleştir.
+p|Sabah|2 rekât
+p|Akşam|3 rekât
+p|Yatsı|4 rekât
+#10.1
+k|Hatice|Hz. Peygamber’e ilk iman eden ve ilk eşi olan kişi
+k|Ebu Talib|Hz. Peygamber’i yıllarca koruyan amcası
+g|“#” savaşı hicretin kaçıncı yılında oldu?|Hicretin “#” yılında olan savaş hangisidir?|Savaşları hicri yıllarıyla eşleştir.
+p|Bedir|2. yıl
+p|Uhud|3. yıl
+p|Hendek|5. yıl
+p|Mute|8. yıl
+p|Tebük|9. yıl
+#11.1
+g|“#” hangi ilim dalının konusudur?|“#” ilminin konusu hangisidir?|Konuları ilim dallarıyla eşleştir.
+p|Ayetlerin açıklanması|Tefsir
+p|Hz. Peygamber’in söz ve davranışları|Hadis
+p|İbadet ve hukuk kuralları|Fıkıh
+p|İnanç esasları|Kelam
+p|Hz. Peygamber’in hayatı|Siyer
+#12.2
+g|“#” hangi dinin ibadet yeridir?|“#” dininin ibadet yeri hangisidir?|İbadet yerlerini dinlerle eşleştir.
+p|Cami|İslam
+p|Kilise|Hristiyanlık
+p|Sinagog|Yahudilik
+p|Pagoda|Budizm
+p|Ateşgede|Zerdüştlük
+#9.1
+k|Tekbir|“Allahu ekber” sözü
+k|Kunut duaları|Vitir namazının son rekâtında okunan dualar
+k|Tahiyyat|Namazda oturuşta okunan dua
+k|Cemre|Hacda taş atılan yer
+k|Abdesti bozan durum|Kanama ve uyku gibi yeniden abdest gerektiren hâl
+#9.2
+k|Fitrenin zamanı|Ramazan Bayramı namazından önce verilmesi
+k|Zekât oranı (para)|Kırkta bir
+k|Safa ile Merve|Aralarında say yapılan iki tepe
+k|Hacerülesved|Kâbe’nin köşesindeki, tavafın başlangıcını gösteren taş
+k|Zemzem|Kâbe yakınındaki kutsal su
+k|Teşrik tekbirleri|Kurban Bayramı günlerinde farzlardan sonra getirilen tekbirler
+#10.1
+k|Rebiülevvel|Hz. Peygamber’in doğduğu hicri ay
+k|Hendek kazma fikri|Selman-ı Farisi’nin savunma önerisi
+k|Mekke’nin Fethi sonrası af|Hz. Peygamber’in eski düşmanlarını bağışlaması
+#10.2
+k|İçtihat kapısı|Yeni sorunlara delillerden hüküm çıkarma yolu
+k|Sahih icma|Bir dönemin müçtehitlerinin tam görüş birliği
+k|Sedd-i zerai|Kötülüğe giden yolları önceden kapatma ilkesi
+k|İstishab|Aksi kanıtlanana dek önceki hükmün sürmesi ilkesi
+k|Mendup|Yapılması sevap, terki günah olmayan iş
+k|Batıl (fıkıh)|Şartları eksik olduğu için geçersiz sayılan işlem
+#11.1
+k|Kavli sünnet|Hz. Peygamber’in sözleri
+k|Fiilî sünnet|Hz. Peygamber’in davranışları
+k|Ebu Hüreyre|En çok hadis rivayet eden sahabi
+k|Sahifetü’s-Sadıka|Abdullah b. Amr’ın hadisleri yazdığı derleme
+k|Mütercim|Bir metni başka dile çeviren kişi
+#11.2
+k|İlk insan ve peygamber|Hz. Âdem
+k|Hatemü’l-enbiya|“Peygamberlerin sonuncusu” anlamındaki unvan
+k|Tasdikin yeri|Kalp
+k|İsrafil’in borusu|Kıyamette üflenecek sur
+k|Hz. Musa’nın mucizesi|Asasının yılana dönüşmesi
+k|Hz. Salih’in mucizesi|Kayadan çıkan deve
+#12.1
+k|Ru’yetullah|Müminlerin ahirette Allah’ı görmesi
+k|Halku’l-Kur’an|Kur’an’ın yaratılmış olup olmadığı tartışması
+k|Eşari|Mutezile’den ayrılıp Ehl-i sünnet kelamını savunan âlim
+k|Kitabü’t-Tevhid|İmam Maturidi’nin kelam eseri
+k|Vacibü’l-vücud|Varlığı kendinden olan, yokluğu düşünülemeyen
+k|Mümkinü’l-vücud|Var olması da yok olması da düşünülebilen
+k|Büyük günah tartışması|İlk kelam mezheplerinin doğmasında etkili konu
+#12.2
+k|Kudüs|Üç ilahi dinin de kutsal saydığı şehir
+k|Vatikan|Katoliklerin dinî merkezi olan şehir devleti
+k|Musevi|Hz. Musa’nın dinine bağlı kişi
+k|Buda|Asıl adı Siddharta Gautama olan öğretmen
+k|Lao Tzu|Taoizmin kurucusu sayılan bilge

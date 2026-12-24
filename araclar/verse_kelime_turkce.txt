@@ -1,0 +1,188 @@
+#A0
+elma|kırmızı, yeşil ya da sarı olabilen yuvarlak meyve|Her gün bir elma yerim.
+ekmek|undan yapılıp fırında pişirilen temel besin|Fırından sıcak ekmek aldım.
+süt|ineğin verdiği beyaz içecek|Kahvaltıda süt içerim.
+çay|sıcak içilen, bardakta sunulan içecek|Misafire çay ikram ettik.
+masa|üzerinde yemek yenen ya da yazı yazılan eşya|Kitap masa üstünde duruyor.
+sandalye|bir kişinin oturduğu ayaklı eşya|Bu sandalye çok rahat.
+kapı|odaya girip çıkmayı sağlayan bölüm|Lütfen kapı açık kalmasın.
+pencere|içeriye ışık ve hava giren camlı bölüm|Odada büyük bir pencere var.
+kalem|yazı yazmaya yarayan araç|Bana bir kalem verir misin?
+çanta|içine eşya konup taşınan nesne|Mavi çanta benim.
+köpek|havlayan, evi bekleyen hayvan|Komşunun köpek yavrusu çok sevimli.
+kuş|kanatlı, tüylü ve uçan hayvan|Dalda küçük bir kuş var.
+balık|suda yaşayan, solungaçlı hayvan|Akşam yemeğinde balık yedik.
+at|üzerine binilen, hızlı koşan hayvan|Beyaz bir at koşuyor.
+anne|çocuğu olan kadın|Her anne çocuğunu sever.
+baba|çocuğu olan erkek|Bir baba ve iki çocuk geldi.
+bebek|yeni doğmuş, çok küçük çocuk|Odada bir bebek uyuyor.
+el|kolun ucundaki beş parmaklı organ|Yemekten önce el yıkanır.
+göz|görmemizi sağlayan organ|Sol göz biraz kızarmış.
+kulak|duymamızı sağlayan organ|Bir kulak ağrısı çektim.
+burun|koku almamızı sağlayan organ|Kırmızı burun boyası sürdü.
+güneş|dünyayı ısıtan ve aydınlatan yıldız|Bugün güneş çok parlak.
+yağmur|buluttan damla damla düşen su|Akşam yağmur yağdı.
+kar|kışın gökten düşen beyaz taneler|Dağlara kar yağdı.
+ağaç|gövdesi, dalları ve yaprakları olan büyük bitki|Bahçede bir ağaç var.
+çiçek|bitkinin renkli ve güzel kokan bölümü|Anneme bir çiçek aldım.
+araba|motorlu, dört tekerlekli taşıt|Yeni bir araba aldılar.
+otobüs|çok yolcu taşıyan büyük taşıt|Durağa otobüs geldi.
+sıcak|ısısı yüksek olan|Bugün hava çok sıcak.
+soğuk|ısısı düşük olan|Bu su çok soğuk.
+büyük|boyutu fazla olan|Çok büyük bir evleri var.
+küçük|boyutu az olan|Bu küçük kutu kimin?
+gece|güneşin battığı, karanlık olan zaman|Dün gece geç uyudum.
+sabah|günün başlangıç zamanı|Bu sabah erken kalktım.
+#A1
+mutfak|evde yemek pişirilen oda|Annem mutfak kapısında duruyor.
+komşu|evi evimize yakın olan kişi|Yeni komşu bizi ziyaret etti.
+hastane|hastaların tedavi edildiği yer|Köye bir hastane yapıldı.
+eczane|ilaç satılan yer|Bu gece hangi eczane açık?
+fırın|ekmek pişirilip satılan yer|Köşedeki fırın erken açılır.
+kütüphane|kitapların okunup ödünç alındığı yer|Okulda büyük bir kütüphane var.
+aşçı|yemek pişirme işini yapan kişi|İyi bir aşçı olmak istiyor.
+çiftçi|toprağı ekip biçen kişi|Bir çiftçi tarlasını sürüyor.
+hemşire|hastalara bakan sağlık çalışanı|Genç bir hemşire iğne yaptı.
+şoför|taşıt kullanan kişi|Otobüste şoför dışında kimse yoktu.
+misafir|başkasının evine konuk olan kişi|Akşam eve misafir geldi.
+yaz|yılın en sıcak mevsimi|Bu yaz köye gideceğiz.
+kış|yılın en soğuk mevsimi|Bu kış çok kar yağdı.
+bayram|dinî ya da millî kutlama günü|Üç gün sonra bayram var.
+hediye|birine armağan olarak verilen şey|Arkadaşıma hediye aldım.
+bilet|yolculuk ya da gösteri için alınan kâğıt|Tren için iki bilet aldık.
+bavul|yolculukta eşya konan büyük çanta|Ağır bir bavul taşıyordu.
+ucuz|fiyatı düşük olan|Pazarda ucuz sebze var.
+pahalı|fiyatı yüksek olan|Bu saat çok pahalı.
+temiz|kiri olmayan|Bana temiz bir bardak ver.
+kirli|temizlenmesi gereken|Sepette kirli çamaşır var.
+yorgun|dinlenmeye ihtiyacı olan|Bugün çok yorgun görünüyorsun.
+genç|yaşı ilerlememiş|Yanımıza genç bir adam geldi.
+yaşlı|yaşı ilerlemiş|Otobüste yaşlı bir kadına yer verdim.
+hızlı|çabuk hareket eden|Bu tren çok hızlı.
+yavaş|çabuk olmayan|Kaplumbağa yavaş bir hayvandır.
+beklemek|bir şeyin olmasına kadar durmak|Durakta beklemek zorunda kaldık.
+dinlemek|sese kulak vermek|Müzik dinlemek beni rahatlatır.
+öğrenmek|bilgi ya da beceri kazanmak|Yeni bir dil öğrenmek istiyorum.
+satmak|para karşılığında vermek|Eski arabasını satmak istiyor.
+yarın|bugünden sonraki gün|Belki yarın gelirim.
+dün|bugünden önceki gün|Onu dün gördüm.
+#A2
+alışveriş|satın alma işi|Cumartesi günleri alışveriş yaparız.
+randevu|önceden kararlaştırılan görüşme zamanı|Doktordan randevu aldım.
+adres|bir yerin bulunduğu mahalle, sokak ve numara|Kargo için adres yazdım.
+tarif|bir şeyin nasıl yapılacağını anlatma|Annemden güzel bir tarif aldım.
+manzara|bakınca görülen güzel doğa görünümü|Tepeden manzara harika görünüyor.
+gelenek|kuşaktan kuşağa aktarılan davranış|El öpmek eski bir gelenek sayılır.
+gürültü|rahatsız eden yüksek ses|Sokakta büyük bir gürültü vardı.
+kalabalık|çok sayıda insanın bir arada olması|Meydanda kalabalık toplandı.
+tehlike|zarar görme olasılığı|Yangında büyük bir tehlike atlattık.
+yardımsever|başkalarına destek olmayı seven|Çok yardımsever bir komşumuz var.
+tembel|çalışmayı sevmeyen|Masaldaki tembel çocuk sonunda çalıştı.
+çalışkan|işini severek ve çok yapan|Kız kardeşim çalışkan bir öğrenci.
+sabırlı|beklemeyi ve dayanmayı bilen|Öğretmenimiz çok sabırlı biri.
+cimri|parasını harcamaktan kaçınan|Hikâyede cimri bir adam anlatılıyor.
+cömert|elindekini seve seve veren|Dedem çok cömert bir insandı.
+meraklı|bilmek ve öğrenmek isteyen|Kardeşim meraklı bir çocuk.
+kararlı|verdiği karardan dönmeyen|Sesi çok kararlı çıkıyordu.
+davet etmek|bir yere çağırmak|Herkesi düğüne davet etmek istediler.
+kutlamak|özel bir günü sevinçle anmak|Bayramı birlikte kutlamak güzeldi.
+unutmak|akılda tutamamak|Onu unutmak kolay değil.
+hatırlamak|akla yeniden getirmek|Adını hatırlamak için düşündüm.
+taşınmak|başka bir eve ya da şehre yerleşmek|Ankara’ya taşınmak istiyorlar.
+biriktirmek|azar azar bir araya getirmek|Para biriktirmek için kumbara aldı.
+paylaşmak|bölüşerek birlikte kullanmak|Ekmeğini paylaşmak istedi.
+özlemek|uzaktaki birini görmek istemek|Köyünü özlemek onu üzüyordu.
+vazgeçmek|bir isteği ya da işi bırakmak|Bu işten vazgeçmek yok.
+genellikle|çoğu zaman|Pazarları genellikle geç kalkarız.
+nihayet|en sonunda|Uzun yoldan sonra nihayet eve vardık.
+aniden|birdenbire|Çocuk aniden ağlamaya başladı.
+belki|kesin olmayan bir olasılıkla|Yarın belki yağmur yağar.
+#B1
+alışkanlık|sürekli yinelenerek yerleşen davranış|Kitap okumak güzel bir alışkanlık sayılır.
+sorumluluk|üstüne düşen görevi yerine getirme bilinci|Bu iş büyük bir sorumluluk ister.
+deneyim|yaşanarak kazanılan bilgi ve birikim|Bu alanda uzun bir deneyim kazandı.
+yetenek|bir işi yapabilme gücü, doğuştan gelen beceri|Resim konusunda büyük bir yetenek gösterdi.
+çözüm|bir sorunu ortadan kaldıran yol|Soruna hemen çözüm bulduk.
+amaç|ulaşılmak istenen hedef|Hayatta bir amaç edinmek gerekir.
+engel|bir işin yapılmasını önleyen şey|Önlerine bir engel çıktı.
+fırsat|bir işi yapmak için uygun an|Bu iyi bir fırsat olabilir.
+önlem|kötü bir şeyi önlemek için alınan karar|Sele karşı önlem alındı.
+sonuç|bir olayın ortaya çıkardığı durum|Bu çalışmadan iyi bir sonuç çıktı.
+çevre kirliliği|doğanın atıklarla bozulması|Fabrikalar yüzünden çevre kirliliği arttı.
+gelişme|ilerleyerek daha iyi duruma gelme|Hastanın durumunda gelişme var.
+ayrıntı|bir bütünün küçük ve özel bölümü|Hiçbir ayrıntı gözünden kaçmaz.
+hoşgörü|farklılıkları anlayışla karşılama|Birlikte yaşamak hoşgörü ister.
+dürüst|yalan söylemeyen, doğru davranan|Herkes onu dürüst biri olarak tanır.
+alçak gönüllü|kendini başkalarından üstün görmeyen|Başarılı ama alçak gönüllü bir bilim insanı.
+karamsar|her şeyin kötü yanını gören|Bu kadar karamsar olma.
+iyimser|olayların iyi yanını gören|Geleceğe iyimser bakıyoruz.
+geçici|kısa süren, kalıcı olmayan|Bu yalnızca geçici bir durum.
+kalıcı|uzun süre bozulmadan duran|Soruna kalıcı bir çare arandı.
+önermek|yapılmasını uygun bularak söylemek|Size bu kitabı önermek isterim.
+karşılaştırmak|iki şeyin benzer ve farklı yanlarını incelemek|Fiyatları karşılaştırmak gerekir.
+ertelemek|başka bir zamana bırakmak|Toplantıyı ertelemek zorunda kaldılar.
+savunmak|bir düşünceyi haklı göstermeye çalışmak|Görüşünü savunmak için söz aldı.
+gerçekleştirmek|bir düşünceyi ya da planı hayata geçirmek|Hayalini gerçekleştirmek için çok çalıştı.
+etkilemek|üzerinde değişiklik yaratmak|Seyirciyi etkilemek kolay değildir.
+oysa|beklenenin tersini bildiren bağlaç|Geleceğini söylemişti, oysa gelmedi.
+üstelik|buna ek olarak, ayrıca|Yemek güzeldi, üstelik ucuzdu.
+aksine|tersine|Kızmadı, aksine sevindi.
+#B2
+çelişki|iki düşüncenin birbirini tutmaması|Sözleri arasında çelişki var.
+varsayım|kanıtlanmadan doğru kabul edilen düşünce|Bu yalnızca bir varsayım olabilir.
+ön yargı|bir kişi hakkında bilmeden verilen hüküm|İnsanlara karşı ön yargı taşımamalıyız.
+eğilim|bir şeye yönelme isteği|Gençlerde spora büyük bir eğilim var.
+tutum|bir olay karşısında alınan tavır|Bu konuda kararlı bir tutum gösterdi.
+gerekçe|bir kararın dayandığı neden|İtirazı için güçlü bir gerekçe sundu.
+ölçüt|değerlendirmede temel alınan ilke|Seçimde tek ölçüt başarıydı.
+kaynak|bilginin alındığı yer ya da eser|Yazıda güvenilir bir kaynak kullanılmış.
+olanak|bir şeyi yapabilme koşulu|Kursa katılmaya olanak bulamadı.
+uzlaşma|karşılıklı anlaşmaya varma|Taraflar arasında uzlaşma sağlandı.
+kuşak|yaklaşık aynı yıllarda doğmuş insanlar|Yeni kuşak teknolojiyi iyi biliyor.
+birikim|zamanla edinilen bilgi ve kültür|Yılların verdiği birikim konuşmasına yansıdı.
+nesnel|kişisel duygulardan bağımsız olan|Haberde nesnel bir dil kullanılmalı.
+öznel|kişiden kişiye değişen|Bu, öznel bir değerlendirme.
+soyut|duyularla algılanamayan|Sevgi soyut bir kavramdır.
+somut|duyularla algılanabilen|İddiasını somut örneklerle destekledi.
+kaçınılmaz|gerçekleşmesi önlenemeyen|Değişim kaçınılmaz bir süreç.
+tutarlı|birbiriyle uyumlu, çelişmeyen|Anlattıkları tutarlı görünüyor.
+sıradan|özel bir yanı olmayan|Bu, sıradan bir gün değildi.
+çarpıcı|dikkati hemen çeken, etkileyici|Raporda çarpıcı sonuçlar var.
+vurgulamak|önemini özellikle belirtmek|Konuşmasında eğitimi vurgulamak istedi.
+irdelemek|bir konuyu her yönüyle incelemek|Konuyu irdelemek için toplandılar.
+öngörmek|olacağı önceden tahmin etmek|Bu sonucu öngörmek zordu.
+sürdürmek|devam ettirmek|Geleneği sürdürmek istiyorlar.
+yadsımak|var olanı kabul etmemek|Bu gerçeği yadsımak olanaksız.
+benimsemek|kendine uygun bulup kabul etmek|Yeni kuralı benimsemek zaman aldı.
+dolayısıyla|bu nedenle|Yol kapandı, dolayısıyla geç kaldık.
+nitekim|gerçekten de|Kazanacağını söylemişti, nitekim kazandı.
+#C1
+içselleştirmek|bir değeri kendi benliğine katmak|Kuralları içselleştirmek zaman ister.
+özümsemek|bir bilgiyi iyice kavrayıp kendine mal etmek|Okuduklarını özümsemek için not alır.
+yozlaşma|özündeki iyi nitelikleri yitirme|Dilde yozlaşma tartışılıyor.
+ikilem|iki güç seçenek arasında kalma|Yazar kahramanını bir ikilem içinde bırakır.
+çağrışım|bir düşüncenin başka bir düşünceyi akla getirmesi|Bu koku bende bir çağrışım yarattı.
+izlek|bir eserde işlenen temel konu|Romanda yalnızlık temel izlek olarak öne çıkar.
+üslup|bir yazarın kendine özgü anlatım biçimi|Yazarın yalın bir üslup kullandığı görülür.
+yetkin|alanında tam olgunluğa ulaşmış|Alanında yetkin bir çevirmen.
+özgün|kendine özgü, taklit olmayan|Ortaya özgün bir yapıt çıkardı.
+örtük|açıkça söylenmeyen, sezdirilen|Metinde örtük bir eleştiri var.
+kayda değer|önem verilmeye yaraşır|Araştırmada kayda değer bulgular var.
+ivedi|geciktirilmeden yapılması gereken|Bu, ivedi bir konudur.
+muğlak|anlamı açık olmayan|Sözleşmede muğlak ifadeler vardı.
+girift|iç içe geçmiş, karmaşık|Romanın girift bir kurgusu var.
+naif|saf ve deneyimsiz|Biraz naif bir düşünce bu.
+münferit|tek başına olan, ayrı|Bu, münferit bir olaydır.
+müstesna|benzerlerinden üstün, ayrıcalıklı|Edebiyatımızda müstesna bir yeri var.
+muhtemel|gerçekleşmesi beklenen|Yarın için muhtemel sıcaklık yirmi derece.
+tezahür|belirme, ortaya çıkma|Bu davranış sevginin bir tezahür biçimidir.
+tasavvur|zihinde canlandırma|Böyle bir dünya tasavvur bile edilemez.
+teferruat|gereksiz sayılabilecek küçük bilgiler|Konuşmada fazla teferruat vardı.
+nüans|çok ince fark|İki sözcük arasında küçük bir nüans var.
+ihtimam|özenle yapma, özen gösterme|Hastaya büyük bir ihtimam gösterdiler.
+feragat|kendi isteğiyle hakkından vazgeçme|Mirastan feragat etti.
+yeknesak|tekdüze, değişmeyen|Günleri yeknesak geçiyordu.
+sağduyu|doğru ve akla uygun yargılama yetisi|Bu durumda sağduyu göstermek gerekir.
+öngörü|geleceği önceden kestirme yeteneği|Büyük bir öngörü ile hareket etti.
+bağdaşmak|birbirine uygun düşmek|Bu davranış onunla bağdaşmak istemiyor.
+sakınca|çekinilmesi gereken olumsuz durum|Bunu söylemekte bir sakınca görmüyorum.

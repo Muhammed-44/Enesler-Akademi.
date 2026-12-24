@@ -389,3 +389,101 @@ k|Klonlama|Genetik kopya oluşturma
 k|Doğal seçilim|Ortama uygun bireylerin yaşama şansının artması
 k|Varyasyon|Tür içindeki kalıtsal çeşitlilik
 k|Soyağacı|Bir özelliğin aile içindeki aktarımını gösteren şema
+#9.1
+k|Bilimsel yasa|Koşullar aynı kaldıkça değişmeyen ilişkiyi bildiren genelleme
+k|İnorganik bileşik|Su, mineral ve asit gibi canlının dışarıdan hazır aldığı bileşik
+k|Disakkarit|İki basit şekerin birleşmesiyle oluşan karbonhidrat
+k|Trigliserit|Bir gliserol ile üç yağ asidinden oluşan depo yağı
+k|Doymuş yağ|Oda sıcaklığında çoğunlukla katı olan yağ
+k|Doymamış yağ|Oda sıcaklığında çoğunlukla sıvı olan yağ
+k|DNA|Kalıtsal bilgiyi taşıyan çift zincirli nükleik asit
+k|RNA|Riboz şekeri taşıyan, çoğunlukla tek zincirli nükleik asit
+k|Uyarılara tepki|Canlının çevresindeki değişime karşılık vermesi
+g|Hangi vitaminin eksikliği “#” hastalığına yol açar?|“#” eksikliğinde hangisi görülür?|Hastalıkları eksik vitaminlerle eşleştir.
+p|Raşitizm|D vitamini
+p|Skorbüt|C vitamini
+p|Gece körlüğü|A vitamini
+p|Beriberi|B₁ vitamini
+p|Pellegra|B₃ vitamini
+p|Kanın geç pıhtılaşması|K vitamini
+#9.2
+k|Çekirdek|Kalıtsal maddeyi taşıyan ve hücreyi yöneten yapı
+k|Sitoplazma|Zar ile çekirdek arasını dolduran, organelleri taşıyan bölüm
+k|Hücre iskeleti|Hücreye biçim ve hareket sağlayan protein lifleri
+k|İzotonik ortam|Hücre ile yoğunluğu eşit olan ortam
+k|Deplazmoliz|Büzülmüş hücrenin su alarak eski hâline dönmesi
+k|İkili adlandırma|Türü cins ve tanımlayıcı adla belirten sistem
+k|Protista|Amip, öglena ve algleri içeren ökaryot âlem
+k|Mantarlar|Kitin çeperli, ayrıştırıcı ya da parazit ökaryot âlem
+g|“#” görevini hangi organel yapar?|“#” organelinin görevi hangisidir?|Görevleri organellerle eşleştir.
+p|Protein sentezi|Ribozom
+p|Oksijenli solunumla enerji üretimi|Mitokondri
+p|Fotosentez|Kloroplast
+p|Hücre içi sindirim|Lizozom
+p|Salgı paketleme|Golgi aygıtı
+p|Bölünmede iğ ipliği oluşturma|Sentrozom
+#10.1
+k|Işığa bağımlı tepkimeler|Suyun ayrışıp ATP ve oksijenin oluştuğu fotosentez evresi
+k|Oksijenli solunum|Besinin oksijenle su ve karbondioksite kadar parçalanması
+k|Oksijensiz solunum|Son elektron alıcısının oksijen dışında bir madde olduğu solunum
+k|Tükürük|Nişastanın sindirimini ağızda başlatan salgı
+k|Mide öz suyu|İçinde hidroklorik asit ve sindirim enzimi bulunan salgı
+k|Karaciğer|Safra üreten, zararlı maddeleri etkisizleştiren organ
+k|Kalın bağırsak|Su ve minerallerin geri emildiği sindirim bölümü
+k|Emilim|Sindirilmiş besinin kana ya da lenfe geçmesi
+k|Gastrit|Mide iç yüzeyinin iltihaplanması
+#10.2
+k|Doğum oranı|Popülasyonun büyümesini artıran, yeni bireylerle ilgili etken
+k|Göç (popülasyon)|Bireylerin popülasyona katılması ya da ayrılması
+k|Yaş dağılımı|Popülasyondaki genç, ergin ve yaşlı bireylerin oranı
+k|Ekoton|İki ekosistem arasındaki geçiş bölgesi
+k|Anahtar tür|Azlığına karşın ekosistemi güçlü biçimde etkileyen tür
+k|Su döngüsü|Buharlaşma ve yağışla suyun doğada dolaşması
+k|İkincil tüketici|Otçulları yiyen canlı
+k|Trofik düzey|Canlının besin zincirindeki beslenme basamağı
+k|Çevre direnci|Popülasyonun büyümesini sınırlayan etkenlerin tümü
+#11.1
+k|Aksiyon potansiyeli|Uyarılan nöronda oluşan elektriksel değişim
+k|Eşik değer|Tepki oluşturan en küçük uyarı şiddeti
+k|Motor nöron|Merkezden kas ve bezlere emir taşıyan sinir hücresi
+k|Duyu nöronu|Alıcıdan merkeze uyarı taşıyan sinir hücresi
+k|Retina (ağ tabaka)|Işık alıcılarının bulunduğu göz tabakası
+k|Kör nokta|Görme sinirinin gözden çıktığı, görüntü oluşmayan yer
+k|Çizgili kas|İstemli çalışan, iskelete bağlı kas
+k|Düz kas|İç organların yapısında bulunan, istemsiz çalışan kas
+k|Kalp kası|Çizgili görünen ama istemsiz çalışan kas
+#11.2
+k|Akciğer|Gaz alışverişinin yapıldığı, göğüs boşluğundaki organ
+k|Alyuvar|Oksijen taşıyan, olgunlaşınca çekirdeğini yitiren kan hücresi
+k|Büyük kan dolaşımı|Sol karıncıktan başlayıp sağ kulakçıkta biten dolaşım
+k|Küçük kan dolaşımı|Sağ karıncıktan başlayıp sol kulakçıkta biten dolaşım
+k|Diyabet|Kan şekerinin sürekli yüksek olduğu hastalık
+k|Anemi|Kanda alyuvar ya da hemoglobin azlığı
+g|“#” hormonu nereden salgılanır?|Hangi hormon “#” tarafından salgılanır?|Hormonları salgılandıkları yerlerle eşleştir.
+p|İnsülin|Pankreas
+p|Tiroksin|Tiroit bezi
+p|Adrenalin|Böbreküstü bezi
+p|Testosteron|Testis
+p|Östrojen|Yumurtalık
+p|Büyüme hormonu|Hipofiz
+p|Parathormon|Paratiroit bezi
+#12.1
+k|Eşeysiz üreme|Tek ata canlıdan kalıtsal olarak aynı bireylerin oluşması
+k|Eşeyli üreme|İki gametin birleşmesiyle yeni bireyin oluşması
+k|Döllenme|Sperm ile yumurta çekirdeklerinin birleşmesi
+k|Kromatit|Eşlenmiş kromozomun özdeş kopyalarından her biri
+k|Tetrat|Homolog kromozomların yan yana gelmesiyle oluşan dörtlü yapı
+k|İğ ipliği|Bölünmede kromozomları kutuplara çeken protein lifi
+k|Menstrual döngü|Rahmin yaklaşık 28 günde bir yenilendiği döngü
+k|Fetüs|Üçüncü aydan doğuma kadar anne karnındaki yavru
+k|Çelikle üretme|Bitkiden kesilen dalın köklendirilmesiyle çoğaltma
+#12.2
+k|Karakter|Göz rengi gibi kalıtsal özellik
+k|Monohibrit çaprazlama|Tek karakter yönünden heterozigot bireylerin çaprazlanması
+k|Eşeye bağlı kalıtım|Eşey kromozomlarındaki genlerle aktarılan kalıtım
+k|Renk körlüğü|X kromozomunda taşınan, bazı renkleri ayırt edememe
+k|mRNA|DNA’daki bilgiyi ribozoma taşıyan nükleik asit
+k|Gen havuzu|Popülasyondaki tüm genlerin toplamı
+k|Yapay seçilim|İnsanın istediği özellikteki canlıları üretmesi
+k|Biyoteknoloji|Canlılardan yararlanarak ürün ve hizmet geliştirme
+k|DNA parmak izi|Kişiye özgü DNA dizileriyle kimlik belirleme yöntemi

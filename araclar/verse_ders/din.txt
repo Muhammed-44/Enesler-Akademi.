@@ -343,3 +343,113 @@ k|Veda metinleri|Hinduizm’in en eski kutsal metinleri
 k|Taoizm|Lao Tzu’ya dayanan Çin öğretisi
 k|Sihizm|Guru Nanak’ın kurduğu Hint dini
 k|Ganj Nehri|Hinduların kutsal saydığı nehir
+#9.1
+k|Cuma namazı|Haftada bir gün öğle vaktinde cemaatle kılınan farz namaz
+k|İbadetin amacı|Allah’ın rızasını kazanmak
+g|“#” meleğinin görevi hangisidir?|“#” ile görevli melek hangisidir?|Büyük melekleri görevleriyle eşleştir.
+p|Cebrail|Peygamberlere vahiy getirmek
+p|Mikail|Doğa olaylarını yönetmek
+p|İsrafil|Sura üflemek
+p|Azrail|Canlıların ruhunu almak
+#9.2
+k|Doğruluk|Sözü ve davranışı gerçeğe uygun olma erdemi
+k|Tövbe|Günahtan pişman olup bir daha yapmamaya karar verme
+g|“#” Hz. Peygamber’in nesidir?|Hz. Peygamber’in “#” kimdir?|Kişileri Hz. Peygamber’e yakınlıklarıyla eşleştir.
+p|Abdullah|babası
+p|Âmine|annesi
+p|Abdülmuttalib|dedesi
+p|Halime|sütannesi
+p|Fâtıma|en küçük kızı
+#10.1
+g|“#” sıfatı ne anlama gelir?|“#” anlamına gelen ilahi sıfat hangisidir?|Allah’ın sıfatlarını anlamlarıyla eşleştir.
+p|Vücud|Var olması
+p|Kıdem|Başlangıcının olmaması
+p|Beka|Sonunun olmaması
+p|Vahdaniyet|Bir ve tek olması
+p|Semi|Her şeyi işitmesi
+p|Basar|Her şeyi görmesi
+p|Kudret|Her şeye gücünün yetmesi
+#10.2
+g|“#” mezhebi adını kimden alır?|“#” hangi mezhebe adını vermiştir?|Mezhepleri kurucularıyla eşleştir.
+p|Hanefi|Ebu Hanife
+p|Şafii|Muhammed b. İdris
+p|Maliki|Malik b. Enes
+p|Hanbeli|Ahmed b. Hanbel
+p|Caferi|Cafer-i Sadık
+#11.1
+g|“#” hangi alandaki çalışmalarıyla tanınır?|“#” alanıyla tanınan bilgin hangisidir?|Bilginleri çalışma alanlarıyla eşleştir.
+p|İbn Sina|Tıp
+p|Harizmi|Cebir
+p|İbn Heysem|Optik
+p|Cezeri|Mekanik düzenekler
+p|İbn Haldun|Tarih ve toplum bilimi
+p|Câbir b. Hayyan|Kimya
+#11.2
+g|“#” hangi peygambere verilmiştir?|“#” peygambere verilen kitap hangisidir?|Kutsal kitapları peygamberlerle eşleştir.
+p|Tevrat|Hz. Musa
+p|Zebur|Hz. Davut
+p|İncil|Hz. İsa
+p|Kur’an-ı Kerim|Hz. Muhammed
+#12.1
+k|Kan bağışı|Hasta ve yaralılara gönüllü olarak kan verme
+k|Miras|Ölen kişinin geride bıraktığı mal ve haklar
+#12.2
+g|“#” hangi tasavvufi yolun öncüsüdür?|“#” yolunun öncüsü kimdir?|Tasavvufi yolları öncüleriyle eşleştir.
+p|Ahmet Yesevi|Yesevilik
+p|Abdülkâdir Geylânî|Kadirilik
+p|Mevlana|Mevlevilik
+p|Bahaeddin Nakşibend|Nakşibendilik
+p|Hacı Bektaş Veli|Bektaşilik
+#9.1
+k|Hac|Zengin Müslümanın ömründe bir kez Kâbe’yi ziyaret ibadeti
+k|Oruç|İmsaktan iftara kadar yeme ve içmeden uzak durma ibadeti
+k|Namaz|Günde beş vakit kılınan farz ibadet
+k|Kelime-i tevhit|Allah’tan başka ilah olmadığını bildiren söz
+k|Bedenî ibadet|Namaz ve oruç gibi bedenle yapılan ibadet
+#9.2
+k|İstişare|Karar vermeden önce başkalarına danışma
+k|İsraftan kaçınma|Kaynakları gereği kadar kullanma davranışı
+k|Selamlaşma|Karşılaşınca esenlik dileme davranışı
+k|Diğerkâmlık|Başkasını kendinden önce düşünme
+k|Ahde vefa|Verilen sözü yerine getirme
+#10.1
+k|İhya|Allah’ın dirilticiliğini bildiren fiilî sıfat
+k|Esma-i hüsnadan Alîm|Her şeyi bilen anlamındaki ilahi isim
+k|Settar|Kusurları örten anlamındaki ilahi isim
+k|Vehhab|Karşılıksız bol bol veren anlamındaki ilahi isim
+k|Tenzihî sıfatlar|Allah’ı eksikliklerden uzak tutan sıfatlar
+k|Dua|Kulun Allah’a yönelip isteğini bildirmesi
+#10.2
+k|Çevre bilinci|Doğayı emanet olarak görüp koruma duyarlılığı
+k|Hanefiliğin yaygın olduğu yer|Türkiye ve Orta Asya
+k|İslam’da yorum farklılığının nedeni|Metinleri anlama ve çevre koşullarının değişmesi
+k|Gözü haramdan sakınma|Bakışlarda mahremiyete dikkat etme
+k|Ebu Mansur|İmam Maturidi’nin künyesi
+k|Şia|Hz. Ali’nin imametini savunan anlayış
+#11.1
+k|Medrese|İslam medeniyetinde yükseköğretim veren kurum
+k|Darüşşifa|İslam medeniyetinde hastaların tedavi edildiği kurum
+k|Beytülhikme|Bağdat’ta çeviri ve araştırma yapılan bilim merkezi
+k|İmtihan (sünnetullah)|İnsanın dünyada nimet ve zorlukla denenmesi
+k|Kervansaray|Yolcuların ücretsiz konakladığı yapı
+#11.2
+k|Mecusilik|Ateşi kutsal sayan, İran’da doğan din
+k|Hahambaşı|Yahudi cemaatinin en yüksek dinî görevlisi
+k|Ekmek–şarap ayini|Hristiyanlıkta Hz. İsa’nın son yemeğini anan ayin
+k|Ağlama Duvarı|Yahudilerin Kudüs’te dua ettiği kutsal yer
+k|Beytüllahim|Hristiyanlara göre Hz. İsa’nın doğduğu şehir
+k|Panteizm|Tanrı ile evreni bir sayan anlayış
+#12.1
+k|Hatip|Cuma ve bayram namazında hutbe okuyan görevli
+k|Mehrin amacı|Evlenirken kadına ekonomik güvence sağlama
+k|Akraba evliliği yasağı|Kur’an’da yakın hısımlarla evlenmenin yasaklanması
+k|İddet|Boşanan ya da eşi ölen kadının beklediği süre
+k|Kumar|Şansa dayalı, haram kılınan kazanç yolu
+k|Emeğin hakkı|İşçiye ücretini zamanında verme ilkesi
+k|Karaborsa|Malı saklayıp fiyatı yükselince satma
+#12.2
+k|Budizm|Buda’nın öğretilerine dayanan, acıdan kurtuluşu amaçlayan din
+k|Hinduizm|Vedaları kutsal sayan, Hindistan’da yaygın din
+k|Konfüçyanizm|Çin’de ahlak ve toplum düzenini öne çıkaran öğreti
+k|Dergâh|Tasavvuf eğitiminin verildiği yer
+k|Nefis terbiyesi|Kişinin kötü isteklerini denetlemeyi öğrenmesi

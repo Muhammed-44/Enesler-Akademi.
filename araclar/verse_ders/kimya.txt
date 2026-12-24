@@ -357,3 +357,132 @@ k|Elmas|Karbonun en sert allotropu
 k|Markovnikov kuralı|Hidrojenin, hidrojeni çok olan karbona bağlanması
 k|VSEPR|Molekül geometrisini elektron çiftlerinin itmesiyle açıklayan kuram
 k|Biyobozunur plastik|Mikroorganizmalarca parçalanabilen plastik
+#9.1
+k|Polimer kimyası|Büyük moleküllü bileşiklerin yapısını ve üretimini inceleyen dal
+k|Bohr modeli|Elektronların belirli enerji düzeylerinde dolandığını söyleyen atom modeli
+k|Dalton atom modeli|Atomu içi dolu, bölünemez küre olarak düşünen model
+k|Değerlik elektronu|Atomun en dış katmanında bulunan elektron
+k|Atom numarası|Çekirdekteki proton sayısı
+k|Metal|Elektrik akımını iyi ileten, elektron vermeye yatkın element
+k|Ametal|Elektron almaya yatkın, çoğunlukla mat görünümlü element
+k|Yarı metal|Fiziksel özellikleri metale, kimyasal özellikleri ametale benzeyen element
+g|“#” elementinin sembolü hangisidir?|Sembolü “#” olan element hangisidir?|Elementleri sembolleriyle eşleştir.
+p|Hidrojen|H
+p|Helyum|He
+p|Karbon|C
+p|Azot|N
+p|Oksijen|O
+p|Sodyum|Na
+p|Magnezyum|Mg
+p|Alüminyum|Al
+p|Potasyum|K
+p|Kalsiyum|Ca
+p|Demir|Fe
+p|Bakır|Cu
+p|Çinko|Zn
+p|Gümüş|Ag
+p|Altın|Au
+p|Cıva|Hg
+p|Kurşun|Pb
+p|Klor|Cl
+p|Kükürt|S
+p|Fosfor|P
+#9.2
+k|Erime|Katı maddenin ısı alarak sıvı hâle geçmesi
+k|İkili bağ|İki atom arasında iki elektron çiftinin ortaklaşa kullanılması
+k|Buharlaşma hızı|Sıcaklık, yüzey alanı ve rüzgâr arttıkça artan nicelik
+k|Koku maddesi (uçucu)|Oda sıcaklığında kolay buharlaşan madde
+k|Hâl değişimi|Maddenin katı, sıvı, gaz ya da plazma arasında geçiş yapması
+k|Kılcallık|Sıvının ince boruda kendiliğinden yükselmesi ya da alçalması
+g|“#” iyonunun formülü hangisidir?|Formülü “#” olan iyonun adı hangisidir?|İyonları formülleriyle eşleştir.
+p|Amonyum|NH₄⁺
+p|Hidroksit|OH⁻
+p|Nitrat|NO₃⁻
+p|Sülfat|SO₄²⁻
+p|Karbonat|CO₃²⁻
+p|Fosfat|PO₄³⁻
+p|Asetat|CH₃COO⁻
+p|Permanganat|MnO₄⁻
+#10.1
+k|Molekül formülü|Bileşikteki atomların gerçek sayısını gösteren formül
+k|Çözünme tepkimesi|İyonik katının suda iyonlarına ayrılması
+k|Asit–baz tepkimesi|Asit ile bazın tuz ve su oluşturduğu tepkime
+k|Denkleştirme|Tepkimede her elementin atom sayısını iki yanda eşitleme
+k|Gerçek gaz|Tanecikleri arasında çekim bulunan, ideal davranıştan sapan gaz
+k|Normal koşullar|0 °C sıcaklık ve 1 atm basınç
+k|Tepkenler (girenler)|Kimyasal tepkimede harcanan maddeler
+k|Ürünler|Kimyasal tepkime sonunda oluşan maddeler
+#10.2
+k|Homojen karışım|Her yerinde aynı özelliği gösteren karışım
+k|Heterojen karışım|Bileşenleri gözle ya da mikroskopla ayırt edilebilen karışım
+k|Kütlece yüzde|Yüz gram çözeltide çözünen maddenin gram miktarı
+k|Doymamış çözelti|Aynı sıcaklıkta daha fazla madde çözebilen çözelti
+k|Çözünen|Çözeltide genellikle miktarı az olan bileşen
+k|Ekstraksiyon|Bir maddeyi uygun çözücüyle karışımdan çekip alma
+k|Süzme|Katı–sıvı heterojen karışımı süzgeçle ayırma
+k|Ters ozmoz|Basınçla deniz suyundan tatlı su elde etme yöntemi
+#11.1
+k|Tepkime hızı|Birim zamanda derişimdeki değişme miktarı
+k|Molekülerite|Tek basamakta etkin çarpışan tanecik sayısı
+k|Potansiyel enerji diyagramı|Tepkime boyunca enerji değişimini gösteren grafik
+k|Temas yüzeyi|Katı küçük parçalara ayrıldıkça artan ve tepkimeyi hızlandıran etken
+k|Açık sistem|Çevresiyle hem madde hem enerji alışverişi yapan sistem
+k|Ortam (çevre)|Sistemin dışında kalan her şey
+k|Kendiliğinden tepkime|Başladıktan sonra dış etki olmadan süren tepkime
+k|Yanma entalpisi|Bir mol maddenin oksijenle tam yanmasındaki ısı değişimi
+#11.2
+k|Derişim kesri (Qc)|Dengede olmayan sistemin yönünü bulmak için denge sabitiyle karşılaştırılan oran
+k|Heterojen denge|Farklı fiziksel hâllerdeki maddeler arasında kurulan denge
+k|Homojen denge|Tüm maddeleri aynı fiziksel hâlde olan denge
+k|Zayıf baz|Suda kısmen iyonlaşarak az miktarda hidroksit veren madde
+k|Kuvvetli baz|Suda tamamen iyonlaşarak hidroksit iyonu veren madde
+k|Bazik tuz|Kuvvetli baz ile zayıf asidin tepkimesinden oluşan tuz
+g|Halk arasında “#” diye bilinen madde hangisidir?|“#” maddesinin yaygın adı hangisidir?|Yaygın adları formülleriyle eşleştir.
+p|Yemek tuzu|NaCl
+p|Yemek sodası|NaHCO₃
+p|Çamaşır sodası|Na₂CO₃
+p|Sud kostik|NaOH
+p|Potas kostik|KOH
+p|Tuz ruhu|HCl
+p|Kezzap|HNO₃
+p|Zaç yağı|H₂SO₄
+p|Sönmüş kireç|Ca(OH)₂
+p|Sönmemiş kireç|CaO
+p|Kireç taşı|CaCO₃
+p|Amonyak|NH₃
+#12.1
+k|Redoks tepkimesi|Elektron alışverişinin gerçekleştiği tepkime
+k|Elektrot|Elektrik akımının çözeltiye girip çıktığı iletken parça
+k|Elektrolit|Çözeltisi elektrik akımını ileten madde
+k|Hücre potansiyeli|Katot ile anot arasındaki gerilim farkı
+k|Standart indirgenme potansiyeli|Yarı hücrenin 25 °C ve 1 M’de hidrojene göre ölçülen gerilimi
+k|Kurban elektrot|Metali korumak için bağlanan daha aktif metal
+k|Şarj edilebilir pil|Tepkimesi tersine çevrilerek yeniden kullanılabilen pil
+k|Pas|Demirin nemli havada yükseltgenmesiyle oluşan bileşik
+#12.2
+k|Organik bileşik|Ana yapısında karbon atomu bulunan bileşik sınıfı
+k|Hidrokarbon|Yalnız karbon ve hidrojenden oluşan bileşik
+k|Doymuş hidrokarbon|Karbonları arasında yalnız tekli bağ bulunan hidrokarbon
+k|Doymamış hidrokarbon|Karbonları arasında ikili ya da üçlü bağ bulunan hidrokarbon
+k|Katılma tepkimesi|İkili ya da üçlü bağın açılıp yeni atomların bağlanması
+k|Polimerleşme|Küçük moleküllerin birleşip büyük zincir oluşturması
+g|“#” bileşiğinin formülü hangisidir?|Formülü “#” olan bileşik hangisidir?|Bileşikleri formülleriyle eşleştir.
+p|Metan|CH₄
+p|Etan|C₂H₆
+p|Eten (etilen)|C₂H₄
+p|Etin (asetilen)|C₂H₂
+p|Propan|C₃H₈
+p|Benzen|C₆H₆
+p|Metanol|CH₃OH
+p|Etanol|C₂H₅OH
+p|Formik asit|HCOOH
+p|Asetik asit|CH₃COOH
+p|Aseton|CH₃COCH₃
+p|Formaldehit|HCHO
+#11.1
+k|Hız sabiti (k)|Sıcaklık ve katalizörle değişen, hız denklemindeki sabit
+k|Kalorimetre kabı|Tepkimede açığa çıkan ısıyı ölçmeye yarayan düzenek
+#12.1
+k|Yakıt hücresi|Hidrojen ile oksijenden sürekli elektrik üreten düzenek
+k|Elektrolitik hücre|Elektrik enerjisiyle istemsiz tepkimeyi gerçekleştiren hücre
+k|Kaplamacılık|Bir metali elektrolizle başka metalle örtme işlemi

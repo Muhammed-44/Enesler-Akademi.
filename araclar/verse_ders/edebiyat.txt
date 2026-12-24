@@ -398,3 +398,137 @@ k|Leitmotif|Eserde sürekli yinelenen öge
 k|Senaryo|Film için yazılan metin
 k|Oyunlaştırma|Bir metni sahnede canlandırılacak duruma getirme
 k|Edebî eleştirmen|Eserleri ölçütlerle değerlendiren kişi
+#9.1
+k|Nazım birimi|Şiirde anlam bütünlüğü taşıyan en küçük dize topluluğu
+k|Nakarat|Şiirde ya da şarkıda belirli aralıklarla yinelenen dize
+k|Şiirde söyleyici|Şiirde konuşan, şairin sesini yansıtan kişi
+k|Lirik şiir|Duyguları coşkulu bir dille anlatan şiir
+k|Epik şiir|Kahramanlık ve savaş konularını işleyen şiir
+k|Didaktik şiir|Bilgi ve öğüt vermek için yazılan şiir
+k|Pastoral şiir|Doğa ve çoban yaşamını anlatan şiir
+k|Satirik şiir|Toplumun ya da kişinin aksayan yönünü eleştiren şiir
+k|Tenasüp|Anlamca ilgili sözcükleri bir arada kullanma sanatı
+k|İstifham|Yanıt beklemeden, duyguyu güçlendirmek için soru sorma sanatı
+#9.2
+k|Olay örgüsü|Metindeki olayların neden–sonuç ilişkisiyle sıralanışı
+k|Kişi kadrosu|Hikâyede olayları yaşayan kahramanların tümü
+k|Mekân|Olayın geçtiği yer
+k|Diyalog|İki ya da daha çok kişinin karşılıklı konuşması
+k|Monolog|Bir kişinin tek başına yaptığı konuşma
+k|Tip|Bir topluluğun ortak özelliklerini taşıyan kahraman
+k|Karakter (roman)|Kendine özgü, çok yönlü özellikleri olan kahraman
+k|Roman|Uzun soluklu, geniş kişi kadrolu olay anlatısı
+k|Köy seyirlik oyunu|Köylerde düğün ve bayramlarda oynanan geleneksel oyun
+k|Öz geçmiş (CV)|İş başvurusunda eğitim ve deneyimi özetleyen belge
+#10.1
+k|Kopuz|Ozanların şiir söylerken çaldığı telli saz
+k|Ozan|İslamiyet öncesi Türklerde saz eşliğinde şiir söyleyen kişi
+k|Bozkurt Destanı|Kök Türklerin bir dişi kurttan türeyişini anlatan destan
+k|Türeyiş Destanı|Uygurların ışıktan ve ağaçtan doğuşunu anlatan destan
+k|Şu Destanı|Büyük İskender’le savaşan Saka hükümdarını anlatan destan
+k|Köktürk Yazıtları|Türk edebiyatının bilinen ilk uzun yazılı metinleri
+k|Nutuk (tekke)|Tarikata yeni girenlere yol göstermek için söylenen şiir
+k|Destan (âşık)|Âşıkların toplumu etkileyen olayları anlattığı uzun şiir
+k|Pir Sultan Abdal|Bektaşi geleneğinin nefesleriyle tanınan 16. yüzyıl şairi
+g|“#” adlı eser kime aittir?|Hangi eser “#” tarafından yazılmıştır?|Eserleri yazarlarıyla eşleştir.
+p|Kutadgu Bilig|Yusuf Has Hacip
+p|Divanu Lugati’t-Türk|Kaşgarlı Mahmut
+p|Atabetü’l-Hakayık|Edip Ahmet Yükneki
+p|Divan-ı Hikmet|Ahmet Yesevi
+p|Risaletü’n-Nushiyye|Yunus Emre
+#10.2
+k|Terkibibent|Bentleri farklı bir vasıta beytiyle bağlanan nazım biçimi
+k|Terciibent|Bentleri aynı vasıta beytiyle bağlanan nazım biçimi
+k|Taç beyit|Şairin adının geçtiği beyit
+k|Murabba|Dörder dizelik bentlerden oluşan divan şiiri biçimi
+k|Methiye|Kasidede övgünün yapıldığı bölüm
+k|Tezkire|Şairlerin yaşamını ve şiirlerini tanıtan eser
+k|Hamse|Bir şairin beş mesnevisinden oluşan bütün
+k|Zenne|Orta oyununda kadın rolüne çıkan erkek oyuncu
+g|“#” adlı eser kime aittir?|Hangi eser “#” tarafından yazılmıştır?|Eserleri yazarlarıyla eşleştir.
+p|Leyla ile Mecnun|Fuzuli
+p|Hüsn ü Aşk|Şeyh Galip
+p|Siham-ı Kaza|Nefi
+p|Hayriyye|Nabi
+p|Garipname|Âşık Paşa
+p|Mesnevi|Mevlana
+p|Vesiletü’n-Necat|Süleyman Çelebi
+p|Muhakemetü’l-Lugateyn|Ali Şir Nevai
+p|Kanuni Mersiyesi|Baki
+#11.1
+k|Tanzimat edebiyatı|1860’ta Tercüman-ı Ahval ile başladığı kabul edilen dönem
+k|Şinasi|İlk yerli tiyatroyu yazan ve ilk özel gazeteyi çıkaran sanatçı
+k|Namık Kemal|Hürriyet Kasidesi ile tanınan “vatan şairi”
+k|Tevfik Fikret|Rübab-ı Şikeste’nin şairi, Servetifünun’un öncüsü
+k|Cenap Şahabettin|Elhan-ı Şita şiiriyle tanınan Servetifünun şairi
+k|Mensur şiir|Şiirsel duyguların düz yazıyla anlatıldığı tür
+k|Batı etkisinde gelişen edebiyat|Tanzimat’la başlayan yenileşme edebiyatının genel adı
+g|“#” adlı eserin yazarı kimdir?|Hangi eser “#” tarafından yazılmıştır?|Eserleri yazarlarıyla eşleştir.
+p|Şair Evlenmesi|Şinasi
+p|İntibah|Namık Kemal
+p|Araba Sevdası|Recaizade Mahmut Ekrem
+p|Sergüzeşt|Samipaşazade Sezai
+p|Felatun Bey ile Rakım Efendi|Ahmet Mithat Efendi
+p|Taaşşuk-ı Talat ve Fitnat|Şemsettin Sami
+p|Mai ve Siyah|Halit Ziya Uşaklıgil
+p|Eylül|Mehmet Rauf
+p|Karabibik|Nabizade Nazım
+p|Makber|Abdülhak Hamit Tarhan
+p|Zafername|Ziya Paşa
+#11.2
+k|Millî Edebiyat Dönemi|1911’de Genç Kalemler dergisiyle başlayan dönem
+k|Çoban Çeşmesi|Memleketçi şiirin öne çıkan örneklerinden biri olan şiir
+k|Kurtuluş Savaşı romanı|Ateşten Gömlek ve Yaban gibi eserlerin ortak konusu
+k|Nev Yunanilik|Eski Yunan edebiyatını örnek alan kısa süreli anlayış
+k|Şairler Derneği|1917’de genç hececi şairlerin kurduğu topluluk
+g|“#” adlı eserin yazarı kimdir?|Hangi eser “#” tarafından yazılmıştır?|Eserleri yazarlarıyla eşleştir.
+p|Kaşağı|Ömer Seyfettin
+p|Ateşten Gömlek|Halide Edip Adıvar
+p|Yaban|Yakup Kadri Karaosmanoğlu
+p|Çalıkuşu|Reşat Nuri Güntekin
+p|Memleket Hikâyeleri|Refik Halit Karay
+p|Kendi Gök Kubbemiz|Yahya Kemal Beyatlı
+p|Piyale|Ahmet Haşim
+p|Safahat|Mehmet Âkif Ersoy
+p|Han Duvarları|Faruk Nafiz Çamlıbel
+p|Çankaya|Falih Rıfkı Atay
+p|Kızıl Elma|Ziya Gökalp
+#12.1
+k|Mistik şiir|Tanrı, ölüm ve öte dünya temalarını işleyen şiir anlayışı
+k|Cumhuriyet Dönemi|1923’ten günümüze uzanan edebiyat dönemi
+k|Bireyin iç dünyasını esas alan roman|Kahramanın ruhsal çözümlemesine ağırlık veren roman
+k|Halk şiiri geleneğini sürdürenler|Cumhuriyet’te hece ve saz geleneğiyle yazan ozanlar
+k|Küçük insan teması|Garip ve Sait Faik’te öne çıkan sıradan kişinin yaşamı
+g|“#” adlı eserin yazarı kimdir?|Hangi eser “#” tarafından yazılmıştır?|Eserleri yazarlarıyla eşleştir.
+p|Huzur|Ahmet Hamdi Tanpınar
+p|Kürk Mantolu Madonna|Sabahattin Ali
+p|İnce Memed|Yaşar Kemal
+p|Devlet Ana|Kemal Tahir
+p|Bereketli Topraklar Üzerinde|Orhan Kemal
+p|Küçük Ağa|Tarık Buğra
+p|Çile|Necip Fazıl Kısakürek
+p|Otuz Beş Yaş|Cahit Sıtkı Tarancı
+p|Dokuzuncu Hariciye Koğuşu|Peyami Safa
+p|Semaver|Sait Faik Abasıyanık
+p|Üvercinka|Cemal Süreya
+p|Monna Rosa|Sezai Karakoç
+p|Yılanların Öcü|Fakir Baykurt
+#12.2
+k|Biyografik roman|Gerçek bir kişinin yaşamını kurgulayan roman
+k|Tarihî roman|Geçmişte yaşanmış dönem ve olayları işleyen roman
+k|Belgesel metin|Gerçek bilgi ve görüntülere dayanan anlatım
+k|Montaj tekniği|Hazır bir metin parçasını romana yerleştirme
+k|Açık biçim (tiyatro)|Seyirciye bunun bir oyun olduğunu sezdiren sahneleme
+g|“#” adlı eserin yazarı kimdir?|Hangi eser “#” tarafından yazılmıştır?|Eserleri yazarlarıyla eşleştir.
+p|Tutunamayanlar|Oğuz Atay
+p|Kara Kitap|Orhan Pamuk
+p|Ölmeye Yatmak|Adalet Ağaoğlu
+p|Aylak Adam|Yusuf Atılgan
+p|Keşanlı Ali Destanı|Haldun Taner
+p|Uzun Hikâye|Mustafa Kutlu
+p|Gün Olur Asra Bedel|Cengiz Aytmatov
+p|Puslu Kıtalar Atlası|İhsan Oktay Anar
+p|Dönüşüm|Franz Kafka
+p|Yabancı|Albert Camus
+p|1984|George Orwell
+p|Yüzyıllık Yalnızlık|Gabriel García Márquez
