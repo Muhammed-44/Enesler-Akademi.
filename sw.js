@@ -1,6 +1,13 @@
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
+// Bildirim cihaza ulaştıysa mesaj "iletildi" sayılır; uygulamanın açık olması gerekmez (v45.sql: chat_got_push)
+function iletildi() {
+  return self.registration.pushManager.getSubscription().then(function (s) {
+    if (s) return fetch('https://obmaexhbhkcvcndxbmzt.supabase.co/rest/v1/rpc/chat_got_push', { method: 'POST', headers: { apikey: 'sb_publishable_hJRczPfIonEXKeQbwNHj2w_4VdJmE4N', 'Content-Type': 'application/json' }, body: JSON.stringify({ ep: s.endpoint }) });
+  }).catch(function () {});
+}
 self.addEventListener('push', function (e) {
+  e.waitUntil(iletildi());
   var d = {};
   try { d = e.data ? e.data.json() : {}; } catch (x) { d = { body: e.data ? e.data.text() : '' }; }
   var show = function () { return self.registration.showNotification(d.title || 'Enesler Dil Akademisi', {

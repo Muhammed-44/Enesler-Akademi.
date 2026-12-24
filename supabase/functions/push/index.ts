@@ -92,7 +92,7 @@ async function chat(admin: any, mid: number) {
   let sent = 0;
   const subs = d.subs || [];
   for (let i = 0; i < subs.length; i += 25) {
-    const r = await Promise.all(subs.slice(i, i + 25).map((s: any) => push(admin, s, payload, { TTL: 6 * 3600, urgency: "high" })));
+    const r = await Promise.all(subs.slice(i, i + 25).map((s: any) => push(admin, s, payload, { TTL: 24 * 3600, urgency: "high" })));
     sent += r.reduce((a: number, b: number) => a + b, 0);
   }
   return { ok: true, sent };
@@ -186,7 +186,7 @@ Deno.serve(async (req) => {
       const payload = JSON.stringify({ ...t, tag: n.kind === "poke" ? "poke-" + n.from_username : n.kind + "-" + (n.id ?? Date.now()), url: "./#" + (n.kind === "mod_review" ? "yonetim" : n.kind.startsWith("mod_") ? "sohbet" : n.kind === "homework" ? "sosyal" : n.kind === "poke" ? "dashboard" : n.kind === "mention" || n.kind === "class_add" ? "sohbet" : "sosyal") });
       for (const s of subs || []) {
         try {
-          await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, payload, { TTL: 3600, urgency: "high" });
+          await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, payload, { TTL: n.kind === "mention" ? 24 * 3600 : 3600, urgency: "high" });
           sent++; ok++;
         } catch (e: any) {
           const c = e?.statusCode;

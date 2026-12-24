@@ -311,3 +311,11 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - v44.sql (v43'ü de içerir): argo türü (`argo`: engeller, ceza yazmaz), `class_poll_voters`, `class_reacts` + `class_react`/`class_reacts_get`. İstemci: basılı tut/sağ tık menüsü (`menu`, `.v3-mov`), sağa kaydırıp yanıtlama, `votes`, `delAsk`, `rx*`. Sadece "@bilge" yazılınca hazır karşılık (yapay zekâ hakkı harcamaz).
 - Sayfadaki emoji temizleyici yüklenirken script metnini de temizler: JS içinde emoji `\\uXXXX` ile yazılmalı, kapsayıcıya `data-emoji` konmalı.
 - `bgN`: push işlevi eskiyse uygulama arka plandayken sohbet bildirimini istemci gösterir.
+
+## v45.sql: sınıflar, çeviri, süreli mesaj, üye arama, uygulama kapalıyken iletim
+- Sınıflarım (`#snC`): `teacher_classes`, `create_classes`, `rename_class`, `delete_class`. Her sınıf bir `chat_groups` kaydı; ana sınıf hâlâ `profiles.teacher_id`.
+- Süreli mesaj `class_settings.ttl` + `class_messages.expires_at`; sohbeti temizle `chat_clears` (yalnız o kişi). Üye arama `find_members`.
+- Yönetici ve admin (`ea_any_admin_id`) bütün sohbet/Bilge sınırlarından ve mesaj denetiminden muaf. v42 yeniden çalışırsa v44 ve v45 de çalıştırılmalı.
+- `chat_got_push(ep)`: bildirim cihaza ulaşınca `sw.js` çağırır, "iletildi" yazılır; anon açıktır, yalnız kayıtlı bildirim adresiyle çalışır.
+- Grup ayarları `grp()`, sınıflar `gx-*`. `eaGrpSheet` dışarı dokununca kapatır; ayarlardan açılan pencereler (`#v3Rd`, `#eaTs`) hariç tutulmalı. Geri tuşu yığını `SUBS`/`K`.
+- `eaGizJs`: başkasının profili açıkken pencere odağı gidince siyah ekran. Telefonda ekran görüntüsünü web sayfası ya da TWA engelleyemez.
