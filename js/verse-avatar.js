@@ -34,12 +34,12 @@ function yuz(k,f){var c=C[k],x=F[f],s;if(!f)return'';if(x[1]===15)return res(15,
 /* karakter daireyi doldurur; sapka varsa tepesi cerceveden az tasacak kadar kuculur */
 function boy(k,h){var r=K[k],t=r[1],m,x=/ y="(-?[\d.]+)"/g,yari=Math.max(C[k][0]-r[0],r[0]+r[2]-C[k][0]);while(m=x.exec(h.replace(/<image[^>]*><\/svg>/g,'')))t=Math.min(t,+m[1]);var H=r[1]+r[3]-t;return Math.max(.86,Math.min(1.2,122/yari,(h?262:226)/H))}
 var sn=0;
-/* s: kenar (px); 64 ve ustu katmanli ve hareketli cizilir */
+/* s: kenar (px); 64 ve ustu nefes alir; karakter ve susler tek parca, hep karsiya bakar */
 function ciz(n,s){var a=coz(n),k=K[a[0]],z=Z[a[3]],i='qa'+(++sn),d=s>=64,cx=C[a[0]][0],alt=k[1]+k[3],V='<svg viewBox="0 0 256 256" aria-hidden="true">',SY=yuz(a[0],a[2]),S2=bas(a[0],a[1]),o=boy(a[0],S2),G='<g transform="translate(128 '+(o>1.02?251:252)+') scale('+g(o)+') translate('+-cx+' '+-alt+')">',
  KL='<clipPath id="'+i+'"><path d="M-60-90h376v218h-68a120 120 0 0 1-240 0h-68z"/></clipPath><g clip-path="url(#'+i+')">'+G,
  KR='<image href="verse/k/k'+a[0]+'.webp?2" x="'+k[0]+'" y="'+k[1]+'" width="'+k[2]+'" height="'+k[3]+'"/>',
  ST=a[2]===4?SY:'',S1=ST?'':SY,B='<i class="az" style="background:radial-gradient(circle at 34% 24%,'+z[1]+','+z[2]+' 88%)"></i>';
- return '<span class="av'+(d?' a3':'')+'" style="width:'+s+'px;height:'+s+'px'+(d?';--g:-'+(n*7%50)/10+'s':'')+'">'+(d?'<span class="a3i">'+B+'<span class="ak">'+V+KL+KR+ST+'</g></g></svg></span>'+(S1||S2?'<span class="as">'+V+G+S1+S2+'</g></svg></span>':'')+'</span>':B+V+KL+KR+ST+'</g></g>'+G+S1+S2+'</g></svg>')+'</span>'}
+ return '<span class="av'+(d?' a3':'')+'" style="width:'+s+'px;height:'+s+'px'+(d?';--g:-'+(n*7%50)/10+'s':'')+'">'+B+(d?'<span class="ak">':'')+V+KL+KR+ST+'</g></g>'+(S1||S2?'<g class="sg">'+G+S1+S2+'</g></g>':'')+'</svg>'+(d?'</span>':'')+'</span>'}
 function r(n){return Math.floor(Math.random()*n)}
 W.QV_AV={ciz:ciz,coz:coz,kur:kur,ad:[KA,H.map(function(x){return x[0]}),F.map(function(x){return x[0]}),Z.map(function(x){return x[0]})],kac:[16,H.length,F.length,Z.length],rast:function(){return kur([r(16),Math.random()<.85?1+r(H.length-1):0,Math.random()<.45?1+r(F.length-1):0,r(12)])}};
 })(window);
