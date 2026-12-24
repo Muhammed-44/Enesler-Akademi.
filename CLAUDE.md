@@ -269,7 +269,8 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Logo: kullanıcının EneslerVerse logosu (`QV_LOGO('simge'|'yazi'|'')`, `verse/logo.svg`). Tema 8/9 = marka sahnesi koyu/açık; menü ve varsayılan oyun teması bunlar.
 - Henüz yok: süreli ödev yarışması, turnuva.
 
-## Edebiyat Akademisi (`#edebiyat`)
+## Edebiyat Akademisi (`#edebiyat`): ŞU AN GİZLİ
+- Kullanıcı isteğiyle gizlendi (24 Aralık 2026), dosyalar duruyor. "Edebiyat" deyince geri aç: index.html `eaEdebiyatKur` içinde `ACIK=1`, kılavuzda `<!--EDB … EDB-->` açıklamalarını kaldır, kılavuzu yeniden üret. Oyunlardaki ve VERSE'teki Edebiyat dersi açık kalır.
 - Kullanıcı isteğiyle Türkçe (A0–C2) bölümü tamamen kaldırıldı (eski dosyalar git geçmişinde, `turkce/`). Türkçe yalnız oyunlarda, ENESLER VERSE'te ve çeviride ders/dil olarak duruyor. Eski `#turkce` adresi Edebiyat'a gider.
 - index.html'de yalnız `<script id="eaEdebiyatKur">` var (`EDV` sürümü). Arayüz `js/edebiyat.js` (ES5) + `js/edebiyat.css`. Bunlar ya da `edebiyat/**` değişince `python3 araclar/edebiyat_surum.py`.
 - Veri: `edebiyat/index.json` (`siniflar`, `kaynakca`, `not`, `metinler`; `hazir:true` olan tema açılır) ve `edebiyat/<sinif>-<tema>.json`. Yeni tema eklenince `metinler` listesini de doldur. Doğru şık veride ilk sırada, arayüz karıştırır.

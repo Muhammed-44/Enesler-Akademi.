@@ -8077,7 +8077,7 @@ html body #sidebar .yapim{font-size:12.5px!important;font-weight:500!important;l
 html body #sidebar .yapim small{font-size:9.5px!important;font-weight:700!important;letter-spacing:1.6px!important;text-transform:uppercase!important;opacity:.7}
 html body #sidebar .side-bottom{font-size:10.5px!important;letter-spacing:.2px!important;opacity:.8}
 html body #sidebar .side-bottom b,html body #sidebar .side-bottom strong{font-size:10px!important;letter-spacing:1.6px!important}
-</style><script id="eaAutoUpd">window.EA_BUILD='20261224200150';(function(){
+</style><script id="eaAutoUpd">window.EA_BUILD='20261224200316';(function(){
 var busy=false,lastChk=0,pend='';
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9676,7 +9676,8 @@ var n=0,iv=setInterval(function(){if(!window.EA_ME){if(++n>240)clearInterval(iv)
 })();</script>
 <style id="eaDarBaslik">/* dar telefon: ust basliktaki ad iki satira sigar */@media(max-width:380px){html body .topbar .tbrand b{font-size:12.5px!important;letter-spacing:.8px!important}}</style>
 <script id="eaEdebiyatKur">/* Edebiyat Akademisi: panel, sayfa ve gerektiginde yukleme (js/edebiyat.js, edebiyat/*.json) */
-(function(){var EDV='129db3f0',m=document.querySelector('#sidebar .nav a[data-page="mushaf"]'),tp=document.getElementById('page-tecvid'),D=0;if(!m||!tp)return;
+/* GIZLI: geri acmak icin ACIK=1 yap */
+(function(){var ACIK=0;if(!ACIK)return;var EDV='129db3f0',m=document.querySelector('#sidebar .nav a[data-page="mushaf"]'),tp=document.getElementById('page-tecvid'),D=0;if(!m||!tp)return;
 var L={edebiyat:['Edebiyat Dersleri','file']},nv=document.createElement('nav'),lb=document.createElement('div');
 lb.className='navlabel';lb.textContent='EDEBİYAT AKADEMİSİ';nv.className='nav';m.closest('nav').after(lb,nv);
 function yuk(p){if(window.eaEdebiyat)return eaEdebiyat.ac(p);var pg=document.getElementById('page-'+p);if(!pg.firstChild)pg.innerHTML='<p class="muted">Yükleniyor…</p>';if(D)return;D=1;
