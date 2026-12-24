@@ -46,6 +46,10 @@ for r in range(4):
             for cx in (587,683):
                 g=((xx-cx)**2+(yy-873)**2<33**2)&(p[...,:3].min(2)>150);p[g,3]=95
             im=Image.fromarray(p)
+        if i==6:
+            # goz bandi gozlukle cakisiyor: yalniz sapka kalir, alt kenar basa oturan yay
+            p=np.array(im);yy,xx=np.mgrid[0:p.shape[0],0:p.shape[1]]*1.5
+            p[(xx>58)&(xx<249)&(yy>138+24*((xx-153)/95)**2),3]=0;p=p[:109];im=Image.fromarray(p)
         if i==4:
             p=np.array(im)[:398-o[1]].astype(float);n=p.shape[0];p[n-16:,:,3]*=np.linspace(1,0,16)[:,None];im=Image.fromarray(p.astype('uint8'))
         if i==15:
