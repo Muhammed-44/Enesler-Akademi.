@@ -307,3 +307,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Sınırlar: 500 karakter, 10 mesaj/dk, 300 kelime/30 dk; Pro dahil herkes için.
 - `push` işlevi: `chat` (gruba bildirim + yapay zekâ denetimi), `check` (göndermeden önce), `sys`. Yapay zekâ denetimi yalnız Supabase gizli anahtarı `GEMINI_API_KEY` varsa çalışır; yoksa kurallar tek başına çalışır.
 - İstemci: `chk/modNo/appeal/myMod/bilge/setMute/nBan/onNew` (sohbet kapanışı), yönetici kartı `eaModAdm`, görünüm `eaChatPro`. v42 yoksa eski hâl çalışır. Bilge baloncuğu grup içinde gizli (yerine @bilge).
+- v43.sql: `ea_chat_ev` ile ankete oy veren ya da sonradan yazan üye "gördü" sayılır (v41 öncesi okumaların kaydı yok). İstemcide gönderim sırası `OUT`/`run`/`outH`: gönderiliyor, gönderilemedi (Tekrar dene / Sil), internet gelince kendiliğinden yeniden dener.
