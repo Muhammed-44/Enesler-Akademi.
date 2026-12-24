@@ -331,3 +331,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Duraklatmada açık uçlu cevap silinmez (`#pg.du`).
 - Karakterler sağa sola DÖNMEZ/KAYMAZ (kullanıcı istemiyor): hep karşıya bakar, yalnız tabandan sabit hafif nefes (`nefes`); şapka ve aksesuar karakterle aynı katmanda çizilir.
 - VERSE süre: 10–120 sn ya da süresiz (86400, v47). Rakip etkisi soru süresinin 1/5i (en az 4 sn, süresizde 15); Tembel Hayvan +%50 süre ve kendine +300. 14 tema (10–13: Kütüphane, Volkan, Şeker, Ay Üssü); açık temalarda --gc güç adı rengi.
+- Bilge yazımı: `SYS` içinde YAZIM kuralları, `yazim()` her cevaptan emojiyi ve cins ada gelen kesmeyi temizler, `yarim()` yarım sohbet mesajına yapay zekâsız karşılık verir. Ücretsiz servis (pollinations) ağ başına günde 100 cevapla sınırlı (402 FREE_LIMIT); okul ağında çabuk dolar.
