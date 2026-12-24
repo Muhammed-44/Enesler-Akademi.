@@ -289,3 +289,8 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - `js/verse-uret.js` (matematik, fizik, kimya, biyoloji sayı soruları) ve `js/verse-dil.js` (Türkçe, İngilizce, Arapça dil bilgisi) kurala göre soru üretir, yalnız gerekince yüklenir. Arapçada soruların %40'ı dil bilgisi, kalanı seçilen diyaloglardan. Bunlar, `oyun/*.json` ya da `js/verse*.js` değişince `python3 araclar/verse_surum.py`.
 - Soru türleri `kd`: yok=çoktan seçmeli, `dy`, `es`, `si`, `ac`. Süre zorlukla artar, asla azalmaz (`diz`).
 - `supabase/v40.sql` yeni soru türleri için (kullanıcı çalıştırdı, 23 Aralık 2026: `v40_kurulum_tamam`); v36b/v36c yeniden çalışırsa v37–v40 da tekrar çalıştırılmalı. Çalışmadığı sunucuda canlı oyunda yalnız çoktan seçmeli gelir (`qv_ver`<40), tek başına oyunda hepsi var.
+
+## Açılış ekranı (`#fxSplash`) hızı
+- Açılış ekranının bütün biçimleri `#fxSplashPro` içinde, ekranın hemen üstünde kalmalı. Sayfa sonuna yazılırsa bütün dosya inene kadar görünmez.
+- `#preCv`: gizli sayfa yüklenirken çizilmesin diye `content-visibility:hidden`; DOMContentLoaded'da kalkar.
+- head'deki `preload` satırlarında `logo.jpg` ve `js/supabase.js` sürümleri (`?v=`) aşağıdaki kullanımla aynı olmalı.
