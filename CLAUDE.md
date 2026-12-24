@@ -337,3 +337,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Seri alevi `seri-alev.webp`: `python3 araclar/seri_alev.py seri-alev.webp` ile üretilir (kendi çizimimiz, 3B ışıklandırma); değişince index.html içindeki `?1` sayısını artır.
 - Seri kutlama kartı (`#eaSeriK`) ve paneldeki seri düğmesi her temada o temanın kart/vurgu rengini kullanır; tek sabit renkli (kahverengi/altın) kart yapma, kullanıcı "arka plandan alakasız" dedi.
 - VERSE katılma ekranı: `.kt0/.kt1`, QR alanı `.qv` her cihazda KARE (en çok 340px / 46vh), geniş ekranda QR solda PIN sağda; durumlar `ac` (açılıyor) ve `on` (canlı), `#jx` kamerayı kapatır.
+- Yönetim Paneli sekmeleri (`#admTabs`) yapışkan DEĞİL (relative); `top` verme, 75px kayıyordu. Tema renkleri `eaAdmTema`. Test: `gorA.js` + `fakeA.js` (am_i_admin=true).
