@@ -294,3 +294,9 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Açılış ekranının bütün biçimleri `#fxSplashPro` içinde, ekranın hemen üstünde kalmalı. Sayfa sonuna yazılırsa bütün dosya inene kadar görünmez.
 - `#preCv`: gizli sayfa yüklenirken çizilmesin diye `content-visibility:hidden`; DOMContentLoaded'da kalkar.
 - head'deki `preload` satırlarında `logo.jpg` ve `js/supabase.js` sürümleri (`?v=`) aşağıdaki kullanımla aynı olmalı.
+
+## Sohbet tikleri ve mesaj düzenleme (v41.sql)
+- `chat_reads` (grp,user_id,kind 1=ulaştı 2=görüldü,upto,at). İstemci: `chat_got` (uygulama açılınca / yeni mesajda), `chat_seen` (sohbet açık ve sayfa görünürken, yalnız yeni mesaj varsa), `chat_ticks` (en geride kalan üyeye göre), `chat_msg_info` (yalnız gönderen). Haberleşme: `cm-` kanalında `rd` yayını; yedek 25 sn, yalnız sohbet açıkken ve mavi olmamış mesaj varken.
+- Üye olmayan yönetici sohbete bakarsa görenlere yazılmaz.
+- `edit_class_message`: herkes kendi mesajını, yalnız yönetici başkasınınkini (öğretmen dahil başka kimse değil). Yönetici düzenlemesi `admin_log`'a `msg_edit` olarak yazılır, mesajda "yönetici düzenledi" görünür.
+- v41 kurulana kadar tek tik görünür, düzenleme/bilgi kurulum uyarısı verir.
