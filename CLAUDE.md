@@ -308,3 +308,6 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - `push` işlevi: `chat` (gruba bildirim + yapay zekâ denetimi), `check` (göndermeden önce), `sys`. Yapay zekâ denetimi yalnız Supabase gizli anahtarı `GEMINI_API_KEY` varsa çalışır; yoksa kurallar tek başına çalışır.
 - İstemci: `chk/modNo/appeal/myMod/bilge/setMute/nBan/onNew` (sohbet kapanışı), yönetici kartı `eaModAdm`, görünüm `eaChatPro`. v42 yoksa eski hâl çalışır. Bilge baloncuğu grup içinde gizli (yerine @bilge).
 - v43.sql: `ea_chat_ev` ile ankete oy veren ya da sonradan yazan üye "gördü" sayılır (v41 öncesi okumaların kaydı yok). İstemcide gönderim sırası `OUT`/`run`/`outH`: gönderiliyor, gönderilemedi (Tekrar dene / Sil), internet gelince kendiliğinden yeniden dener.
+- v44.sql (v43'ü de içerir): argo türü (`argo`: engeller, ceza yazmaz), `class_poll_voters`, `class_reacts` + `class_react`/`class_reacts_get`. İstemci: basılı tut/sağ tık menüsü (`menu`, `.v3-mov`), sağa kaydırıp yanıtlama, `votes`, `delAsk`, `rx*`. Sadece "@bilge" yazılınca hazır karşılık (yapay zekâ hakkı harcamaz).
+- Sayfadaki emoji temizleyici yüklenirken script metnini de temizler: JS içinde emoji `\\uXXXX` ile yazılmalı, kapsayıcıya `data-emoji` konmalı.
+- `bgN`: push işlevi eskiyse uygulama arka plandayken sohbet bildirimini istemci gösterir.
