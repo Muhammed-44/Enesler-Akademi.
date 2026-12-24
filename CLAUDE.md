@@ -302,6 +302,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - v41 kurulana kadar tek tik görünür, düzenleme/bilgi kurulum uyarısı verir.
 
 ## Sohbet güvenliği, bildirim, @bilge (v42a, v42b, v42c.sql; sırayla kurulur)
+- v19 canlıda kurulmamıştı (gdesc yoktu); içeriği v42b başına eklendi.
 - v42a: kural sözlüğü `ea_mod_words` + `ea_mod_scan/report/crisis`. v42b: `chat_check` (istemci ön denetimi, kaydı da yazar), `ea_chat_guard` tetikleyicileri (tarayıcı atlansa da engeller; hata `EA_GATE:`/`EA_MOD:`), yaptırımlar `chat_limits`, kayıt `chat_mod` (metin 30 gün), push çağrısı. v42c: `my_chat_quota`, `set_chat_mute`, `chat_bilge`, `chat_appeal`, `my_chat_mod`, `admin_chat_mod/act` (yalnız yöneticiler).
 - Sınırlar: 500 karakter, 10 mesaj/dk, 300 kelime/30 dk; Pro dahil herkes için.
 - `push` işlevi: `chat` (gruba bildirim + yapay zekâ denetimi), `check` (göndermeden önce), `sys`. Yapay zekâ denetimi yalnız Supabase gizli anahtarı `GEMINI_API_KEY` varsa çalışır; yoksa kurallar tek başına çalışır.

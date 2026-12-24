@@ -1,3 +1,14 @@
+alter table public.class_settings add column if not exists gdesc text;
+alter table public.class_settings drop constraint if exists class_settings_gdesc_check;
+alter table public.class_settings add constraint class_settings_gdesc_check check (gdesc is null or length(gdesc) <= 300);
+create or replace function public.set_class_desc(cls uuid, d text) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+if not public.ea_can_mod(cls) then raise exception 'EA_NOT_ALLOWED'; end if;
+insert into public.class_settings (teacher_id, gdesc, updated_at) values (cls, nullif(left(trim(coalesce(d, '')), 300), ''), now()) on conflict (teacher_id) do update set gdesc = excluded.gdesc, updated_at = now();
+end $$;
+revoke all on function public.set_class_desc(uuid, text) from public, anon;
+grant execute on function public.set_class_desc(uuid, text) to authenticated;
 create table if not exists public.chat_mod (id bigint generated always as identity primary key, user_id uuid not null references public.profiles(id) on delete cascade, grp uuid, kind text not null, sev smallint not null default 1, src text not null default 'kural', penal boolean not null default true, body text not null default '', mins int not null default 0, status text not null default 'kayit' check (status in ('kayit', 'inceleme', 'itiraz', 'onay', 'iptal')), appeal text, appeal_at timestamptz, by_id uuid, decided_at timestamptz, note text, created_at timestamptz not null default now());
 create index if not exists chat_mod_user_idx on public.chat_mod (user_id, created_at desc);
 create index if not exists chat_mod_status_idx on public.chat_mod (status, created_at desc);
