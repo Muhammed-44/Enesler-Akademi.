@@ -3,11 +3,14 @@ self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim(
 self.addEventListener('push', function (e) {
   var d = {};
   try { d = e.data ? e.data.json() : {}; } catch (x) { d = { body: e.data ? e.data.text() : '' }; }
-  e.waitUntil(self.registration.showNotification(d.title || 'Enesler Dil Akademisi', {
+  var show = function () { return self.registration.showNotification(d.title || 'Enesler Dil Akademisi', {
     body: d.body || '', tag: d.tag || undefined, renotify: true,
     icon: 'icon-192.png', badge: 'icon-192.png', vibrate: [140, 70, 140],
     data: { url: d.url || './' }
-  }));
+  }); };
+  // Uygulama açık ve ekrandaysa sohbet mesajı içeride gösterilir (iPhone sessiz bildirime izin vermez)
+  if (!/^chat-/.test(d.tag || '') || /iPhone|iPad|Macintosh/.test(self.navigator.userAgent)) return e.waitUntil(show());
+  e.waitUntil(self.clients.matchAll({ type: 'window' }).then(function (c) { if (!c.some(function (x) { return x.visibilityState === 'visible'; })) return show(); }));
 });
 self.addEventListener('notificationclick', function (e) {
   e.notification.close();
