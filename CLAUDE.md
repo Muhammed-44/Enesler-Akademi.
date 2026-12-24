@@ -330,3 +330,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Karakter güçleri: metinler `js/verse.js` `GUC`, hesap sunucuda `supabase/v46.sql` (`qv_power`, `qv_pwscore`, tablo `qv_pow`). Oyunda bir kez (Baykuş 2), Ayı pasif. Kurbağa atlayışı `opt=255`. Doğru cevap yalnız Robot'un o sorusunda telefona gider. Oda ayarı `cfg.pw` (yoksa açık). `qv_ver()<46` ise güç ve süs gizli, yalnız karakter ile 3 renk seçilir.
 - Duraklatmada açık uçlu cevap silinmez (`#pg.du`).
 - Karakterler sağa sola DÖNMEZ/KAYMAZ (kullanıcı istemiyor): hep karşıya bakar, yalnız tabandan sabit hafif nefes (`nefes`); şapka ve aksesuar karakterle aynı katmanda çizilir.
+- VERSE süre: 10–120 sn ya da süresiz (86400, v47). Rakip etkisi soru süresinin 1/5i (en az 4 sn, süresizde 15); Tembel Hayvan +%50 süre ve kendine +300. 14 tema (10–13: Kütüphane, Volkan, Şeker, Ay Üssü); açık temalarda --gc güç adı rengi.
