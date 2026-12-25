@@ -4233,6 +4233,21 @@ html[data-tema] body #eaPf{background:#0009;animation:srA .18s}#eaPf .ea-pfc{box
 html{--sv:hsl(14 46% 81%);--gk:color-mix(in srgb,var(--c0) 70%,#050506);--gy:color-mix(in srgb,var(--panel) 60%,var(--gk));--gu:color-mix(in srgb,var(--panel) 90%,#fff 4%)}html[data-tema=beyaz]{--gk:#0b1120;--gy:#151d2c;--gu:#243247}html[data-tema=zumrut]{--sv:hsl(92 36% 78%)}html[data-tema=turkuaz]{--sv:hsl(204 62% 83%)}html[data-tema=gunbatimi]{--sv:hsl(28 78% 78%)}html[data-tema=seker]{--sv:hsl(238 70% 86%)}html[data-tema=beyaz]{--sv:hsl(204 42% 33%)}html.tema-akd[data-tema=beyaz]{--sv:#2b5096}
 html:not([data-tema=beyaz]) body .page :is(.dt-tr,.dv-src,.dt-p,.dt-cnt.dt-cnt,.dt-cnt.dt-cnt i){opacity:1!important;color:color-mix(in srgb,var(--ink) 88%,transparent)!important}html[data-tema=varsayilan] body .page .page-head .eyebrow,html[data-tema=varsayilan] body .page .eyebrow{color:#ff9a90!important}
 </style>
+<style id="eaCam">/* cam gorunum: isik yansimasi yalniz degradeyle; backdrop-filter KULLANMA (telefon ve tahta yorulur). Acik ve Sade haric */
+html:not([data-tema=beyaz]){--cam:linear-gradient(168deg,#ffffff26 0,#ffffff0d 26%,#ffffff00 52%);--cz:color-mix(in srgb,var(--panel) 80%,transparent);--ck:#ffffff2b}
+html[data-tema=varsayilan]{--cam:linear-gradient(168deg,#ffffff24 0,#ffffff0a 24%,#ffffff00 46%);--cz:#0a0a0bf0;--ck:#ffffff24;--pz:#050506}
+html:not([data-tema=beyaz]) body .page:not(#page-sohbet):not(#_b):not(#_c) :is(.card,.welcome,.mz-card,.oy-k,.ds-it,.v3-fr,.qr-card,.qr-kart,.ebx-side,.ebx-pn,.ebx-rc,#psHero):not(.hero):not(#eaVs){background:var(--cam),var(--cz)!important;border-color:var(--ck)!important;box-shadow:inset 0 1px 0 #ffffff33,0 12px 26px -18px #000c!important}
+html[data-tema=varsayilan] body:not(#_a):not(#_b):not(#_c){background:radial-gradient(ellipse 60% 50% at 100% 0,#ffffff0f,transparent) fixed,radial-gradient(ellipse 50% 42% at 60% 110%,#c0101026,transparent) fixed,#000!important}
+html:not([data-tema=beyaz]) body .main .topbar.topbar.topbar.topbar{background-image:linear-gradient(180deg,#ffffff1a,#ffffff05 55%,#fff0)!important}
+html:not([data-tema=beyaz]) body #sidebar#sidebar.sidebar.sidebar{background:linear-gradient(100deg,#ffffff12,#fff0 45%),var(--pz)!important}
+html:not([data-tema=beyaz]) body .page:not(#_a) .dt-ar{background:linear-gradient(168deg,#ffffff1f,#ffffff08 60%)!important;border-color:var(--ck)!important}
+html:not([data-tema=beyaz]) body .ebx-root .ebx-c:not(.on):not(.play):not(:hover){background-image:linear-gradient(168deg,#ffffff1f,#ffffff08 34%,#fff0 60%)!important;box-shadow:inset 0 1px 0 #ffffff2b!important}
+html:not([data-tema=beyaz]) body .page :is(#mzCal .dw,#mzCal .mz-note,#mzRoot small){opacity:1!important;color:color-mix(in srgb,var(--ink) 84%,transparent)!important}
+/* renkli dugmeler: renkli cam. Parlama golgeyle verilir, dugmenin kendi rengi bozulmaz */
+html:not([data-tema=beyaz]) body:not(#_a):not(#_b):not(#_c) :is(.btn:not(.light):not(.ghost):not(.danger):not(.gx-go),.mz-btn:not(.ghost),.mz-tab.on,.mz-chip.on,.v3-ftabs button.on,.ebx-pplay,#v3Cs,#v3JoinBtn,.gem-plus,.ea-pk-go,#admTabs .on){box-shadow:inset 0 1px 0 #ffffff85,inset 0 13px 13px -9px #ffffff5c,inset 0 -9px 12px -9px #00000070,0 8px 18px -9px var(--ea-a1,#0009)!important}
+html[data-tema=varsayilan] body:not(#_a):not(#_b):not(#_c) .page :is(.btn:not(.light):not(.ghost):not(.danger):not(.gx-go),.mz-btn:not(.ghost),.mz-tab.on,.mz-chip.on,.v3-ftabs button.on,.ebx-pplay,#v3JoinBtn,.ea-pk-go,#admTabs .on){background:linear-gradient(180deg,#d42222,#8f0c0c)!important;border-color:#ff5a5a66!important;color:#fff!important}
+html:not([data-tema=beyaz]) body #page-sohbet#page-sohbet :is(input,textarea)::placeholder{color:color-mix(in srgb,var(--ink) 74%,transparent)!important;opacity:1!important}
+</style>
 <style id="eaAkd">
 .tema-akd.tema-acik{--inink:#1b202a}
 .tema-akd.tema-acik .v3-pc,.tema-akd.tema-acik .v3-fr,.tema-akd.tema-acik .v3-u,.tema-akd.tema-acik .eo-hw,.tema-akd.tema-acik .eo-st,.tema-akd.tema-acik .v3-st div{background:#fdfbf6!important;border-color:#dde0e5!important}
@@ -4466,7 +4481,7 @@ function lt0(hex,i){var c=px(hex),r=c[0],g=c[1],b=c[2],a=c[3],mx=Math.max(r,g,b)
  if(i==4)return 'hsl(152 45% 30% / '+a.toFixed(2)+')';if(i==5)return 'hsl(152 50% 32% / '+a.toFixed(2)+')';if(i==10)return 'hsl(204 42% 33% / '+a.toFixed(2)+')';
  if(i==-2)return '#ffffff';if(l>.97&&a<.2)return 'rgba(0,0,0,'+(a*.5).toFixed(2)+')';if(l<.03)return 'rgba(0,0,0,'+Math.min(.25,a).toFixed(2)+')';
  var L=1-l;L=L>.5?Math.min(.995,.9+L*.1):Math.max(.12,L*.75);return 'hsl('+h.toFixed(0)+' '+(s*40).toFixed(1)+'% '+(L*100).toFixed(1)+'% / '+a.toFixed(2)+')'}
-function blk(hex,i){var c=px(hex),r=c[0],g=c[1],b=c[2],a=c[3].toFixed(2),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn,h=0,s=0;if(i==4)return 'hsl(0 80% 27% / '+a+')';if(i==5)return 'hsl(0 68% 50% / '+a+')';if(i==10)return 'hsl(0 70% 60% / '+a+')';if(l>.97||l<.03)return hex;if(d){s=l>.5?d/(2-mx-mn):d/(mx+mn);h=mx==r?(g-b)/d+(g<b?6:0):mx==g?(b-r)/d+2:(r-g)/d+4;h*=60}if(s>.25&&(h<15||h>340))return hex;if(l<.5)return 'hsl(4 7% '+(Math.max(5,l*74+1)).toFixed(1)+'% / '+a+')';var L=l>.8?Math.max(l,.88):.5+(l-.5)*.95;return 'hsl(34 '+(l>.8?26:9)+'% '+(L*100).toFixed(1)+'% / '+a+')'}
+function blk(hex,i){var c=px(hex),r=c[0],g=c[1],b=c[2],a=c[3].toFixed(2),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn,h=0,s=0;if(i==4)return 'hsl(0 82% 36% / '+a+')';if(i==5)return 'hsl(0 84% 60% / '+a+')';if(i==10)return 'hsl(0 70% 60% / '+a+')';if(l>.97||l<.03)return hex;if(d){s=l>.5?d/(2-mx-mn):d/(mx+mn);h=mx==r?(g-b)/d+(g<b?6:0):mx==g?(b-r)/d+2:(r-g)/d+4;h*=60}if(s>.25&&(h<15||h>340))return hex;if(l<.5)return 'hsl(0 0% '+(Math.max(1.5,(l*100-12)*.72+1.5)).toFixed(1)+'% / '+a+')';var L=l>.8?Math.max(l,.88):.5+(l-.5)*.95;return 'hsl(34 '+(l>.8?26:9)+'% '+(L*100).toFixed(1)+'% / '+a+')'}
 var cur='varsayilan';
 function apply(n){var t=TH.filter(function(x){return x[0]==n})[0]||TH[0];cur=t[0];document.documentElement.dataset.tema=cur=='akademi'?'beyaz':cur;document.documentElement.classList.toggle('tema-akd',cur=='akademi');var s=document.documentElement.style;
  BASE.forEach(function(h,i){s.setProperty('--c'+i,t[0]==='varsayilan'?blk(h,i):t[4]==='L'?lt(h,i):t[4]===undefined?tr(h,t[2],t[3]):vivid(h,t,i))});document.documentElement.classList.toggle('tema-acik',t[4]==='L');
@@ -4775,7 +4790,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();f.onload=()=>send(pending,pa);
-  fetch('ak.html?v=0e18626b').then(r=>r.text()).then(t=>{f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME}))});
+  fetch('ak.html?v=17b45808').then(r=>r.text()).then(t=>{f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME}))});
  }
  window.akGo=function(v,a){
   pending=v||'hm';pa=a;
@@ -5952,7 +5967,7 @@ var calY=new Date().getFullYear(),calM=new Date().getMonth();
 function calHTML(){var f=new Date(calY,calM,1),n=new Date(calY,calM+1,0).getDate(),off=(f.getDay()+6)%7,tk=dkey(),o='<div class="mz-nav"><button data-act="cp" aria-label="Önceki ay">‹</button><span>'+MON[calM]+' '+calY+'</span><button data-act="cn" aria-label="Sonraki ay">›</button></div><div class="mz-cal">'+DWN.map(function(d){return '<div class="dw">'+d.toUpperCase()+'</div>'}).join('');
  for(var i=0;i<off;i++)o+='<div></div>';
  for(var d=1;d<=n;d++){var k=calY+'-'+('0'+(calM+1)).slice(-2)+'-'+('0'+d).slice(-2),t=tot(k),c='mz-d'+(t>=D.goal*60?' s':t>=300?' p':'')+(k==tk?' t':'');o+='<div class="'+c+'" title="'+mins(t)+' dk">'+d+'</div>'}
- return o+'</div><p class="mz-note">Altın mühür, o gün günlük hedefini tamamladığını gösterir. Nokta, en az 5 dakika çalıştığın günleri işaretler.</p>'}
+ return o+'</div><p class="mz-note">Dolu mühür, o gün günlük hedefini tamamladığını gösterir. Nokta, en az 5 dakika çalıştığın günleri işaretler.</p>'}
 function examHTML(){var e=D.exam;if(!e||!e.date)return '<div style="display:grid;gap:8px;margin-top:4px"><input class="mz-in" id="mzExN" placeholder="Örn. Arapça yazılısı" maxlength="40"><input class="mz-in" id="mzExD" type="date"><button class="mz-btn sm" data-act="exs">Kaydet</button></div>';
  var left=Math.ceil((new Date(e.date+'T00:00:00')-new Date(dkey()+'T00:00:00'))/864e5),tot0=Math.max(1,Math.ceil((new Date(e.date+'T00:00:00')-new Date((e.start||dkey())+'T00:00:00'))/864e5)),p=left<=0?1:1-left/tot0;
  return '<div class="mz-exam"><div class="n">'+(left>0?left:'0')+'</div><div style="flex:1"><b style="font-size:15px">'+esc(e.n||'Hedef tarih')+'</b><div class="mz-sub">'+(left>0?'gün kaldı · '+new Date(e.date+'T00:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long'}):'Tarih geldi. Başarılar!')+'</div><div class="mz-bar"><i style="width:'+Math.round(p*100)+'%"></i></div></div></div><div class="mz-row" style="margin-top:14px"><button class="mz-btn ghost sm" data-act="exc">Kaldır</button></div>'+(left>0&&left<=30?'<p class="mz-note">Kalan günlerde her gün düzenli kısa çalışma, son gün yoğun çalışmadan daha etkilidir.</p>':'')}
@@ -9014,7 +9029,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261225175305';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261225175919';(function(){
 var busy=false,lastChk=0,pend='',DOK=0;['pointerdown','keydown','wheel'].forEach(function(k){addEventListener(k,function(e){if(e.target&&e.target.closest&&e.target.closest('#fxSplash'))return;DOK=1},{capture:true,passive:true})});
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}

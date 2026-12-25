@@ -139,7 +139,7 @@ html body.kq .ln.pl{box-shadow:0 0 0 2px var(--ac2),0 0 36px var(--glow),0 14px 
 html body.kq .tt{color:rgba(255,255,255,.85);border-top:1px dashed color-mix(in srgb,var(--ac2) 55%,transparent)}
 
 /* Beyaz temada konuşma kartları: temaya uyumlu açık tonlar, Turkuaz'daki gibi parlak geçiş */
-html[data-tm=varsayilan]{--k1:#3a2224;--k2:#33291c;--k3:#3a2224;--k4:#33291c;--k5:#3a2224;--k6:#33291c;--deep:#0c0b0b;--glow:#e0a89a}
+html[data-tm=varsayilan]{--k1:#241214;--k2:#17171a;--k3:#241214;--k4:#17171a;--k5:#241214;--k6:#17171a;--deep:#020202;--glow:#e0a89a}
 html[data-tm=beyaz]{--k1:#ffffff;--k2:#eaf6ef;--k3:#f4f9f6;--k4:#e4f2e9;--k5:#eff7f2;--k6:#ffffff;--deep:#d3e4da;--glow:#3fae7a;--wkB:#1f6b4a;--wkN:#17583b}
 html[data-tm=beyaz] body:not(.kq) :is(.ln,.cd){
  background:radial-gradient(130% 90% at 0 0,rgba(255,255,255,.9),transparent 55%),linear-gradient(135deg,var(--k) 0%,color-mix(in srgb,var(--k) 70%,var(--deep)) 80%,var(--deep) 130%)!important;
@@ -2722,7 +2722,7 @@ var lastV=null;setInterval(function(){var x=document.querySelector('.trx[data-pr
 #sh .sc{scrollbar-width:none}#sh .sc::-webkit-scrollbar{display:none}
 #tx .w{cursor:pointer}
 #sh .ash{margin:8px 0 2px;color:var(--mu);line-height:1.7}#sh .ash .ar{font-size:1.45rem;color:var(--tx);vertical-align:-3px}
-</style><script id=wSoz>(function(){
+html:not([data-tm=beyaz]) body .dc.dc{background:linear-gradient(168deg,#ffffff24,#ffffff0a 30%,#fff0 55%),var(--cd)!important;border-color:#ffffff2b!important;box-shadow:inset 0 1px 0 #ffffff30!important}html:not([data-tm=beyaz]) body .pri.pri{box-shadow:inset 0 1px 0 #ffffff85,inset 0 13px 13px -9px #ffffff5c,inset 0 -9px 12px -9px #00000070!important}</style><script id=wSoz>(function(){
 /* asil anlam sozlugu (soz.json): metindeki her bicim -> asil hali, asil anlami, turu. Yuklenmezse eski look() calisir */
 let Z=null,YK=null;const H=/[\u064B-\u0652\u0670\u0640]/g,TM=/[،؟.!?,:؛«»"“”()…]/g;
 const sr=w=>w.replace(/[\u064B-\u0652]+/g,m=>[...m].sort((a,b)=>(a=='\u0651'?-1:b=='\u0651'?1:a<b?-1:1)).join(''));
