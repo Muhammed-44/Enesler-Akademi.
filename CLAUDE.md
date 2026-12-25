@@ -359,5 +359,8 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - v50 canlıda kurulu (25 Aralık 2026, kullanıcı `v50_kurulum_tamam` gördü). Yeni SQL kurulumu için `kurulum.html` listesini güncelle ve kullanıcıya o sayfayı ver: telefonda elle seçince metnin başı eksik kopyalanıyor.
 - **Cam görünüm (`eaCam`, 2026-12-25, kullanıcı isteği):** Koyu tema gri değil parlak SİYAH (`blk` dolgun siyah, zemin #000); koyu zeminli beş temada kart, üst çubuk ve panelde üstten ışık yansıması. Yalnız degrade ile yapılır, `backdrop-filter` ekleme. Yeni kart sınıfı yazınca `eaCam` listesine ekle. ak.html kitaplık kartları `.dc` aynı görünümde.
   Renkli düğmeler de "renkli cam": `eaCam` içindeki iç gölgeli kural; yeni vurgu düğmesi sınıfı o listeye eklenir. `#page-sohbet` kart kuralından bilerek hariç (deseni örtüyordu).
-  Renkli dört temada formül: derin zemin (`vivid`, doygunluk .66-.88) + temanın KENDİ rengiyle ışıyan dolgun kart + parlak düğme (`--b1/--b2`). Beyaz ışık ve orta ton zemin denendi, kullanıcı "canlılık yok" dedi; geri dönme.
+  Renkli dört temada formül: derin zemin (`vivid`, doygunluk .66-.88) + parlak renkli ışıklı zemin üstünde YARI SAYDAM kart (`--cz`), keskin çapraz yansıma ve parlak kenar + parlak düğme (`--b1/--b2`). Beyaz ışık ve orta ton zemin denendi, kullanıcı "canlılık yok" dedi; geri dönme.
   Vurgu değişkenleri `--cb1/--cb2` (`--b1` Bilge robotuna ait, kullanma). Kullanıcı "çok daha parlak" istedi: zemin, yan panel ve kart temanın rengiyle ışır, Koyu'da ışık kırmızı.
+  Kartı temanın rengiyle doldurmak denendi, kullanıcı "cam gibi değil" dedi: cam = saydamlık + keskin yansıma.
+  Son kademe "çok çok parlak" (kullanıcı isteği, siyah dahil): `--cb1` zemin ışığı, `--cb4` açık çekirdek, `--cb3/--cb2` düğme. Parlak zemine düşen yazı koyu gölgeyle okunur; parlaklığı kısma. Açık/Sade'de yalnız düğmeler camsı.
+  Renkli zemin `html` öğesinde (body'de `fixed` uzun sayfada büyüyordu), body saydam.
