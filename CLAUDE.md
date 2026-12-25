@@ -364,3 +364,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
   Kartı temanın rengiyle doldurmak denendi, kullanıcı "cam gibi değil" dedi: cam = saydamlık + keskin yansıma.
   Son kademe "çok çok parlak" (kullanıcı isteği, siyah dahil): `--cb1` zemin ışığı, `--cb4` açık çekirdek, `--cb3/--cb2` düğme. Parlak zemine düşen yazı koyu gölgeyle okunur; parlaklığı kısma. Açık/Sade'de yalnız düğmeler camsı.
   Renkli zemin `html` öğesinde (body'de `fixed` uzun sayfada büyüyordu), body saydam.
+  Kart saydamlığı kullanıcı isteğiyle %50 (`--cz`), tonu koyu; daha dolgun yapma.
