@@ -67,7 +67,7 @@ for st in re.findall(r'<style[^>]*>(.*?)</style>', s, re.S):
 m = re.search(r'tema-acik #page-sohbet\{background-color:#eef2f7!important;background-image:(url\("[^"]*"\)),linear-gradient', s)
 el += '\nhtml.tema-akd[data-tema=beyaz] body #page-sohbet{background-color:#f6f1e6!important;background-image:' + m.group(1) + ',linear-gradient(180deg,#f9f5ec,#f3ecdd)!important}'
 B = '<style id="eaAkd">\n' + '\n'.join(dict.fromkeys(cikti)) + '\n' + el + '\n</style>\n'
-i = s.rindex('</body>')
+i = s.index('<!--/STIL-->')
 s = s[:i] + B + s[i:]
 open(P, 'w', encoding='utf-8').write(s)
 print(len(cikti), 'kural', len(B) // 1024, 'KB')

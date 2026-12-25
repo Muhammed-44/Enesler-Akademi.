@@ -2744,4 +2744,6 @@ const dz=()=>{if(!Z||!S||!S.words)return 0;let n=0;for(const k of Object.keys(S.
 const esk=()=>S&&S.words&&Object.keys(S.words).some(k=>S.words[k]&&!S.words[k].b&&S.words[k].tp=='kelime');
 const wl1=wbList;wbList=function(){if(dz()<1&&!Z&&esk())yk().then(()=>{if(dz()&&document.querySelector('.wbx,.wtb'))wl1()});return wl1.apply(this,arguments)};
 const r0=V.rd;V.rd=function(){const r=r0.apply(this,arguments);if(!Z){const c=cur;yk().then(()=>{if(Z&&cur===c&&$('#tabW')&&!$('#tabW').hidden)wTab()})}return r};
-})();</script></body></html>
+})();
+;window.okuNo=function(){try{return (typeof cur!=="undefined"&&cur&&cur.id&&document.querySelector("#pt")&&/Okuma$/.test(document.querySelector("#pt").textContent))?cur.id:0}catch(e){return 0}};
+</script></body></html>

@@ -1,6 +1,66 @@
 importScripts('js/bildirim.js');
-self.addEventListener('install', function () { self.skipWaiting(); });
-self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
+// Hizli acilis: ana sayfa ve surumlu dosyalar cihazda saklanir, internet beklenmeden acilir.
+var DEPO = 'ea-1', KOK = self.registration.scope, GUN = 864e5;
+var no = function (t) { var m = /EA_BUILD='(\d{14})'/.exec(t); return m ? m[1] : ''; };
+function kopya(t) { return new Response(t, { headers: { 'Content-Type': 'text/html; charset=utf-8' } }); }
+function sayfaAl(enAz) {
+  return fetch(KOK, { cache: 'no-cache' }).then(function (r) {
+    if (!r.ok) return r;
+    return r.text().then(function (t) {
+      var v = no(t);
+      if (!v || (enAz && v < enAz) || t.indexOf('</html>') < 0) return kopya(t);
+      return caches.open(DEPO).then(function (c) { return Promise.all([c.put(KOK, kopya(t)), c.put(KOK + '__surum', new Response(v))]); }).then(function () { return kopya(t); }, function () { return kopya(t); });
+    });
+  });
+}
+// Acildiktan sonra arka planda yeni surum var mi bakilir; varsa bir sonraki acilisa hazirlanir
+function tazele(c) {
+  return Promise.all([fetch(KOK + 'surum.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }), c.match(KOK + '__surum').then(function (r) { return r ? r.text() : ''; })]).then(function (x) {
+    var y = x[0].trim(); if (/^\d{14}$/.test(y) && y > x[1]) return sayfaAl(y);
+  }).catch(function () {});
+}
+function sakla(c, q, r, yol) {
+  if (!r.ok || r.status !== 200 || r.type !== 'basic') return;
+  var k = r.clone();
+  return c.put(q, k).then(function () { return c.keys(); }).then(function (l) {
+    return Promise.all(l.map(function (x) { var u = new URL(x.url); if (u.pathname === yol && x.url !== q.url) return c.delete(x); }));
+  }).catch(function () {});
+}
+self.addEventListener('install', function (e) {
+  self.skipWaiting();
+  e.waitUntil(sayfaAl().then(function (r) { return r.text(); }).then(function (t) {
+    var l = []; t.replace(/<link rel="preload"[^>]*href="([^"]+)"/g, function (_, u) { l.push(u); }); l.push('fonts/naskh-ar.woff2');
+    var m = /fetch\('(ak\.html\?v=\w+)'\)/.exec(t); if (m) l.push(m[1]);
+    return caches.open(DEPO).then(function (c) { return Promise.all(l.map(function (u) { return c.add(u).catch(function () {}); })); });
+  }).catch(function () {}));
+});
+self.addEventListener('activate', function (e) {
+  e.waitUntil(caches.keys().then(function (l) { return Promise.all(l.map(function (k) { if (/^ea-\d+$/.test(k) && k !== DEPO) return caches.delete(k); })); }).catch(function () {}).then(function () { return self.clients.claim(); }));
+});
+self.addEventListener('fetch', function (e) {
+  var q = e.request; if (q.method !== 'GET' || q.headers.has('range')) return;
+  var u = new URL(q.url); if (u.origin !== self.location.origin || q.url.indexOf(KOK) !== 0) return;
+  var yol = u.pathname, ad = q.url.slice(KOK.length).split(/[?#]/)[0];
+  if (q.mode === 'navigate') {
+    if (ad !== '' && ad !== 'index.html') return;
+    if (u.searchParams.has('eav')) return e.respondWith(sayfaAl().catch(function () { return caches.match(KOK).then(function (r) { return r || Response.error(); }); }));
+    return e.respondWith(caches.open(DEPO).then(function (c) {
+      return c.match(KOK).then(function (r) { if (!r) return sayfaAl(); e.waitUntil(tazele(c)); return r; });
+    }).catch(function () { return fetch(q); }));
+  }
+  var surumlu = /[?&]v=\w{6,}/.test(u.search);
+  if (!surumlu && !(/^(kapak|fonts|cerceve|kuran|verse)\//.test(ad) || (ad.indexOf('/') < 0 && /\.(webp|jpg|png|svg)$/.test(ad)))) return;
+  if (/^kilavuz\//.test(ad) || /\.(m4a|mp3|apk|pdf)$/.test(ad)) return;
+  e.respondWith(caches.open(DEPO).then(function (c) {
+    return c.match(q).then(function (r) {
+      if (r) {
+        if (!surumlu && Date.now() - Date.parse(r.headers.get('date') || 0) > GUN) e.waitUntil(fetch(q.url, { cache: 'no-cache' }).then(function (y) { return sakla(c, q, y, yol); }).catch(function () {}));
+        return r;
+      }
+      return fetch(q).then(function (y) { e.waitUntil(Promise.resolve(sakla(c, q, y, yol))); return y; });
+    });
+  }).catch(function () { return fetch(q); }));
+});
 // Bildirim cihaza ulaştıysa mesaj "iletildi" sayılır; uygulamanın açık olması gerekmez (v45.sql: chat_got_push)
 function iletildi() {
   return self.registration.pushManager.getSubscription().then(function (s) {
