@@ -1,0 +1,120 @@
+@g Reported speech | Dolaylı anlatım
+d: Birinin sözünü aktarırken, aktaran fiil geçmişteyse (said, told) cümledeki zaman genellikle bir basamak geriye gider. Kişi ve zaman sözcükleri de değişir.
+t: Doğrudan|Dolaylı
+t: “I am tired.”|She said she was tired.
+t: “I bought it.”|He said he had bought it.
+t: “We will help.”|They said they would help.
+t: “I can swim.”|He said he could swim.
+t: today / tomorrow|that day / the next day
+d: Sorular düz cümle sırasıyla aktarılır. Evet–hayır sorularında if ya da whether kullanılır.
+e: He asked me where I lived. | Bana nerede yaşadığımı sordu.
+e: She told us not to be late. | Bize geç kalmamamızı söyledi.
+e: They wanted to know if the shop was open. | Dükkânın açık olup olmadığını öğrenmek istediler.
+q: “I am busy,” he said. → He said he ___ busy.|was|is|has been|am, geçmişe kayar: was.
+q: She asked me where ___.|I worked|did I work|do I work|Dolaylı soruda düz cümle sırası.
+q: “I will call you.” → He said he ___ me.|would call|will call|called|will – would.
+q: The teacher told us ___ quiet.|to be|be|being|Emirler to + fiil ile aktarılır.
+q: They asked ___ we had finished.|if|that|what|Evet–hayır sorusu: if.
+@g Past Perfect | Geçmişten önceki geçmiş
+d: Geçmişteki iki olaydan daha önce olanı had + üçüncü hâl ile anlatılır. Olayların sırası zaten açıksa geçmiş zaman da yeterlidir.
+t: Yapı|Örnek
+t: Olumlu|The train had left before we arrived.
+t: Olumsuz|I hadn't seen snow before that day.
+t: Soru|Had you eaten before you came?
+d: by the time, before, after, already, never … before ile sık kullanılır.
+e: By the time the police came, the thief had escaped. | Polis geldiğinde hırsız kaçmıştı.
+e: She was nervous because she had never flown before. | Gergindi, çünkü daha önce hiç uçağa binmemişti.
+q: When I got home, my family ___ dinner, so I ate alone.|had already eaten|already eat|have already eaten|Yemek eve varıştan önce bitmiş.
+q: He was upset because he ___ his passport.|had lost|has lost|loses|Kaybetme, üzülmeden önce.
+q: By the time we arrived, the film ___.|had started|has started|starts|by the time + geçmiş: had + üçüncü hâl.
+q: She ___ never ___ a camel before that trip.|had / seen|has / seen|did / see|O yolculuktan önceki deneyim.
+q: After they ___ the work, they went home.|had finished|have finished|finish|Önce olan iş: had finished.
+@g Third conditional | Geçmişe dönük hayal
+d: Geçmişte olmamış bir durumu ve onun hayalî sonucunu anlatır. Artık değiştirilemez; çoğu zaman pişmanlık ya da rahatlama bildirir.
+t: if bölümü|Sonuç bölümü
+t: if + had + üçüncü hâl|would have + üçüncü hâl
+t: If I had known,|I would have told you.
+d: Geçmişteki bir durumun bugünkü sonucu için karma koşul kullanılır: If I had slept well, I wouldn't be tired now.
+e: If you had asked me, I would have helped you. | Bana sorsaydın sana yardım ederdim.
+e: We wouldn't have missed the bus if we had left earlier. | Daha erken çıksaydık otobüsü kaçırmazdık.
+q: If she had studied, she ___ the exam.|would have passed|would pass|will pass|Geçmişte olmamış sonuç: would have passed.
+q: If I ___ your number, I would have called you.|had had|have had|would have|have fiilinin past perfect hâli had had.
+q: They would have come if you ___ them.|had invited|invited|have invited|if bölümü: had + üçüncü hâl.
+q: If he had saved his money, he ___ rich now.|would be|would have been|will be|now var: karma koşul.
+q: What ___ if you had seen the accident?|would you have done|will you do|did you do|Üçüncü tip soru.
+@g Gerund or infinitive | -ing mi, to mu?
+d: Bazı fiillerden sonra -ing, bazılarından sonra to + fiil gelir. Edatlardan sonra her zaman -ing kullanılır.
+t: Ardından -ing|Ardından to + fiil
+t: enjoy, avoid, finish|want, decide, hope
+t: suggest, mind, keep|promise, refuse, manage
+d: Bazı fiillerde anlam değişir. remember to lock: kilitlemeyi unutmamak; remember locking: kilitlediğini hatırlamak. stop to rest: dinlenmek için durmak; stop resting: dinlenmeyi bırakmak.
+e: She avoided answering my question. | Soruma yanıt vermekten kaçındı.
+e: They decided to walk home. | Eve yürümeye karar verdiler.
+e: He is good at solving puzzles. | Bulmaca çözmede iyidir.
+q: I enjoy ___ to old songs.|listening|to listen|listen|enjoy + -ing.
+q: He refused ___ the document.|to sign|signing|sign|refuse + to.
+q: She left without ___ goodbye.|saying|to say|say|Edattan sonra -ing.
+q: Please remember ___ the door when you leave.|to lock|locking|lock|Yapmayı unutmamak: to.
+q: I suggest ___ earlier tomorrow.|leaving|to leave|leave to|suggest + -ing.
+@r The Village That Saved Its Water | Haber özelliği
+p: Ten years ago the wells of a small village on a dry plain were almost empty. Farmers had been pumping more water every summer, and nobody had asked what would happen when it ran out. Several families had already moved to the city.
+p: The change began with a retired teacher called Hatice Demir. She invited everyone to the village hall and showed them a simple graph of the water level. “If we had looked at these numbers earlier,” she told them, “we would have acted earlier.” At first, some farmers refused to listen. Others were afraid of losing their income.
+p: Instead of arguing, she suggested testing two fields side by side. In one, water flowed freely; in the other, thin pipes delivered it drop by drop to the roots. After one season the second field had used less than half the water and had produced slightly more. No speech could have been more persuasive.
+p: Today almost every farmer in the village uses the new method, and the wells are slowly recovering. The villagers admit that the problem has not disappeared completely, since rainfall is still unpredictable. Nevertheless, three of the families that had left have returned, and the school, which was about to close, has fourteen pupils again.
+w: well=kuyu; pump=pompalamak; ran out=tükendi; retired=emekli; graph=grafik; income=gelir; persuasive=ikna edici; recover=toparlanmak; unpredictable=öngörülemez; pupil=öğrenci
+q: Why were the wells almost empty?|Too much water had been pumped.|The pipes were broken.|The city used the water.|“Farmers had been pumping more water every summer.”
+q: How did Hatice Demir convince the farmers?|with a practical comparison|with a long speech|with money|İki tarlayı yan yana denemeyi önerdi.
+q: What was the result in the second field?|less water and slightly more crop|less water and less crop|the same water and more crop|“Less than half the water … slightly more.”
+q: What does “about to close” mean here?|It was going to close soon.|It had closed long ago.|It would never close.|be about to: yapmak üzere olmak.
+q: What is the tone of the last paragraph?|hopeful but realistic|completely negative|humorous|Hem ilerlemeyi hem süren sorunu söylüyor.
+@r Is Boredom Good for Us? | Tartışma yazısı
+p: Few people enjoy being bored. We reach for our phones in lifts, in queues and even at red lights, as if an empty minute were something dangerous. Yet a number of psychologists have begun to argue that boredom may be more useful than we think.
+p: In one well-known type of experiment, volunteers are given an extremely dull task, such as copying numbers from a telephone book, before they are asked to think of creative uses for an ordinary object. The bored group often produces more ideas than the group that went straight to the creative task. When the mind has nothing to do, it seems, it starts to wander, and wandering minds make unexpected connections.
+p: This does not mean that all boredom is healthy. People who feel bored most of the time are more likely to be unhappy, and some look for excitement in risky behaviour. The difference may lie in what we do with the feeling. If we fill every gap immediately, we never find out where our thoughts would have taken us.
+p: Perhaps, then, parents should not worry so much when a child complains that there is nothing to do. The best answer may be a smile and a short sentence: “I wonder what you will come up with.”
+w: queue=kuyruk, sıra; dull=sıkıcı; volunteer=gönüllü; wander=dalıp gitmek; connection=bağlantı; risky=riskli; gap=boşluk; complain=yakınmak; come up with=bulmak, üretmek
+q: What is the main idea?|Boredom can have benefits.|Phones cause accidents.|Children need more toys.|Yazı sıkılmanın yararlı olabileceğini tartışıyor.
+q: Why are volunteers given a dull task?|to make them bored|to teach them numbers|to test their memory|Yaratıcı görevden önce sıkılmaları isteniyor.
+q: According to the text, what do wandering minds do?|make unexpected connections|forget their tasks|feel afraid|“Wandering minds make unexpected connections.”
+q: What does the writer say about constant boredom?|It is linked to unhappiness.|It is always creative.|It is impossible.|“People who feel bored most of the time are more likely to be unhappy.”
+q: What does the writer advise parents to do?|not to worry too much|to buy a phone|to plan every minute|“Parents should not worry so much.”
+@l A Job Interview | İş görüşmesi
+Manager: Thank you for coming, Miss Aydın. Why did you apply for this position?
+Aydın: I have always enjoyed working with people, and I'd heard that your museum was planning new activities for schools.
+Manager: That's right. Have you had any experience with groups of children?
+Aydın: Yes. While I was studying, I guided visitors at a science centre. Once the projector broke down in front of forty pupils.
+Manager: What did you do?
+Aydın: I asked them to act out the solar system instead. If the projector hadn't broken, I would never have discovered how well that works.
+Manager: Impressive. How would you feel about working at weekends?
+Aydın: I don't mind working on Saturdays, but I'd prefer to keep Sundays free for my family.
+Manager: That sounds reasonable. We'll let you know by Thursday.
+q: Where does Miss Aydın want to work?|at a museum|at a school|at a cinema
+q: What went wrong at the science centre?|The projector broke down.|The children didn't come.|She lost her notes.
+q: How did she solve the problem?|The pupils acted out the solar system.|She cancelled the visit.|She called a technician.
+q: Which day does she want to keep free?|Sunday|Saturday|Thursday
+@l Radio Debate: Homework | Radyo tartışması
+Host: Tonight's question is simple: should homework be banned? Dr Kaya, you believe it should.
+Kaya: Not banned completely, but reduced. Many pupils spend three hours a night on tasks they have already mastered in class.
+Host: Mrs Öz, you have been teaching for twenty years. Do you agree?
+Öz: Partly. I admit that some homework is a waste of time. However, without practice, most pupils forget what they learned within a week.
+Kaya: I'm not against practice. I'm suggesting that twenty minutes of the right practice is better than two hours of copying.
+Öz: On that point we agree. The problem is quality, not only quantity.
+Host: So neither of you wants to get rid of it entirely.
+Kaya: Exactly. We want homework that makes pupils think.
+q: What does Dr Kaya want?|less homework|no homework at all|more copying
+q: What is Mrs Öz worried about?|Pupils forget without practice.|Teachers work too much.|Lessons are too long.
+q: On what do they agree?|Quality matters.|Homework should last two hours.|Copying is useful.
+q: What is the host's conclusion?|Neither wants to remove homework completely.|Both want to ban homework.|They disagree on everything.
+@s Tartışma ve ikna | Görüşünü savun
+f: I see your point, but I'm not entirely convinced. | Ne demek istediğini anlıyorum ama tam ikna olmadım.
+f: There is some truth in that. However, we should also consider the cost. | Bunda haklılık payı var. Ancak maliyeti de düşünmeliyiz.
+f: If we had started earlier, we would have finished by now. | Daha erken başlasaydık şimdiye bitirmiş olurduk.
+f: Would you mind explaining what you mean? | Ne demek istediğinizi açıklar mısınız?
+f: What I'm trying to say is that we need more time. | Demek istediğim, daha çok zamana ihtiyacımız var.
+f: Let's look at it from another angle. | Buna başka bir açıdan bakalım.
+@w Resmî mektup | 150–170 kelime
+g: Belediyeye resmî bir mektup yaz. Mahallendeki parkın sorunlarını anlat, sonuçlarını açıkla ve iki öneri sun.
+m: Dear Sir or Madam, I am writing to draw your attention to the condition of the park in our neighbourhood. Over the past year the park, which used to be a popular meeting place, has become almost unusable. Two of the swings are broken, and the lights have not worked since the storm in November. As a result, families avoid going there after sunset, and children have started playing in the street, where the traffic is heavy. If the lights had been repaired earlier, many of these problems could have been avoided. I would like to make two suggestions. First, the lights and the swings should be repaired before the summer holiday. Second, a small group of volunteers could look after the plants if the council provided the necessary tools. I am sure that many residents would be willing to help. I would be grateful if you could inform me about your plans. I look forward to hearing from you. Yours faithfully, Zehra Koç
+c: Mektubum “Dear Sir or Madam” ile başlayıp “Yours faithfully” ile bitiyor.
+c: Sorunu, sonucunu ve önerilerimi ayrı ayrı yazdım.
+c: Kısaltma kullanmadım (I'm yerine I am).

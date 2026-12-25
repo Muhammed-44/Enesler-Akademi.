@@ -1,0 +1,121 @@
+@g am / is / are | Olmak fiili
+d: “Ben öğrenciyim, o doktor, onlar evde” gibi cümlelerde am, is, are kullanılır. Türkçedeki “-im, -dir” ekinin yerini tutar ve İngilizcede atlanmaz.
+t: Kişi|Fiil|Kısa hâli
+t: I|am|I'm
+t: he / she / it|is|he's / she's / it's
+t: you / we / they|are|you're / we're / they're
+d: Olumsuz yapmak için arkasına not gelir: is not (isn't), are not (aren't). Soru yaparken fiil başa geçer.
+e: I am a student. | Ben öğrenciyim.
+e: She is not at home. | O evde değil.
+e: Are they your friends? | Onlar senin arkadaşların mı?
+q: I ___ from Turkey.|am|is|are|“I” ile her zaman am kullanılır.
+q: My mother ___ a teacher.|is|am|are|My mother = she, bu yüzden is.
+q: Ali and Veli ___ brothers.|are|is|am|İki kişi var: they are.
+q: ___ you ready?|Are|Is|Am|Soruda are başa geçer.
+q: The book ___ on the table. It is on the chair.|isn't|aren't|am not|The book = it, olumsuzu isn't.
+@g a / an ve çoğul | Bir tane, birden çok
+d: Tek ve sayılabilen bir şeyden ilk kez söz ederken a ya da an kullanılır. Kelime ünlü sesle başlıyorsa an gelir.
+d: Birden çok şey için kelimenin sonuna -s eklenir. Bazı kelimeler kuralsızdır.
+t: Tekil|Çoğul|Not
+t: a book|books|-s eklenir
+t: a box|boxes|-x, -s, -sh, -ch ile bitince -es
+t: a baby|babies|ünsüz + y ile bitince -ies
+t: a child|children|kuralsız
+e: This is an orange. | Bu bir portakal.
+e: I have two sisters. | İki kız kardeşim var.
+e: The children are in the garden. | Çocuklar bahçede.
+q: It is ___ umbrella.|an|a|two|Umbrella ünlü sesle başlar.
+q: There are three ___ in the bag.|books|book|a book|Üç tane olduğu için çoğul.
+q: I have ___ dog.|a|an|two|Dog ünsüz sesle başlar.
+q: Two ___ are in the room.|children|childs|child|Child kelimesinin çoğulu children'dır.
+q: She has five ___.|boxes|boxs|box|-x ile biten kelime -es alır.
+@g this, that, these, those | Bu, şu, bunlar, şunlar
+d: Yakındaki şeyler için this ve these, uzaktakiler için that ve those kullanılır.
+t: |Tek|Çok
+t: Yakın|this|these
+t: Uzak|that|those
+e: This is my pen. | Bu benim kalemim.
+e: Those birds are beautiful. | Şu kuşlar güzel.
+e: What is that? | Şu nedir?
+q: ___ is my bag. (yakın, tek)|This|These|Those|Yakındaki tek şey: this.
+q: ___ are my shoes. (yakın, çok)|These|This|That|Yakındaki çok şey: these.
+q: Look at ___ star! (uzak, tek)|that|those|these|Uzaktaki tek şey: that.
+q: ___ houses are old. (uzak, çok)|Those|That|This|Uzaktaki çok şey: those.
+q: Are ___ your books?|these|this|that|Books çoğuldur, are ile these gelir.
+@g my, your, his, her | İyelik sözcükleri
+d: Bir şeyin kime ait olduğunu söylemek için bu sözcükler ismin önüne gelir. İsim çoğul olsa da sözcük değişmez.
+t: Kişi|İyelik|Türkçesi
+t: I|my|benim
+t: you|your|senin, sizin
+t: he|his|onun (erkek)
+t: she|her|onun (kadın)
+t: we|our|bizim
+t: they|their|onların
+e: Her name is Zeynep. | Onun adı Zeynep.
+e: Our school is big. | Okulumuz büyük.
+e: Their cat is black. | Onların kedisi siyah.
+q: He is Yusuf. ___ sister is Meryem.|His|Her|He|Yusuf erkek: his.
+q: We love ___ teacher.|our|we|us|We için our kullanılır.
+q: What is ___ name? – I'm Hasan.|your|you|my|Karşındakine soruyorsun: your.
+q: She is a nurse. ___ car is red.|Her|His|She|She için her kullanılır.
+q: My friends are here. This is ___ dog.|their|they|there|Friends = they, iyeliği their.
+@r My Family | Kısa tanıtım
+p: Hello! My name is Zeynep. I am twelve years old. I am from Konya.
+p: This is my family. My father is Ahmet. He is a driver. My mother is Fatma. She is a teacher.
+p: I have one brother. His name is Ömer. He is six years old. We have a cat. The cat is white and small.
+p: Our house is not big, but it is warm and happy.
+w: driver=şoför; teacher=öğretmen; brother=erkek kardeş; warm=sıcak; happy=mutlu; but=ama
+q: How old is Zeynep?|twelve|six|ten|“I am twelve years old.”
+q: What is her father's job?|a driver|a teacher|a doctor|“He is a driver.”
+q: Who is Ömer?|her brother|her father|her friend|“I have one brother. His name is Ömer.”
+q: What colour is the cat?|white|black|red|“The cat is white and small.”
+q: Is the house big?|No, it isn't.|Yes, it is.|Yes, they are.|“Our house is not big.”
+@r My School Bag | Eşya tanıtımı
+p: This is my school bag. It is blue. It is on the chair.
+p: There are three books in the bag. The English book is green. The other books are red.
+p: There is a small box, too. My pens are in the box. I have five pens and one pencil.
+p: Is there an apple in the bag? Yes! It is for my friend Hasan.
+w: chair=sandalye; other=diğer; pencil=kurşun kalem; too=de, da; for=için; friend=arkadaş
+q: Where is the bag?|on the chair|under the table|in the box|“It is on the chair.”
+q: How many books are there?|three|five|one|“There are three books in the bag.”
+q: What colour is the English book?|green|blue|red|“The English book is green.”
+q: Where are the pens?|in the box|on the chair|in the book|“My pens are in the box.”
+q: Who is the apple for?|Hasan|the teacher|Zeynep|“It is for my friend Hasan.”
+@l At the Door | İlk tanışma
+Ali: Hello! I am Ali. What is your name?
+Sara: Hi, Ali. My name is Sara.
+Ali: Are you a new student?
+Sara: Yes, I am. I am in class nine.
+Ali: Me too! Where are you from?
+Sara: I am from Bursa. And you?
+Ali: I am from Ankara. Welcome to our school, Sara!
+Sara: Thank you, Ali.
+q: Is Sara a new student?|Yes, she is.|No, she isn't.|No, he isn't.
+q: Where is Sara from?|Bursa|Ankara|Konya
+q: Which class is Ali in?|class nine|class ten|class eight
+q: What does Ali say at the end?|Welcome to our school|Good night|Happy birthday
+@l In the Classroom | Sınıfta
+Teacher: Good morning, class!
+Yusuf: Good morning, teacher!
+Teacher: Open your books, please. Yusuf, where is your book?
+Yusuf: Sorry, teacher. It is at home.
+Teacher: That is OK. Sit with Emre, please.
+Emre: Here you are, Yusuf. This is my book.
+Yusuf: Thank you, Emre. You are a good friend.
+q: What time of day is it?|morning|evening|night
+q: Where is Yusuf's book?|at home|in his bag|on the table
+q: Who helps Yusuf?|Emre|his mother|the driver
+q: What does Yusuf say to Emre?|You are a good friend.|You are my teacher.|It is my book.
+@s Tanışma ve selamlaşma | Kendini tanıt
+f: Hello! My name is Yusuf. | Merhaba! Benim adım Yusuf.
+f: Nice to meet you. | Tanıştığımıza memnun oldum.
+f: I am fourteen years old. | On dört yaşındayım.
+f: Where are you from? | Nerelisin?
+f: I am a student. | Öğrenciyim.
+f: How are you? I'm fine, thank you. | Nasılsın? İyiyim, teşekkür ederim.
+@w Kendini tanıt | 4–5 cümle
+g: Kendini tanıtan dört ya da beş cümle yaz. Adını, yaşını, nereli olduğunu ve aileni söyle.
+m: Hello! My name is Hasan. I am thirteen years old. I am from İzmir. I have two sisters. My favourite colour is blue.
+c: Cümlelerim büyük harfle başlıyor.
+c: am, is, are sözcüklerini kullandım.
+c: Her cümlenin sonunda nokta var.

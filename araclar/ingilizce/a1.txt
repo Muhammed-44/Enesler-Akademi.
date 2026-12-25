@@ -1,0 +1,122 @@
+@g Present Simple | Geniş zaman
+d: Alışkanlıklar, her zaman yapılan işler ve genel gerçekler için kullanılır. he, she, it ile fiil -s alır.
+t: Kişi|Olumlu|Olumsuz|Soru
+t: I / you / we / they|I work|I don't work|Do you work?
+t: he / she / it|She works|She doesn't work|Does she work?
+d: does ya da doesn't gelince fiil yalın kalır: She doesn't works denmez.
+e: We live in a small town. | Küçük bir kasabada yaşıyoruz.
+e: He goes to school by bus. | Okula otobüsle gider.
+e: Do you like tea? | Çay sever misin?
+q: My father ___ in a hospital.|works|work|working|My father = he, fiil -s alır.
+q: They ___ meat.|don't eat|doesn't eat|not eat|They ile don't kullanılır.
+q: ___ your sister speak English?|Does|Do|Is|Your sister = she, soru does ile kurulur.
+q: The sun ___ in the east.|rises|rise|is rise|Genel gerçek: geniş zaman.
+q: She doesn't ___ coffee.|drink|drinks|drinking|doesn't sonrasında fiil yalındır.
+@g Present Continuous | Şimdiki zaman
+d: Şu anda olan işler için am, is, are + fiil-ing kullanılır.
+d: Sonu -e ile biten fiillerde e düşer (write – writing). Kısa ve vurgulu hecede son harf çift yazılır (run – running).
+t: Olumlu|Olumsuz|Soru
+t: I am reading.|I am not reading.|Am I reading?
+t: She is reading.|She isn't reading.|Is she reading?
+t: They are reading.|They aren't reading.|Are they reading?
+e: Be quiet! The baby is sleeping. | Sessiz ol! Bebek uyuyor.
+e: What are you doing? | Ne yapıyorsun?
+e: We usually walk, but today we are taking the bus. | Genelde yürürüz ama bugün otobüse biniyoruz.
+q: Look! It ___.|is raining|rains|rain|Look! şu anı gösterir.
+q: They ___ football now.|are playing|is playing|plays|They + are + -ing.
+q: What ___ she ___ now?|is / doing|does / do|are / doing|She için is.
+q: I ___ my homework at the moment.|am doing|do|does|at the moment = şu anda.
+q: He usually ___ tea, but today he is drinking milk.|drinks|is drinking|drink|usually alışkanlık anlatır.
+@g can / can't | Yetenek ve izin
+d: Bir şeyi yapabildiğimizi söylemek ya da izin istemek için can kullanılır. Bütün kişilerde aynıdır ve arkasından yalın fiil gelir.
+t: Anlam|Örnek
+t: Yetenek|She can swim.
+t: Yapamama|I can't drive.
+t: İzin isteme|Can I open the window?
+t: Rica|Can you help me?
+e: My brother can count to one hundred. | Kardeşim yüze kadar sayabilir.
+e: I can't find my keys. | Anahtarlarımı bulamıyorum.
+e: Can I go out, please? | Dışarı çıkabilir miyim, lütfen?
+q: Fish can ___.|swim|swims|to swim|can sonrasında yalın fiil gelir.
+q: A baby ___ drive a car.|can't|can|doesn't can|Bebek araba süremez.
+q: ___ I use your pen, please?|Can|Do|Am|İzin isterken can.
+q: She ___ speak two languages.|can|cans|is can|can hiç -s almaz.
+q: ___ you play chess? – Yes, I can.|Can|Do|Are|Yanıt can olduğuna göre soru da can ile kurulur.
+@g Past Simple | Geçmiş zaman
+d: Geçmişte olup biten işler için kullanılır. Düzenli fiiller -ed alır, bazı fiiller kuralsızdır.
+t: Fiil|Geçmişi|Tür
+t: play|played|düzenli
+t: study|studied|düzenli
+t: go|went|kuralsız
+t: have|had|kuralsız
+t: see|saw|kuralsız
+d: Olumsuz ve soruda did kullanılır, fiil yalın hâline döner. “be” fiilinin geçmişi was ve were'dür.
+e: I visited my grandmother yesterday. | Dün büyükannemi ziyaret ettim.
+e: We didn't watch TV. | Televizyon izlemedik.
+e: Did you see the moon? | Ayı gördün mü?
+q: They ___ to the park last Sunday.|went|go|goed|go fiilinin geçmişi went.
+q: I didn't ___ him at school.|see|saw|seen|didn't sonrasında yalın fiil.
+q: ___ you finish your book?|Did|Do|Were|Geçmişte biten iş: did.
+q: We ___ very tired last night.|were|was|did|We ile were kullanılır.
+q: She ___ English last night.|studied|studyed|studies|-y düşer, -ied gelir.
+@r A Day at the Farm | Kişisel anlatı
+p: My uncle Kemal is a farmer. He lives in a village near Bolu. He gets up at five o'clock every morning. First he prays, then he gives water to his animals.
+p: Last weekend I visited him with my cousin. We fed the chickens and collected eggs. I was afraid of the big horse, but my cousin rode it!
+p: In the afternoon it rained, so we stayed at home. My aunt made soup and fresh bread. It was delicious.
+p: Now I am at home in the city. I can hear cars, not birds. I want to go back soon.
+w: uncle=amca, dayı; village=köy; pray=ibadet etmek; feed (fed)=beslemek; collect=toplamak; ride (rode)=binmek; delicious=lezzetli; soon=yakında
+q: What time does Uncle Kemal get up?|at five o'clock|at six o'clock|at nine o'clock|“He gets up at five o'clock every morning.”
+q: What did the children collect?|eggs|apples|flowers|“We fed the chickens and collected eggs.”
+q: Who rode the horse?|the cousin|the writer|the uncle|“My cousin rode it!”
+q: Why did they stay at home in the afternoon?|because it rained|because they were ill|because it was late|“It rained, so we stayed at home.”
+q: Where is the writer now?|in the city|on the farm|on a bus|“Now I am at home in the city.”
+@r The School Library | Duyuru
+p: Our school library is open from Monday to Friday, from 9 a.m. to 4 p.m. It is closed at weekends.
+p: You can take two books for one week. Please bring them back on time. Other students want to read them, too!
+p: You can't eat or drink in the library, but you can bring a bottle of water. Please be quiet and turn off your phone.
+p: Do you need help? Ask Mrs Yılmaz. Her desk is next to the door.
+w: open=açık; closed=kapalı; bring back=geri getirmek; on time=zamanında; bottle=şişe; quiet=sessiz; turn off=kapatmak; next to=yanında
+q: When is the library closed?|at weekends|on Monday|on Friday|“It is closed at weekends.”
+q: How many books can you take?|two|one|four|“You can take two books for one week.”
+q: What can you bring to the library?|water|a sandwich|tea|“You can bring a bottle of water.”
+q: What do you do with your phone?|turn it off|give it to a friend|call Mrs Yılmaz|“Turn off your phone.”
+q: Where is Mrs Yılmaz's desk?|next to the door|under the window|in the garden|“Her desk is next to the door.”
+@l At the Market | Alışveriş
+Seller: Good morning! Can I help you?
+Elif: Yes, please. How much are the apples?
+Seller: They are forty liras a kilo.
+Elif: OK. Two kilos, please. And do you have any lemons?
+Seller: Sorry, we don't have any lemons today. But the oranges are very good.
+Elif: Then one kilo of oranges, please. How much is it?
+Seller: The oranges are thirty liras, so it is one hundred and ten liras.
+Elif: Here you are. Have a nice day!
+q: How many kilos of apples does Elif buy?|two|one|four
+q: What doesn't the seller have?|lemons|oranges|apples
+q: How much are the oranges?|thirty liras a kilo|forty liras a kilo|ten liras a kilo
+q: How much does Elif pay?|110 liras|100 liras|70 liras
+@l A Phone Call | Telefonda
+Burak: Hi, Mert. It's Burak. What are you doing?
+Mert: Hi! I'm cleaning my room. It's boring. What about you?
+Burak: I'm waiting for the bus. I'm going to the swimming pool. Do you want to come?
+Mert: I can't swim very well.
+Burak: No problem. My brother can teach you. He is a swimming teacher.
+Mert: Great! What time?
+Burak: Meet us at three o'clock in front of the pool.
+Mert: OK. See you there!
+q: What is Mert doing?|cleaning his room|waiting for the bus|swimming
+q: Who is a swimming teacher?|Burak's brother|Mert's father|Burak
+q: What time do they meet?|three o'clock|two o'clock|five o'clock
+q: Where do they meet?|in front of the pool|at the bus stop|at Mert's house
+@s Günlük hayat | Rutinini anlat
+f: I get up at seven o'clock. | Saat yedide kalkarım.
+f: I usually have breakfast with my family. | Genelde ailemle kahvaltı ederim.
+f: What do you do after school? | Okuldan sonra ne yaparsın?
+f: Can you repeat that, please? | Tekrar eder misiniz, lütfen?
+f: How much is this? | Bu ne kadar?
+f: Yesterday I played football. | Dün futbol oynadım.
+@w Bir günüm | 50–60 kelime
+g: Sıradan bir okul gününü anlat. Sabah, öğleden sonra ve akşam ne yaptığını yaz. Sonuna dün yaptığın bir işi ekle.
+m: I get up at half past six. I have breakfast with my family and I walk to school. My lessons start at half past eight. After school I do my homework and play with my brother. In the evening I read a book. I go to bed at ten o'clock. Yesterday I helped my mother in the kitchen.
+c: Geniş zaman kullandım (I get up, my lessons start).
+c: En az bir geçmiş zaman cümlem var.
+c: Saatleri at ile yazdım (at ten o'clock).

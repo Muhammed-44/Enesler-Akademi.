@@ -1,0 +1,30 @@
+acumen|keskin kavrayış|Her business acumen saved the company.|Ticari kavrayışı şirketi kurtardı.
+adamant|kararından dönmeyen|He was adamant that he had seen the letter.|Mektubu gördüğünde ısrarlıydı.
+ambivalent|kararsız, ikircikli|She felt ambivalent about leaving the city.|Şehirden ayrılma konusunda ikircikliydi.
+anachronism|çağa uymayan şey|A wristwatch in a Roman film is an anachronism.|Roma filmindeki kol saati çağa uymaz.
+austere|sade, sert|The room was austere but peaceful.|Oda sade ama huzurluydu.
+banal|sıradan, basmakalıp|The speech was full of banal remarks.|Konuşma basmakalıp sözlerle doluydu.
+belie|yanlış izlenim vermek|His calm voice belied his fear.|Sakin sesi korkusunu gizliyordu.
+circumspect|temkinli|Be circumspect when you quote old sources.|Eski kaynaklardan alıntı yaparken temkinli ol.
+clandestine|gizli|They held a clandestine meeting at night.|Gece gizli bir toplantı yaptılar.
+conundrum|çözülmesi güç sorun|How to share the water fairly is a conundrum.|Suyu adil paylaşmak güç bir sorundur.
+corroborate|doğrulamak|Two witnesses corroborated her story.|İki tanık onun anlattıklarını doğruladı.
+dearth|kıtlık, yokluk|There is a dearth of reliable data.|Güvenilir veri kıtlığı var.
+deference|saygı, hürmet|He spoke with deference to his teacher.|Öğretmeniyle hürmetle konuştu.
+ephemeral|kısa ömürlü|Fame is often ephemeral.|Ün çoğu zaman kısa ömürlüdür.
+equivocal|kaçamak, belirsiz|The minister gave an equivocal answer.|Bakan kaçamak bir yanıt verdi.
+erudite|derin bilgili|Her erudite essay impressed the jury.|Derin bilgi içeren denemesi jüriyi etkiledi.
+fastidious|titiz|He is fastidious about his handwriting.|El yazısı konusunda titizdir.
+garner|toplamak, kazanmak|The project garnered wide support.|Proje geniş destek topladı.
+idiosyncratic|kendine özgü|The poet has an idiosyncratic style.|Şairin kendine özgü bir üslubu var.
+impeccable|kusursuz|Her manners were impeccable.|Davranışları kusursuzdu.
+insidious|sinsi|Pride can be an insidious fault.|Kibir sinsi bir kusur olabilir.
+juxtapose|yan yana koymak|The exhibition juxtaposes old and new maps.|Sergi eski ve yeni haritaları yan yana koyuyor.
+laconic|az ve öz konuşan|His laconic reply ended the debate.|Az ve öz yanıtı tartışmayı bitirdi.
+magnanimous|yüce gönüllü|She was magnanimous in victory.|Zafer karşısında yüce gönüllüydü.
+nuance|ince ayrım|A dictionary cannot show every nuance.|Sözlük her ince ayrımı gösteremez.
+ostensibly|görünüşte|He came ostensibly to help.|Görünüşte yardım etmeye gelmişti.
+perfunctory|baştan savma|The guard gave a perfunctory look at the bag.|Görevli çantaya baştan savma baktı.
+quintessential|en tipik örnek|Tea is the quintessential drink of Rize.|Çay, Rize'nin en tipik içeceğidir.
+recalcitrant|söz dinlemeyen|The recalcitrant mule refused to move.|Söz dinlemeyen katır yürümedi.
+tacit|söylenmeden anlaşılan|There was a tacit agreement between them.|Aralarında söze dökülmemiş bir anlaşma vardı.

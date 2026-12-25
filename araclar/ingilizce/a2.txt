@@ -1,0 +1,127 @@
+@g Comparatives and superlatives | Karşılaştırma ve en üstünlük
+d: İki şeyi karşılaştırırken sıfata -er eklenir ya da önüne more gelir, ardından than kullanılır. “En” anlamı için the ile -est ya da the most kullanılır.
+t: Sıfat|Karşılaştırma|En üstünlük
+t: tall|taller than|the tallest
+t: big|bigger than|the biggest
+t: easy|easier than|the easiest
+t: difficult|more difficult than|the most difficult
+t: good|better than|the best
+t: bad|worse than|the worst
+e: Ankara is colder than Antalya. | Ankara Antalya'dan daha soğuktur.
+e: This is the most interesting book in the library. | Bu, kütüphanedeki en ilginç kitap.
+e: My car isn't as fast as yours. | Benim arabam seninki kadar hızlı değil.
+q: Mount Ağrı is ___ mountain in Turkey.|the highest|higher|highest than|En yüksek: the highest.
+q: English is ___ than Chinese for me.|easier|easy|the easiest|than karşılaştırma ister; easy – easier.
+q: This exam was ___ than the last one.|more difficult|difficulter|most difficult|Uzun sıfatlar more alır.
+q: Today is the ___ day of my life!|best|better|goodest|good – better – the best.
+q: She isn't as ___ as her brother.|tall|taller|tallest|as … as arasında sıfat yalındır.
+@g be going to ve will | Gelecek
+d: Önceden yapılmış planlar ve görünen belirtiler için be going to kullanılır. O anda verilen kararlar, sözler ve tahminler için will kullanılır.
+t: Durum|Örnek
+t: Plan|I'm going to visit my aunt on Friday.
+t: Belirti|Look at those clouds! It's going to rain.
+t: Anlık karar|The phone is ringing. I'll answer it.
+t: Söz|I won't tell anyone. I promise.
+e: They are going to move to İzmir next month. | Gelecek ay İzmir'e taşınacaklar.
+e: I think it will be a good year. | Bence iyi bir yıl olacak.
+e: Don't worry, I'll help you. | Merak etme, sana yardım ederim.
+q: Look at that boy! He ___ fall.|is going to|will|goes to|Gözle görülen belirti: going to.
+q: “I'm cold.” – “I ___ close the window.”|'ll|'m going|was|O anda verilen karar: will.
+q: We have bought the tickets. We ___ travel to Bursa.|are going to|will to|going|Biletler alınmış, yani plan var.
+q: I promise I ___ be late again.|won't|don't|am not|Söz verirken will / won't.
+q: She thinks our team ___ win.|will|is|going|Düşünceye dayalı tahmin: will.
+@g Present Perfect | Yakın geçmiş ve deneyim
+d: have ya da has ile fiilin üçüncü hâli kullanılır. Zamanı söylenmeyen deneyimler, az önce biten işler ve geçmişte başlayıp süren durumlar anlatılır.
+t: Sözcük|Kullanımı|Örnek
+t: ever / never|deneyim|Have you ever seen a camel?
+t: just|az önce|I have just eaten.
+t: already / yet|çoktan / henüz|She hasn't come yet.
+t: for|süre|for three years
+t: since|başlangıç|since 2020
+d: yesterday, last week gibi belli bir zaman varsa bu yapı kullanılmaz, geçmiş zaman kullanılır.
+e: I have never been to London. | Londra'ya hiç gitmedim.
+e: We have lived here for ten years. | On yıldır burada yaşıyoruz.
+e: Has he finished his project yet? | Projesini bitirdi mi?
+q: I have known Selim ___ 2019.|since|for|ago|Başlangıç noktası: since.
+q: She has ___ visited Egypt. It was wonderful.|already|yet|ago|Olumlu cümlede already.
+q: They haven't arrived ___.|yet|already|just|Olumsuz cümlenin sonunda yet.
+q: We ___ that film last week.|saw|have seen|has seen|last week belli bir zaman: geçmiş zaman.
+q: He has ___ his keys. He can't open the door.|lost|lose|losing|Üçüncü hâl: lost.
+@g should, must, have to | Öğüt ve zorunluluk
+d: Öğüt verirken should, güçlü zorunlulukta must ya da have to kullanılır.
+t: Yapı|Anlam
+t: should / shouldn't|yapmalısın / yapmasan iyi olur (öğüt)
+t: must|yapmak zorundasın (kural, güçlü gereklilik)
+t: mustn't|yapma, yasak
+t: don't have to|yapmana gerek yok
+d: mustn't ile don't have to aynı şey değildir: birincisi yasaktır, ikincisi isteğe bağlıdır.
+e: You should drink more water. | Daha çok su içmelisin.
+e: You mustn't touch this. It's hot. | Buna dokunma. Sıcak.
+e: Tomorrow is Sunday. We don't have to get up early. | Yarın pazar. Erken kalkmamıza gerek yok.
+q: You look ill. You ___ see a doctor.|should|mustn't|don't have to|Öğüt: should.
+q: You ___ use your phone in the exam. It is forbidden.|mustn't|don't have to|should|Yasak: mustn't.
+q: It's free. You ___ pay.|don't have to|mustn't|must|Gerek yok: don't have to.
+q: My brother ___ wear a uniform at work.|has to|have to|must to|He ile has to.
+q: You ___ eat so much sugar.|shouldn't|don't|haven't|Olumsuz öğüt: shouldn't.
+@r The Lost Wallet | Kısa öykü
+p: Last Tuesday Kerem was walking home from school when he saw a brown wallet on the ground. He picked it up and looked inside. There was a lot of money, an identity card and an old photograph.
+p: “We can buy new football boots,” said his friend. Kerem thought about it for a moment. “No,” he answered. “Somebody is worried right now.”
+p: The address on the card was not far away. An old man opened the door. When he saw the wallet, his eyes filled with tears. “The money isn't important,” he said. “But this is the only photo of my wife.”
+p: He wanted to give Kerem a reward, but Kerem didn't take it. On the way home he felt happier than the richest person in the city.
+w: wallet=cüzdan; picked it up=yerden aldı; identity card=kimlik kartı; worried=endişeli; tears=gözyaşları; reward=ödül; on the way home=eve dönerken; richest=en zengin
+q: Where did Kerem find the wallet?|on the ground|at school|in a shop|“He saw a brown wallet on the ground.”
+q: What did his friend want to do?|spend the money|call the police|find the owner|“We can buy new football boots.”
+q: How did Kerem find the owner?|from the address on the card|from the photograph|from his teacher|“The address on the card was not far away.”
+q: What was most important to the old man?|the photo|the money|the card|“This is the only photo of my wife.”
+q: How did Kerem feel in the end?|happy|worried|angry|“He felt happier than the richest person in the city.”
+@r Two Cities | Karşılaştırma yazısı
+p: I have lived in two very different cities. I was born in Rize, and I have lived in Ankara for four years.
+p: Rize is much greener than Ankara. It rains a lot, so there are tea gardens everywhere. Life there is slower and people know their neighbours. The sea is only ten minutes from my old house.
+p: Ankara is bigger and busier. There are more museums, and public transport is better. My school is the most modern building in our street. However, the winters are colder, and I miss the sea.
+p: Which city do I prefer? It's a difficult question. I am going to study at university in Ankara, but I will always spend my summers in Rize.
+w: was born=doğdum; everywhere=her yerde; neighbour=komşu; busier=daha kalabalık; public transport=toplu taşıma; miss=özlemek; prefer=tercih etmek; however=ancak
+q: How long has the writer lived in Ankara?|for four years|for ten years|since birth|“I have lived in Ankara for four years.”
+q: Why is Rize so green?|It rains a lot.|It is very cold.|It is a big city.|“It rains a lot, so there are tea gardens everywhere.”
+q: What is better in Ankara?|public transport|the weather|the sea|“Public transport is better.”
+q: What does the writer miss?|the sea|the museums|the winters|“I miss the sea.”
+q: What is the writer's plan?|to study in Ankara|to leave Ankara soon|to work in Rize|“I am going to study at university in Ankara.”
+@l At the Doctor's | Doktorda
+Doctor: Good afternoon. What's the matter?
+Deniz: I have had a headache since Monday, and I feel tired.
+Doctor: I see. Have you got a fever?
+Deniz: No, I haven't.
+Doctor: How many hours do you sleep?
+Deniz: About five. I have exams, so I study until late.
+Doctor: That's the problem. You should sleep at least eight hours. And you shouldn't look at a screen before bed.
+Deniz: Do I have to take any medicine?
+Doctor: No, you don't have to. Drink water and rest. If you don't feel better on Friday, come back.
+q: How long has Deniz had a headache?|since Monday|for a month|since Friday
+q: Why is Deniz tired?|Deniz sleeps too little.|Deniz has a fever.|Deniz plays sport.
+q: What does the doctor say about medicine?|It isn't necessary.|Take it twice a day.|Buy it today.
+q: When should Deniz come back?|on Friday, if there is no change|tomorrow morning|next month
+@l Lost in Town | Yol tarifi
+Tourist: Excuse me, how can I get to the museum?
+Aylin: The history museum? Go straight and turn left at the bank.
+Tourist: Left at the bank. Is it far?
+Aylin: Not really. It takes about ten minutes on foot.
+Tourist: Is there a bus?
+Aylin: Yes, number twelve, but walking is quicker at this hour.
+Tourist: Thank you. Is the museum open now?
+Aylin: It closes at five, so you have two hours. Enjoy your visit!
+q: Where should the tourist turn left?|at the bank|at the museum|at the bus stop
+q: How long does it take on foot?|ten minutes|twelve minutes|two hours
+q: Why is walking better?|It is quicker now.|There is no bus.|It is cheaper.
+q: What time is it now?|three o'clock|five o'clock|two o'clock
+@s Yol sorma ve öneri | Şehirde
+f: Excuse me, how can I get to the station? | Affedersiniz, istasyona nasıl gidebilirim?
+f: Go straight and turn right. | Düz gidin ve sağa dönün.
+f: Have you ever been to Istanbul? | Hiç İstanbul'da bulundun mu?
+f: You should try the soup. | Çorbayı denemelisin.
+f: What are you going to do this weekend? | Bu hafta sonu ne yapacaksın?
+f: I think it will be fun. | Bence eğlenceli olacak.
+@w Gezi mesajı | 70–90 kelime
+g: Başka şehirdeki bir arkadaşına mesaj yaz ve onu şehrine davet et. Neler yapacağınızı, ne getirmesi gerektiğini ve şehrinin en güzel yerini anlat.
+m: Hi Eren, how are you? I have some good news. My parents say you can stay with us next month! We are going to visit the old castle and swim in the lake. The lake is the most beautiful place in our town. You should bring warm clothes, because the evenings are colder than in Antalya. You don't have to bring any food; my mother will cook for us. Have you asked your family yet? Write to me soon. Selim
+c: Planlarım için going to kullandım.
+c: En az bir karşılaştırma ya da en üstünlük cümlem var.
+c: Öğüt verirken should kullandım.

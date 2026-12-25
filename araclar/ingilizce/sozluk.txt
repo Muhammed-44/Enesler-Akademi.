@@ -1,0 +1,1348 @@
+a|A1|bir
+able|B1|-ebilen
+about|A1|hakkında, yaklaşık
+above|A1|üstünde, yukarıda
+absence|B1|yokluk
+absorb|B1|emmek
+absurd|B2|saçma
+accept|A2|kabul etmek
+accidentally|B1|kazara
+accompany|B1|eşlik etmek
+accuracy|B1|doğruluk
+accurate|B1|doğru, kesin
+accusation|B2|suçlama
+acquaintance|B1|tanıdık
+acquire|B1|edinmek
+across|A2|karşısında, bir yandan öbür yana
+act|A2|davranmak
+activity|A1|etkinlik
+actually|A2|aslında
+add|A1|eklemek
+admiration|B1|hayranlık
+admit|A2|itiraf etmek
+admittedly|B2|kabul etmek gerekir ki
+advisor|B1|danışman
+afraid|A1|korkmuş
+after|A1|sonra
+afternoon|A1|öğleden sonra
+again|A1|tekrar
+against|A2|karşı
+ago|A1|önce
+agree|A1|aynı fikirde olmak
+agreement|B1|anlaşma
+air|A2|hava
+alert|B2|tetikte
+all|A1|hepsi, bütün
+allusion|C2|gönderme
+almonds|A2|bademler
+almost|A1|neredeyse
+alone|A1|yalnız
+along|A1|boyunca
+aloud|B1|yüksek sesle
+also|A1|ayrıca
+alter|B2|değiştirmek
+amazing|B1|şaşırtıcı
+among|A2|arasında
+amount|B1|miktar
+amused|A2|eğlenmiş
+an|A1|bir
+and|A1|ve
+anger|B1|öfke
+animal|A1|hayvan
+another|A1|başka bir
+answer|A1|cevap vermek, cevap
+ant|B1|karınca
+antlers|B1|geyik boynuzları
+any|A1|hiç, herhangi
+anyone|A1|herhangi biri
+anything|A1|herhangi bir şey
+anywhere|A2|herhangi bir yer
+apology|B1|özür
+appeal|B1|başvuru, çekicilik
+appear|A2|görünmek, ortaya çıkmak
+appoint|B1|atamak
+apprenticeship|C1|çıraklık
+apricots|A2|kayısılar
+arch|B2|kemer
+architect|B1|mimar
+area|A2|alan
+argue|A2|tartışmak
+arithmetic|B1|aritmetik
+army|B1|ordu
+around|A1|etrafında
+arrange|B1|düzenlemek
+arrest|B1|tutuklamak
+art|A1|sanat
+artist|B1|sanatçı
+as|A1|gibi, olarak, -ken
+ashamed|B1|utanmış
+ask|A1|sormak, istemek
+asleep|A2|uykuda
+astonishing|B2|hayret verici
+at|A1|-de, -da
+attack|A2|saldırmak
+attend|B1|katılmak
+aunt|A1|teyze, hala
+automate|C2|otomatikleştirmek
+available|B1|mevcut
+away|A1|uzağa
+ayran|A2|ayran
+back|A1|geri, arka
+backpack|B1|sırt çantası
+bad|A1|kötü
+balance|B1|denge
+ball|A1|top
+balloon|A2|balon
+ban|B2|yasaklamak
+banana|A1|muz
+bang|B1|çarpma sesi
+bank|A1|banka, kıyı
+bargain|A2|pazarlık
+bark|B1|havlamak, ağaç kabuğu
+basket|A2|sepet
+bath|A1|banyo
+be|A1|olmak
+beak|B2|gaga
+beam|B2|ışın, kiriş
+bear|A1|ayı, dayanmak
+beast|B1|canavar, hayvan
+beautiful|A1|güzel
+beauty|A2|güzellik
+because|A1|çünkü
+become|A1|olmak, haline gelmek
+bed|A1|yatak
+bee|A1|arı
+before|A1|önce
+beg|A2|yalvarmak
+behind|A1|arkasında
+belief|B1|inanç
+believe|A1|inanmak
+below|A1|aşağıda
+bench|A2|bank
+bent|B1|eğilmiş
+best|A1|en iyi
+better|A1|daha iyi
+between|A1|arasında
+bicycle|A1|bisiklet
+bite|A2|ısırmak
+bitten|B1|ısırılmış
+bless|B1|hayır dua etmek
+blind|B1|kör
+blow|A1|üflemek, esmek
+blush|B1|yüzü kızarmak
+boast|B1|övünmek
+boat|A1|tekne
+body|A1|vücut
+bone|A1|kemik
+boot|B1|bot, çizme
+border|B1|sınır
+bored|A2|sıkılmış
+boredom|B1|can sıkıntısı
+born|A2|doğmuş
+both|A1|her ikisi
+bottle|A1|şişe
+bottom|A1|alt, dip
+bound|B1|sıçramak, bağlı
+bow|B1|eğilmek, yay
+bowl|A1|kâse
+box|A1|kutu
+boy|A1|erkek çocuk
+branch|A2|dal
+breath|B1|nefes
+brick|B1|tuğla
+bright|A1|parlak
+brim|C2|ağzına kadar dolu kenar
+bring|A1|getirmek
+broad|B1|geniş
+brochure|B2|broşür
+brown|A1|kahverengi
+bucket|A1|kova
+building|A1|bina
+bunch|B1|demet, salkım
+burn|A2|yanmak, yakmak
+burst|B1|patlamak
+bush|A2|çalı
+but|A1|ama
+by|A1|yanında, tarafından
+cable|B2|kablo, teleferik
+call|A1|çağırmak, aramak
+calm|B1|sakin
+camel|B1|deve
+camp|A1|kamp
+can|A1|-ebilmek
+can't|A1|-emez
+candy|A1|şekerleme
+cannot|A1|-emez
+cap|A1|kasket, şapka
+capital|A2|başkent
+caravan|B2|kervan
+cardamom|B1|kakule
+care|A1|özen, önemsemek
+carefully|A1|dikkatlice
+carelessly|B1|dikkatsizce
+carpet|B1|halı
+carriage|B1|at arabası, vagon
+cart|A2|at arabası
+carve|B2|oymak
+case|A1|durum, kutu
+cassava|B1|manyok (kök sebze)
+castle|A2|kale
+cellphones|B1|cep telefonları
+central|B1|merkezî
+centre|A2|merkez
+century|A2|yüzyıl
+certain|A2|emin, belirli
+change|A1|değiştirmek, değişmek
+chase|B1|kovalamak
+cheese|A1|peynir
+chestnuts|A2|kestaneler
+chew|B2|çiğnemek
+chicken|A1|tavuk
+chief|B1|şef, reis
+child|A1|çocuk
+children's|A2|çocukların
+chirp|A2|cıvıldamak
+choice|A2|seçim
+chuckle|B1|kıkırdamak
+city|A1|şehir
+claim|A2|iddia etmek
+clap|B2|alkışlamak
+class|A1|sınıf, ders
+classroom|A1|sınıf
+clear|A2|açık, net
+clever|A1|zeki
+cleverness|C1|zekilik
+click|A2|tıklamak
+climb|A1|tırmanmak
+cloak|C1|pelerin
+close|A1|kapatmak, yakın
+closed|A1|kapalı
+clothes|A1|giysiler
+cloud|A1|bulut
+clutch|C1|sıkıca tutmak
+coat|A1|palto, tüy
+cocoa|B2|kakao
+coconut|B2|hindistan cevizi
+coffee|A1|kahve
+colleague|B2|iş arkadaşı
+collect|A1|toplamak
+colour|A1|renk
+colourful|A2|renkli
+column|A2|sütun
+comb|A2|tarak, taramak
+come|A1|gelmek
+comfort|B1|rahatlık, teselli etmek
+comfortable|A2|rahat
+communicate|A2|iletişim kurmak
+compete|B1|yarışmak
+complete|A2|tamamlamak
+compose|B1|oluşturmak
+compound|B1|ev avlusu
+conclude|B1|sonuca varmak
+confidence|B1|özgüven
+connection|B1|bağlantı
+considerably|B2|önemli ölçüde
+consideration|B1|düşünme, dikkate alma
+console|B2|teselli etmek
+constant|B2|sürekli
+contain|B1|içermek
+conversation|A1|sohbet
+conviction|C1|kanaat
+convince|B1|ikna etmek
+cool|A1|serin
+cope|B2|başa çıkmak
+copy|A1|kopya
+corn|A1|mısır, tahıl
+correct|A1|doğru
+cost|A2|mal olmak
+cosy|B2|rahat, sıcacık
+cough|B1|öksürmek
+could|A1|-ebilirdi
+couldn't|A1|-emedi
+count|A2|saymak
+course|A1|ders, kurs
+courtyard|A2|avlu
+cousin|A1|kuzen
+cover|A1|örtmek, kaplamak
+cow|A1|inek
+craftsman|B2|zanaatkâr
+crawl|B2|sürünmek, emeklemek
+creative|A2|yaratıcı
+creature|A2|yaratık, canlı
+crony|C2|yakın arkadaş
+crop|B1|ürün
+cross|A2|karşıya geçmek
+cry|A1|ağlamak, bağırmak
+cumin|B1|kimyon
+current|B1|akıntı, şu anki
+customer|A2|müşteri
+cut|A1|kesmek
+dad|A1|baba
+damage|B1|hasar
+damp|B1|nemli
+dance|A1|dans etmek
+dancing|A1|dans etme
+danger|A2|tehlike
+dark|A1|karanlık
+dash|B2|fırlamak
+date|A1|tarih, hurma
+day|A1|gün
+decision|B1|karar
+decorate|B2|süslemek
+deep|A2|derin
+deer|B2|geyik
+defend|B1|savunmak
+degree|A2|derece
+delicious|A1|lezzetli
+delighted|B1|çok memnun
+deliver|B1|teslim etmek
+demonstrate|B1|göstermek
+dervish|B1|derviş
+describe|A1|betimlemek
+deserve|B1|hak etmek
+design|A1|tasarım
+desire|B1|arzu
+desk|A1|sıra, masa
+despise|B2|hor görmek
+determine|B1|belirlemek
+dialogue|B1|diyalog
+dictionary|A1|sözlük
+didn't|A1|-medi
+die|A2|ölmek
+dig|A1|kazmak
+dignity|B2|onur
+direction|A2|yön
+disagreement|B1|anlaşmazlık
+disappear|A2|kaybolmak
+disappointing|A2|hayal kırıklığı yaratan
+discovery|B1|keşif
+disgusting|B1|iğrenç
+dish|A1|yemek, tabak
+dismiss|B2|reddetmek, göndermek
+dispute|B2|anlaşmazlık
+distance|B1|mesafe
+distinctly|B1|açıkça
+distinguish|B1|ayırt etmek
+do|A1|yapmak
+doesn't|A1|-mez, -maz
+dome|B1|kubbe
+domes|B1|kubbeler
+don't|A1|-me, -mez
+donate|B2|bağışlamak
+doorway|B2|kapı aralığı
+doubt|A2|şüphe
+dove|B2|güvercin
+down|A1|aşağı
+dream|A1|rüya, hayal
+dress|A1|elbise, giyinmek
+dribble|C2|top sürmek
+drink|A1|içmek
+drive|A1|araba sürmek
+drop|A1|düşürmek, damla
+drown|B1|boğulmak
+dry|A1|kuru, kurutmak
+dull|B1|sıkıcı, donuk
+dusty|B1|tozlu
+each|A1|her bir
+eager|B1|hevesli
+earring|A2|küpe
+easy|A1|kolay
+eat|A1|yemek yemek
+edge|B1|kenar
+eight|A1|sekiz
+either|A1|ikisinden biri
+elaborate|C1|ayrıntılı
+elect|B2|seçmek
+elegant|B2|zarif
+else|A1|başka
+emerge|B1|ortaya çıkmak
+enable|B1|olanak sağlamak
+end|A1|son, bitmek
+enemy|B1|düşman
+energy|B2|enerji
+enjoy|A1|keyif almak
+enjoyable|B1|keyifli
+enough|A2|yeterli
+entirely|B1|tamamen
+equal|B1|eşit
+error|A2|hata
+especially|A2|özellikle
+even|A2|bile, hatta
+ever|A2|hiç (şimdiye dek)
+every|A1|her
+everyone|A1|herkes
+everything|A1|her şey
+everywhere|A1|her yerde
+exactly|A2|tam olarak
+exam|A2|sınav
+excited|A1|heyecanlı
+excitement|B1|heyecan
+exclaim|B2|haykırmak
+exercise|A1|alıştırma, egzersiz
+exhausted|B1|bitkin
+experiment|B1|deney
+exquisite|B2|çok zarif
+fabric|B2|kumaş
+face|A1|yüz
+fade|B1|solmak
+fair|A1|adil, panayır
+fall|A2|düşmek
+family|A1|aile
+far|A2|uzak
+farm|A1|çiftlik
+fast|A1|hızlı
+father|A1|baba
+favourite|A1|en sevilen
+fear|A2|korku
+feel|A1|hissetmek
+feeling|A1|duygu
+fetch|B1|gidip getirmek
+few|A2|az, birkaç
+field|A1|tarla, alan
+fifteen|A1|on beş
+fifteenth|B1|on beşinci
+fifth|B1|beşinci
+fifty|A1|elli
+fight|A1|kavga etmek
+figs|A2|incirler
+fill|A1|doldurmak
+find|A1|bulmak
+fine|A1|iyi, güzel
+fire|A1|ateş
+fireplace|B2|şömine
+firewood|A2|yakacak odun
+firmly|B1|sıkıca, kararlılıkla
+first|A1|ilk, önce
+fit|A2|uymak, sığmak
+five|A1|beş
+flame|B2|alev
+flap|B2|kanat çırpmak
+flatter|C1|pohpohlamak
+flavour|B1|lezzet
+flesh|B2|et
+flock|B1|sürü
+floor|A1|yer, kat
+flow|B1|akmak
+fly|A1|uçmak, sinek
+fog|A2|sis
+fold|B1|katlamak
+folk|B1|halk
+follow|A2|takip etmek
+following|A1|sonraki
+food|A1|yiyecek
+foot|B1|ayak
+football|A1|futbol
+footnote|B2|dipnot
+for|A1|için
+force|A2|zorlamak, güç
+forgive|B1|affetmek
+fork|A2|çatal
+forth|B1|ileri
+forty|A1|kırk
+fountain|B1|çeşme
+four|A1|dört
+fourteen|A1|on dört
+fox|B2|tilki
+free|A1|özgür, ücretsiz
+freeze|A2|donmak
+fresh|A2|taze
+from|A1|-den, -dan
+front|A1|ön
+frozen|B1|donmuş
+fruit|A1|meyve
+full|A1|dolu
+fun|A1|eğlence, eğlenceli
+furious|B2|çok öfkeli
+furiously|B2|öfkeyle
+further|A2|daha ileri
+fuss|B1|telaş
+gain|B1|kazanmak
+gale|C2|sert rüzgâr
+game|A1|oyun
+gap|B1|boşluk
+gate|A2|kapı (bahçe)
+gather|A2|toplanmak, toplamak
+gaze|B2|uzun uzun bakmak
+gently|B2|nazikçe
+get|A1|almak, elde etmek
+girl|A1|kız
+give|A1|vermek
+glass|A1|cam, bardak
+glasses|A1|gözlük
+glorious|B1|görkemli
+glory|B1|şan
+glove|A2|eldiven
+gnaw|C1|kemirmek
+go|A1|gitmek
+goal|A1|gol, amaç
+goat|B2|keçi
+golden|A2|altın renkli
+good|A1|iyi
+goodbye|A1|hoşça kal
+goose|C1|kaz
+grab|B1|kapmak
+grain|B2|tahıl, tane
+grandchildren|A2|torunlar
+grandfather|A1|büyükbaba
+grandma|A1|babaanne, anneanne
+grandmother|A1|büyükanne
+grape|A1|üzüm
+graph|B1|grafik
+grass|A1|çimen, ot
+great|A1|harika, büyük
+greet|A1|selamlamak
+ground|A1|yer, zemin
+group|A1|grup
+guarantee|B1|garanti etmek
+guide|B1|rehber
+hadn't|A1|-memişti
+hair|A1|saç
+half|A1|yarım
+hall|A1|salon
+halloumi|A2|hellim peyniri
+handicraft|B2|el sanatı
+hanging|B1|asılı
+happen|A1|olmak, gerçekleşmek
+harbour|B1|liman
+hard|A1|zor, sert
+harmless|B2|zararsız
+hasn't|A1|-medi
+hat|A1|şapka
+have|A1|sahip olmak
+haven't|A1|-medi, sahip değil
+hazelnuts|A2|fındıklar
+he|A1|o (erkek)
+headman|B1|köy başı, muhtar
+hear|A1|duymak
+heart|A1|kalp
+heat|A2|ısı, sıcaklık
+heaven|B1|cennet, gök
+hedge|B2|çit
+heel|B1|topuk
+helicopter|B2|helikopter
+hello|A1|merhaba
+help|A1|yardım etmek
+her|A1|onun, onu (kadın)
+herb|B2|şifalı ot
+herbal|B1|bitkisel
+here|A1|burada
+herself|A2|kendisi (kadın)
+hesitation|B2|tereddüt
+hide|A1|saklanmak, saklamak
+high|A1|yüksek
+hill|A1|tepe
+him|A1|onu, ona (erkek)
+himself|A2|kendisi (erkek)
+hire|B1|kiralamak, işe almak
+his|A1|onun (erkek)
+historic|B1|tarihî
+history|A1|tarih
+hoe|B1|çapa
+hold|A1|tutmak
+hollow|B2|oyuk, içi boş
+holy|B1|kutsal
+home|A1|ev
+homework|A1|ev ödevi
+honey|A2|bal
+honourable|B2|onurlu
+hope|A1|ummak, umut
+horn|B1|boynuz, korna
+hospitality|B2|misafirperverlik
+hour|A1|saat (süre)
+household|B1|ev halkı
+how|A1|nasıl
+however|A2|ancak
+hug|A2|sarılmak
+huge|B1|kocaman
+hundred|A2|yüz (100)
+hurry|A1|acele etmek
+hut|B1|kulübe
+idea|A1|fikir
+identity|B1|kimlik
+if|A1|eğer
+ill|A2|hasta
+illness|B1|hastalık
+imagine|A1|hayal etmek
+immediately|B1|hemen
+important|A1|önemli
+in|A1|içinde, -de
+income|B1|gelir
+injustice|C1|haksızlık
+ink|B1|mürekkep
+inn|A2|han
+inside|A1|içeride
+insist|B1|ısrar etmek
+institution|B2|kurum
+intellectual|B2|entelektüel
+interesting|A1|ilginç
+interpret|B2|yorumlamak
+interrupt|B1|sözünü kesmek
+into|A1|içine
+invitation|B1|davet
+iron|B1|demir, ütü
+isn't|A1|değil
+it|A1|o (cansız, hayvan)
+item|A1|madde, parça
+its|A1|onun (cansız, hayvan)
+jam|A2|reçel
+jar|B1|kavanoz
+join|A1|katılmak
+joke|A2|şaka
+judgement|B1|yargı
+juicy|B1|sulu
+jump|A1|zıplamak
+just|A1|sadece, az önce
+keen|B2|hevesli
+keep|A1|tutmak, saklamak
+kick|A1|tekme atmak
+kill|A1|öldürmek
+kilo|A2|kilo
+kind|A1|nazik, tür
+kindness|B1|iyilik
+king|A1|kral
+kite|A1|uçurtma
+kitten|B1|kedi yavrusu
+know|A1|bilmek
+lady|A1|hanımefendi
+lake|A2|göl
+land|A2|kara, yere inmek
+language|A1|dil
+lap|B2|kucak
+larder|B1|kiler
+large|A1|büyük
+last|A2|son, sürmek
+late|A1|geç
+later|A1|daha sonra
+laugh|A1|gülmek
+lead|A2|yol göstermek
+learn|A1|öğrenmek
+learnt|A2|öğrendi
+least|A2|en az
+leg|A1|bacak
+lemon|A2|limon
+length|B1|uzunluk
+less|A2|daha az
+lesson|A1|ders
+let|A1|izin vermek
+level|A2|düzey
+liar|B1|yalancı
+library|A1|kütüphane
+lie|A2|uzanmak, yalan söylemek
+life|A1|hayat
+lifeless|B2|cansız
+lift|B1|kaldırmak
+light|A1|ışık, hafif
+like|A1|sevmek, gibi
+linden|B1|ıhlamur
+line|A1|çizgi, sıra
+listener|B2|dinleyici
+literally|B2|kelimenin tam anlamıyla
+little|A1|küçük, az
+live|A1|yaşamak
+load|A2|yük
+locate|B1|yerini bulmak
+lodge|B1|kulübe
+long|A1|uzun
+look|A1|bakmak
+loss|B1|kayıp
+lot|A1|çok sayıda
+loud|B1|yüksek sesli
+love|A1|sevmek, sevgi
+lovely|A1|hoş, sevimli
+luck|A1|şans
+lunch|A1|öğle yemeği
+luxury|B1|lüks
+machine|A1|makine
+madam|B2|hanımefendi
+magic|A2|sihir
+magical|B1|büyülü
+main|B1|ana, asıl
+maintain|B1|sürdürmek
+make|A1|yapmak
+man|A1|adam
+manage|A2|başarmak, yönetmek
+many|A1|çok (sayılabilen)
+manyatta|B1|Masai köy evi
+map|A1|harita
+marble|B1|mermer
+master|B2|usta, efendi
+masterpiece|B2|şaheser
+matter|A1|önemi olmak, mesele
+may|A1|-ebilir, olabilir
+me|A1|beni, bana
+mean|A1|demek istemek, anlamına gelmek
+measure|B1|ölçmek, önlem
+meat|A1|et
+meet|A1|tanışmak, buluşmak
+meeting|A1|toplantı
+melon|A2|kavun
+melt|B1|erimek
+member|A2|üye
+memorise|B1|ezberlemek
+memory|A1|hafıza, anı
+merely|B1|yalnızca
+message|A1|mesaj
+middle|A1|orta
+might|A2|-ebilir, olabilir
+millipede|B1|kırkayak
+minaret|B1|minare
+mind|A1|akıl, aldırmak
+mine|A1|benimki
+mineral|B1|mineral
+minute|A1|dakika
+miss|A1|özlemek, kaçırmak
+modest|B2|alçakgönüllü
+molasses|B1|pekmez
+moment|A1|an
+monkey|A1|maymun
+month|A1|ay
+more|A1|daha fazla
+mosque|A2|cami
+most|A1|en, çoğu
+mount|B1|binmek
+mountain|A1|dağ
+mouth|A1|ağız
+move|A1|hareket etmek, taşınmak
+much|A1|çok (sayılamayan)
+muddy|B2|çamurlu
+mum|A1|anne
+mumble|B2|mırıldanmak
+museum|A2|müze
+music|A1|müzik
+must|A1|-meli, -malı
+my|A1|benim
+myself|A2|kendim
+nail|B1|çivi, tırnak
+name|A1|ad, isim
+natural|A2|doğal
+nature|A2|doğa
+nearby|B1|yakında
+neat|B2|düzenli
+necessity|B2|gereklilik
+nectar|B1|bal özü
+need|A1|ihtiyacı olmak
+neglect|B2|ihmal etmek
+negotiate|B1|müzakere etmek
+neighbourhood|B1|mahalle
+neither|B2|hiçbiri, ne de
+nerve|B2|sinir, cesaret
+next|A2|sonraki
+ney|B1|ney
+nice|A1|hoş, güzel
+nine|A1|dokuz
+no|A1|hayır, hiç
+noble|B2|soylu
+noise|A1|gürültü
+noisy|A2|gürültülü
+none|B1|hiçbiri
+noon|A2|öğle
+nor|B1|ne de
+northern|B1|kuzey
+not|A1|değil
+notebook|A1|defter
+nothing|A1|hiçbir şey
+notice|A2|fark etmek
+now|A1|şimdi
+nowhere|B1|hiçbir yerde
+number|A1|sayı, numara
+nut|B2|kuruyemiş
+o'clock|A1|saat (tam)
+obedience|B2|itaat
+object|B1|nesne
+observe|B1|gözlemlemek
+occasion|B1|fırsat, durum
+of|A1|-in, -ın
+off|A1|kapalı, uzağa
+offend|B2|gücendirmek
+olive|B2|zeytin
+on|A1|üstünde
+once|A1|bir kez, bir zamanlar
+only|A1|sadece
+onto|B1|üstüne
+open|A1|açmak, açık
+or|A1|veya, ya da
+orange|A1|portakal, turuncu
+order|A1|sıra, emir, sipariş
+ordinary|B1|sıradan
+original|A2|özgün
+other|A1|diğer
+otherwise|B1|aksi hâlde
+ought|B1|-meli, -malı
+our|A1|bizim
+ourselves|A2|kendimiz
+out|A1|dışarı
+outside|A1|dışarıda
+oven|A2|fırın
+over|A1|üzerinde, bitmiş
+owe|B1|borçlu olmak
+own|A1|kendi, sahip olmak
+owner|A1|sahip
+pack|A2|paketlemek, sürü
+packet|B2|paket
+page|A1|sayfa
+pain|B1|acı
+painting|A1|resim
+pair|A1|çift
+palace|A1|saray
+pale|B1|solgun
+palm|B1|avuç, palmiye
+paper|A1|kâğıt
+paradise|B1|cennet
+paralyse|B1|felç etmek
+parent|A1|anne ya da baba
+park|A1|park
+part|A2|bölüm, parça
+pass|A2|geçmek
+passenger|A2|yolcu
+past|A1|geçmiş
+path|A2|patika, yol
+pattern|B1|desen
+pause|B1|duraklamak
+paw|B2|pati
+pay|A1|ödemek
+payment|B2|ödeme
+peace|A1|huzur, barış
+peach|B2|şeftali
+pebble|B2|çakıl taşı
+peep|B2|gizlice bakmak
+peer|B2|dikkatle bakmak
+penalty|B2|ceza
+people|A1|insanlar
+per|B1|başına
+perfect|A2|mükemmel
+person|A1|kişi
+persuasive|B1|ikna edici
+phone|A1|telefon
+photo|A1|fotoğraf
+photograph|A2|fotoğraf
+pick|A1|toplamak, seçmek
+picture|A1|resim
+pie|B1|turta
+piece|A1|parça
+pilaf|A2|pilav
+pine|B2|çam
+pink|A1|pembe
+pipe|B1|boru
+place|A1|yer
+plain|B1|ova, sade
+plan|A1|plan, planlamak
+plant|A2|bitki, dikmek
+platform|B1|peron
+play|A1|oynamak, çalmak
+please|A1|lütfen
+pleasure|A1|zevk
+plot|B2|olay örgüsü
+plumage|C2|tüyler
+point|A1|nokta, göstermek
+pole|B1|direk
+pool|A1|havuz
+poor|A1|fakir, zavallı
+porridge|A2|yulaf lapası, lapa
+position|A2|konum
+possess|B1|sahip olmak
+possibility|B1|olasılık
+possible|A2|mümkün
+postcard|B1|kartpostal
+pot|B1|tencere, çömlek
+potato|A1|patates
+pottery|B1|çömlekçilik
+pounce|C1|üzerine atlamak
+pour|A2|dökmek
+powder|B1|toz
+power|A2|güç
+powerful|A2|güçlü
+practical|B1|pratik
+practice|A1|alıştırma
+praise|B1|övmek
+pray|A1|dua etmek
+prayer|B1|dua, namaz
+precious|B1|değerli
+prefer|A2|tercih etmek
+prepare|A2|hazırlamak
+present|A1|hediye, şimdiki
+preserve|B1|korumak
+press|B1|basmak
+pretend|A2|-miş gibi yapmak
+price|A1|fiyat
+principle|B1|ilke
+prize|B1|ödül
+problem|A1|sorun
+progress|B1|ilerleme
+project|B2|proje
+projection|B2|tahmin, yansıtma
+projector|B1|projektör
+property|B1|mal, mülk
+proportion|B1|oran
+prose|B2|düzyazı
+prove|B1|kanıtlamak
+pull|A2|çekmek
+pump|B1|pompa
+pupil|B1|öğrenci
+puppy|B1|köpek yavrusu
+purchase|B2|satın almak
+pure|B1|saf
+purple|A1|mor
+push|A1|itmek
+put|A1|koymak
+quality|A2|kalite
+quantity|B1|miktar
+question|A1|soru
+queue|B1|sıra, kuyruk
+quickly|A1|çabucak
+quip|C1|nükteli söz
+quite|A2|oldukça
+rabbit|A1|tavşan
+race|B1|yarış
+rack|B2|raf
+rainfall|B1|yağış
+raisins|A2|kuru üzümler
+rare|B1|nadir
+rarely|B1|nadiren
+rat|A1|sıçan
+rather|A2|oldukça, tercihen
+reach|A2|ulaşmak
+read|A1|okumak
+reader|A1|okuyucu
+reading|A1|okuma
+ready|A1|hazır
+real|A1|gerçek
+realise|A2|farkına varmak
+really|A1|gerçekten
+reasonable|B1|makul
+rebab|B1|rebap
+rebuild|B1|yeniden yapmak
+recall|B1|hatırlamak
+recommendation|B2|tavsiye
+record|A2|kayıt
+recover|B1|iyileşmek
+reflection|B1|yansıma
+regain|B1|geri kazanmak
+region|B1|bölge
+relative|B1|akraba
+relax|A2|dinlenmek
+remark|B1|söz, yorum
+remedy|B1|çare
+repay|B1|karşılığını vermek
+repeatedly|B1|defalarca
+reply|A2|cevap vermek
+rescue|B1|kurtarmak
+resist|B1|karşı koymak
+respect|B1|saygı
+rest|B1|dinlenmek, geri kalan
+restaurant|A1|restoran
+restore|B1|onarmak, geri getirmek
+restraint|B2|ölçülülük, kendini tutma
+return|A2|geri dönmek
+revise|B1|gözden geçirmek
+revive|B2|canlandırmak
+reward|B1|ödül
+rice|A1|pirinç, pilav
+rich|A1|zengin
+rid|B1|kurtulmuş
+ride|A1|binmek, sürmek
+right|A1|doğru, sağ
+ripe|B1|olgun
+rise|B1|yükselmek
+risky|B2|riskli
+river|A1|nehir
+road|A2|yol
+roam|B2|dolaşmak
+roar|B2|kükremek
+roast|A2|kızartmak, kavrulmuş
+rock|A2|kaya
+room|A1|oda
+root|A2|kök
+rope|A2|ip, halat
+rose|A1|gül
+round|A2|yuvarlak
+route|B2|rota
+row|A1|sıra
+run|A1|koşmak
+rush|A2|koşuşturmak
+sacrifice|C1|fedakârlık
+safe|A2|güvenli
+safety|B1|güvenlik
+saffron|B1|safran
+salt|A2|tuz
+same|A1|aynı
+sand|B1|kum
+sandal|B1|sandalet
+saucepan|B1|tencere
+save|A1|kurtarmak, biriktirmek
+say|A1|demek, söylemek
+scar|B2|yara izi
+scared|B1|korkmuş
+scholar|B1|âlim, bilgin
+science|A1|bilim, fen
+score|B1|puan, sayı yapmak
+scratch|B1|tırmalamak, kaşımak
+screen|A2|ekran
+sea|A1|deniz
+search|A2|aramak
+seat|A1|oturacak yer
+second|A1|ikinci, saniye
+secret|A2|sır, gizli
+section|A1|bölüm
+secure|B1|güvenli
+see|A1|görmek
+seed|A2|tohum
+seedling|C1|fide
+seek|A2|aramak
+seem|A2|gibi görünmek
+seize|B1|yakalamak
+seldom|B2|nadiren
+selfish|B1|bencil
+send|A2|göndermek
+sense|A2|duyu, anlam
+sentence|A1|cümle
+serious|B1|ciddi
+servant|B2|hizmetçi
+set|A1|takım, kurmak
+setting|B1|ortam, ayar
+seven|A1|yedi
+severe|B1|şiddetli
+shade|A2|gölge
+shall|A2|-elim mi, -ecek
+shallow|B1|sığ
+shape|A2|şekil
+shave|B1|tıraş olmak
+she|A1|o (kadın)
+sheep|A1|koyun
+shelf|A1|raf
+shine|A2|parlamak
+shiny|B1|parlak
+ship|A1|gemi
+shoe|A1|ayakkabı
+should|A1|-meli (öneri)
+shoulder|A1|omuz
+shout|A2|bağırmak
+show|A1|göstermek
+sick|A1|hasta
+side|A1|yan, taraf
+sigh|B1|iç çekmek
+sight|A1|görüş, manzara
+sign|A1|işaret, tabela
+signal|B1|işaret, sinyal
+silence|A2|sessizlik
+silent|B1|sessiz
+silk|B1|ipek
+simit|A2|simit
+simple|A2|basit
+simply|A2|sadece
+since|A2|-den beri, çünkü
+sincerity|B2|içtenlik
+sing|A1|şarkı söylemek
+single|A2|tek
+sir|A1|efendim
+sit|A1|oturmak
+six|A1|altı
+size|A1|boyut
+skilful|B2|becerikli
+skip|B2|atlamak
+sky|A1|gökyüzü
+slaughter|B2|kesmek, katletmek
+slender|B1|ince, narin
+slide|A2|kaymak
+slightly|B1|biraz
+slip|B1|kaymak
+slither|C2|kayarak sürünmek
+slope|B1|yamaç
+slow|A1|yavaş
+small|A1|küçük
+smell|A1|koku, koklamak
+smile|A1|gülümsemek
+snail|C1|salyangoz
+snake|A1|yılan
+snap|B2|çat diye kırmak
+sneak|B2|gizlice gitmek
+sneeze|B1|hapşırmak
+sniff|B2|koklamak
+snowy|A1|karlı
+so|A1|bu yüzden, çok
+soap|A2|sabun
+sob|B2|hıçkırmak
+soccer|A1|futbol
+soil|B1|toprak
+solar|B2|güneşle ilgili
+soldier|A2|asker
+some|A1|biraz, bazı
+somebody|A2|birisi
+someone|A1|birisi
+something|A1|bir şey
+sometimes|B1|bazen
+somewhere|A2|bir yerde
+son|A1|oğul
+song|A1|şarkı
+soon|A1|yakında
+soothe|B1|yatıştırmak
+soul|B1|ruh
+sound|A2|ses
+soup|A1|çorba
+sour|B1|ekşi
+souvenir|B1|hatıra eşya
+spare|B2|yedek, canını bağışlamak
+special|A1|özel
+speech|A1|konuşma
+spend|A1|harcamak, geçirmek
+sphere|B1|alan, küre
+spice|B1|baharat
+spider|B1|örümcek
+spin|B2|dönmek, eğirmek
+splash|A2|su sıçratmak
+spoil|B1|bozmak
+spot|A1|nokta, yer, görmek
+spread|A2|yaymak, yayılmak
+square|A2|meydan, kare
+squeeze|B2|sıkmak
+stall|B1|tezgâh
+stand|A1|ayakta durmak
+start|A1|başlamak
+startle|B2|ürkütmek
+starving|B2|açlıktan ölen
+statue|A2|heykel
+stay|A1|kalmak
+steady|B1|düzenli, sabit
+steel|B1|çelik
+step|A1|adım, basamak
+steppe|B1|bozkır
+stew|B2|güveç, yahni
+stick|B1|sopa, yapıştırmak
+still|A1|hâlâ, kıpırdamadan
+stone|A1|taş
+stop|A1|durmak, durdurmak
+store|A1|dükkân, depolamak
+storm|A2|fırtına
+story|A1|hikâye
+straight|A1|düz, doğruca
+strand|B2|tel, iplik
+straw|B1|saman, pipet
+stream|B1|dere
+strength|A2|güç
+strengthen|B1|güçlendirmek
+stretch|B1|esnemek, uzanmak
+strip|B1|şerit, soymak
+strong|A1|güçlü
+struggle|B1|çabalamak
+stuck|B1|sıkışmış
+student|A1|öğrenci
+study|A1|ders çalışmak
+such|A2|böyle, öyle
+sugar|A1|şeker
+suitcase|A2|bavul
+sunset|B1|gün batımı
+superfluous|C2|gereksiz
+supper|A2|akşam yemeği
+suppose|B1|sanmak
+sure|A1|emin
+surface|B1|yüzey
+surgeon|B1|cerrah
+surprise|A1|sürpriz, şaşırtmak
+surround|B1|çevrelemek
+suspect|B1|şüphelenmek
+swallow|A2|yutmak, kırlangıç
+sweep|B2|süpürmek
+sweet|A1|tatlı
+swing|B2|sallanmak
+take|A1|almak, götürmek
+talk|A1|konuşmak
+tandoor|B1|tandır
+tap|A2|musluk, hafifçe vurmak
+task|A2|görev
+taste|B1|tat, tatmak
+taxi|A1|taksi
+tea|A2|çay
+teach|A1|öğretmek
+teacher|A1|öğretmen
+teapot|A2|çaydanlık
+tear|A2|gözyaşı, yırtmak
+tell|A1|anlatmak, söylemek
+temper|B1|öfke, huy
+temperature|A2|sıcaklık
+tempt|B1|ayartmak
+temptation|B2|ayartma
+tend|B1|bakmak, eğilimli olmak
+tent|B1|çadır
+terrace|B2|teras
+text|A2|metin
+than|A1|-den daha
+thank|A1|teşekkür etmek
+that|A1|şu, o, ki
+the|A1|belirli bir şeyi gösterir
+their|A1|onların
+them|A1|onları, onlara
+then|A1|sonra, o zaman
+there|A1|orada
+these|A1|bunlar
+they|A1|onlar
+thick|A1|kalın, sık
+thin|A1|ince, zayıf
+thing|A1|şey
+think|A1|düşünmek
+thirst|B1|susuzluk
+this|A1|bu
+those|A1|şunlar, onlar
+though|A2|-e rağmen, gerçi
+thousand|A2|bin (1000)
+threaten|B2|tehdit etmek
+three|A1|üç
+throat|B2|boğaz
+through|A1|içinden, arasından
+throw|A1|atmak
+thus|B1|böylece
+tight|A1|sıkı, dar
+tile|B1|çini, karo
+time|A1|zaman
+tiny|B1|minicik
+tiptoe|B2|parmak ucunda yürümek
+to|A1|-e, -a (yön), -mek
+today|A1|bugün
+toil|B2|çok çalışmak
+tonight|A1|bu gece
+too|A1|de, da, aşırı
+tool|A1|alet
+tooth|A1|diş
+top|A1|üst, tepe
+torn|B1|yırtık
+tornado|B1|hortum
+total|B1|toplam
+touch|A1|dokunmak
+tour|A2|tur
+tout|B1|çığırtkan
+towards|A2|-e doğru
+town|A1|kasaba
+trade|A2|ticaret
+trader|B2|tüccar
+traditional|A2|geleneksel
+train|A1|tren
+traitor|B2|hain
+translation|B2|çeviri
+translator|B2|çevirmen
+transport|B1|ulaşım
+travel|A1|seyahat etmek
+traveller|A2|yolcu
+tray|B2|tepsi
+treasure|A2|hazine
+treat|B1|davranmak, ikram
+triangle|B2|üçgen
+trip|A1|gezi
+troop|B2|topluluk
+trunk|B2|gövde, bagaj
+try|A1|denemek, çalışmak
+tune|A2|ezgi
+turn|A1|dönmek, sıra
+twelve|A1|on iki
+twenty|A1|yirmi
+two|A1|iki
+type|A1|tür
+uncle|A1|amca, dayı
+under|A1|altında
+underestimate|B2|küçümsemek
+underground|B2|yer altı, metro
+understand|A2|anlamak
+undo|B1|geri almak, çözmek
+unexpected|B1|beklenmedik
+unfortunate|B1|talihsiz
+uniform|A2|üniforma
+unique|B1|eşsiz
+university|A2|üniversite
+unpredictable|B1|önceden bilinemez
+until|A1|-e kadar
+unwilling|B2|isteksiz
+up|A1|yukarı
+upon|A2|üzerine
+urge|B1|dürtü, ısrarla istemek
+us|A1|bizi, bize
+use|A1|kullanmak
+vain|B1|kibirli, boşuna
+valley|A2|vadi
+valuable|B1|değerli
+vegetable|A1|sebze
+venture|B2|göze almak
+verse|B2|mısra
+version|B2|sürüm
+very|A1|çok
+victim|B1|kurban
+view|A2|manzara
+villager|B2|köylü
+vineyard|B1|üzüm bağı
+virtue|B2|erdem
+visit|A1|ziyaret etmek
+visitor|A2|ziyaretçi
+voice|A2|ses (insan)
+wage|B2|ücret
+wait|A1|beklemek
+wake|A1|uyanmak, uyandırmak
+walk|A1|yürümek
+wall|A1|duvar
+wallet|A2|cüzdan
+walnut|B2|ceviz
+wander|A2|dolaşmak
+want|A1|istemek
+warm|A1|ılık, sıcak
+warmth|B1|sıcaklık
+warn|B1|uyarmak
+wash|A1|yıkamak
+watch|A1|izlemek, kol saati
+waterfall|B1|şelale
+wave|A2|dalga, el sallamak
+way|A1|yol, yöntem
+we|A1|biz
+we're|A1|biz ... -iz
+weakness|B1|zayıflık
+wear|A1|giymek
+week|A1|hafta
+weekend|A1|hafta sonu
+welcome|A1|hoş geldin
+well|A1|iyi, kuyu
+wet|A2|ıslak
+what|A1|ne
+when|A1|ne zaman, -dığında
+where|A1|nerede
+whether|B1|-ip -mediği
+which|A1|hangi, ki o
+while|A2|-ken, bir süre
+who|A1|kim, ki o
+whole|A2|bütün
+whose|A1|kimin
+why|A1|neden
+wide|A2|geniş
+wild|A2|yabani
+will|A1|-ecek, -acak
+willingness|B1|isteklilik
+wing|B1|kanat
+wise|A2|bilge
+wish|A1|dilek, dilemek
+wit|B2|zekâ
+with|A1|ile
+within|A2|içinde
+without|A2|-sız, -siz
+witness|B1|tanık
+wolf|B2|kurt
+woman|A1|kadın
+won't|A1|-meyecek
+wonder|A2|merak etmek
+wonderful|A1|harika
+wood|A2|odun, koru
+wooden|A2|ahşap
+wool|A2|yün
+word|A1|kelime, söz
+work|A1|çalışmak, iş
+world|A1|dünya
+worry|A1|endişelenmek
+worth|B1|değer
+would|A1|-erdi, -ardı
+wouldn't|A1|-mezdi
+wrap|B1|sarmak
+wrong|A1|yanlış
+year|A1|yıl
+yell|B1|bağırmak
+yellow|A1|sarı
+yet|A1|henüz, yine de
+yield|B2|boyun eğmek, ürün vermek
+you|A1|sen, siz
+your|A1|senin, sizin
+yours|A1|seninki, sizinki
+yourself|A1|kendin
+yurt|B1|keçe çadır
+zero|A1|sıfır
+zoo|A1|hayvanat bahçesi

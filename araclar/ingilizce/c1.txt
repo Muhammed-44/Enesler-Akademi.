@@ -1,0 +1,121 @@
+@g Inversion | Vurgu için devrik yapı
+d: Olumsuz ya da sınırlayıcı bir ifade cümle başına gelirse yardımcı fiil öznenin önüne geçer. Resmî ve etkili bir anlatım sağlar.
+t: Olağan|Devrik
+t: I have never seen such a view.|Never have I seen such a view.
+t: He not only sings but also writes.|Not only does he sing, but he also writes.
+t: I realised it only later.|Only later did I realise it.
+t: If I had known, …|Had I known, …
+e: Rarely do we get such an opportunity. | Böyle bir fırsatı nadiren yakalarız.
+e: No sooner had we sat down than the bell rang. | Oturmamızla zilin çalması bir oldu.
+e: Under no circumstances should you open this door. | Hiçbir koşulda bu kapıyı açmamalısın.
+q: Never ___ such a generous person.|have I met|I have met|I met|Never başta: yardımcı fiil öne geçer.
+q: Not only ___ late, but he also forgot the documents.|was he|he was|he is|Not only başta: devrik yapı.
+q: Only after the exam ___ how tired I was.|did I realise|I realised|I did realise|Only after … sonrasında ana cümle devrik olur.
+q: ___ I known about the traffic, I would have left earlier.|Had|If|Have|if düşünce had başa geçer.
+q: No sooner had she left ___ the phone rang.|than|when|that|no sooner … than kalıbı.
+@g Cleft sentences | Bir öğeyi öne çıkarma
+d: Cümlenin bir bölümünü vurgulamak için bilgi iki parçaya ayrılır: It is … that / who ya da What … is.
+t: Yapı|Örnek
+t: Olağan|Her patience impressed me.
+t: It-cleft|It was her patience that impressed me.
+t: What-cleft|What impressed me was her patience.
+t: All-cleft|All I need is five more minutes.
+e: It was in Konya that they first met. | İlk kez Konya'da tanıştılar.
+e: What we need is a clear plan. | Bize gereken şey net bir plan.
+e: The reason why he left was that he felt ignored. | Ayrılmasının nedeni kendini yok sayılmış hissetmesiydi.
+q: ___ I admire is his honesty.|What|That|Which|What = -diğim şey.
+q: It was my grandfather ___ taught me to read.|who|what|which|Kişi vurgulanıyor: who.
+q: All she wanted ___ a chance to explain.|was|were|be|All … tekil fiil alır.
+q: It ___ not until midnight that they arrived.|was|did|had|It was not until … that kalıbı.
+q: What surprised us ___ how calm he was.|was|were|is being|What ile başlayan özne tekildir.
+@g Modals in the past | Geçmişe ilişkin çıkarım
+d: Geçmişteki bir olay hakkında tahmin, çıkarım ya da eleştiri bildirmek için kip fiili + have + üçüncü hâl kullanılır.
+t: Yapı|Anlam
+t: must have done|kesine yakın çıkarım: yapmış olmalı
+t: can't have done|olanaksız: yapmış olamaz
+t: might / could have done|olasılık: yapmış olabilir
+t: should have done|yapmalıydı ama yapmadı
+t: needn't have done|yaptı ama gerek yoktu
+e: The ground is wet. It must have rained. | Yer ıslak. Yağmur yağmış olmalı.
+e: You should have told me the truth. | Bana gerçeği söylemeliydin.
+e: She can't have finished already. | Şimdiden bitirmiş olamaz.
+q: The lights are off. They ___ gone to bed.|must have|should have|can't have|Güçlü çıkarım: must have.
+q: You ___ bought milk; we already had some.|needn't have|mustn't have|can't have|Alınmış ama gerek yokmuş.
+q: He ___ stolen it. He was with me all day.|can't have|must have|should have|Olanaksız: can't have.
+q: I'm not sure where she is. She ___ missed the bus.|might have|must|should|Olasılık: might have.
+q: I failed. I ___ studied harder.|should have|must have|needn't have|Pişmanlık: should have.
+@g Participle clauses | Ortaçlı yan cümleler
+d: Özneleri aynı olan iki cümleyi kısaltarak birleştirir. -ing etken, üçüncü hâl edilgen anlam taşır. Having + üçüncü hâl, öncelik bildirir.
+t: Uzun|Kısaltılmış
+t: Because she felt tired, she went home.|Feeling tired, she went home.
+t: The letter that was written in 1890 …|The letter written in 1890 …
+t: After he had finished, he left.|Having finished, he left.
+d: Kısaltılan bölümün öznesi ana cümlenin öznesiyle aynı olmalıdır. “Walking home, the rain started.” yanlıştır, çünkü yürüyen yağmur değildir.
+e: Knowing the answer, he raised his hand. | Yanıtı bildiği için elini kaldırdı.
+e: Built in 1550, the bridge is still in use. | 1550'de yapılan köprü hâlâ kullanılıyor.
+e: Having lost his key, he waited outside. | Anahtarını kaybettiği için dışarıda bekledi.
+q: ___ by the noise, the baby began to cry.|Frightened|Frightening|Having frightened|Bebek korkutulmuş: edilgen.
+q: ___ the book before, I knew the ending.|Having read|Reading|Read|Önce okunmuş: having read.
+q: Not ___ what to say, she remained silent.|knowing|known|knew|Olumsuz: not + -ing.
+q: The paintings ___ in the attic were very old.|found|finding|having found|Bulunmuş tablolar: found.
+q: Which sentence is correct?|Walking home, I saw a rainbow.|Walking home, a rainbow appeared.|Walked home, I saw a rainbow.|Yürüyen kişi ana cümlenin öznesi olmalı.
+@r The Language of Silence | Deneme
+p: In most language classrooms, silence is treated as a failure. Teachers rush to fill it, students blush, and the lesson moves on. Yet anyone who has sat with an old friend on a long journey knows that silence can carry as much meaning as speech.
+p: What makes silence so difficult to interpret is that its meaning is negotiated by a community. In some settings a pause before answering signals respect: the listener is weighing the question. In others the very same pause suggests hesitation, or even disagreement. Researchers who have measured conversations report that the average gap between speakers is astonishingly short, often about a fifth of a second. Not only do we listen, it seems, but we also prepare our reply while the other person is still talking.
+p: Such speed comes at a price. Having already composed our answer, we may fail to notice what was actually said. It is precisely in the longer pause that a thought can be revised, a harsh word swallowed, an apology begun. Doctors trained to wait a few seconds longer before interrupting their patients have been found to learn more about the illness, at almost no cost in time.
+p: None of this amounts to a recommendation that we stop talking. Silence can also conceal injustice, and there are moments when keeping quiet is the least honourable choice available. The skill, perhaps, lies in telling the two apart: the silence that makes room for another person, and the silence that abandons them.
+w: blush=yüzü kızarmak; interpret=yorumlamak; negotiate=karşılıklı belirlemek; hesitation=tereddüt; astonishingly=şaşırtıcı biçimde; compose=oluşturmak; revise=gözden geçirmek; harsh=sert; conceal=gizlemek; honourable=onurlu; abandon=terk etmek
+q: What is the writer's view of silence?|Its value depends on how it is used.|It is always a sign of failure.|It is always better than speech.|Son paragraf iki tür sessizliği ayırıyor.
+q: Why is silence hard to interpret?|Its meaning varies between communities.|It is too short to measure.|People dislike it.|“Its meaning is negotiated by a community.”
+q: What does the short gap between speakers suggest?|We plan replies while listening.|We listen very carefully.|We speak too softly.|“We also prepare our reply while the other person is still talking.”
+q: Why are doctors mentioned?|to show that waiting brings information|to criticise hospitals|to prove patients talk too much|Biraz daha beklemek daha çok bilgi sağlıyor.
+q: “Telling the two apart” means ___.|distinguishing them|mixing them|describing them separately to others|tell apart: ayırt etmek.
+@r Maps That Lie | Bilimsel yazı
+p: Every flat map of the world is, in a sense, a lie. The surface of a sphere cannot be spread on paper without being stretched, torn or squeezed, and so the mapmaker must decide which truth to sacrifice. Should the shapes be right, or the sizes, or the distances? No single map can preserve them all.
+p: The projection published by Gerardus Mercator in 1569 was designed for sailors. Its great virtue was that a line of constant compass direction appeared straight, making it possible to plot a course with a ruler. The cost was size: the further a region lies from the equator, the larger it is drawn. Greenland looks comparable to Africa, although Africa is roughly fourteen times bigger.
+p: Mercator can hardly be blamed for the use to which his map was later put. Hung on classroom walls for generations, a navigational tool became, almost by accident, a picture of the world. Critics have argued that such images quietly shape our sense of which places matter. Defenders reply that no one takes a map so literally. Both may be underestimating how rarely we question what we see every day.
+p: Digital maps have not freed us from the problem; they have merely hidden it. The route on a screen reflects decisions about what to show, what to leave out and whose names to use. A good reader of maps, like a good reader of texts, asks not only what is there but who put it there, and why.
+w: sphere=küre; stretch=germek; sacrifice=feda etmek; preserve=korumak; virtue=üstünlük, erdem; plot a course=rota çizmek; equator=ekvator; comparable=benzer büyüklükte; underestimate=hafife almak; leave out=dışarıda bırakmak
+q: Why does the writer call maps “a lie”?|Flat maps always distort something.|Mapmakers are dishonest.|Old maps contain errors.|Küre yüzeyi bozulmadan düzleme açılamaz.
+q: Why was Mercator's map useful to sailors?|Constant directions appeared as straight lines.|It showed true sizes.|It was small enough to carry.|“A line of constant compass direction appeared straight.”
+q: What happens to regions far from the equator?|They look larger than they are.|They look smaller than they are.|They disappear.|“The further … the larger it is drawn.”
+q: What is the writer's attitude to Mercator?|He is not really responsible.|He was careless.|He misled people on purpose.|“Mercator can hardly be blamed.”
+q: What is the main message of the last paragraph?|Read maps critically.|Digital maps are perfect.|Stop using screens.|“Asks not only what is there but who put it there, and why.”
+@l A Lecture on Memory | Kısa ders
+Lecturer: Good afternoon. I'd like to begin with a question. When you remember your first day at school, what are you actually remembering?
+Lecturer: Most of us imagine memory as a kind of recording. What the research suggests is something rather different. Each time we recall an event, we rebuild it, and in rebuilding it we may alter it slightly.
+Student: So the more often I tell a story, the less accurate it might become?
+Lecturer: Precisely. The confidence grows, but the accuracy does not necessarily grow with it.
+Student: Should we stop trusting witnesses, then?
+Lecturer: Not at all. We should, however, record what they say as early as possible, and avoid questions that suggest an answer.
+Lecturer: For your own studies there is good news. Testing yourself, rather than rereading, strengthens memory considerably. Had I known that as a student, I would have saved a great many evenings.
+q: What common idea does the lecturer reject?|Memory works like a recording.|Memory can be improved.|Witnesses are useful.
+q: What may happen each time we recall an event?|It may change slightly.|It disappears.|It becomes more accurate.
+q: What does the lecturer advise about witnesses?|Record their words early.|Never believe them.|Ask leading questions.
+q: What is the best way to study?|testing yourself|rereading|studying in the evening
+@l Negotiating a Deadline | İş toplantısı
+Derya: I'm afraid we have a problem. The designs won't be ready by the fifteenth.
+Client: That's disappointing. You must have known about this earlier.
+Derya: You're right, and I should have told you last week. I'd hoped we could make up the time.
+Client: What exactly is holding you up?
+Derya: Two members of the team have been ill. What I can offer is this: the main pages on the fifteenth, and the rest a week later.
+Client: And if the second part slips as well?
+Derya: Should that happen, we would reduce the final payment by ten per cent.
+Client: Put that in writing and I think we have an agreement.
+q: What does Derya admit?|She should have spoken earlier.|The designs are poor.|She forgot the date.
+q: Why is the work late?|Some team members were ill.|The client changed his mind.|The computers failed.
+q: What will be delivered on the fifteenth?|the main pages|everything|nothing
+q: What does the client ask for?|a written promise|a new team|full payment now
+@s Akıcı ve incelikli anlatım | Sunum dili
+f: What I'd like to emphasise is the long-term effect. | Vurgulamak istediğim, uzun vadeli etkidir.
+f: That's a fair question, and I'm not sure there is a simple answer. | Bu yerinde bir soru, basit bir yanıtı olduğundan emin değilim.
+f: Had we known, we would have acted differently. | Bilseydik farklı davranırdık.
+f: Let me rephrase that. | Bunu başka sözcüklerle anlatayım.
+f: To put it another way, we are solving the wrong problem. | Başka bir deyişle, yanlış sorunu çözüyoruz.
+f: I take your point, although I would add one thing. | Söylediğinizi kabul ediyorum, yine de bir şey eklemek isterim.
+@w Deneme | 200–230 kelime
+g: “Teknoloji bizi birbirimize yaklaştırıyor mu, uzaklaştırıyor mu?” konusunda dengeli bir deneme yaz. İki tarafı da değerlendir, sonunda kendi sonucuna ulaş.
+m: Never have people been able to contact one another so easily, and yet complaints about loneliness seem to grow every year. Is technology drawing us together or quietly pushing us apart? On the one hand, its benefits are hard to deny. A grandmother in Trabzon can watch her grandson in Berlin take his first steps. Students who would once have studied alone now discuss their work with classmates across the country. For people who are ill or live far from cities, a screen may be the only window onto society. On the other hand, contact is not the same as closeness. Having replied to forty messages, we may feel that we have been sociable, although not one real conversation has taken place. What suffers most is attention: a friend who checks his phone while we are speaking is present only in part. It would be simplistic, however, to blame the device. A letter could be cold, and a telephone call can be warm. What matters is whether the tool leads to a meeting, or replaces it. In my view, technology brings closer those who already wish to be close, and offers an excuse to those who do not. The responsibility, uncomfortable as it may be, remains ours.
+c: Giriş, iki yönlü gelişme ve sonuç bölümlerim var.
+c: En az bir devrik ya da vurgulu yapı kullandım.
+c: Sonuç, yazıda geçen gerekçelere dayanıyor.

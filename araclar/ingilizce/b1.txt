@@ -1,0 +1,119 @@
+@g Past Continuous ve Past Simple | Geçmişte süren iş ve ani olay
+d: Geçmişte bir anda sürmekte olan işi was / were + -ing ile, onu bölen ya da ardından gelen kısa olayı geçmiş zamanla anlatırız.
+t: Yapı|Görevi|Örnek
+t: was / were + -ing|süren iş, ortam|I was reading a book.
+t: past simple|kısa, biten olay|The lights went out.
+d: while genellikle süren işle, when genellikle kısa olayla kullanılır.
+e: While we were waiting, it started to snow. | Biz beklerken kar yağmaya başladı.
+e: I was having dinner when you called. | Sen aradığında yemek yiyordum.
+e: What were you doing at eight o'clock? | Saat sekizde ne yapıyordun?
+q: I ___ to school when I met Hasan.|was walking|walked|am walking|Süren iş: was walking.
+q: While she was cooking, the phone ___.|rang|was ringing|rings|Araya giren kısa olay: geçmiş zaman.
+q: ___ you sleeping when I called?|Were|Did|Was|You ile were.
+q: He opened the door and ___ inside.|went|was going|goes|Arka arkaya olaylar: geçmiş zaman.
+q: They ___ football when it began to rain.|were playing|was playing|have played|They + were + -ing.
+@g First and second conditional | Koşul cümleleri
+d: Gerçekleşebilecek durumlarda birinci tip, hayalî ya da gerçekleşmesi zor durumlarda ikinci tip kullanılır.
+t: Tip|if bölümü|Sonuç bölümü
+t: 1. tip (olası)|present simple|will + fiil
+t: 2. tip (hayalî)|past simple|would + fiil
+d: if bölümünde will ya da would kullanılmaz. “be” fiili için resmî dilde bütün kişilerde were tercih edilir.
+e: If it is sunny, we will have a picnic. | Hava güneşli olursa piknik yapacağız.
+e: If I had more time, I would learn Japanese. | Daha çok vaktim olsaydı Japonca öğrenirdim.
+e: If I were you, I would apologise. | Senin yerinde olsam özür dilerdim.
+q: If you study, you ___ the exam.|will pass|would pass|passed|Olası durum: will.
+q: If I ___ a bird, I would fly over the sea.|were|am|will be|Hayalî durum: were.
+q: What would you do if you ___ a lot of money?|found|will find|find|İkinci tipte if bölümü geçmiş zaman.
+q: We'll be late if we ___.|don't hurry|won't hurry|didn't hurry|if bölümünde will kullanılmaz.
+q: If she lived nearby, I ___ her every day.|would visit|will visit|visited|Sonuç: would + fiil.
+@g Passive | Edilgen yapı
+d: İşi kimin yaptığı bilinmiyorsa ya da önemli değilse edilgen kullanılır: be fiili + üçüncü hâl. Yapanı söylemek istersek by ekleriz.
+t: Zaman|Etken|Edilgen
+t: Geniş|They grow tea in Rize.|Tea is grown in Rize.
+t: Geçmiş|Sinan built it.|It was built by Sinan.
+t: Gelecek|They will open the school.|The school will be opened.
+t: Yakın geçmiş|They have cleaned the room.|The room has been cleaned.
+e: English is spoken in many countries. | İngilizce birçok ülkede konuşulur.
+e: The Selimiye Mosque was designed by Mimar Sinan. | Selimiye Camii Mimar Sinan tarafından tasarlandı.
+e: The results will be announced tomorrow. | Sonuçlar yarın açıklanacak.
+q: This bread ___ every morning.|is baked|bakes|is baking|Ekmek pişirilir: edilgen.
+q: The bridge ___ in 1973.|was opened|opened by|is opened|Geçmişte edilgen: was + üçüncü hâl.
+q: The letters ___ yesterday.|were sent|was sent|sent|Letters çoğul: were.
+q: The Selimiye Mosque was designed ___ Mimar Sinan.|by|from|with|Yapan kişi by ile söylenir.
+q: Your phone will ___ tomorrow.|be repaired|repaired|been repaired|will + be + üçüncü hâl.
+@g Relative clauses | who, which, that, where
+d: Bir kişi, eşya ya da yer hakkında aynı cümlede bilgi vermek için kullanılır. Türkçedeki “-en, -an, -diği” eklerinin görevini görür.
+t: Sözcük|Kullanıldığı yer|Örnek
+t: who / that|kişi|the man who lives next door
+t: which / that|eşya, hayvan|the book which I bought
+t: where|yer|the town where I was born
+t: whose|iyelik|a girl whose father is a pilot
+e: The woman who teaches us English is from Canada. | Bize İngilizce öğreten kadın Kanadalı.
+e: This is the house where the poet lived. | Şairin yaşadığı ev burası.
+e: I lost the pen that you gave me. | Bana verdiğin kalemi kaybettim.
+q: The boy ___ won the race is my cousin.|who|which|where|Kişi için who.
+q: This is the restaurant ___ we met.|where|which|who|Yer için where.
+q: I need a bag ___ is light and strong.|which|who|where|Eşya için which.
+q: That's the girl ___ brother plays the violin.|whose|who|which|Onun kardeşi: whose.
+q: The film ___ we watched was boring.|that|where|whose|Eşya için that kullanılabilir.
+@r Mimar Sinan: Master of Stone | Yaşam öyküsü
+p: Mimar Sinan was one of the greatest architects in history. He was born around 1490 in Ağırnas, a village near Kayseri. As a young man he joined the army, where he built bridges and roads. This work taught him how to solve practical problems quickly.
+p: He became the chief architect of the Ottoman Empire when he was nearly fifty, and he kept the position for about half a century. Hundreds of buildings, including mosques, schools, bridges and baths, were designed by him.
+p: Sinan never stopped learning. He described the Şehzade Mosque as the work of his apprenticeship and the Süleymaniye as the work of a skilled craftsman. The Selimiye Mosque in Edirne, which he completed when he was over eighty, was his masterpiece.
+p: Many of his buildings have survived powerful earthquakes. Engineers who study them today still find new details. If Sinan could see our modern cities, he would probably ask us one question: will your buildings stand for five hundred years?
+w: architect=mimar; practical=pratik, uygulamaya dönük; chief=baş; position=görev, makam; apprenticeship=çıraklık; craftsman=kalfa, zanaatkâr; masterpiece=şaheser, ustalık eseri; survive=ayakta kalmak
+q: What did Sinan learn in the army?|to solve practical problems|to write poetry|to ride horses|“This work taught him how to solve practical problems quickly.”
+q: How long was he chief architect?|about fifty years|about ten years|about eighty years|“About half a century.”
+q: Which building was his masterpiece?|Selimiye|Şehzade|Süleymaniye|“The Selimiye Mosque in Edirne … was his masterpiece.”
+q: Why do engineers study his buildings?|to find new details|to make them taller|to move them|“Engineers who study them today still find new details.”
+q: What does the last sentence suggest?|Modern buildings should last longer.|Old buildings are dangerous.|Sinan disliked cities.|Soru, bugünkü binaların dayanıklılığını düşündürür.
+@r A Week Without a Phone | Günlük yazısı
+p: On Monday our teacher suggested an experiment: seven days without a smartphone. Twelve of us agreed. I thought it would be easy. I was wrong.
+p: On the first day I touched my empty pocket every five minutes. While I was waiting for the bus, I didn't know what to do with my hands. By Wednesday, however, something had changed. I started a conversation with a boy who takes the same bus every morning. His name is Tuna, and he plays the ney.
+p: There were problems, too. I missed a message about basketball practice, and I got lost because I couldn't use a map. If I did it again, I would write important phone numbers on paper.
+p: On Sunday I turned my phone on again. There were 214 messages, and only three of them were important. I haven't stopped using my phone, but now it stays in another room while I am studying.
+w: experiment=deney; agree=kabul etmek; pocket=cep; conversation=sohbet; missed a message=bir mesajı kaçırdım; practice=antrenman; got lost=kayboldum; stay=kalmak
+q: Whose idea was the experiment?|the teacher's|Tuna's|the writer's|“Our teacher suggested an experiment.”
+q: How did the writer feel on the first day?|uncomfortable|relaxed|proud|Sürekli boş cebine dokunuyor.
+q: How did the writer meet Tuna?|by talking on the way to school|by sending a message|at basketball practice|“A boy who takes the same bus every morning.”
+q: What would the writer do differently?|write numbers on paper|take a taxi|start on Sunday|“I would write important phone numbers on paper.”
+q: What has changed after the week?|The phone is in another room during study.|The writer has no phone.|The writer reads every message.|“Now it stays in another room while I am studying.”
+@l Planning a Science Project | Proje konuşması
+Nil: Have you chosen a topic for the science fair yet?
+Arda: Not yet. I was thinking about solar energy.
+Nil: That's interesting, but three groups are already doing it.
+Arda: Really? Then what about water? In our village water was carried from the river when my grandfather was young.
+Nil: We could show how dirty water is cleaned with sand and stones.
+Arda: I like that. If we start today, we'll finish before the holiday.
+Nil: I'll bring the bottles. Can you find some sand?
+Arda: Sure. My neighbour is a builder. I'll ask him this evening.
+q: Why don't they choose solar energy?|Other groups are doing it.|It is too expensive.|It is boring.
+q: What will their project show?|how water is cleaned|how rivers are made|how houses are built
+q: When does Arda want to finish?|before the holiday|this evening|after the fair
+q: Who can help with the sand?|Arda's neighbour|Arda's grandfather|Nil's teacher
+@l An Interview with a Volunteer | Söyleşi
+Interviewer: Today we are talking to Leyla, who works as a volunteer. Leyla, what do you do?
+Leyla: I read books to children who are in hospital. I go there every Saturday.
+Interviewer: How did you start?
+Leyla: Two years ago my little brother was ill. While he was staying in hospital, a volunteer read to him every day. He stopped being afraid.
+Interviewer: Is it difficult?
+Leyla: Sometimes I feel sad. But when a child laughs, I forget everything.
+Interviewer: What would you say to our listeners?
+Leyla: If you have only one free hour a week, you can still help somebody.
+q: When does Leyla go to the hospital?|every Saturday|every day|twice a year
+q: Why did she start?|Someone had helped her brother.|She wanted a job.|Her teacher asked her.
+q: What makes her forget her sadness?|a child's laugh|a good book|a free hour
+q: What is her message?|Even a little time is useful.|Hospitals need money.|Children should read alone.
+@s Fikir bildirme | Tartışma
+f: In my opinion, homework is useful. | Bence ödev faydalıdır.
+f: I agree with you, but there is one problem. | Sana katılıyorum ama bir sorun var.
+f: If I were you, I would talk to him. | Senin yerinde olsam onunla konuşurdum.
+f: Could you explain that again? | Bunu yeniden açıklayabilir misiniz?
+f: That's a good point. | Güzel bir noktaya değindin.
+f: What do you think about this idea? | Bu fikir hakkında ne düşünüyorsun?
+@w Görüş yazısı | 100–120 kelime
+g: “Okulda telefon kullanılmalı mı?” sorusuna yanıt veren kısa bir yazı yaz. Görüşünü söyle, iki neden ve bir örnek ver, sonunda toparla.
+m: Should students use phones at school? In my opinion, phones should be allowed only for some lessons. First of all, a phone can be a useful tool. If a teacher asks a question about a country, students can find a map in seconds. However, phones also create problems. Many students read messages while the teacher is speaking, and they forget what they have learned. Last year a friend of mine who used his phone in every lesson failed two exams. In conclusion, I think phones should be kept in a box during lessons and used only when the teacher gives permission. In this way we can enjoy the advantages without losing our attention.
+c: Görüşümü ilk paragrafta söyledim.
+c: En az iki neden ve bir örnek var.
+c: However, first of all, in conclusion gibi bağlaçlar kullandım.
