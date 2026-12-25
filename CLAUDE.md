@@ -367,3 +367,5 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
   Kart saydamlığı kullanıcı isteğiyle %50 (`--cz`), tonu koyu; daha dolgun yapma.
   SON HÂL (2026-12-25): renkli temalar da siyah gibi kurulu: çok koyu zemin `--cd0` + köşelerde neon ışık `--cb1/--cb4` + %42 kart + yansıma temanın renginde (beyaz yansıma ve baştan başa açık zemin rengi soldurdu, geri dönme).
 - Tema geçiş animasyonu `eaThxJs` içindeki `P` tablosundan gelir; yeni tema eklenince oraya da satır yaz (Sade eksik kalmıştı).
+  Küçük parçalar da cam: menü satırları (iki ton aynı rengin açık/koyusu, gri yok), input/select, `.eo-av`, `.btn.light`, sekme şeritleri `eaCam` sonundaki listelerde. Mat kalanı `$S/mat.js` benzeri taramayla ara.
+  Açık ve Sade de cam: zemin açık kalır, köşelerde hafif renk; değişkenler `--lg/--l1/--l2/--lt0/--lp/--lw` (`eaCam` sonu).
