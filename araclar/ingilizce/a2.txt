@@ -63,6 +63,128 @@ q: You ___ use your phone in the exam. It is forbidden.|mustn't|don't have to|sh
 q: It's free. You ___ pay.|don't have to|mustn't|must|Gerek yok: don't have to.
 q: My brother ___ wear a uniform at work.|has to|have to|must to|He ile has to.
 q: You ___ eat so much sugar.|shouldn't|don't|haven't|Olumsuz öğüt: shouldn't.
+@g Present Simple ya da Continuous? | Geniş zaman mı, şimdiki zaman mı?
+d: Alışkanlık ve genel doğrular geniş zamanla, şu anda ya da bu aralar süren işler şimdiki zamanla anlatılır.
+d: Know, like, want, need, believe gibi durum fiilleri -ing almaz.
+t: Zaman|İpucu|Örnek
+t: Present Simple|every day, usually|I walk to school every day.
+t: Present Continuous|now, at the moment|I'm walking to school now.
+t: durum fiili|her zaman yalın|I know the answer.
+e: My father works in a bank, but today he is working at home. | Babam bankada çalışır ama bugün evde çalışıyor.
+e: I don't understand this question. | Bu soruyu anlamıyorum.
+e: It usually snows here in January. | Ocakta burada genellikle kar yağar.
+q: Be quiet! The baby ___.|is sleeping|sleeps|sleep|Şu an: is sleeping.
+q: Water ___ at 100 degrees.|boils|is boiling|boil|Genel doğru: geniş zaman.
+q: I ___ a glass of water, please.|want|am wanting|wants|Want durum fiilidir.
+q: She usually ___ the bus, but this week she is walking.|takes|is taking|take|Usually: geniş zaman.
+q: What ___ at the moment?|are you reading|do you read|you read|At the moment: şimdiki zaman.
+q: He ___ the answer now.|knows|is knowing|know|Know -ing almaz.
+@g just, already, yet, still | Az önce, çoktan, henüz, hâlâ
+d: Present Perfect ile sık kullanılır. Just ve already have ile fiilin arasına, yet cümlenin sonuna gelir.
+t: Sözcük|Anlamı|Örnek
+t: just|az önce|I've just finished.
+t: already|çoktan|She has already left.
+t: yet|henüz (olumsuz, soru)|Have you eaten yet?
+t: still|hâlâ|He is still sleeping.
+e: The bus has just arrived. | Otobüs az önce geldi.
+e: I haven't done my homework yet. | Ödevimi henüz yapmadım.
+e: They have already seen this film. | Bu filmi çoktan izlediler.
+q: Don't wash the plates. I've ___ washed them.|already|yet|still|Çoktan: already.
+q: Have you finished your project ___?|yet|just|still|Soru sonunda: yet.
+q: Look, the train has ___ left!|just|yet|still|Az önce: just.
+q: It's midnight and he is ___ working.|still|yet|already|Hâlâ sürüyor: still.
+q: She hasn't answered my message ___.|yet|already|just|Olumsuz: yet.
+q: We have ___ our tickets.|already bought|bought already yet|yet bought|Have + already + V3.
+@g for ve since | Süre ve başlangıç
+d: For ne kadar sürdüğünü, since ne zaman başladığını söyler. İkisi de Present Perfect ile bugüne uzanan durumları anlatır.
+t: Sözcük|Neyle?|Örnek
+t: for|süre|for two years, for a week
+t: since|başlangıç noktası|since 2020, since Monday
+t: How long …?|süre sorusu|How long have you lived here?
+e: We have lived in this town for ten years. | On yıldır bu kasabada yaşıyoruz.
+e: I have known Emre since primary school. | Emre'yi ilkokuldan beri tanıyorum.
+e: How long have you had this bike? | Bu bisiklet ne zamandan beri sende?
+q: She has been ill ___ Tuesday.|since|for|from|Başlangıç noktası: since.
+q: They have been friends ___ five years.|for|since|at|Süre: for.
+q: I haven't seen my cousin ___ a long time.|for|since|in|Süre: for.
+q: My uncle has worked there ___ 2015.|since|for|in|Yıl, başlangıç: since.
+q: ___ have you studied English?|How long|How much|How far|Süre sorusu: How long.
+q: We ___ this dog since last summer.|have had|have|had|Bugüne uzanıyor: have had.
+@g boring mi, bored mu? | -ing ve -ed sıfatları
+d: -ing biçimi şeyin nasıl olduğunu, -ed biçimi kişinin ne hissettiğini anlatır.
+t: Sıfat|Kimi anlatır?|Örnek
+t: -ing|şeyi, olayı|The film was boring.
+t: -ed|hisseden kişiyi|I was bored.
+t: çiftler|sık görülenler|interesting / interested, tiring / tired
+e: The match was exciting. | Maç heyecanlıydı.
+e: We were excited about the trip. | Gezi için heyecanlıydık.
+e: I'm interested in history. | Tarihe ilgi duyuyorum.
+q: The lesson was very ___. I learnt a lot.|interesting|interested|interest|Dersi anlatıyor: -ing.
+q: I was ___ after the long walk.|tired|tiring|tire|Hisseden kişi: -ed.
+q: This map is ___. I can't understand it.|confusing|confused|confuse|Haritayı anlatıyor: -ing.
+q: My sister is ___ of spiders.|frightened|frightening|frighten|Hisseden kişi: -ed.
+q: The news was ___.|surprising|surprised|surprise|Haberi anlatıyor: -ing.
+q: Are you ___ in science?|interested|interesting|interest|Kişi: interested in.
+@g I went to buy bread | Amaç bildirme
+d: Neden yaptığımızı to + fiil ile söyleriz. Bir aletin işini anlatırken for + -ing kullanılır.
+t: Yapı|Görevi|Örnek
+t: to + fiil|amaç|She called to say thank you.
+t: for + ad|amaç|I went out for a walk.
+t: for + -ing|aletin işi|This knife is for cutting bread.
+e: I'm saving money to buy a bicycle. | Bisiklet almak için para biriktiriyorum.
+e: He went to the library to study. | Ders çalışmak için kütüphaneye gitti.
+e: This machine is for making juice. | Bu makine meyve suyu yapmak içindir.
+q: I went to the shop ___ some milk.|to buy|for buy|buying|Amaç: to + fiil.
+q: We stopped ___ a photo.|to take|for take|taking to|Amaç: to take.
+q: This pen is for ___ on glass.|writing|write|to write|Aletin işi: for + -ing.
+q: She got up early ___ the sunrise.|to see|for see|saw|Amaç: to see.
+q: They went out ___ a walk.|for|to|at|For + ad.
+q: Why did he call? – ___ about the exam.|To ask|For ask|Asked|Neden sorusuna kısa yanıt: To ask.
+@g want to do, enjoy doing | Fiilden sonra to mu, -ing mi?
+d: Bazı fiillerden sonra to + fiil, bazılarından sonra -ing gelir. En iyi yol birlikte öğrenmektir.
+t: Tür|Fiiller|Örnek
+t: + to|want, decide, hope, learn, need, plan|We decided to stay.
+t: + -ing|enjoy, finish, mind, stop, suggest|I enjoy cooking.
+t: ikisi de|like, love, start|I like to read / reading.
+e: I hope to see you soon. | Yakında görüşmeyi umuyorum.
+e: Have you finished cleaning your room? | Odanı temizlemeyi bitirdin mi?
+e: He is learning to swim. | Yüzmeyi öğreniyor.
+q: I want ___ a pilot.|to be|being|be|Want + to.
+q: She enjoys ___ pictures.|painting|to paint|paint|Enjoy + -ing.
+q: They decided ___ by train.|to travel|travelling|travel|Decide + to.
+q: Have you finished ___ your essay?|writing|to write|write|Finish + -ing.
+q: We are planning ___ a tree.|to plant|planting|plant|Plan + to.
+q: Do you mind ___ the window?|opening|to open|open|Mind + -ing.
+@g Who called you? Who did you call? | Özne ve nesne soruları
+d: Soru sözü cümlenin öznesiyse do / does / did kullanılmaz ve sıra değişmez. Nesneyse yardımcı fiil gerekir.
+t: Soru|Neyi sorar?|Yanıt
+t: Who helped Ali?|özneyi|Omar helped Ali.
+t: Who did Ali help?|nesneyi|Ali helped Omar.
+t: What happened?|özneyi|The glass broke.
+e: Who wrote this poem? | Bu şiiri kim yazdı?
+e: What did you write? | Ne yazdın?
+e: Which team won the match? | Maçı hangi takım kazandı?
+q: Who ___ the window? – Kerem did.|broke|did break|does break|Özne sorusu: did yok.
+q: What ___ in the box?|did you put|you put|put you|Nesne sorusu: did gerekir.
+q: Who ___ in that house?|lives|does live|do live|Özne sorusu: lives.
+q: Who ___ at the party?|did you meet|you met|met you did|Nesne: kimle tanıştın?
+q: What ___ to your arm?|happened|did happen|does happened|What özne: happened.
+q: Hangisi “Seni kim aradı?” demektir?|Who called you?|Who did you call?|Who you called?|Arayan özne: did kullanılmaz.
+@g too ve enough | Fazla ve yeterli
+d: Too gereğinden fazla, enough yeterince demektir. Too sıfattan önce, enough sıfattan sonra ama addan önce gelir.
+t: Yapı|Anlamı|Örnek
+t: too + sıfat|gereğinden fazla|It's too cold.
+t: sıfat + enough|yeterince|It's warm enough.
+t: enough + ad|yeterli miktarda|We have enough chairs.
+e: This jacket is too small for me. | Bu ceket bana çok küçük.
+e: You are old enough to travel alone. | Yalnız seyahat edecek yaştasın.
+e: Is there enough bread for everyone? | Herkese yetecek ekmek var mı?
+q: I can't drink this tea. It's ___ hot.|too|enough|very much|Gereğinden fazla: too.
+q: He isn't tall ___ to reach the shelf.|enough|too|very|Sıfat + enough.
+q: We don't have ___ time.|enough|too|too many|Enough + ad.
+q: There are too ___ people in this room.|many|much|enough|People sayılır: too many.
+q: Don't put too ___ salt in the soup.|much|many|enough|Salt sayılamaz: too much.
+q: The bag is ___ heavy for her to carry.|too|enough|so much|Taşıyamayacağı kadar: too … to.
 @r The Lost Wallet | Kısa öykü
 p: Last Tuesday Kerem was walking home from school when he saw a brown wallet on the ground. He picked it up and looked inside. There was a lot of money, an identity card and an old photograph.
 p: “We can buy new football boots,” said his friend. Kerem thought about it for a moment. “No,” he answered. “Somebody is worried right now.”
@@ -119,9 +241,35 @@ f: Have you ever been to Istanbul? | Hiç İstanbul'da bulundun mu?
 f: You should try the soup. | Çorbayı denemelisin.
 f: What are you going to do this weekend? | Bu hafta sonu ne yapacaksın?
 f: I think it will be fun. | Bence eğlenceli olacak.
+@s Restoranda | Sipariş ver
+f: Could we have a table for four, please? | Dört kişilik bir masa alabilir miyiz lütfen?
+f: What do you recommend? | Ne önerirsiniz?
+f: I'd like the lentil soup and a salad. | Mercimek çorbası ve salata istiyorum.
+f: Is there any meat in this dish? | Bu yemekte et var mı?
+f: Could you bring us some more bread? | Bize biraz daha ekmek getirir misiniz?
+f: Everything was delicious. Can we have the bill? | Her şey çok lezzetliydi. Hesabı alabilir miyiz?
+@s Karşılaştır | Tercihini söyle
+f: I think trains are more comfortable than buses. | Bence trenler otobüslerden daha rahat.
+f: Summer is the best season for me. | Benim için en güzel mevsim yaz.
+f: I'd rather stay at home tonight. | Bu akşam evde kalmayı yeğlerim.
+f: This question is harder than the last one. | Bu soru öncekinden daha zor.
+f: Which one do you prefer? | Hangisini tercih edersin?
+f: Both are good, but this one is cheaper. | İkisi de iyi ama bu daha ucuz.
 @w Gezi mesajı | 70–90 kelime
 g: Başka şehirdeki bir arkadaşına mesaj yaz ve onu şehrine davet et. Neler yapacağınızı, ne getirmesi gerektiğini ve şehrinin en güzel yerini anlat.
 m: Hi Eren, how are you? I have some good news. My parents say you can stay with us next month! We are going to visit the old castle and swim in the lake. The lake is the most beautiful place in our town. You should bring warm clothes, because the evenings are colder than in Antalya. You don't have to bring any food; my mother will cook for us. Have you asked your family yet? Write to me soon. Selim
 c: Planlarım için going to kullandım.
 c: En az bir karşılaştırma ya da en üstünlük cümlem var.
 c: Öğüt verirken should kullandım.
+@w Teşekkür e-postası | 70–80 kelime
+g: Tatilde sende kalan ya da seni misafir eden bir akrabana teşekkür e-postası yaz.
+m: Dear Aunt Hatice, Thank you very much for having me last week. I really enjoyed my stay in your village. The best part was the morning when we picked cherries together. I have already told my friends about your garden. My mother loved the jam that you sent. I hope you can visit us in the winter. We have enough room for everyone! Love, Zehra
+c: Neden teşekkür ettiğimi söyledim.
+c: En çok hoşuma giden şeyi anlattım.
+c: Uygun bir selam ve bitiriş kullandım.
+@w Unutamadığım bir gün | 80–90 kelime
+g: Başından geçen ilginç bir olayı anlat. Önce ortamı kur, sonra olayı, en son duygunu yaz.
+m: Last winter my brother and I got lost in the snow. We were walking home from school when the wind became very strong. We couldn't see the road. Suddenly we heard a bell. It was our neighbour's goat! We followed the sound and found the farm. Our neighbour gave us hot milk and called our parents. I was frightened that day, but now we always laugh when we remember it.
+c: Olayları sırayla anlattım.
+c: Bağlaç kullandım (when, but, suddenly).
+c: Sonunda ne hissettiğimi yazdım.

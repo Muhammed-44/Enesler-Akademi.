@@ -59,6 +59,81 @@ q: ___ the book before, I knew the ending.|Having read|Reading|Read|Önce okunmu
 q: Not ___ what to say, she remained silent.|knowing|known|knew|Olumsuz: not + -ing.
 q: The paintings ___ in the attic were very old.|found|finding|having found|Bulunmuş tablolar: found.
 q: Which sentence is correct?|Walking home, I saw a rainbow.|Walking home, a rainbow appeared.|Walked home, I saw a rainbow.|Yürüyen kişi ana cümlenin öznesi olmalı.
+@g It's time, I'd rather | Gerçek dışı geçmiş biçimler
+d: It's time, I'd rather, as if, suppose gibi kalıplardan sonra gelen geçmiş biçim geçmişi değil, gerçek dışı ya da istenen durumu anlatır.
+t: Kalıp|Yapı|Örnek
+t: it's (high) time|+ past|It's time we left.
+t: I'd rather you|+ past|I'd rather you didn't tell him.
+t: as if / as though|+ past|He talks as if he knew everything.
+e: It's high time you started revising. | Tekrar yapmaya başlamanın vakti çoktan geldi.
+e: I'd rather you came tomorrow. | Yarın gelmeni yeğlerim.
+e: Suppose you lost your passport; what would you do? | Diyelim ki pasaportunu kaybettin, ne yapardın?
+q: It's high time we ___ a decision.|made|make|have made|It's high time + past.
+q: I'd rather you ___ on that chair.|didn't sit|don't sit|not sit|Başka özne: past.
+q: She treats me as if I ___ a child.|were|am being|have been|Gerçek dışı: were.
+q: I'd rather ___ at home tonight.|stay|stayed|to stay|Özne aynıysa yalın fiil.
+q: Suppose he ___ the truth; how would he react?|knew|knows yet|had know|Varsayım: past.
+q: It's time ___ home.|to go|went|we go to|Özne yoksa to + fiil.
+@g was going to, was to | Geçmişten bakınca gelecek
+d: Geçmişteki bir noktadan sonrasını anlatırken will would'a, is going to was going to'ya döner. Was to yazılı dilde, sonradan gerçekleşeni bildirir.
+t: Yapı|Görevi|Örnek
+t: was going to|niyet, çoğu kez gerçekleşmedi|I was going to call you.
+t: would|geçmişten gelecek|He knew he would win.
+t: was to|yazgı, tarih anlatımı|She was to become a famous poet.
+e: We were going to walk, but it started to rain. | Yürüyecektik ama yağmur başladı.
+e: Little did he know that he would return ten years later. | On yıl sonra döneceğini hiç bilmiyordu.
+e: The young clerk was to change the history of the city. | Genç kâtip kentin tarihini değiştirecekti.
+q: I ___ to write to you, but I lost your address.|was going|am going|would|Gerçekleşmeyen niyet.
+q: She said she ___ be late.|would|will have|is to|Geçmişten gelecek: would.
+q: He left the village in 1920. He ___ never to return.|was|would|will|Was never to + fiil.
+q: They were ___ to announce the results when the power went out.|about|going|soon|Tam o sırada: be about to.
+q: I thought the shop ___ open.|would be|will be|is going|Geçmişten bakış: would be.
+q: Hangisi gerçekleşmemiş bir plandır?|I was going to visit you.|I visited you.|I would visit you every week.|Was going to: niyet vardı.
+@g I do understand | Yardımcı fiille vurgu
+d: Olumlu cümlede do / does / did eklemek karşı çıkmaya ya da güçlü duyguya vurgu katar. Fiil yalın kalır. Konuşmada bu sözcük vurgulu okunur.
+t: Düz|Vurgulu|Görevi
+t: I like it.|I do like it.|içtenlik
+t: She called.|She did call.|karşı çıkma
+t: Sit down.|Do sit down.|kibar ısrar
+e: I did lock the door; I remember it clearly. | Kapıyı kilitledim, açıkça hatırlıyorum.
+e: He does work hard, whatever people say. | Kim ne derse desin gerçekten çok çalışıyor.
+e: Do have another piece of cake. | Lütfen bir dilim daha al.
+q: You're wrong. I ___ finish the report.|did|do have|was|Geçmişte karşı çıkma: did.
+q: She doesn't say much, but she does ___.|care|cares|cared|Does + yalın fiil.
+q: ___ come in, please. We've been expecting you.|Do|Does|Did|Kibar ısrar: Do.
+q: I ___ hope you can join us.|do|am|have|İçtenlik: do.
+q: He did ___ me about the change.|warn|warned|warning|Did + yalın fiil.
+q: Hangisinde vurgu vardır?|We do need your help.|We need your help.|Do we need help?|Olumlu cümlede do.
+@g whatever, whoever, however | Ne olursa olsun
+d: -ever ekli sözcükler her kim, her ne, nasıl olursa olsun anlamı verir. Yan cümlede düz sıra korunur.
+t: Sözcük|Anlamı|Örnek
+t: whatever|her ne|Take whatever you need.
+t: whoever|her kim|Whoever arrives first opens the door.
+t: however + sıfat|ne kadar … olursa olsun|However hard it is, keep going.
+e: Whatever happens, stay calm. | Ne olursa olsun sakin kal.
+e: You can sit wherever you like. | İstediğin yere oturabilirsin.
+e: However late it is, call me when you arrive. | Ne kadar geç olursa olsun, varınca beni ara.
+q: ___ wrote this has a great imagination.|Whoever|Whatever|However|Kişi: whoever.
+q: ___ tired she was, she always smiled.|However|Whatever|Whenever|However + sıfat.
+q: Choose ___ colour you prefer.|whichever|whoever|however|Seçenekler arasından: whichever.
+q: Call me ___ you need help.|whenever|whatever|whoever|Zaman: whenever.
+q: ___ you decide, we will support you.|Whatever|However|Whoever|Decide'ın nesnesi: whatever.
+q: However ___, he never complains.|difficult it is|it is difficult|is it difficult|However + sıfat + özne + fiil.
+@g provided that, unless, should you | İleri koşul yapıları
+d: If yerine as long as, provided that, on condition that, unless kullanılabilir. Resmî dilde if düşer ve yardımcı fiil başa geçer.
+t: Yapı|Anlamı|Örnek
+t: provided that / as long as|yeter ki|You can go provided that you return by six.
+t: unless|-medikçe|I won't go unless you come.
+t: should / were / had başta|resmî if|Should you need help, call us.
+e: You may borrow the book as long as you take care of it. | İyi baktığın sürece kitabı ödünç alabilirsin.
+e: Had I known, I would have helped. | Bilseydim yardım ederdim.
+e: Were the plan to fail, we would lose everything. | Plan başarısız olursa her şeyi yitirirdik.
+q: You'll be late ___ you leave now.|unless|provided that|as long as|-medikçe: unless.
+q: ___ you have any questions, please contact us.|Should|Had|Were|Resmî if: Should you.
+q: ___ I known about the traffic, I would have taken the train.|Had|Should|Were|Third conditional devriği.
+q: He can use my bike ___ he brings it back clean.|provided that|unless|otherwise|Yeter ki: provided that.
+q: Take a coat; ___ you'll be cold.|otherwise|unless|provided|Yoksa: otherwise.
+q: ___ the weather to change, the match would be cancelled.|Were|Had|Should|Were + özne + to.
 @r The Language of Silence | Deneme
 p: In most language classrooms, silence is treated as a failure. Teachers rush to fill it, students blush, and the lesson moves on. Yet anyone who has sat with an old friend on a long journey knows that silence can carry as much meaning as speech.
 p: What makes silence so difficult to interpret is that its meaning is negotiated by a community. In some settings a pause before answering signals respect: the listener is weighing the question. In others the very same pause suggests hesitation, or even disagreement. Researchers who have measured conversations report that the average gap between speakers is astonishingly short, often about a fifth of a second. Not only do we listen, it seems, but we also prepare our reply while the other person is still talking.
@@ -113,9 +188,35 @@ f: Had we known, we would have acted differently. | Bilseydik farklı davranırd
 f: Let me rephrase that. | Bunu başka sözcüklerle anlatayım.
 f: To put it another way, we are solving the wrong problem. | Başka bir deyişle, yanlış sorunu çözüyoruz.
 f: I take your point, although I would add one thing. | Söylediğinizi kabul ediyorum, yine de bir şey eklemek isterim.
+@s Müzakere | Uzlaşma ara
+f: I see where you're coming from, but I have some reservations. | Neden böyle düşündüğünü anlıyorum ama bazı çekincelerim var.
+f: Would you be willing to meet us halfway? | Orta yolda buluşmaya razı olur musunuz?
+f: We might be able to agree, provided that the date is moved. | Tarih değişirse anlaşabiliriz.
+f: Let's put that aside for a moment and look at the costs. | Bunu bir an kenara bırakıp maliyetlere bakalım.
+f: That is not quite what I had in mind. | Aklımdaki tam olarak bu değildi.
+f: I'm confident we can find some common ground. | Ortak bir nokta bulabileceğimize inanıyorum.
+@s Soyut konular | Düşünceni derinleştir
+f: What strikes me most is how quickly attitudes change. | Beni en çok şaşırtan, tutumların ne kadar hızlı değiştiği.
+f: It depends on what we mean by success. | Başarıdan ne anladığımıza bağlı.
+f: There is more to it than meets the eye. | Göründüğünden daha fazlası var.
+f: I would go so far as to say that it is essential. | Bunun zorunlu olduğunu söyleyecek kadar ileri giderim.
+f: One could argue the exact opposite. | Bunun tam tersi de savunulabilir.
+f: That raises an even more interesting question. | Bu daha da ilginç bir soruyu akla getiriyor.
 @w Deneme | 200–230 kelime
 g: “Teknoloji bizi birbirimize yaklaştırıyor mu, uzaklaştırıyor mu?” konusunda dengeli bir deneme yaz. İki tarafı da değerlendir, sonunda kendi sonucuna ulaş.
 m: Never have people been able to contact one another so easily, and yet complaints about loneliness seem to grow every year. Is technology drawing us together or quietly pushing us apart? On the one hand, its benefits are hard to deny. A grandmother in Trabzon can watch her grandson in Berlin take his first steps. Students who would once have studied alone now discuss their work with classmates across the country. For people who are ill or live far from cities, a screen may be the only window onto society. On the other hand, contact is not the same as closeness. Having replied to forty messages, we may feel that we have been sociable, although not one real conversation has taken place. What suffers most is attention: a friend who checks his phone while we are speaking is present only in part. It would be simplistic, however, to blame the device. A letter could be cold, and a telephone call can be warm. What matters is whether the tool leads to a meeting, or replaces it. In my view, technology brings closer those who already wish to be close, and offers an excuse to those who do not. The responsibility, uncomfortable as it may be, remains ours.
 c: Giriş, iki yönlü gelişme ve sonuç bölümlerim var.
 c: En az bir devrik ya da vurgulu yapı kullandım.
 c: Sonuç, yazıda geçen gerekçelere dayanıyor.
+@w Resmî öneri yazısı | 200–230 kelime
+g: Belediyeye, mahallendeki boş bir arsanın nasıl değerlendirileceğine ilişkin bir öneri yaz.
+m: Introduction. The purpose of this proposal is to outline how the empty land behind the primary school could be turned into a community garden. At present the site is used as an unofficial car park and, regrettably, as a place to leave rubbish. Why a garden? Not only would a garden improve the appearance of the area, but it would also bring together residents who rarely meet. Elderly people, many of whom grew up on farms, have valuable knowledge which they would gladly share with children. Furthermore, trees would provide much-needed shade in a street where summer temperatures have been rising steadily. How it could work. The land could be divided into twenty small plots, each looked after by a family or a school class. Tools would be kept in a shared shed, and a committee of volunteers would draw up a timetable for watering. The initial cost, estimated at no more than that of two street lamps, would cover soil, fencing and a water supply. Conclusion. Were the council to support this plan, the neighbourhood would gain a meeting place, a classroom and a source of fresh vegetables. I would strongly recommend that a public meeting be held before the end of spring so that residents can express their views.
+c: Öneriyi bölümlere ayırdım ve amacımı baştan söyledim.
+c: İleri bir yapı kullandım (devrik cümle, dilek kipi, edilgen).
+c: Maliyet ya da uygulama ayrıntısı verdim.
+@w Kitap tanıtımı | 180–200 kelime
+g: Seni etkileyen bir kitabı, konusunu ele vermeden tanıt ve kime önerdiğini yaz.
+m: Some novels entertain us for an afternoon; others quietly rearrange the furniture of our minds. The book I have chosen belongs firmly to the second group. Set in a remote fishing village, it follows a boy who sets out to repair his late grandfather's boat, only to discover that the boat is the least of what needs repairing. What makes the story remarkable is its restraint. The author never tells us what to feel; instead, we are shown a cup left on a table, a letter that is folded and unfolded, a door that nobody closes. The language is plain, yet hardly a page goes by without a sentence worth copying down. Admittedly, readers who expect constant action may find the opening chapters slow. Those willing to be patient, however, will be rewarded with an ending that is both surprising and, on reflection, inevitable. I would recommend it to anyone who has ever tried to mend something, whether a boat, a promise or a friendship. It is a short book, but not one you will finish quickly, since you will keep stopping to look out of the window and think.
+c: Konuyu ele vermeden merak uyandırdım.
+c: Hem güçlü hem zayıf yanını belirttim.
+c: Kitabı kime önerdiğimi yazdım.

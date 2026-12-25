@@ -59,6 +59,70 @@ q: We love ___ teacher.|our|we|us|We için our kullanılır.
 q: What is ___ name? – I'm Hasan.|your|you|my|Karşındakine soruyorsun: your.
 q: She is a nurse. ___ car is red.|Her|His|She|She için her kullanılır.
 q: My friends are here. This is ___ dog.|their|they|there|Friends = they, iyeliği their.
+@g have got / has got | Sahip olmak
+d: Bir şeye sahip olduğumuzu have got ile söyleriz. He, she, it ile has got kullanılır.
+d: Olumsuzda haven't got / hasn't got denir. Soruda have ya da has başa geçer.
+t: Kişi|Olumlu|Soru
+t: I, you, we, they|have got ('ve got)|Have you got …?
+t: he, she, it|has got ('s got)|Has she got …?
+e: I've got two brothers. | İki erkek kardeşim var.
+e: She hasn't got a pen. | Onun kalemi yok.
+e: Have you got a ruler? | Cetvelin var mı?
+q: My sister ___ a blue bag.|has got|have got|is got|She ile has got.
+q: We ___ got a big garden.|have|has|are|We ile have.
+q: ___ your father got a car?|Has|Have|Does|Your father = he, bu yüzden Has.
+q: I ___ got any homework today.|haven't|hasn't|don't|Olumsuz: haven't got.
+q: They ___ got three cats.|have|has|is|They ile have.
+q: Has he got a phone? – Yes, he ___.|has|have|is|Kısa yanıtta has yinelenir.
+@g there is / there are | Var, bulunuyor
+d: Bir yerde bir şeyin olduğunu there is (tek) ve there are (çok) ile söyleriz.
+d: Soruda is ya da are başa gelir: Is there a park? Are there any shops?
+t: Yapı|Ne zaman?|Örnek
+t: there is|tek şey|There is a cat in the garden.
+t: there are|birden çok şey|There are ten desks.
+t: there isn't / aren't|yok|There isn't a lift.
+e: There is a library in our school. | Okulumuzda bir kütüphane var.
+e: There are four seasons in a year. | Bir yılda dört mevsim var.
+e: Is there a bank near here? | Yakında bir banka var mı?
+q: There ___ a book on the desk.|is|are|be|Tek kitap: is.
+q: There ___ twenty students in the class.|are|is|am|Çok kişi: are.
+q: ___ there a mosque in your street?|Is|Are|Has|Tek yer: Is there.
+q: There ___ any chairs in the room.|aren't|isn't|haven't|Çoğul ve olumsuz: aren't.
+q: Are there any eggs? – No, there ___.|aren't|isn't|don't|Kısa yanıt: there aren't.
+q: There ___ some milk in the fridge.|is|are|have|Milk sayılamaz, tekil sayılır.
+@g in, on, under, next to | Yer bildirme
+d: Bir şeyin nerede olduğunu bu küçük sözcüklerle anlatırız. Türkçede ek alırız, İngilizcede sözcük öne gelir.
+t: Sözcük|Anlamı|Örnek
+t: in|içinde|in the box
+t: on|üstünde|on the table
+t: under|altında|under the bed
+t: next to|yanında|next to the door
+t: behind / in front of|arkasında / önünde|behind the tree
+e: The keys are in my bag. | Anahtarlar çantamda.
+e: The cat is under the chair. | Kedi sandalyenin altında.
+e: Our house is next to the school. | Evimiz okulun yanında.
+q: The milk is ___ the fridge.|in|on|under|İçinde: in.
+q: The picture is ___ the wall.|on|in|under|Duvarın yüzeyinde: on.
+q: The ball is ___ the table, on the floor.|under|on|in|Yerde ve masanın altında: under.
+q: The bakery is next ___ the bank.|to|of|at|Kalıp: next to.
+q: There is a garden in front ___ the house.|of|to|from|Kalıp: in front of.
+q: I can't see the boy. He is ___ the tree.|behind|on|in front of|Göremiyoruz, demek ki arkasında.
+@g Open your book! | Emir ve rica
+d: Birinden bir şey yapmasını isterken fiilin yalın hâliyle başlarız; özne söylenmez.
+d: Yapma demek için don't kullanılır. Please eklersek cümle kibar olur. Let's birlikte yapmayı önerir.
+t: Yapı|Görevi|Örnek
+t: fiil|yap|Sit down.
+t: don't + fiil|yapma|Don't run.
+t: let's + fiil|hadi yapalım|Let's go.
+e: Close the door, please. | Kapıyı kapat lütfen.
+e: Don't be late. | Geç kalma.
+e: Let's play a game. | Hadi bir oyun oynayalım.
+q: ___ your hands before lunch.|Wash|Washing|Washes|Emirde fiil yalın kalır.
+q: ___ touch the picture, please.|Don't|Not|No|Olumsuz emir: don't.
+q: ___ go to the park. It's sunny.|Let's|Don't|Lets to|Birlikte yapma önerisi: Let's.
+q: ___ quiet, please. The baby is sleeping.|Be|Is|Are|Be fiilinin yalın hâli: Be.
+q: Don't ___ your umbrella. It's raining.|forget|forgets|to forget|Don't + yalın fiil.
+q: Hangisi kibar bir ricadır?|Help me, please.|Help me now!|You help.|Please ricayı kibarlaştırır.
 @r My Family | Kısa tanıtım
 p: Hello! My name is Zeynep. I am twelve years old. I am from Konya.
 p: This is my family. My father is Ahmet. He is a driver. My mother is Fatma. She is a teacher.
@@ -113,9 +177,35 @@ f: I am fourteen years old. | On dört yaşındayım.
 f: Where are you from? | Nerelisin?
 f: I am a student. | Öğrenciyim.
 f: How are you? I'm fine, thank you. | Nasılsın? İyiyim, teşekkür ederim.
+@s Sınıfta | Derste işine yarayan cümleler
+f: May I come in? | Girebilir miyim?
+f: I don't understand. | Anlamıyorum.
+f: Can you repeat that, please? | Tekrar eder misiniz lütfen?
+f: How do you spell your name? | Adını nasıl hecelersin?
+f: What does this word mean? | Bu sözcük ne demek?
+f: I'm finished. | Bitirdim.
+@s Ailem ve evim | Yakınlarını anlat
+f: This is my mother. | Bu benim annem.
+f: I have got one sister. | Bir kız kardeşim var.
+f: My father is a driver. | Babam şoför.
+f: We live in a small flat. | Küçük bir dairede yaşıyoruz.
+f: There are three rooms in our house. | Evimizde üç oda var.
+f: My grandmother lives with us. | Büyükannem bizimle yaşıyor.
 @w Kendini tanıt | 4–5 cümle
 g: Kendini tanıtan dört ya da beş cümle yaz. Adını, yaşını, nereli olduğunu ve aileni söyle.
 m: Hello! My name is Hasan. I am thirteen years old. I am from İzmir. I have two sisters. My favourite colour is blue.
 c: Cümlelerim büyük harfle başlıyor.
 c: am, is, are sözcüklerini kullandım.
 c: Her cümlenin sonunda nokta var.
+@w Odam | 4–5 cümle
+g: Odanı anlat. Odada neler var, nerede duruyorlar?
+m: This is my room. There is a bed and a desk. My books are on the desk. My bag is under the chair. The window is next to the door.
+c: There is / there are kullandım.
+c: En az iki yer sözcüğü yazdım (in, on, under, next to).
+c: Her cümleye büyük harfle başladım.
+@w Ailem | 5 cümle
+g: Ailenden iki kişiyi tanıt. Adlarını, yaşlarını ve ne iş yaptıklarını yaz.
+m: This is my family. My father's name is Hasan. He is forty years old and he is a teacher. My sister is Meryem. She is ten and she has got a white cat.
+c: He / she sözcüklerini doğru kullandım.
+c: Yaşı is ile söyledim.
+c: Nokta koymayı unutmadım.

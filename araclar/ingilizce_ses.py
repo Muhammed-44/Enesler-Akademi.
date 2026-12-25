@@ -9,7 +9,7 @@ from kokoro_onnx import Kokoro
 o = rt.SessionOptions(); o.intra_op_num_threads = 1; o.inter_op_num_threads = 1
 k = Kokoro.from_session(rt.InferenceSession(MD + '/kokoro-v1.0.onnx', o, providers=['CPUExecutionProvider']), MD + '/voices-v1.0.bin')
 HIZ = {'A0': .78, 'A1': .84, 'A2': .9, 'B1': .95, 'B2': 1, 'C1': 1, 'C2': 1}
-KADIN = set('Ayşe Zeynep Emine Sara Leyla Aygül Meryem Fatma Elif Saliha Aişe Hatice Sümeyye Yasemin Aylin Deniz Nil Interviewer Host Teacher Derya Student Conservator Dr'.split())
+KADIN = set('Ayşe Zeynep Emine Sara Leyla Aygül Meryem Fatma Elif Saliha Aişe Hatice Sümeyye Yasemin Aylin Deniz Nil Interviewer Host Teacher Derya Student Conservator Dr Ms Maryam Zehra'.split())
 F, M, AN = ['bf_emma', 'bf_isabella', 'bf_alice'], ['bm_george', 'bm_lewis', 'bm_fable'], ['bf_emma', 'bm_george', 'bf_isabella', 'bm_fable', 'bf_alice', 'bm_lewis']
 def sade(t):
     for a, b in (('ş', 'sh'), ('Ş', 'Sh'), ('ç', 'ch'), ('Ç', 'Ch'), ('ğ', ''), ('ı', 'i'), ('İ', 'I'), ('“', '"'), ('”', '"'), ('’', "'"), ('‘', "'")): t = t.replace(a, b)

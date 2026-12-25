@@ -56,6 +56,126 @@ q: This is the restaurant ___ we met.|where|which|who|Yer için where.
 q: I need a bag ___ is light and strong.|which|who|where|Eşya için which.
 q: That's the girl ___ brother plays the violin.|whose|who|which|Onun kardeşi: whose.
 q: The film ___ we watched was boring.|that|where|whose|Eşya için that kullanılabilir.
+@g Present Perfect ya da Past Simple? | Bağı sürüyor mu, bitti mi?
+d: Ne zaman olduğu söyleniyorsa Past Simple gerekir. Zaman belirsizse ya da sonuç bugünü etkiliyorsa Present Perfect kullanılır.
+t: Zaman|İpucu|Örnek
+t: Past Simple|yesterday, in 2019, ago|I lost my key yesterday.
+t: Present Perfect|ever, just, this week|I've lost my key. I can't get in.
+e: Have you ever visited Bursa? Yes, I went there in 2022. | Bursa'yı hiç gördün mü? Evet, 2022'de gittim.
+e: She has broken her arm, so she can't play. | Kolunu kırdı, bu yüzden oynayamıyor.
+e: We saw them two days ago. | Onları iki gün önce gördük.
+q: I ___ this book last month.|read|have read|had read yet|Last month: Past Simple.
+q: ___ you ever eaten mantı?|Have|Did|Were|Deneyim: Present Perfect.
+q: When ___ to this city?|did you move|have you moved|you moved|When kesin zaman sorar.
+q: Look! Somebody ___ the window.|has broken|broke yesterday|breaks|Sonuç şu an görünüyor.
+q: He ___ three emails so far today.|has written|wrote|writes|So far today: süre bitmedi.
+q: My grandparents ___ in 1975.|got married|have got married|are marrying|Kesin tarih: Past Simple.
+@g I have been waiting | Sürmekte olan iş
+d: Geçmişte başlayıp süren ya da yeni biten işin süresini öne çıkarmak için have / has been + -ing kullanırız.
+d: Kaç tane, ne kadar tamamlandı diye sayıyorsak yalın Present Perfect kullanılır.
+t: Yapı|Neyi öne çıkarır?|Örnek
+t: have been + -ing|süreyi, işin kendisini|I've been reading for two hours.
+t: have + V3|sonucu, sayıyı|I've read forty pages.
+e: It has been raining since morning. | Sabahtan beri yağmur yağıyor.
+e: Your eyes are red. Have you been crying? | Gözlerin kızarmış. Ağlıyor muydun?
+e: She has been learning Arabic for a year. | Bir yıldır Arapça öğreniyor.
+q: We ___ for the bus for half an hour.|have been waiting|are waiting|waited since|Süren iş ve süre.
+q: How long ___ football?|have you been playing|are you playing|do you play since|How long: have been + -ing.
+q: I have ___ six letters this morning.|written|been writing|wrote|Sayı söyleniyor: yalın biçim.
+q: He is out of breath. He ___.|has been running|has run ten|runs|Yeni biten işin izi.
+q: They have been building that bridge ___ March.|since|for|from|Başlangıç noktası: since.
+q: I ___ her for years.|have known|have been knowing|am knowing|Know -ing almaz.
+@g used to | Eski alışkanlıklar
+d: Eskiden yaptığımız ama artık yapmadığımız şeyleri used to + fiil ile anlatırız. Olumsuz ve soruda did gelir, used ekini yitirir: use to.
+t: Yapı|Örnek|Türkçesi
+t: olumlu|I used to live here.|Eskiden burada yaşardım.
+t: olumsuz|I didn't use to like tea.|Eskiden çay sevmezdim.
+t: soru|Did you use to walk to school?|Eskiden okula yürür müydün?
+e: My grandfather used to be a farmer. | Dedem eskiden çiftçiydi.
+e: There used to be a cinema on this corner. | Eskiden bu köşede bir sinema vardı.
+e: We didn't use to have the internet at home. | Eskiden evde internetimiz yoktu.
+q: I ___ to be afraid of dogs, but now I love them.|used|use|was using|Olumlu: used to.
+q: She didn't ___ to eat vegetables.|use|used|using|Did varsa use.
+q: ___ you use to play with dolls?|Did|Do|Were|Geçmiş sorusu: Did.
+q: People used to ___ letters.|write|writing|wrote|Used to + yalın fiil.
+q: There ___ a river here, but it is dry now.|used to be|is used to|use to being|Eski durum: used to be.
+q: Hangisi eskiden olup artık olmayan bir durumu anlatır?|He used to have long hair.|He has long hair.|He is growing his hair.|Used to: artık değil.
+@g must be, might be, can't be | Tahmin ve çıkarım
+d: Kanıta bakıp neredeyse emin olduğumuzda must, olası gördüğümüzde might / may / could, olanaksız bulduğumuzda can't kullanırız.
+t: Sözcük|Eminlik|Örnek
+t: must|neredeyse kesin|He must be tired.
+t: might / may / could|belki|She might be at home.
+t: can't|olanaksız|That can't be true.
+e: The lights are off. They must be asleep. | Işıklar kapalı. Uyuyor olmalılar.
+e: Take an umbrella. It might rain. | Şemsiye al. Yağmur yağabilir.
+e: You can't be hungry. You've just eaten! | Aç olamazsın. Daha yeni yedin!
+q: She has five cats. She ___ love animals.|must|can't|might not|Güçlü kanıt: must.
+q: He ___ be at school. It's Sunday.|can't|must|has to|Olanaksız: can't.
+q: I'm not sure, but this ___ be Elif's bag.|might|must|can't|Emin değil: might.
+q: They have been travelling all night. They ___ be exhausted.|must|can't|needn't|Neredeyse kesin: must.
+q: That ___ be the right answer. It's impossible.|can't|must|may|Olanaksız: can't.
+q: The phone is ringing. It ___ be my mother; she said she would call.|could|can't|mustn't|Olasılık: could.
+@g isn't it? don't you? | Eklenti soruları
+d: Değil mi? demek için cümlenin sonuna kısa bir soru ekleriz. Cümle olumluysa ek olumsuz, olumsuzsa ek olumlu olur.
+t: Cümle|Eklenti|Kural
+t: You are ready,|aren't you?|be yinelenir
+t: She likes tea,|doesn't she?|do / does / did gelir
+t: They can't come,|can they?|olumsuz → olumlu
+e: It's a beautiful day, isn't it? | Güzel bir gün, değil mi?
+e: You don't eat meat, do you? | Et yemiyorsun, değil mi?
+e: We met last year, didn't we? | Geçen yıl tanıştık, değil mi?
+q: Your brother can swim, ___?|can't he|can he|doesn't he|Olumlu can → can't he.
+q: You haven't seen my glasses, ___?|have you|haven't you|do you|Olumsuz → olumlu: have you.
+q: They live near here, ___?|don't they|aren't they|do they|Geniş zaman: don't they.
+q: He was at home last night, ___?|wasn't he|didn't he|was he|Was → wasn't he.
+q: Let's take a break, ___?|shall we|don't we|will you|Let's ile shall we.
+q: You sent the email, ___?|didn't you|don't you|haven't you|Geçmiş zaman: didn't you.
+@g so ve such | O kadar, öyle
+d: So sıfat ya da zarftan, such ise ad öbeğinden önce gelir. Sonucu that ile bağlayabiliriz.
+t: Yapı|Örnek|Türkçesi
+t: so + sıfat|so beautiful|o kadar güzel
+t: such a + sıfat + ad|such a beautiful day|öyle güzel bir gün
+t: so … that|so tired that I slept|o kadar yorgundum ki uyudum
+e: The soup was so hot that I couldn't eat it. | Çorba o kadar sıcaktı ki yiyemedim.
+e: It was such a long journey. | Öyle uzun bir yolculuktu ki.
+e: They are such kind people. | Öyle nazik insanlar ki.
+q: The film was ___ good that we watched it twice.|so|such|such a|Sıfattan önce: so.
+q: It was ___ interesting book.|such an|so|such|Tekil ad öbeği: such an.
+q: We had ___ nice weather!|such|so|such a|Weather sayılamaz: a gelmez.
+q: He speaks ___ quickly that I can't follow him.|so|such|too|Zarftan önce: so.
+q: There were ___ many people that we left.|so|such|very|Many ile so.
+q: She is such a good student ___ everyone asks her for help.|that|than|so|Such … that.
+@g although, despite, however | Karşıtlık bağlama
+d: Although'dan sonra cümle, despite / in spite of'tan sonra ad ya da -ing gelir. However yeni cümlenin başında durur ve virgül alır.
+t: Bağlaç|Ardından|Örnek
+t: although|özne + fiil|Although it was cold, we went out.
+t: despite|ad / -ing|Despite the cold, we went out.
+t: however|yeni cümle|It was cold. However, we went out.
+e: Although he is young, he is very wise. | Genç olmasına rağmen çok bilgedir.
+e: Despite feeling ill, she finished the race. | Kendini kötü hissetmesine rağmen yarışı bitirdi.
+e: The test was hard. However, I passed. | Sınav zordu. Ancak geçtim.
+q: ___ it was late, nobody was sleepy.|Although|Despite|However|Ardından cümle geliyor.
+q: ___ the rain, the match continued.|Despite|Although|However|Ardından ad geliyor.
+q: The hotel was small. ___, it was very clean.|However|Although|Despite|Yeni cümle ve virgül.
+q: In spite ___ his age, he runs every day.|of|to|from|Kalıp: in spite of.
+q: Despite ___ hard, he lost the game.|playing|he played|play|Despite + -ing.
+q: ___ I like the sea, I can't swim.|Although|In spite of|However|Ardından cümle: although.
+@g Phrasal verbs | İki parçalı fiiller
+d: Fiile eklenen küçük sözcük anlamı değiştirir: look bakmak, look after ilgilenmek. Nesne zamirse çoğu fiilde ortaya girer: turn it off.
+t: Fiil|Anlamı|Örnek
+t: give up|bırakmak, vazgeçmek|He gave up sugar.
+t: look after|bakmak, ilgilenmek|She looks after her brother.
+t: find out|öğrenmek, bulmak|I found out the truth.
+t: put off|ertelemek|They put off the meeting.
+e: Please turn off the lights. | Lütfen ışıkları kapat.
+e: I'm looking forward to the holiday. | Tatili dört gözle bekliyorum.
+e: We ran out of bread. | Ekmeğimiz bitti.
+q: Can you ___ after my plants this week?|look|take|give|İlgilenmek: look after.
+q: The radio is too loud. Turn ___.|it down|down it|it|Zamir ortaya girer: turn it down.
+q: Don't give ___! You can do it.|up|off|out|Vazgeçmek: give up.
+q: We've run ___ of milk.|out|off|up|Bitmek: run out of.
+q: The teacher put ___ the exam until Monday.|off|on|out|Ertelemek: put off.
+q: I'm looking forward to ___ you.|seeing|see|saw|Look forward to + -ing.
 @r Mimar Sinan: Master of Stone | Yaşam öyküsü
 p: Mimar Sinan was one of the greatest architects in history. He was born around 1490 in Ağırnas, a village near Kayseri. As a young man he joined the army, where he built bridges and roads. This work taught him how to solve practical problems quickly.
 p: He became the chief architect of the Ottoman Empire when he was nearly fifty, and he kept the position for about half a century. Hundreds of buildings, including mosques, schools, bridges and baths, were designed by him.
@@ -111,9 +231,35 @@ f: If I were you, I would talk to him. | Senin yerinde olsam onunla konuşurdum.
 f: Could you explain that again? | Bunu yeniden açıklayabilir misiniz?
 f: That's a good point. | Güzel bir noktaya değindin.
 f: What do you think about this idea? | Bu fikir hakkında ne düşünüyorsun?
+@s Sorun ve çözüm | Şikâyet et, öneri sun
+f: I'm afraid there's a problem with my order. | Korkarım siparişimde bir sorun var.
+f: I was told it would be ready by noon. | Öğlene kadar hazır olacağı söylenmişti.
+f: Would it be possible to change it? | Değiştirmek mümkün olur mu?
+f: Why don't we ask someone else? | Neden başka birine sormuyoruz?
+f: If I were you, I'd speak to the manager. | Yerinde olsam müdürle konuşurdum.
+f: That sounds like a good solution. | Bu iyi bir çözüm gibi görünüyor.
+@s Bir olayı anlat | Hikâyeni akıcı kur
+f: You'll never guess what happened to me. | Başıma ne geldiğini asla tahmin edemezsin.
+f: I was just about to leave when the phone rang. | Tam çıkmak üzereydim ki telefon çaldı.
+f: At first I didn't believe it. | İlk başta inanmadım.
+f: To make matters worse, it started to rain. | Üstüne üstlük yağmur başladı.
+f: In the end, everything turned out fine. | Sonunda her şey yoluna girdi.
+f: Looking back, it was quite funny. | Dönüp bakınca epey komikti.
 @w Görüş yazısı | 100–120 kelime
 g: “Okulda telefon kullanılmalı mı?” sorusuna yanıt veren kısa bir yazı yaz. Görüşünü söyle, iki neden ve bir örnek ver, sonunda toparla.
 m: Should students use phones at school? In my opinion, phones should be allowed only for some lessons. First of all, a phone can be a useful tool. If a teacher asks a question about a country, students can find a map in seconds. However, phones also create problems. Many students read messages while the teacher is speaking, and they forget what they have learned. Last year a friend of mine who used his phone in every lesson failed two exams. In conclusion, I think phones should be kept in a box during lessons and used only when the teacher gives permission. In this way we can enjoy the advantages without losing our attention.
 c: Görüşümü ilk paragrafta söyledim.
 c: En az iki neden ve bir örnek var.
 c: However, first of all, in conclusion gibi bağlaçlar kullandım.
+@w Şikâyet e-postası | 100–120 kelime
+g: İnternetten aldığın üründe sorun var. Satıcıya kibar ama net bir e-posta yaz.
+m: Dear Sir or Madam, I am writing about a lamp which I ordered from your website on 3 March. It arrived yesterday, two weeks late, and the glass was broken. I have attached two photos so that you can see the damage. I tried to call your office, but nobody answered. I would like you to send me a new lamp or return my money. As this lamp is a present for my mother, I need it before the end of the month. Could you please let me know what you are going to do? I look forward to hearing from you. Yours faithfully, Hamza Aksoy
+c: Ne aldığımı ve sorunu açıkça yazdım.
+c: Ne istediğimi söyledim.
+c: Resmî bir selam ve bitiriş kullandım.
+@w Bir kişiyi tanıt | 100–120 kelime
+g: Hayran olduğun birini anlat. Neler yaptı, onu neden örnek alıyorsun?
+m: The person I admire most is my grandmother. She was born in a village where there was no school for girls, so her brother taught her to read by lamplight. When she moved to the city, she opened a small sewing workshop. At first she worked alone, but later she trained more than thirty young women, some of whom now have shops of their own. What I like about her is that she never complains. Although she is nearly eighty, she still learns something new every month. Last week she sent me her first voice message! If I become half as patient as she is, I will be proud of myself.
+c: Kişiyi somut örneklerle anlattım.
+c: En az bir ilgi cümlesi kullandım (who, which, where).
+c: Neden örnek aldığımı açıkladım.

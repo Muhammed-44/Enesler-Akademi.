@@ -20,6 +20,9 @@ def cumle(t):
     return [x.replace('§', ' ').strip() for x in re.findall(r'.+?(?:[.!?…]+["”’\')]*(?=\s+["“‘\'(]?[A-ZÇĞİÖŞÜ0-9])|$)', t) if x.strip()]
 def metinler():
     o = json.load(open('araclar/ingilizce/oku.json', encoding='utf-8'))
+    for i, z in enumerate(open('araclar/ingilizce/diyalog.txt', encoding='utf-8').read().split('\n@')):
+        L = z.lstrip('@').strip().split('\n'); l, ad, tr = L[0].split('|')
+        o.append({'id': 'd%d' % (232 + i), 'sv': l, 'tur': 'd', 'ad': ad, 'tr': tr, 'kr': {'y': 'Enesler Dil Akademisi', 'c': '', 't': ''}, 'p': [(lambda k, e, t: {'e': e.strip(), 't': t.strip(), 'r': 0, 'k': k})(*re.match(r'(.+?): (.+?) \| (.+)$', y).groups()) for y in L[1:]]})
     for l in LV:
         n, c = {'r': 0, 'l': 0}, None
         for x in open('araclar/ingilizce/%s.txt' % l.lower(), encoding='utf-8'):

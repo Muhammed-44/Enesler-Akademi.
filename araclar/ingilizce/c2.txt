@@ -59,6 +59,51 @@ q: Which is the most formal?|The meeting has been postponed.|They put the meetin
 q: Please ___ in mind that seats are limited.|bear|carry|take|Eşdizim: bear in mind.
 q: The victory was a foregone ___.|conclusion|result|ending|Kalıp: a foregone conclusion.
 q: After long talks, they finally ___ a consensus.|reached|did|arrived|Eşdizim: reach a consensus.
+@g Fronting | Öğeyi başa alma
+d: Bir öğeyi başa almak önceki cümleye bağ kurar ya da vurgu yaratır. Yer bildiren öbek başa geçince kısa fiil çoğu kez özneden önce gelir.
+t: Düz|Başa alınmış|Etkisi
+t: An old man sat in the corner.|In the corner sat an old man.|sahneyi kurar
+t: I will never understand this.|This I will never understand.|karşıtlık
+t: His courage was remarkable.|Remarkable was his courage.|yazınsal vurgu
+e: On the hill stood a ruined castle. | Tepede yıkık bir kale duruyordu.
+e: That question I cannot answer. | O soruyu yanıtlayamam.
+e: Such was the noise that nobody heard the bell. | Gürültü öyleydi ki zili kimse duymadı.
+q: At the end of the street ___ a small bookshop.|stood|it stood|did stand|Yer öbeği başta: fiil + özne.
+q: ___ was the storm that trees fell.|Such|So|Very|Such + be + özne.
+q: Some of his ideas I like; others I ___.|don't|am not|haven't|Karşıtlık: others I don't.
+q: Down the hill ___ the children.|ran|did ran|were run|Hareket fiili özneden önce.
+q: Hangisinde başa alma vardır?|This argument we shall return to later.|We shall return to this argument later.|Shall we return later?|Nesne başa alınmış.
+q: Behind the door ___, holding a letter.|she stood|stood she|did she stood|Özne zamirse sıra değişmez.
+@g Nominalisation | Fiili ada çevirme
+d: Akademik ve resmî yazıda fiil ve sıfatlar ada çevrilir; anlatım yoğunlaşır ve kişisizleşir. Fazlası metni ağırlaştırır, dengeyi kurmak gerekir.
+t: Fiil / sıfat|Ad|Örnek
+t: decide|decision|The decision surprised us.
+t: fail|failure|Their failure to act was costly.
+t: accurate|accuracy|The accuracy of the data is vital.
+e: The rapid growth of the city caused housing problems. | Kentin hızlı büyümesi konut sorunlarına yol açtı.
+e: His refusal to apologise made matters worse. | Özür dilemeyi reddetmesi işleri kötüleştirdi.
+e: There has been a sharp decline in rainfall. | Yağışta keskin bir düşüş oldu.
+q: They refused to sign, which delayed the project. → Their ___ to sign delayed the project.|refusal|refuse|refusing of|Refuse → refusal.
+q: The committee's ___ of the plan took a year.|approval|approve|approved|Approve → approval.
+q: Hangisi akademik yazıya daha uygundur?|The expansion of trade led to prosperity.|Trade got bigger and people got rich.|They traded a lot more.|Ad yapısı yoğun ve kişisiz.
+q: We must consider the ___ of the evidence.|reliability|reliable|reliably|Reliable → reliability.
+q: An ___ of the results follows.|analysis|analyse|analytical|Analyse → analysis.
+q: Çok fazla ad yapısı kullanmanın sakıncası nedir?|Metni ağır ve uzak yapar.|Cümleyi yanlış yapar.|Zamanı değiştirir.|Denge gerekir.
+@g much as, albeit, be that as it may | İnce karşıtlık
+d: Bu yapılar bir noktayı kabul edip asıl görüşe geçmeye yarar. Albeit genellikle kısa bir öbekle, much as tam cümleyle kullanılır.
+t: Yapı|Anlamı|Örnek
+t: much as|her ne kadar … -se de|Much as I admire him, I disagree.
+t: albeit|-se de, gerçi|It was a victory, albeit a small one.
+t: be that as it may|öyle olsa bile|Be that as it may, we must act.
+e: Much as I would like to help, I have no time. | Yardım etmeyi çok istesem de vaktim yok.
+e: The plan worked, albeit slowly. | Plan yavaş da olsa işe yaradı.
+e: Strange as it may seem, he told the truth. | Tuhaf görünse de doğruyu söyledi.
+q: ___ I respect her, I cannot accept this proposal.|Much as|Albeit|Despite|Tam cümle: much as.
+q: The road was open, ___ dangerous.|albeit|much as|despite|Kısa öbek: albeit.
+q: He made mistakes. ___, his work changed the field.|Be that as it may|Albeit|Much as|Yeni cümleye geçiş.
+q: Difficult ___ it was, they finished the climb.|as|so|albeit|Sıfat + as + özne + fiil.
+q: Try ___ he might, he could not open the door.|as|so|how|Kalıp: try as he might.
+q: Albeit sözcüğünün üslubu nedir?|resmî, yazılı|argo|çocuk dili|Resmî yazıda geçer.
 @r The Translator's Dilemma | Deneme
 p: A translator, the old quip has it, is a traitor. The accusation is unjust, but it endures because it touches a nerve: something is always lost, and the translator is the only witness to the loss. The reader of the finished page sees no scar. Only the person who made the cut knows what lay on the other side of it.
 p: Consider a single line of verse in which sound, sense and allusion are so tightly braided that to pull one strand is to loosen the rest. Keep the sense, and the music falls silent. Keep the music, and the sense must be bent to fit. Attach a footnote, and you have explained the joke, which is to say, killed it. Whichever path is taken, the others close behind. That is not incompetence; it is arithmetic.
@@ -111,9 +156,35 @@ f: Be that as it may, the question remains open. | Öyle bile olsa soru hâlâ y
 f: It would be remiss of me not to mention her contribution. | Onun katkısını anmazsam görevimi eksik yapmış olurum.
 f: We appear to be talking at cross purposes. | Galiba birbirimizi yanlış anlıyoruz.
 f: I stand corrected. | Yanıldığımı kabul ediyorum.
+@s Nükte ve ima | Söylemeden söylemek
+f: Let's just say it wasn't his finest hour. | En parlak anı değildi diyelim.
+f: Far be it from me to criticise, but the figures don't add up. | Eleştirmek haddim değil ama rakamlar tutmuyor.
+f: It leaves something to be desired. | Beklentiyi pek karşılamıyor.
+f: You could be forgiven for thinking it was finished. | Bittiğini sansan yeridir.
+f: I wouldn't put it past them. | Onlardan beklenir doğrusu.
+f: To put it mildly, we were taken aback. | En hafif deyimle afalladık.
+@s Tartışmayı yönetmek | Oturum başkanlığı
+f: Before we go any further, may I clarify one point? | Daha ileri gitmeden bir noktayı açıklığa kavuşturabilir miyim?
+f: With all due respect, that is a separate issue. | Kusura bakmayın ama bu ayrı bir konu.
+f: Let me argue the opposite for a moment. | Bir an için karşı görüşü savunayım.
+f: We seem to be going round in circles. | Aynı yerde dönüp duruyoruz gibi.
+f: If I may summarise, there are two schools of thought. | Özetlememe izin verirseniz, iki ayrı görüş var.
+f: On that note, let us draw the discussion to a close. | Bu sözle tartışmayı sonlandıralım.
 @w Eleştiri yazısı | 250–300 kelime
 g: Okuduğun bir kitap ya da izlediğin bir belgesel üzerine ölçülü bir eleştiri yaz. Özetle yetinme; yapıtın savını, güçlü ve zayıf yanlarını tart ve bir yargıya var.
 m: Documentaries about the sea tend to fall into one of two traps: they either drown us in statistics or lull us with blue light and soft music. “The Last Net”, a modest film about a fishing family on the Black Sea coast, very nearly avoids both. Its argument is never stated outright. We watch a father mend a net that his son will not inherit, and we are left to work out why. The restraint is admirable. When the daughter, asked whether she will stay, simply looks at the harbour, the silence says more than any narrator could. The film is at its strongest in such moments, when it trusts its audience to do some of the work. It is less assured when it turns to causes. Industrial fishing is blamed in a hurried sequence of headlines, while the family's own debts, mentioned twice, are never explored. One suspects that the director grew too fond of his subjects to question them. That is a forgivable fault, but a fault nonetheless, for an honest portrait would surely have gained by it. The closing scene, too, is a shade too neat: the sun sets, the net is folded, the credits roll. Life by the sea is seldom so obliging. These reservations aside, the film achieves something rare. It neither pities the people it portrays nor turns them into symbols. By the end we feel that we have been guests in a house rather than visitors at a museum. It may not change policy, and it does not claim to. What it may do, quietly, is make us look twice at what lies on our plates, and wonder whose last net it came from.
 c: Yapıtın savını özetten ayırdım.
 c: Hem güçlü hem zayıf yanları örnekle gösterdim.
 c: Yargılarımı ölçülü dille yazdım (arguably, one suspects, tends to).
+@w Köşe yazısı | 230–260 kelime
+g: Gündelik bir alışkanlığı ele alan, hafif ironik bir köşe yazısı yaz.
+m: There was a time, or so I am told, when people waited. They waited for letters, for buses, for the kettle, and in the meantime they did something that has since fallen out of fashion: nothing. Watch any queue today and you will see that the art has been lost. No sooner has a pause appeared than a hand slides into a pocket, and out comes the small bright window through which we escape from ourselves. I do not say this from any great height. Only yesterday I found myself reading the opinions of strangers on a brand of soap while a perfectly good sunset took place behind me. We are forever being told how much time such devices save us, yet I have still to meet anyone who can show me where they keep it. What troubles me is not the lost minutes but the lost boredom. It was boredom, after all, that taught my grandfather to carve wooden birds, and it was boredom that drove my sister to learn the names of the stars. An idle mind does not stay idle for long; left alone, it goes exploring. So here is a modest proposal. The next time the lift is slow or a friend is late, resist. Look at the ceiling. Count the tiles. Something may occur to you. And should nothing occur at all, you will at least have the satisfaction of knowing that, for three whole minutes, nobody on earth could sell you anything.
+c: Yazım baştan sona tek bir ses tonunu koruyor.
+c: İroni ya da abartıyı ölçülü kullandım.
+c: Sonuç başlangıçla bağ kuruyor.
+@w Özet ve sentez | 180–200 kelime
+g: Aynı konuda karşıt iki görüşü tarafsız biçimde özetle ve aralarındaki asıl ayrımı ortaya koy.
+m: The two writers under discussion both begin from the observation that young people read fewer novels than their parents did, yet they part company almost at once. For the first, the decline is a loss without compensation. Novels, she argues, are unrivalled in their capacity to place us inside another mind, and no quantity of short messages can train the patience which that requires. The second writer concedes the fall in numbers but disputes its significance. Reading, in his account, has not vanished; it has merely changed its clothes, and those who follow long stories on a screen are exercising much the same faculties. It would be tempting to conclude that the dispute is about technology. On closer inspection, however, it turns on a prior question, namely what reading is for. If its chief purpose is the exchange of information and pleasure, the second writer has the stronger case. If, on the other hand, it is a discipline of attention, then the form in which we read can hardly be a matter of indifference. Neither writer addresses this directly, and it is precisely here that further discussion would be most fruitful.
+c: İki görüşü de tarafsız aktardım.
+c: Asıl ayrımı kendi cümlemle ortaya koydum.
+c: Aktarma fiilleri kullandım (argues, concedes, disputes).

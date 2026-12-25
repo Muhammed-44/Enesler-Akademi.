@@ -56,6 +56,110 @@ q: He refused ___ the document.|to sign|signing|sign|refuse + to.
 q: She left without ___ goodbye.|saying|to say|say|Edattan sonra -ing.
 q: Please remember ___ the door when you leave.|to lock|locking|lock|Yapmayı unutmamak: to.
 q: I suggest ___ earlier tomorrow.|leaving|to leave|leave to|suggest + -ing.
+@g Future Continuous ve Future Perfect | Gelecekte sürecek ve bitmiş olacak
+d: Will be + -ing gelecekte bir anda sürmekte olacak işi, will have + V3 o ana kadar tamamlanmış olacak işi anlatır.
+t: Yapı|Görevi|Örnek
+t: will be + -ing|o anda sürüyor olacak|At ten I'll be flying to Baku.
+t: will have + V3|o zamana dek bitmiş olacak|By ten I'll have landed.
+e: This time tomorrow we will be sitting in the exam. | Yarın bu saatte sınavda oturuyor olacağız.
+e: By June she will have finished the course. | Hazirana kadar kursu bitirmiş olacak.
+e: Don't call at eight; I'll be having dinner. | Sekizde arama, akşam yemeği yiyor olacağım.
+q: At noon tomorrow I ___ to Ankara.|will be driving|will have driven yet|drive|O anda sürüyor: will be + -ing.
+q: By 2030 they ___ the new bridge.|will have completed|will be completing|complete|By + zaman: tamamlanmış olacak.
+q: ___ using the computer at six? I need it then.|Will you be|Will you have|Do you|O anda sürecek mi?
+q: She won't have ___ by then.|arrived|arriving|arrive|Have + V3.
+q: In an hour the guests ___ here; let's hurry.|will be|will have be|are being|Yalın gelecek yeterli: will be.
+q: By the end of the week I ___ the whole book.|will have read|will be read|read|Hafta sonuna dek bitmiş olacak.
+@g I wish, if only | Keşke
+d: Bugünle ilgili keşkede geçmiş zaman, geçmişle ilgili keşkede had + V3 kullanılır. Başkasının davranışından yakınırken would gelir.
+t: Yapı|Zaman|Örnek
+t: wish + past|bugün|I wish I knew the answer.
+t: wish + had + V3|geçmiş|I wish I had studied.
+t: wish + would|yakınma|I wish it would stop raining.
+e: I wish I had more free time. | Keşke daha çok boş zamanım olsa.
+e: If only we had left earlier! | Keşke daha erken çıksaydık!
+e: I wish you wouldn't shout. | Keşke bağırmasan.
+q: I wish I ___ taller. I can't reach it.|were|am|had been|Bugün: wish + were.
+q: She wishes she ___ that message yesterday.|hadn't sent|didn't send|doesn't send|Geçmiş: hadn't + V3.
+q: I wish the neighbours ___ so much noise.|wouldn't make|don't make|hadn't make|Yakınma: wouldn't.
+q: If only I ___ how to drive!|knew|know|had known|Bugün: past.
+q: We missed the bus. I wish we ___.|had hurried|hurried|would hurry|Geçmişe pişmanlık.
+q: Hangisi bugünkü bir durumla ilgili keşkedir?|I wish I lived by the sea.|I wish I had lived by the sea.|I lived by the sea.|Wish + past: bugün.
+@g Mixed conditionals | Karışık koşullar
+d: Koşul ile sonuç farklı zamanlarda olabilir: geçmişteki neden bugünü, bugünkü bir özellik geçmişi etkiler.
+t: If bölümü|Sonuç|Örnek
+t: had + V3 (geçmiş)|would + fiil (bugün)|If I had slept, I wouldn't be tired now.
+t: past (genel)|would have + V3 (geçmiş)|If he were careful, he wouldn't have fallen.
+e: If we had taken the map, we wouldn't be lost now. | Haritayı alsaydık şimdi kaybolmuş olmazdık.
+e: If she spoke French, she would have got the job. | Fransızca bilseydi işi almış olurdu.
+e: If I hadn't met that teacher, I wouldn't be here today. | O öğretmenle tanışmasaydım bugün burada olmazdım.
+q: If I had saved money, I ___ a bike now.|would have|would have had|will have|Sonuç bugün: would + fiil.
+q: If he were more patient, he ___ shouted yesterday.|wouldn't have|won't have|hadn't|Sonuç geçmiş: would have + V3.
+q: If they ___ the medicine, they would feel better today.|had taken|took yesterday|have taken|Neden geçmişte: had + V3.
+q: If I ___ you, I would have told the truth.|were|had been being|am|Genel durum: were.
+q: She would be a doctor now if she ___ school.|hadn't left|didn't left|hasn't left|Neden geçmişte.
+q: If we hadn't got up so early, we ___ so sleepy now.|wouldn't be|wouldn't have been|won't be|Sonuç bugün.
+@g have something done | Bir işi yaptırmak
+d: İşi kendimiz yapmayıp başkasına yaptırıyorsak have + nesne + V3 kullanırız. Konuşmada have yerine get de olur.
+t: Cümle|Kim yaptı?|Türkçesi
+t: I cut my hair.|ben|Saçımı kestim.
+t: I had my hair cut.|berber|Saçımı kestirdim.
+t: We're getting the car repaired.|usta|Arabayı tamir ettiriyoruz.
+e: She has her eyes tested every year. | Her yıl gözlerini kontrol ettirir.
+e: We had the roof repaired last summer. | Geçen yaz çatıyı tamir ettirdik.
+e: Where do you get your clothes cleaned? | Giysilerini nerede temizletiyorsun?
+q: I'm going to have my photo ___.|taken|take|taking|Have + nesne + V3.
+q: They ___ their house painted last month.|had|did|were|Yaptırmak: had.
+q: He had his watch ___.|repaired|repair|repairing|V3 gerekir.
+q: You should ___ that tooth looked at.|get|do|make|Konuşmada: get + nesne + V3.
+q: Hangisi “Halıyı temizlettik.” demektir?|We had the carpet cleaned.|We cleaned the carpet.|We had cleaned the carpet.|Başkası temizledi: had + nesne + V3.
+q: Do you cut your own hair or do you ___?|have it cut|have cut it|had it cutting|Have + it + cut.
+@g be used to, get used to | Alışkın olmak, alışmak
+d: Be used to alışkın olmayı, get used to alışma sürecini anlatır; ikisinden sonra ad ya da -ing gelir. Used to + fiil ise eskiden yapılanı anlatır.
+t: Yapı|Anlamı|Örnek
+t: be used to + -ing|alışkınım|I'm used to getting up early.
+t: get used to + -ing|alışıyorum|I'm getting used to the cold.
+t: used to + fiil|eskiden yapardım|I used to get up late.
+e: She is used to working at night. | Gece çalışmaya alışkındır.
+e: You will soon get used to the new school. | Yeni okula yakında alışırsın.
+e: He used to live alone. | Eskiden yalnız yaşardı.
+q: My uncle is a baker. He is used to ___ at four.|getting up|get up|got up|Be used to + -ing.
+q: It took me a year to ___ used to the weather.|get|be being|used|Süreç: get used to.
+q: I ___ play the ney, but I stopped.|used to|am used to|get used to|Eskiden: used to + fiil.
+q: They aren't used to ___ spicy food.|eating|eat|ate|To burada edattır: -ing.
+q: Are you ___ to driving on the left?|used|use|using|Alışkın olmak: be used to.
+q: I can't get used to ___ so far from home.|living|live|lived|Get used to + -ing.
+@g very cold, absolutely freezing | Derecelenen ve uç sıfatlar
+d: Cold, big, tired derecelenebilir; very, quite, a bit ile kullanılır. Freezing, huge, exhausted zaten uçtadır; absolutely, completely ile güçlenir. Really ikisiyle de olur.
+t: Derecelenen|Uç|Türkçesi
+t: tired|exhausted|yorgun / bitkin
+t: hungry|starving|aç / açlıktan ölen
+t: small|tiny|küçük / minicik
+t: good|excellent|iyi / mükemmel
+e: The water was absolutely freezing. | Su kesinlikle buz gibiydi.
+e: I'm a bit hungry, but he is starving. | Ben biraz acıktım ama o açlıktan ölüyor.
+e: It was a really wonderful evening. | Gerçekten harika bir akşamdı.
+q: The view was absolutely ___.|stunning|nice|good|Absolutely uç sıfat ister.
+q: I'm ___ tired today.|very|absolutely|completely huge|Tired derecelenir: very.
+q: This box is ___ enormous.|absolutely|very|a bit|Enormous uçtadır.
+q: Uç sıfat hangisidir?|ancient|old|big|Ancient: çok eski.
+q: Her new flat is quite ___.|small|tiny enormous|exhausted|Quite derecelenen sıfatla.
+q: Hangisi iki türle de kullanılır?|really|very|absolutely|Really ikisiyle de olur.
+@g It is said that … | Kişisiz aktarma
+d: Kaynağı söylemeden genel kanıyı aktarmak için it is said / believed / thought that ya da he is said to kalıbını kullanırız. Haber dilinde sıktır.
+t: Yapı|Örnek|Ne zaman?
+t: It is said that + cümle|It is said that he is rich.|genel
+t: özne + is said to + fiil|He is said to be rich.|bugün
+t: özne + is said to have + V3|He is said to have left.|geçmiş
+e: It is believed that the city is 3,000 years old. | Kentin 3000 yıllık olduğuna inanılıyor.
+e: The bridge is thought to be unsafe. | Köprünün güvenli olmadığı düşünülüyor.
+e: The painter is said to have lived in this house. | Ressamın bu evde yaşadığı söyleniyor.
+q: It is ___ that tea helps you relax.|said|say|saying|Edilgen: is said.
+q: She is believed ___ in Cairo now.|to live|living|that lives|Is believed + to.
+q: The thief is thought to ___ through the window yesterday.|have escaped|escape|escaped|Geçmiş: to have + V3.
+q: ___ is expected that prices will fall.|It|There|This one|Kişisiz özne: it.
+q: The new road is ___ to open in May.|expected|expecting|expects|Edilgen: is expected to.
+q: Hangisi haber diline en uygundur?|The minister is reported to have resigned.|People told me the minister left.|I heard he quit.|Kişisiz ve resmî.
 @r The Village That Saved Its Water | Haber özelliği
 p: Ten years ago the wells of a small village on a dry plain were almost empty. Farmers had been pumping more water every summer, and nobody had asked what would happen when it ran out. Several families had already moved to the city.
 p: The change began with a retired teacher called Hatice Demir. She invited everyone to the village hall and showed them a simple graph of the water level. “If we had looked at these numbers earlier,” she told them, “we would have acted earlier.” At first, some farmers refused to listen. Others were afraid of losing their income.
@@ -112,9 +216,35 @@ f: If we had started earlier, we would have finished by now. | Daha erken başla
 f: Would you mind explaining what you mean? | Ne demek istediğinizi açıklar mısınız?
 f: What I'm trying to say is that we need more time. | Demek istediğim, daha çok zamana ihtiyacımız var.
 f: Let's look at it from another angle. | Buna başka bir açıdan bakalım.
+@s Sunum yapmak | Konunu düzenli anlat
+f: Today I'd like to talk about water shortages. | Bugün su kıtlığından söz etmek istiyorum.
+f: Let me begin with a few facts. | Birkaç bilgiyle başlayayım.
+f: As you can see from this chart, demand has doubled. | Bu grafikte gördüğünüz gibi talep iki katına çıktı.
+f: This brings me to my next point. | Bu beni bir sonraki konuya getiriyor.
+f: To sum up, small changes make a big difference. | Özetle küçük değişiklikler büyük fark yaratır.
+f: I'd be happy to answer any questions. | Sorularınızı memnuniyetle yanıtlarım.
+@s Varsayım ve pişmanlık | Olasılıkları konuş
+f: If I had known, I would have come earlier. | Bilseydim daha erken gelirdim.
+f: I wish we had taken more photos. | Keşke daha çok fotoğraf çekseydik.
+f: What would you do in my position? | Benim yerimde olsan ne yapardın?
+f: Supposing it failed, what would happen next? | Diyelim ki başarısız oldu, sonra ne olurdu?
+f: I should have listened to your advice. | Öğüdünü dinlemeliydim.
+f: It might have been a misunderstanding. | Bir yanlış anlama olmuş olabilir.
 @w Resmî mektup | 150–170 kelime
 g: Belediyeye resmî bir mektup yaz. Mahallendeki parkın sorunlarını anlat, sonuçlarını açıkla ve iki öneri sun.
 m: Dear Sir or Madam, I am writing to draw your attention to the condition of the park in our neighbourhood. Over the past year the park, which used to be a popular meeting place, has become almost unusable. Two of the swings are broken, and the lights have not worked since the storm in November. As a result, families avoid going there after sunset, and children have started playing in the street, where the traffic is heavy. If the lights had been repaired earlier, many of these problems could have been avoided. I would like to make two suggestions. First, the lights and the swings should be repaired before the summer holiday. Second, a small group of volunteers could look after the plants if the council provided the necessary tools. I am sure that many residents would be willing to help. I would be grateful if you could inform me about your plans. I look forward to hearing from you. Yours faithfully, Zehra Koç
 c: Mektubum “Dear Sir or Madam” ile başlayıp “Yours faithfully” ile bitiyor.
 c: Sorunu, sonucunu ve önerilerimi ayrı ayrı yazdım.
 c: Kısaltma kullanmadım (I'm yerine I am).
+@w Artılar ve eksiler | 150–170 kelime
+g: “Dersler çevrim içi yapılmalı mı?” konusunda iki yanı da tartışan bir yazı yaz ve sonunda görüşünü belirt.
+m: Online lessons have become common in recent years, but whether they should replace classrooms is still a matter of debate. On the one hand, learning at home saves a great deal of time. Students who live far from school no longer have to spend hours on a bus, and lessons can be recorded and watched again. Moreover, shy students often find it easier to ask questions in writing. On the other hand, school is more than a place where information is passed on. It is where young people learn to work together, to listen and to disagree politely. In addition, not every family has a quiet room or a reliable connection, so online lessons could increase the gap between rich and poor. In my opinion, the best solution is a combination of the two. Online lessons are extremely useful for revision, whereas discussion and experiments should take place in the classroom. If schools found the right balance, students would enjoy the advantages of both.
+c: İki yan için de en az iki gerekçe verdim.
+c: Bağlayıcılar kullandım (on the one hand, moreover, whereas).
+c: Sonuçta görüşümü açıkça söyledim.
+@w Rapor | 150–170 kelime
+g: Okul kantinini iyileştirmek için müdüre kısa bir rapor yaz. Başlıklar kullan.
+m: Introduction. The aim of this report is to describe the situation in the school canteen and to suggest improvements. It is based on a survey of 120 students. Present situation. Most students said that the food was fresh and that prices were reasonable. However, almost 70 per cent complained about the queue, which can last up to twenty minutes. As a result, some students miss the beginning of the next lesson. A number of students also mentioned that there was little choice for those who do not eat meat. Recommendations. First, I suggest opening a second counter for drinks and fruit, as this would shorten the main queue. Second, a hot vegetable dish should be offered every day. Finally, it would be useful to put the weekly menu on the school website so that students can decide in advance. Conclusion. If these changes were made, the canteen would become quicker and more attractive, and fewer students would be late for lessons.
+c: Raporu başlıklara böldüm.
+c: Bulgular için sayı ya da örnek verdim.
+c: Önerilerimi gerekçeleriyle yazdım.

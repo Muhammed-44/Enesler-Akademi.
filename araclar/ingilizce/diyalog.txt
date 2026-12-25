@@ -1,0 +1,134 @@
+@A2|At the Hotel Reception|Otel Resepsiyonunda
+Ms Kaya: Good evening. How can I help you? | İyi akşamlar. Nasıl yardımcı olabilirim?
+Omar: Good evening. We have a room booked for two nights. | İyi akşamlar. İki gecelik oda ayırtmıştık.
+Ms Kaya: What name is it under, please? | Hangi isimle, lütfen?
+Omar: Omar Hassan. I booked it online last week. | Omar Hassan. Geçen hafta internetten ayırttım.
+Ms Kaya: Yes, here it is. A room for three people on the fourth floor. | Evet, işte burada. Dördüncü katta üç kişilik bir oda.
+Omar: Is there a lift? My mother can't climb the stairs. | Asansör var mı? Annem merdiven çıkamıyor.
+Ms Kaya: Of course. It's next to the restaurant. | Elbette. Restoranın yanında.
+Omar: Great. What time is breakfast? | Harika. Kahvaltı saat kaçta?
+Ms Kaya: From seven to ten. We make fresh bread every morning. | Yediden ona kadar. Her sabah taze ekmek yaparız.
+Omar: That sounds lovely. And is there Wi-Fi in the room? | Kulağa çok hoş geliyor. Peki odada internet var mı?
+Ms Kaya: Yes, it's free. The password is on your key card. | Evet, ücretsiz. Şifre anahtar kartınızda yazıyor.
+Omar: Thank you very much. | Çok teşekkür ederim.
+Ms Kaya: You're welcome. Enjoy your stay! | Rica ederim. İyi konaklamalar!
+@A2|A Visit to the Doctor|Doktora Gidiş
+Doctor Selim: Hello, Zeynep. What's the matter? | Merhaba Zeynep. Neyin var?
+Zeynep: I've got a sore throat and a headache. | Boğazım ve başım ağrıyor.
+Doctor Selim: When did it start? | Ne zaman başladı?
+Zeynep: It started two days ago, after football practice. | İki gün önce, futbol antrenmanından sonra başladı.
+Doctor Selim: Did you get wet in the rain? | Yağmurda ıslandın mı?
+Zeynep: Yes, I did. I forgot my coat. | Evet. Montumu unutmuştum.
+Doctor Selim: Open your mouth, please. Your throat is a little red. | Ağzını aç lütfen. Boğazın biraz kızarmış.
+Zeynep: Is it serious? I have an exam on Friday. | Ciddi mi? Cuma günü sınavım var.
+Doctor Selim: No, don't worry. You have a cold. | Hayır, merak etme. Üşütmüşsün.
+Zeynep: What should I do? | Ne yapmalıyım?
+Doctor Selim: You should rest and drink a lot of warm water. You shouldn't play outside until Thursday. | Dinlenmeli ve bol ılık su içmelisin. Perşembeye kadar dışarıda oynamamalısın.
+Zeynep: Can I go to school? | Okula gidebilir miyim?
+Doctor Selim: Stay at home today and tomorrow. You'll feel better soon. | Bugün ve yarın evde kal. Yakında iyileşirsin.
+@A2|Taking Back a Jacket|Ceketi Geri Götürmek
+Kerem: Excuse me, I bought this jacket yesterday, but there's a problem. | Affedersiniz, bu ceketi dün aldım ama bir sorun var.
+Sara: I'm sorry to hear that. What's wrong with it? | Bunu duyduğuma üzüldüm. Nesi var?
+Kerem: The zip is broken. I can't close it. | Fermuarı bozuk. Kapatamıyorum.
+Sara: Let me see. Oh yes, you're right. Do you have the receipt? | Bakayım. Evet, haklısınız. Fişiniz var mı?
+Kerem: Yes, it's in the bag. Here you are. | Evet, poşetin içinde. Buyurun.
+Sara: Thank you. Would you like a new one or your money back? | Teşekkürler. Yenisini mi istersiniz, paranızı mı geri alırsınız?
+Kerem: I'd like a new one, please. Have you got it in blue? | Yenisini isterim lütfen. Mavisi var mı?
+Sara: I think we have one in your size. Just a moment. | Sanırım sizin bedeninizde bir tane var. Bir saniye.
+Kerem: This one fits better than the first one. | Bu ilkinden daha iyi oturdu.
+Sara: It looks good on you. And the zip works perfectly. | Size yakıştı. Fermuarı da sorunsuz çalışıyor.
+Kerem: Is it more expensive than the green one? | Yeşilinden daha mı pahalı?
+Sara: No, it's the same price. You don't have to pay anything. | Hayır, aynı fiyat. Hiçbir şey ödemeniz gerekmiyor.
+@B1|Lost Luggage|Kayıp Bavul
+Maryam: Excuse me, my suitcase hasn't arrived. I've been waiting for almost an hour. | Affedersiniz, bavulum gelmedi. Neredeyse bir saattir bekliyorum.
+Yusuf: I'm sorry about that. Which flight were you on? | Bunun için üzgünüm. Hangi uçuştaydınız?
+Maryam: The one from Sarajevo. It landed at half past two. | Saraybosna'dan gelen. İki buçukta indi.
+Yusuf: Could you describe the suitcase, please? | Bavulu tarif eder misiniz lütfen?
+Maryam: It's dark green, quite big, and it has a yellow ribbon on the handle. | Koyu yeşil, epey büyük ve sapında sarı bir kurdele var.
+Yusuf: That's helpful. Was there anything valuable inside? | Bu işe yarar. İçinde değerli bir şey var mıydı?
+Maryam: Not really, only clothes and some books which I need for school. | Pek değil, yalnızca giysiler ve okul için gereken birkaç kitap.
+Yusuf: Let me check the system. It seems your bag was sent to Izmir by mistake. | Sisteme bakayım. Çantanız yanlışlıkla İzmir'e gönderilmiş görünüyor.
+Maryam: Oh no! How long will it take to get it back? | Olamaz! Geri gelmesi ne kadar sürer?
+Yusuf: If they put it on the evening flight, it will be here tonight. | Akşam uçağına koyarlarsa bu gece burada olur.
+Maryam: I'm staying with my aunt, so I can't come back to the airport. | Teyzemde kalıyorum, bu yüzden havaalanına geri gelemem.
+Yusuf: You don't have to. We'll bring it to your address tomorrow morning. | Gelmeniz gerekmiyor. Yarın sabah adresinize getiririz.
+Maryam: That's a relief. Thank you for sorting it out so quickly. | İçim rahatladı. Bu kadar hızlı çözdüğünüz için teşekkürler.
+@B1|Volunteering at the Library|Kütüphanede Gönüllülük
+Ms Demir: Thanks for coming, Yusuf. Why would you like to volunteer here? | Geldiğin için teşekkürler Yusuf. Neden burada gönüllü olmak istiyorsun?
+Yusuf: I've loved this library since I was a child, and I'd like to give something back. | Çocukluğumdan beri bu kütüphaneyi severim, karşılığında bir şey yapmak istiyorum.
+Ms Demir: That's nice to hear. Have you ever done anything like this before? | Bunu duymak güzel. Daha önce böyle bir şey yaptın mı?
+Yusuf: Yes, I helped at our school book fair last spring. I looked after the children's section. | Evet, geçen bahar okulumuzun kitap fuarında yardım ettim. Çocuk bölümüyle ilgilendim.
+Ms Demir: Excellent. What was the most difficult part? | Mükemmel. En zor yanı neydi?
+Yusuf: Staying calm when it got crowded. But I learnt to ask for help. | Kalabalıklaşınca sakin kalmak. Ama yardım istemeyi öğrendim.
+Ms Demir: That's a useful skill. How many hours could you work each week? | Bu yararlı bir beceri. Haftada kaç saat çalışabilirsin?
+Yusuf: About four, unless I have exams. | Sınavlarım olmadıkça yaklaşık dört saat.
+Ms Demir: You would read stories to younger children on Saturdays. How does that sound? | Cumartesileri küçük çocuklara hikâye okurdun. Buna ne dersin?
+Yusuf: I'd enjoy that. I used to read to my little brother every night. | Bu hoşuma gider. Eskiden her gece küçük kardeşime kitap okurdum.
+Ms Demir: Then I think you're the right person. Can you start next week? | O hâlde sanırım doğru kişi sensin. Haftaya başlayabilir misin?
+Yusuf: Definitely. Thank you for giving me this chance! | Kesinlikle. Bana bu fırsatı verdiğiniz için teşekkür ederim!
+@B1|Planning a Science Project|Fen Projesini Planlamak
+Elif: Our project has to be ready in three weeks, so we should choose a topic today. | Projemizin üç hafta içinde hazır olması gerek, bu yüzden konuyu bugün seçmeliyiz.
+Ali: What about water? Our town had a serious drought last summer. | Suya ne dersin? Kasabamız geçen yaz ciddi bir kuraklık yaşadı.
+Elif: Good idea. We could measure how much water is wasted at school. | İyi fikir. Okulda ne kadar su boşa gidiyor, ölçebiliriz.
+Ali: How would we do that? | Bunu nasıl yaparız?
+Elif: If we put a bottle under each dripping tap, we'll know how much is lost in an hour. | Damlayan her musluğun altına şişe koyarsak, bir saatte ne kadar kaybolduğunu öğreniriz.
+Ali: That's clever. Then we can work out the amount for a whole year. | Zekice. Sonra bütün bir yılın miktarını hesaplayabiliriz.
+Elif: Exactly. The results might surprise people. | Aynen. Sonuçlar insanları şaşırtabilir.
+Ali: We'll need permission, though. Who should we ask? | Ama izin almamız gerekecek. Kime sormalıyız?
+Elif: The head teacher. I'll write to her while you make the table. | Müdüre. Sen tabloyu hazırlarken ben ona yazarım.
+Ali: And at the end we could suggest some solutions. | Sonunda da bazı çözümler önerebiliriz.
+Elif: Yes, a project that only shows a problem isn't enough. | Evet, yalnızca sorunu gösteren bir proje yeterli değil.
+Ali: I'm glad we're working together. This is going to be fun. | Birlikte çalıştığımıza sevindim. Eğlenceli olacak.
+@B2|Too Much Screen Time?|Ekran Başında Fazla mı Vakit?
+Fatma: I wish I hadn't checked how long I spend on my phone. It was almost five hours yesterday. | Keşke telefonda ne kadar vakit geçirdiğime bakmasaydım. Dün neredeyse beş saatti.
+Yusuf: Five hours? That's more than you sleep before an exam! | Beş saat mi? Sınavdan önce uyuduğundan bile fazla!
+Fatma: Very funny. Seriously though, I hadn't realised how often I pick it up. | Çok komik. Ama ciddi söylüyorum, onu ne kadar sık elime aldığımı fark etmemiştim.
+Yusuf: To be fair, not all of it is wasted. You use it for homework as well. | Doğrusunu istersen hepsi boşa gitmiyor. Ödev için de kullanıyorsun.
+Fatma: Partly, but every message interrupts me, and it takes ages to concentrate again. | Kısmen, ama her mesaj beni bölüyor ve yeniden odaklanmam çok zaman alıyor.
+Yusuf: My cousin had the same problem. She ended up leaving her phone in another room while studying. | Kuzenimin de aynı sorunu vardı. Sonunda çalışırken telefonunu başka odaya bırakmaya başladı.
+Fatma: And did it make any difference? | Peki bir fark yarattı mı?
+Yusuf: A huge one. She said she'd got used to the silence within a week. | Çok büyük bir fark. Bir hafta içinde sessizliğe alıştığını söyledi.
+Fatma: I suppose I'd miss something important if I did that. | Sanırım öyle yaparsam önemli bir şeyi kaçırırım.
+Yusuf: Would you, really? If it were urgent, people would call your home. | Gerçekten mi? Acil olsaydı insanlar evini arardı.
+Fatma: You've got a point. All right, I'll try it for a week. | Haklısın. Peki, bir hafta deneyeceğim.
+Yusuf: I'll do it with you. It's always easier when someone else is keeping an eye on you. | Ben de seninle yaparım. Biri sana göz kulak olunca hep daha kolay oluyor.
+@B2|A Job Interview|İş Görüşmesi
+Mr Aydın: Your application says you've studied design. What attracted you to our company? | Başvurunuzda tasarım okuduğunuz yazıyor. Şirketimizde sizi çeken neydi?
+Sara: I've been following your work with schools for some time. The way you turn difficult ideas into simple pictures impressed me. | Okullarla yaptığınız çalışmaları bir süredir takip ediyorum. Zor fikirleri yalın resimlere dönüştürmeniz beni etkiledi.
+Mr Aydın: Thank you. Could you tell me about a project that didn't go according to plan? | Teşekkürler. Planlandığı gibi gitmeyen bir projeden söz eder misiniz?
+Sara: Certainly. Last year we were asked to redesign a museum guide, and we'd underestimated how long it would take. | Elbette. Geçen yıl bir müze rehberini yeniden tasarlamamız istendi ve ne kadar süreceğini hafife almıştık.
+Mr Aydın: How did you deal with that? | Bununla nasıl başa çıktınız?
+Sara: I suggested dividing the work into smaller parts and showing the museum each part as soon as it was ready. | İşi küçük parçalara bölmeyi ve her parçayı hazır olur olmaz müzeye göstermeyi önerdim.
+Mr Aydın: And was the client satisfied? | Müşteri memnun kaldı mı?
+Sara: They were, actually. If we had waited until the end, we would have had to change everything. | Aslında evet. Sonuna kadar bekleseydik her şeyi değiştirmek zorunda kalırdık.
+Mr Aydın: Where do you see yourself in five years' time? | Beş yıl sonra kendinizi nerede görüyorsunuz?
+Sara: By then I hope I'll have led a small team and learnt a great deal from it. | O zamana kadar küçük bir ekibi yönetmiş ve bundan çok şey öğrenmiş olmayı umuyorum.
+Mr Aydın: Is there anything you would like to ask us? | Bize sormak istediğiniz bir şey var mı?
+Sara: Yes. How do new designers get feedback on their work here? | Evet. Burada yeni tasarımcılar işlerine ilişkin geri bildirimi nasıl alıyor?
+Mr Aydın: That's a good question. Every Thursday we look at each other's drafts, and nobody's work is above criticism, including mine. | Güzel soru. Her perşembe birbirimizin taslaklarına bakarız ve benimki dâhil hiç kimsenin işi eleştiriden muaf değildir.
+@C1|Should Machines Mark Our Essays?|Kompozisyonlarımıza Makineler mi Not Versin?
+Elif: Have you heard? Some schools are planning to have essays marked by artificial intelligence. | Duydun mu? Bazı okullar kompozisyonlara yapay zekânın not vermesini planlıyor.
+Omar: I have, and I can't say I'm surprised. Teachers are drowning in paperwork as it is. | Duydum, şaşırdığımı da söyleyemem. Öğretmenler zaten evrak içinde boğuluyor.
+Elif: Granted, it would save time. What worries me is what might get lost along the way. | Kabul, zaman kazandırır. Beni kaygılandıran, bu arada nelerin yitip gidebileceği.
+Omar: Such as? | Mesela?
+Elif: Well, a machine can count errors, but can it tell when a clumsy sentence hides a brilliant thought? | Bir makine hataları sayabilir ama beceriksiz bir cümlenin parlak bir düşünceyi gizlediğini anlayabilir mi?
+Omar: Neither can a tired teacher at midnight, to be honest. At least the machine would be consistent. | Doğrusu gece yarısı yorgun bir öğretmen de anlayamaz. En azından makine tutarlı olur.
+Elif: Consistent, perhaps, but not necessarily fair. It learns from past marks, and with them, past prejudices. | Tutarlı belki, ama adil olması şart değil. Eski notlardan öğreniyor, onlarla birlikte eski önyargıları da.
+Omar: That's a point I hadn't considered. So you would rule it out altogether? | Bu düşünmediğim bir nokta. Yani tamamen mi karşı çıkarsın?
+Elif: Not at all. Were it used for grammar only, I'd have no objection whatsoever. | Hiç de değil. Yalnızca dil bilgisi için kullanılsa hiçbir itirazım olmaz.
+Omar: Leaving the teacher free to respond to the ideas. That does sound reasonable. | Böylece öğretmen fikirlere yanıt vermeye zaman bulur. Bu gerçekten makul geliyor.
+Elif: What matters is that somebody actually reads what we have written. | Önemli olan, yazdıklarımızı birinin gerçekten okuması.
+Omar: On that, at least, we are in complete agreement. | En azından bu konuda tamamen aynı fikirdeyiz.
+@C1|The Old Market|Eski Çarşı
+Ms Yılmaz: The council intends to pull down the old market and put up a shopping centre in its place. | Belediye eski çarşıyı yıkıp yerine alışveriş merkezi yapmayı düşünüyor.
+Kerem: Over my dead body! That market has stood there since my great-grandfather's day. | Hayatta olmaz! O çarşı büyük dedemin zamanından beri orada duruyor.
+Ms Yılmaz: I understand the attachment, but the roof is on the verge of collapse. | Bağlılığı anlıyorum ama çatı çökmek üzere.
+Kerem: Then why not restore it? Other cities have done so, and visitors flock to them. | O zaman neden onarılmasın? Başka kentler bunu yaptı, ziyaretçiler akın ediyor.
+Ms Yılmaz: Restoration would cost twice as much, or so we've been told. | Onarım iki kat pahalıya mal olurmuş, bize söylenen bu.
+Kerem: By whom? By the very company that hopes to build the shopping centre? | Kim söyledi? Alışveriş merkezini yapmayı uman şirketin ta kendisi mi?
+Ms Yılmaz: I take your point. An independent report would certainly carry more weight. | Demek istediğini anlıyorum. Bağımsız bir rapor kesinlikle daha inandırıcı olurdu.
+Kerem: And no one has asked the shopkeepers. Forty families depend on that place. | Üstelik esnafa soran olmadı. Kırk aile oradan geçiniyor.
+Ms Yılmaz: Not only that, but the craftsmen would have nowhere to pass on their skills. | Yalnız bu da değil, ustaların becerilerini aktaracak yeri kalmazdı.
+Kerem: So you're on our side after all? | Yani sonuçta bizden yana mısınız?
+Ms Yılmaz: Let's say I'm on the side of a decision we won't regret. Would you speak at the meeting on Monday? | Pişman olmayacağımız bir karardan yanayım diyelim. Pazartesi toplantıda konuşur musun?
+Kerem: Gladly. It's high time somebody told them what they stand to lose. | Seve seve. Birinin onlara neyi yitireceklerini söylemesinin vakti geldi de geçiyor.

@@ -59,6 +59,132 @@ q: I didn't ___ him at school.|see|saw|seen|didn't sonrasında yalın fiil.
 q: ___ you finish your book?|Did|Do|Were|Geçmişte biten iş: did.
 q: We ___ very tired last night.|were|was|did|We ile were kullanılır.
 q: She ___ English last night.|studied|studyed|studies|-y düşer, -ied gelir.
+@g Question forms | Soru kurma
+d: Geniş zamanda do / does, geçmişte did özneden önce gelir; fiil yalın kalır. Be ve can varsa yalnız yer değiştirirler.
+t: Soru sözü|Yardımcı|Özne + fiil
+t: Where|do|you live?
+t: What time|does|the lesson start?
+t: When|did|they arrive?
+t: How old|are|you?
+e: Where does your uncle work? | Amcan nerede çalışıyor?
+e: What did you eat for breakfast? | Kahvaltıda ne yedin?
+e: How often do you visit your grandparents? | Büyükanne ve büyükbabanı ne sıklıkla ziyaret edersin?
+q: Where ___ your cousins live?|do|does|are|Your cousins = they: do.
+q: What time ___ the film start?|does|do|is|The film = it: does.
+q: What did you ___ yesterday?|do|did|doing|Did varsa fiil yalın.
+q: ___ is your English teacher? – Ms Kaya.|Who|What|Where|Kişi sorulur: who.
+q: How ___ do you play football? – Twice a week.|often|long|many|Sıklık: how often.
+q: Why ___ you late yesterday?|were|did|do|Late sıfattır, be fiili gerekir.
+@g some, any ve sayılabilirlik | Biraz, hiç
+d: Sayılabilen adların çoğulu vardır (apple, apples). Water, bread, rice gibi sayılamayanların çoğulu olmaz.
+d: Olumlu cümlede some, olumsuz ve soruda any kullanırız. İkram ve ricada soru olsa da some denir.
+t: Sözcük|Nerede?|Örnek
+t: some|olumlu cümle|I have some apples.
+t: any|olumsuz, soru|We don't have any bread.
+t: some|ikram, rica|Would you like some tea?
+e: There is some rice in the pot. | Tencerede biraz pilav var.
+e: Are there any tomatoes? | Hiç domates var mı?
+e: I don't have any money with me. | Yanımda hiç param yok.
+q: We need ___ milk for the soup.|some|any|a|Olumlu ve sayılamaz: some.
+q: There aren't ___ lemons in the basket.|any|some|a|Olumsuz: any.
+q: Would you like ___ cake?|some|any|an|İkram: some.
+q: Hangisi sayılamaz?|bread|apple|egg|Bread sayılmaz: some bread.
+q: Is there ___ water in the bottle?|any|a|many|Soru: any.
+q: I bought ___ new shoes yesterday.|some|a|any|Çoğul ve olumlu: some.
+@g much, many, a lot of, a few, a little | Miktar bildirme
+d: Many sayılabilenlerle, much sayılamayanlarla kullanılır; ikisi de daha çok soru ve olumsuzda geçer. A lot of her ikisiyle olur.
+d: A few birkaç (sayılabilen), a little biraz (sayılamayan) demektir.
+t: Sözcük|Adın türü|Örnek
+t: many / a few|sayılabilen|many books, a few friends
+t: much / a little|sayılamayan|much time, a little salt
+t: a lot of|ikisi de|a lot of people, a lot of water
+e: How many brothers do you have? | Kaç erkek kardeşin var?
+e: We don't have much time. | Çok vaktimiz yok.
+e: Can I have a little sugar? | Biraz şeker alabilir miyim?
+q: How ___ sugar do you want?|much|many|few|Sugar sayılamaz: much.
+q: How ___ pages did you read?|many|much|little|Pages sayılır: many.
+q: I have ___ good friends at school.|a few|a little|much|Sayılabilen çoğul: a few.
+q: There is ___ of snow on the mountain.|a lot|many|a few|Kalıp: a lot of.
+q: Put ___ salt in the soup.|a little|a few|many|Salt sayılamaz: a little.
+q: We haven't got ___ homework today.|much|many|a few|Homework sayılamaz: much.
+@g me, him, her, us, them | Beni, ona, onları
+d: Özne işi yapandır (I, he, they). Fiilden ya da edattan sonra nesne biçimi gelir (me, him, them).
+t: Özne|Nesne|Örnek
+t: I|me|She called me.
+t: he / she|him / her|I know him.
+t: we|us|Come with us.
+t: they|them|Give it to them.
+e: My grandfather told us a story. | Dedem bize bir hikâye anlattı.
+e: This gift is for her. | Bu hediye onun için.
+e: I can't find my keys. Did you see them? | Anahtarlarımı bulamıyorum. Onları gördün mü?
+q: Mr Demir is a good teacher. We like ___.|him|he|his|Fiilden sonra nesne: him.
+q: Can you help ___ with this box?|me|I|my|Nesne: me.
+q: These flowers are for my mother. She loves ___.|them|it|they|Flowers çoğul: them.
+q: ___ went to the museum with us.|They|Them|Their|Özne gerekir: They.
+q: Listen to ___. She knows the way.|her|she|hers|Edattan sonra nesne: her.
+q: Our neighbours invited ___ to dinner.|us|we|our|Nesne: us.
+@g Ali's book | 's ile sahiplik
+d: Kişilerin sahip olduğu şeyi ada 's ekleyerek söyleriz. Çoğul ad zaten -s ile bitiyorsa yalnız kesme işareti gelir.
+d: Cansızlarda çoğunlukla of kullanılır: the door of the room. Whose kimin demektir.
+t: Sahip|Yapı|Örnek
+t: tekil|'s|my brother's room
+t: -s ile biten çoğul|'|my parents' car
+t: düzensiz çoğul|'s|the children's toys
+e: This is Ayşe's notebook. | Bu Ayşe'nin defteri.
+e: My grandparents' house is in a village. | Büyükannemlerin evi bir köyde.
+e: Whose jacket is this? | Bu kimin ceketi?
+q: That is ___ bicycle.|Omar's|Omars|Omar|Kişi adı + 's.
+q: The ___ room is on the second floor. (birden çok öğretmen)|teachers'|teacher's|teachers|-s ile biten çoğula yalnız ' gelir.
+q: ___ pencil is this? – It's mine.|Whose|Who|Who's|Kimin: whose.
+q: The ___ books are on the shelf.|children's|childrens'|children|Düzensiz çoğul + 's.
+q: What is the name ___ this street?|of|'s|from|Cansız: of.
+q: My ___ name is Fatma.|aunt's|aunts|aunt|Tek teyze: aunt's.
+@g at, in, on (time) | Zaman edatları
+d: Saatlerle at, günlerle on, ay, yıl, mevsim ve günün bölümleriyle in kullanılır.
+t: Edat|Neyle?|Örnek
+t: at|saat, night, the weekend|at seven, at night
+t: on|gün ve tarih|on Friday, on 5 May
+t: in|ay, yıl, mevsim, sabah|in June, in 2026, in the morning
+e: The lesson starts at nine o'clock. | Ders saat dokuzda başlar.
+e: We don't go to school on Sundays. | Pazar günleri okula gitmeyiz.
+e: My birthday is in October. | Doğum günüm ekimde.
+q: I get up ___ half past six.|at|in|on|Saat: at.
+q: We visit my grandmother ___ Fridays.|on|in|at|Gün: on.
+q: It is very hot here ___ summer.|in|on|at|Mevsim: in.
+q: The exam is ___ 12 March.|on|in|at|Tarih: on.
+q: I do my homework ___ the evening.|in|on|at|Günün bölümü: in.
+q: The stars are bright ___ night.|at|in|on|Kalıp: at night.
+@g always, usually, never | Sıklık zarfları
+d: Bir şeyi ne sıklıkla yaptığımızı anlatır. Fiilden önce, be fiilinden sonra gelir.
+t: Zarf|Sıklık|Örnek
+t: always / usually|her zaman / genellikle|I always walk to school.
+t: often / sometimes|sık sık / bazen|We sometimes eat out.
+t: rarely / never|nadiren / hiç|He is never late.
+e: She usually reads before bed. | Genellikle yatmadan önce okur.
+e: They are always happy to help. | Yardım etmekten her zaman mutlu olurlar.
+e: I never drink coffee. | Hiç kahve içmem.
+q: My father ___ at seven.|always gets up|gets always up|gets up always|Zarf fiilden önce gelir.
+q: He ___ late for lessons.|is never|never is|never|Be fiilinden sonra: is never.
+q: We go to the sea every summer. We ___ go to the sea in summer.|always|never|rarely|Her yaz: always.
+q: I don't like fish, so I ___ eat it.|never|always|usually|Sevmiyor: never.
+q: How ___ do you brush your teeth?|often|always|usually|Sıklık sorusu: how often.
+q: She ___ her grandmother on Sundays.|often visits|visits often|is often visit|Zarf fiilden önce.
+@g a, the ya da hiçbiri | Tanımlık kullanımı
+d: İlk kez söylenen tek şey için a / an, bilinen ya da ikinci kez söylenen şey için the kullanırız.
+d: Genelleme yaparken, öğünlerde ve çoğu ülke adında tanımlık kullanılmaz.
+t: Sözcük|Ne zaman?|Örnek
+t: a / an|ilk kez, herhangi bir|I saw a bird.
+t: the|bilinen, tek olan|The bird was red. The sun is hot.
+t: –|genel, öğün, ülke|I like tea. I live in Turkey.
+e: I bought a book. The book is about space. | Bir kitap aldım. Kitap uzay hakkında.
+e: Cats like milk. | Kediler süt sever.
+e: We have breakfast at eight. | Sekizde kahvaltı yaparız.
+q: There is ___ old bridge in our town.|an|a|the|İlk kez, sesliyle başlıyor: an.
+q: ___ moon is very bright tonight.|The|A|An|Tek olan: the moon.
+q: I love ___ apples. (genel olarak)|(boş)|the|an|Genelleme: tanımlık yok.
+q: We ate soup and rice. ___ soup was hot.|The|A|An|İkinci kez: the.
+q: What do you have for ___ lunch?|(boş)|a|the|Öğünlerde tanımlık yok.
+q: My brother is ___ engineer.|an|a|the|Meslek, sesliyle başlıyor: an.
 @r A Day at the Farm | Kişisel anlatı
 p: My uncle Kemal is a farmer. He lives in a village near Bolu. He gets up at five o'clock every morning. First he prays, then he gives water to his animals.
 p: Last weekend I visited him with my cousin. We fed the chickens and collected eggs. I was afraid of the big horse, but my cousin rode it!
@@ -114,9 +240,35 @@ f: What do you do after school? | Okuldan sonra ne yaparsın?
 f: Can you repeat that, please? | Tekrar eder misiniz, lütfen?
 f: How much is this? | Bu ne kadar?
 f: Yesterday I played football. | Dün futbol oynadım.
+@s Alışverişte | Bir şey satın al
+f: How much is this scarf? | Bu atkı ne kadar?
+f: Have you got a bigger size? | Daha büyük bedeni var mı?
+f: I'll take this one, please. | Bunu alıyorum lütfen.
+f: Can I pay by card? | Kartla ödeyebilir miyim?
+f: That's too expensive for me. | Bu benim için çok pahalı.
+f: Could I have a bag, please? | Bir poşet alabilir miyim?
+@s Hafta sonu ne yaptın? | Geçmişi anlat
+f: I visited my grandparents. | Büyükannemleri ziyaret ettim.
+f: We had lunch by the river. | Nehir kenarında öğle yemeği yedik.
+f: Did you have a good time? | İyi vakit geçirdin mi?
+f: It was cold, but we had fun. | Soğuktu ama eğlendik.
+f: I didn't watch any films. | Hiç film izlemedim.
+f: On Sunday I tidied my room. | Pazar günü odamı topladım.
 @w Bir günüm | 50–60 kelime
 g: Sıradan bir okul gününü anlat. Sabah, öğleden sonra ve akşam ne yaptığını yaz. Sonuna dün yaptığın bir işi ekle.
 m: I get up at half past six. I have breakfast with my family and I walk to school. My lessons start at half past eight. After school I do my homework and play with my brother. In the evening I read a book. I go to bed at ten o'clock. Yesterday I helped my mother in the kitchen.
 c: Geniş zaman kullandım (I get up, my lessons start).
 c: En az bir geçmiş zaman cümlem var.
 c: Saatleri at ile yazdım (at ten o'clock).
+@w Geçen hafta sonu | 50–60 kelime
+g: Geçen hafta sonu ne yaptığını anlat. Nereye gittin, kiminleydin, ne hissettin?
+m: Last Saturday I went to the park with my cousins. The weather was sunny. We played volleyball and then we had a picnic. My aunt made some delicious pastries. In the afternoon we fed the ducks. I came home at six o'clock. I was tired but very happy.
+c: Fiilleri geçmiş zamanda yazdım.
+c: Zaman sözcüğü kullandım (last Saturday, then, in the afternoon).
+c: Duygumu bir cümleyle söyledim.
+@w Doğum günü daveti | 40–50 kelime
+g: Arkadaşına kısa bir davet mesajı yaz. Gün, saat ve yeri belirt.
+m: Hi Selim, It's my birthday on Friday. Would you like to come to my house? We are going to have dinner at six o'clock. My address is 12 Rose Street. You can bring your brother, too. Please tell me before Thursday. See you soon! Bilal
+c: Günü ve saati doğru edatla yazdım (on, at).
+c: Kibar bir soru sordum.
+c: Mesajı uygun biçimde bitirdim.
