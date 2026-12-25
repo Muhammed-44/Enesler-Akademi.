@@ -24,7 +24,8 @@ android {
 
         manifestPlaceholders = [
             hostName: siteHost,
-            launchUrl: siteUrl
+            // apk=2: site, korumalı fotoğraf ekranının bu sürümde olduğunu anlar
+            launchUrl: siteUrl + '?apk=2'
         ]
         resValue 'string', 'launchUrl', siteUrl
         resValue 'string', 'assetStatements',

@@ -320,7 +320,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - `chat_got_push(ep)`: bildirim cihaza ulaşınca `sw.js` çağırır, "iletildi" yazılır; anon açıktır, yalnız kayıtlı bildirim adresiyle çalışır.
 - Grup ayarları `grp()`, sınıflar `gx-*`. `eaGrpSheet` dışarı dokununca kapatır; ayarlardan açılan pencereler (`#v3Rd`, `#eaTs`) hariç tutulmalı. Geri tuşu yığını `SUBS`/`K`.
 - HD profil fotoğrafı: listelerde `profiles.photo` (360 px, ≤60 bin karakter), tam ekranda Storage `profil` kovası (özel, 4 MB, en çok 2160×2160 JPEG; `supabase/v49.sql`). Dosya yolu = kişi + küçük fotoğrafın özeti (`hp()`); küçük fotoğraf değişirse eski HD görünmez. Kova yoksa sessizce küçük fotoğraf açılır. Kayıt `eaPhHd`, imzalı adres `hd()`.
-- Profil penceresi `#eaPf` (`<style id="eaPfPro">`), fotoğrafa dokununca tam ekran `#eaPfV` (WhatsApp mantığı). `eaGizJs`: yalnız `#eaPfV` açıkken pencere odağı gidince siyah ekran (yönetici ve kendi fotoğrafı hariç). Yeni avatar rengi kuralı yazarken `:not(.ph)` ekle, yoksa harf fotoğrafın üstüne biner. Telefonda ekran görüntüsünü web sayfası ya da TWA engelleyemez.
+- Profil penceresi `#eaPf` (`<style id="eaPfPro">`), fotoğrafa dokununca tam ekran `#eaPfV` (WhatsApp mantığı). `eaGizJs`: yalnız `#eaPfV` açıkken pencere odağı gidince siyah ekran (yönetici ve kendi fotoğrafı hariç). Yeni avatar rengi kuralı yazarken `:not(.ph)` ekle, yoksa harf fotoğrafın üstüne biner. Web sayfası ve TWA ekran görüntüsünü engelleyemez; bu yüzden APK'da ayrı ekran var: `FotoActivity` (FLAG_SECURE), site `yerel()` ile `intent://foto` açar, yalnız uygulama `?apk=2` ile açıldıysa. iPhone ve tarayıcıda engel yok.
 - `v45.sql` tek dosyadır: v43 + v44 + v45 içinde (`v43_44_45_kurulum_tamam`).
 
 ## "Sade" teması (anahtar `akademi`)

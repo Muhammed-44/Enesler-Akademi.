@@ -55,6 +55,21 @@
             android:name="com.google.androidbrowserhelper.trusted.WebViewFallbackActivity"
             android:configChanges="orientation|screenSize" />
 
+        <!-- Başkasının profil fotoğrafı: ekran görüntüsü siyah çıkar (FLAG_SECURE). Siteden intent:// ile açılır. -->
+        <activity
+            android:name=".FotoActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="eneslerfoto" android:host="foto" />
+            </intent-filter>
+        </activity>
+
         <!-- Sitedeki bildirimlerin uygulama adına gösterilmesi için. -->
         <service
             android:name="com.google.androidbrowserhelper.trusted.DelegationService"
