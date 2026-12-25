@@ -1,6 +1,6 @@
 /* Akademi: zemin fildisi #F6F1E6, kart kirik beyaz #FFFCF5, lacivert #21407A, mat altin #B38B43 (yalniz rozet ve basari) */
 html.tema-akd[data-tema=beyaz]{--pz:#fffcf5;--hb:#b9cdf3;--ta:#9dbcf5;--tb:#bccbe6;--ea-a1:#2b5096;--ea-a2:#21407a;--line:#e5dcc9;--panel:#fffcf5;--pale:#f3ecdd;--gold:#2b5096;--altin:#b38b43;--inbg:#fffefa;--inink:#1c2f55}
-html.tema-akd,html.tema-akd body,html.tema-akd body .main,html.tema-akd body .content{background-color:#f6f1e6!important}
+html.tema-akd{background-color:#fffefa!important}
 html.tema-akd body .content :is(h1,h2,h3,h4){color:#1c3666!important}
 html.tema-akd[data-tema] body #sidebar#sidebar.sidebar{--pz:#efe7d5;--ink:#22355c;--hb:#21407a;--ta:#2b5096;--tb:#5b6f96;border-right:1px solid #e0d5bd!important}
 html.tema-akd[data-tema] body #sidebar#sidebar .brand{background:transparent!important;border-bottom-color:#dccfb4!important}

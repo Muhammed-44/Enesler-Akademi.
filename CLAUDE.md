@@ -370,3 +370,5 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
   Küçük parçalar da cam: menü satırları (iki ton aynı rengin açık/koyusu, gri yok), input/select, `.eo-av`, `.btn.light`, sekme şeritleri `eaCam` sonundaki listelerde. Mat kalanı `$S/mat.js` benzeri taramayla ara.
   Açık ve Sade de cam: zemin açık kalır, köşelerde hafif renk; değişkenler `--lg/--l1/--l2/--lt0/--lp/--lw` (`eaCam` sonu).
   Açık/Sade ışık renkleri Okuma Kütüphanesi'ne `__akth` içindeki `--l1/--l2/--lw` ile gider; değişince iki yerde birden değiştir.
+  Açık/Sade SON KURAL: "siyahın beyazı" — saf beyaz (Sade çok hafif fildişi) zemin, renk yalnız iki köşede, parlaklık beyaz yansıma ve keskin kenardan; parlaklık istenince yeşili/fildişini ARTIRMA.
+  `tema_akademi.py` eaCam'i atlar (değişkenle uyar) ve parantezi bozuk kural üretirse durur; bozuk tek kural Sade'nin sonraki bütün kurallarını düşürür.

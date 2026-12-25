@@ -42,9 +42,19 @@ def govde(d):
         if y != x or (zm and re.search(r':\s*(transparent|none)\b', x)): out.append(y.strip())
     return ';'.join(out)
 
+def bol(sel):
+    # secicileri virgulden ayir; ic ice parantezlerin icindeki virgule dokunma
+    o, d, son = [], 0, 0
+    for n, c in enumerate(sel):
+        if c in '([': d += 1
+        elif c in ')]': d -= 1
+        elif c == ',' and d == 0: o.append(sel[son:n]); son = n + 1
+    return o + [sel[son:]]
+
 cikti = []
 sade = []
-for st in re.findall(r'<style[^>]*>(.*?)</style>', s, re.S):
+for bas, st in re.findall(r'<style([^>]*)>(.*?)</style>', s, re.S):
+    if 'eaCam' in bas: continue  # degiskenlerle calisir, Sade'ye zaten uyar
     st = re.sub(r'/\*.*?\*/', '', st, flags=re.S)
     if 'beyaz' not in st and 'tema-acik' not in st: continue
     for parca in st.split('}'):
@@ -53,7 +63,7 @@ for st in re.findall(r'<style[^>]*>(.*?)</style>', s, re.S):
         med = ''
         if '{' in sel: med, sel = sel.rsplit('{', 1); med = med.strip()
         if '@' in med and 'media' not in med: continue
-        L = [x.strip() for x in re.split(r',(?![^(]*\))', sel) if re.search(r'data-tema="?\'?beyaz|tema-acik', x)]
+        L = [x.strip() for x in bol(sel) if re.search(r'data-tema="?\'?beyaz|tema-acik', x)]
         if not L: continue
         g = govde(d)
         if not g: continue
@@ -65,8 +75,10 @@ for st in re.findall(r'<style[^>]*>(.*?)</style>', s, re.S):
         cikti.append(med + '{' + k + '}' if med.startswith('@') else k)
 # sohbet duvar kagidi: desen ayni, zemin fildisi
 m = re.search(r'tema-acik #page-sohbet\{background-color:#eef2f7!important;background-image:(url\("[^"]*"\)),linear-gradient', s)
-el += '\nhtml.tema-akd[data-tema=beyaz] body #page-sohbet{background-color:#f6f1e6!important;background-image:' + m.group(1) + ',linear-gradient(180deg,#f9f5ec,#f3ecdd)!important}'
+el += '\nhtml.tema-akd[data-tema=beyaz] body#_a,html.tema-akd[data-tema=beyaz] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) #page-sohbet#page-sohbet{background-color:#fffdf6!important;background-image:' + m.group(1) + ',linear-gradient(180deg,#fffefa,#fdf5e3)!important}'
 B = '<style id="eaAkd">\n' + '\n'.join(dict.fromkeys(cikti)) + '\n' + el + '\n</style>\n'
+for x in cikti + el.split('\n'):
+    if x.count('(') != x.count(')') or x.count('{') != x.count('}'): raise SystemExit('BOZUK KURAL: ' + x[:200])
 i = s.index('<!--/STIL-->')
 s = s[:i] + B + s[i:]
 open(P, 'w', encoding='utf-8').write(s)
