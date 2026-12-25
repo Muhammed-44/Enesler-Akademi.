@@ -319,7 +319,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Yönetici ve admin (`ea_any_admin_id`) bütün sohbet/Bilge sınırlarından ve mesaj denetiminden muaf. v42 yeniden çalışırsa v44 ve v45 de çalıştırılmalı.
 - `chat_got_push(ep)`: bildirim cihaza ulaşınca `sw.js` çağırır, "iletildi" yazılır; anon açıktır, yalnız kayıtlı bildirim adresiyle çalışır.
 - Grup ayarları `grp()`, sınıflar `gx-*`. `eaGrpSheet` dışarı dokununca kapatır; ayarlardan açılan pencereler (`#v3Rd`, `#eaTs`) hariç tutulmalı. Geri tuşu yığını `SUBS`/`K`.
-- HD profil fotoğrafı: listelerde `profiles.photo` (360 px, ≤60 bin karakter), tam ekranda Storage `profil` kovası (özel, 4 MB, en çok 2160×2160 JPEG; `supabase/v48.sql`). Dosya yolu = kişi + küçük fotoğrafın özeti (`hp()`); küçük fotoğraf değişirse eski HD görünmez. Kova yoksa sessizce küçük fotoğraf açılır. Kayıt `eaPhHd`, imzalı adres `hd()`.
+- HD profil fotoğrafı: listelerde `profiles.photo` (360 px, ≤60 bin karakter), tam ekranda Storage `profil` kovası (özel, 4 MB, en çok 2160×2160 JPEG; `supabase/v49.sql`). Dosya yolu = kişi + küçük fotoğrafın özeti (`hp()`); küçük fotoğraf değişirse eski HD görünmez. Kova yoksa sessizce küçük fotoğraf açılır. Kayıt `eaPhHd`, imzalı adres `hd()`.
 - Profil penceresi `#eaPf` (`<style id="eaPfPro">`), fotoğrafa dokununca tam ekran `#eaPfV` (WhatsApp mantığı). `eaGizJs`: yalnız `#eaPfV` açıkken pencere odağı gidince siyah ekran (yönetici ve kendi fotoğrafı hariç). Yeni avatar rengi kuralı yazarken `:not(.ph)` ekle, yoksa harf fotoğrafın üstüne biner. Telefonda ekran görüntüsünü web sayfası ya da TWA engelleyemez.
 - `v45.sql` tek dosyadır: v43 + v44 + v45 içinde (`v43_44_45_kurulum_tamam`).
 
@@ -341,3 +341,11 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Seri alevi: Google Noto Animated Emoji 1f525 (CC BY 4.0, atıf Telif Hakları metninde; silme). `seri-alev.webp` durağan (panel, günler), `seri-alev-canli.webp` hareketli (kutlama kartı). Gün şeridi `.sr-g` + hedef çubuğu `.sr-h` panel ve kutlama kartında ortak.
 - Bildirim metinleri: `js/bildirim.js` (`eaCanli`), sunucudan gelen sade metni emojili hâle çevirir; sw.js (importScripts) ve `eaNotify` kullanır. push/index.ts'deki başlık/gövde kalıpları değişirse burayı da güncelle. Emoji `\\uXXXX` yazılır. Denetim uyarıları bilerek sade kalır.
 - Arkadaşlar sayfası görünümü `<style id="eaArkCss">` (yalnız `#page-arkadas`; profildeki `#igF` penceresi ayrı). `--accent` hiçbir yerde tanımlı değil: tema rengi için `var(--ea-a1,…)`/`var(--ea-a2,…)` kullan.
+
+## Güvenlik düzeni (v49)
+- `supabase/v49.sql` = v48 (HD fotoğraf) + güvenlik. Öğretmen kayıt anahtarı ve bildirim anahtarı `ea_secrets` tablosunda; yalnız SQL sonucunda görünür, depoya ASLA yazılmaz. Yanlış anahtarla öğretmen kaydı `EA_TKEY` hatası verir. Anahtarı yenilemek: `update ea_secrets set v = ea_new_key(15) where k = 'ogretmen' returning v`.
+- Pro kodu üretmek: SQL ekranında `select * from ea_new_pro_codes(10)`. Kullanılmamış eski kodlar v49 ile iptal.
+- `profiles` tablosunda istemci yalnız id, username, name, role, cls, teacher_id, created_at, points, frame, nframe, photo okur. Yeni sütun okunacaksa izin ver ya da `my_profile()` kullan (kendi satırı, istemcide `benim(uid)`). `select('*')` yazma.
+- `ea_push_call` `x-ea-key` gönderir; push fonksiyonu `streak/chat/sys` için bunu ister. `tts` oturum ister.
+- index.html ve verse.html başında CSP var: yeni dış betik kaynağı eklenirse `script-src`ye yaz. `Function()`/`eval` kullanma. Pencereler arası iletide kaynak denetlenir.
+- Tarayıcıda şifre tutulmaz; eski yerel giriş kaldırıldı. Yapımcı e-postaları yalnız özet olarak durur.

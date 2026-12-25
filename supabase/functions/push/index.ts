@@ -2,7 +2,7 @@ import webpush from "npm:web-push@3.6.7";
 import { createClient } from "npm:@supabase/supabase-js@2";
 
 const cors = {
-  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Origin": "https://muhammed-44.github.io",
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
 };
@@ -146,6 +146,11 @@ Deno.serve(async (req) => {
     webpush.setVapidDetails("mailto:noreply@enesler-akademi.app", pub, priv);
     const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
     const body = await req.json().catch(() => ({}));
+    if (body.action === "chat" && !Number(body.mid)) return json({ ok: false });
+    if (body.action === "streak" || body.action === "chat" || body.action === "sys") {
+      const { data: gz } = await admin.from("ea_secrets").select("v").eq("k", "push").maybeSingle();
+      if (gz?.v && req.headers.get("x-ea-key") !== gz.v) return json({ error: "unauthorized" }, 401);
+    }
     if (body.action === "streak") return json(await streak(admin));
     if (body.action === "chat") return json(await chat(admin, Number(body.mid)));
     const sys = body.action === "sys";
@@ -201,6 +206,7 @@ Deno.serve(async (req) => {
     }
     return json({ ok: true, sent, nosub });
   } catch (e) {
-    return json({ error: String(e) }, 500);
+    console.error(e);
+    return json({ error: "server" }, 500);
   }
 });

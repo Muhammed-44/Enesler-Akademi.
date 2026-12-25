@@ -1,7 +1,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 
 const cors = {
-  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Origin": "https://muhammed-44.github.io",
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
 };
@@ -43,6 +43,8 @@ Deno.serve(async (req) => {
       const text = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 190);
       const tl = b.tl === "ar" ? "ar" : "tr";
       if (!text) return json({ error: "empty" }, 400);
+      const { data: tu } = await admin.auth.getUser((req.headers.get("authorization") || "").replace(/^Bearer\s+/i, ""));
+      if (!tu?.user) return json({ error: "unauthorized" }, 401);
       const u = "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=" + tl + "&q=" + encodeURIComponent(text);
       const r = await fetch(u, { headers: { "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36" } });
       if (!r.ok) return json({ error: "tts", status: r.status }, 502);

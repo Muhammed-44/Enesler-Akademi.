@@ -3,18 +3,6 @@ alter table public.profiles add column if not exists plan_seen boolean not null 
 create table if not exists public.pro_codes (code_hash text primary key, days integer not null default 365, used_by uuid references public.profiles(id) on delete set null, used_at timestamptz);
 alter table public.pro_codes enable row level security;
 revoke all on public.pro_codes from anon, authenticated;
-insert into public.pro_codes (code_hash) values
-('60c12ce992d63b6bed3f503a0bbd3edb86204a021b14a18c5cc1763759f68e8f'),
-('2ef697af587be598472ae74cb172625a535868aceafe664c37d52b6023aa02f9'),
-('a5362dc1aed74f08e133f14ab778b58d3070cb1aa752c142be0ee465ef3172d0'),
-('ec698460403e50097014c31babc0984fd5a6c5f1ada7a857fb71d6f8472a6610'),
-('1aaff49833a5e56cd24bc4e2faf7cfd1fdd73c17fc27f81c8194a8ad64af62e3'),
-('d17d42f248b17e99f253d38ceab81a35a9d6a6d612424c7153da5b9986794680'),
-('d389a53f69d509dde35dde682850e09eee1a6935bf23ceae26943a261b064ea4'),
-('d014d7fa96148af74d1bee9556a0683dee604bac7149446c53ce931852a2c167'),
-('9514a364835726050e8df42dd1280f8f4a7e0ece8a984149174bafb8ec2df71e'),
-('cbccc7baebf9f3a1ad3ad82a405815588ad53fab0ab270dc45ca4716bc98f530')
-on conflict (code_hash) do nothing;
 create table if not exists public.pro_tries (id bigint generated always as identity primary key, user_id uuid not null references public.profiles(id) on delete cascade, at timestamptz not null default now());
 create index if not exists pro_tries_user_idx on public.pro_tries (user_id, at desc);
 alter table public.pro_tries enable row level security;

@@ -27,7 +27,7 @@ end if;
 r := case
 when m->>'role' = 'teacher'
 and encode(extensions.digest(coalesce(m->>'tkey', ''), 'sha256'), 'hex')
-= '6dda81d80d724e57af83ad4c70b98eb7603412a8ab99ac9058b533d26b6a8feb'
+= 'kaldirildi-v49'
 then 'teacher' else 'student' end;
 new.raw_user_meta_data := (m - 'tkey') || jsonb_build_object('username', u, 'role', r);
 return new;

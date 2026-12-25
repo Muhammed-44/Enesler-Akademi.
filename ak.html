@@ -1535,7 +1535,7 @@ const elK=()=>{try{return localStorage.getItem('enesler_el_key')||localStorage.g
 const ELA={};
 function elVid(who){const u=S.voice||'';if(u!='elauto')return ELV[u.slice(3)]||ELV.george;const k=who?vgKind(who):'m';return ({m:ELV.george,f:ELV.sarah,cm:ELV.liam,cf:ELV.laura,em:ELV.bill,ef:ELV.alice})[k]||ELV.george}
 function elAsk(ed){if(document.getElementById('elkM'))return;const d=document.createElement('div');d.id='elkM';d.style.cssText='position:fixed;inset:0;z-index:99;background:#0009;display:flex;align-items:center;justify-content:center;padding:16px';
- d.innerHTML='<div style="background:var(--cd);color:var(--tx);border:1px solid var(--bd);border-radius:18px;padding:20px;max-width:420px;width:100%;box-shadow:0 20px 60px #0008"><h3 style="margin:0 0 6px">Pro sesler için ElevenLabs anahtarı</h3><p class=mu style="font-size:13px;margin:0 0 12px">Anahtarın hesabına kaydedilir; başka cihazdan girince yeniden yazman gerekmez. Anahtarı elevenlabs.io → Profile → API Keys bölümünden alabilirsin.</p><input id=elkI type=password autocomplete=off placeholder="sk_..." style="width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;border:1px solid var(--bd);background:#0003;color:inherit;font:inherit;outline:none"><div style="display:flex;gap:8px;margin-top:12px;justify-content:flex-end">'+(elK()?'<button id=elkD style="margin-right:auto;color:#ef4444">Anahtarı sil</button>':'')+'<button id=elkC>Vazgeç</button><button id=elkS class=pri>Kaydet</button></div></div>';
+ d.innerHTML='<div style="background:var(--cd);color:var(--tx);border:1px solid var(--bd);border-radius:18px;padding:20px;max-width:420px;width:100%;box-shadow:0 20px 60px #0008"><h3 style="margin:0 0 6px">Pro sesler için ElevenLabs anahtarı</h3><p class=mu style="font-size:13px;margin:0 0 12px">Anahtarın hesabına kaydedilir; başka cihazdan girince yeniden yazman gerekmez. Anahtarı elevenlabs.io → Profile → API Keys bölümünden alabilirsin. Ortak bilgisayarda ya da akıllı tahtada anahtar girme.</p><input id=elkI type=password autocomplete=off placeholder="sk_..." style="width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;border:1px solid var(--bd);background:#0003;color:inherit;font:inherit;outline:none"><div style="display:flex;gap:8px;margin-top:12px;justify-content:flex-end">'+(elK()?'<button id=elkD style="margin-right:auto;color:#ef4444">Anahtarı sil</button>':'')+'<button id=elkC>Vazgeç</button><button id=elkS class=pri>Kaydet</button></div></div>';
  document.body.appendChild(d);const i=d.querySelector('#elkI');i.value=elK();i.focus();if(d.querySelector('#elkD'))d.querySelector('#elkD').onclick=()=>{try{localStorage.removeItem('enesler_el_key');localStorage.removeItem('enesler_eleven');const cu=localStorage.getItem('enesler_current_user');if(cu)localStorage.removeItem('ea_elk_'+cu);sessionStorage.setItem('ea_elk_cleared','1')}catch(e){}d.remove();if(/^el/.test(S.voice||'')){S.voice='auto';sv();fill()}toast('Anahtar silindi.')};
  d.querySelector('#elkC').onclick=()=>{d.remove();if(!elK()){S.voice='auto';sv();fill()}};
  d.querySelector('#elkS').onclick=()=>{const v=i.value.trim();if(v.length<20){toast('Anahtar eksik görünüyor.');return}try{localStorage.setItem('enesler_el_key',v);sessionStorage.removeItem('ea_elk_cleared')}catch(e){}d.remove();Object.keys(ELA).forEach(k=>delete ELA[k]);toast('Anahtar kaydedildi. Pro sesler hazır.')}}
@@ -1632,29 +1632,14 @@ M.innerHTML=`<section class=hero><small>KİŞİSEL PORTFOLYO</small><h1>${esc(n)
 <div class=sh>Seviye ilerlemesi</div>`+LV.map(l=>{const t=D.filter(d=>d.lv==l),c=t.filter(d=>S.done.includes(d.id)).length;return`<div class=pb><b>${l}</b><i style="--w:${t.length?c/t.length*100:0}%"></i><small>${c}/${t.length}</small></div>`}).join('')+`<div class=sh>Rozetler</div><div class=gr>${bd.map(x=>`<div class=st style="opacity:${x[0]?1:.45}"><b>${x[0]?'':''} ${x[1]}</b><br><small>${x[2]}</small></div>`).join('')}</div><div class=sh>Tamamlanan metinler</div>`+(dn.length?dn.map((d,i)=>`<div class=cd style="--i:${i}" data-go=rd data-a=${d.id}><b class=lv>${d.lv}</b><div><h3>${d.t}</h3><small>${d.c}</small></div><span class=ok>✓</span></div>`).join(''):'<p class=mu>Henüz tamamlanan metin yok. Okuma Kütüphanesi’nden bir metni “Tamamlandı” olarak işaretle.</p>')}
 // ---- Hesap / giriş (yalnızca bu cihazda) ----
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const hs=s=>{let a=3735928559,b=1103547991;for(let i=0,c;i<s.length;i++){c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}a=Math.imul(a^a>>>16,2246822507)^Math.imul(b^b>>>13,3266489909);b=Math.imul(b^b>>>16,2246822507)^Math.imul(a^a>>>13,3266489909);return(4294967296*(2097151&b)+(a>>>0)).toString(36)};
-const acc=()=>{try{return JSON.parse(localStorage.eaA||'{}')}catch(e){return{}}},saveA=a=>{try{localStorage.eaA=JSON.stringify(a)}catch(e){}};
+try{localStorage.removeItem('eaA')}catch(e){}
 const lg=s=>`<div class="logo" style="width:${s}px;height:${s}px;border-radius:${Math.round(s*.3)}px"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 41c7-3.5 12-3.5 19 0 7-3.5 12-3.5 19 0V20c-7-3.5-12-3.5-19 0-7-3.5-12-3.5-19 0z" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><text x="24" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#fff" font-family="Noto Naskh Arabic,Amiri,serif">ع</text><path d="M37 4l1.5 4 4 1.5-4 1.5L37 15l-1.5-4-4-1.5 4-1.5z" fill="#fff"/></svg></div>`;
 function rd1(id){rd0(id)}
 function pf(){pf0();M.insertAdjacentHTML('beforeend',`<div class=sh>Notlarım ve hedeflerim</div><textarea id=nt placeholder="Hedeflerini ve notlarını yaz…" aria-label="Notlarım">${esc(S.notes||'')}</textarea><div class="bar nop"><button id=pr>Yazdır / PDF</button></div>`)}
 addEventListener('click',e=>{const t=e.target;if(t.closest('#lo')){const s=$('#tx').classList.toggle('lo');$('#lo').innerHTML=ic('hp')+(s?' Metni göster':' Sadece dinle (metni gizle)')}if(t.closest('#pr'))print()});
 addEventListener('input',e=>{if(e.target.id=='nt'){S.notes=e.target.value;sv()}});
-let AM='in';
-function showAuth(){document.body.classList.remove('dr');AM='in';let c=null;try{c=JSON.parse(localStorage.eaC||'null')}catch(e){}if(c&&(!c.k||c.k=='ea'))c=null;
-$('#au').innerHTML=`<i class=bl style="--x:8%;--y:12%;--s:180px"></i><i class=bl style="--x:70%;--y:68%;--s:240px;animation-delay:-4s"></i><i class=bl style="--x:62%;--y:4%;--s:110px;animation-delay:-8s"></i>
-<div class=gl><div class=lc>${lg(88)}</div><h1 class=lt>Enesler Dil Akademisi</h1><p class=mu>Arapçayı diyaloglarla öğren</p>
-<div class=bar><button class=on data-m=in>Giriş yap</button><button data-m=up>Hesap oluştur</button></div>
-<form id=fm autocomplete=off><input id=un placeholder="Kullanıcı adı" autocapitalize=none maxlength=24 aria-label="Kullanıcı adı"><input id=pw type=password placeholder="Şifre (en az 4 karakter)" maxlength=40 aria-label="Şifre"><small id=er class=er></small><button class=pri id=sb style="width:100%">Giriş yap</button></form>
-${c?`<button data-cont class=gh>${ic('play')} ${esc(c.n)} olarak devam et</button>`:''}<button data-guest class=gh>Misafir olarak devam et</button>
-<small class=mu>Hesap ilerlemesi bu cihazda saklanır. Misafir ilerlemesi kaydedilmez.</small></div>`;
-$('#au').classList.add('on');if(c&&c.k!='ea')$('#un').value=c.n}
-function setM(m){AM=m;document.querySelectorAll('[data-m]').forEach(b=>b.classList.toggle('on',b.dataset.m==m));$('#sb').textContent=m=='up'?'Hesap oluştur':'Giriş yap';$('#er').textContent=''}
+function showAuth(){location.replace('./')}
 function enter(k,n){ld(k);if(k)try{localStorage.eaC=JSON.stringify({k,n})}catch(e){}$('#au').classList.remove('on');who(n);go('hm')}
-document.onsubmit=e=>{e.preventDefault();if(e.target.id!='fm')return;const n=$('#un').value.trim(),p=$('#pw').value,k=n.toLowerCase(),A=acc(),er=m=>$('#er').textContent=m;
-if(n.length<2)return er('Kullanıcı adı en az 2 karakter olmalı.');if(p.length<4)return er('Şifre en az 4 karakter olmalı.');
-if(AM=='up'){if(A[k])return er('Bu kullanıcı adı zaten alınmış.');if(!Object.keys(A).length&&localStorage.ea&&!localStorage['ea_'+k])try{localStorage['ea_'+k]=localStorage.ea}catch(x){}A[k]={n,h:hs(p)};saveA(A)}
-else if(!A[k]||A[k].h!=hs(p))return er('Kullanıcı adı veya şifre hatalı.');
-enter('ea_'+k,A[k].n)};
 // ---- Kur'an okuma: kısa sureler (sade anlam özeti; resmî meal değildir) ----
 const K=[
 {n:1,t:'Fâtiha',ar:'الفاتحة',a:`بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ|Rahman ve Rahim olan Allah'ın adıyla.
@@ -1791,9 +1776,7 @@ document.onclick=e=>{const t=e.target,c=s=>t.closest(s);let x;
 if(c('#out'))return stopA(),showAuth();
 if(c('#mb'))return document.body.classList.add('dr');
 if(c('#ov'))return document.body.classList.remove('dr');
-if(x=c('[data-m]'))return setM(x.dataset.m);
-if(c('[data-guest]')){enter('','Misafir');return toast('Misafir olarak girdin: ilerleme kaydedilmez, çıkınca sıfırlanır.')}
-if(c('[data-cont]')){const u=JSON.parse(localStorage.eaC);return enter(u.k,u.n)}
+
 if(x=c('[data-kp]'))return kplay(+x.dataset.kp,0);
 if(c('#ka'))return kplay(0,1);
 if(c('#kd')){const i=S.kr.indexOf(sr.n);i<0?S.kr.push(sr.n):S.kr.splice(i,1);sv();return $('#kd').textContent=i<0?'✓ Okudum':'Okudum olarak işaretle'}
@@ -1825,7 +1808,7 @@ document.onchange=e=>{const t=e.target;if(t.id=='rt'){S.rate=+t.value;au.playbac
 document.oninput=e=>{if(e.target.id=='q'){F.q=e.target.value;ls()}};
 H.dataset.t=S.theme;
 $('#hlg').innerHTML=lg(42);document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
-addEventListener('message',e=>{const d=e.data;if(d&&d.tema)document.documentElement.dataset.tm=d.tema;if(d&&d.akth)for(const k in d.akth)document.documentElement.style.setProperty(k,d.akth[k]);if(d&&d.akgo&&V[d.akgo])go(d.akgo,d.a)});
+addEventListener('message',e=>{if(e.source!==parent)return;const d=e.data;if(d&&d.tema)document.documentElement.dataset.tm=d.tema;if(d&&d.akth)for(const k in d.akth)document.documentElement.style.setProperty(k,d.akth[k]);if(d&&d.akgo&&V[d.akgo])go(d.akgo,d.a)});
 if(parent!==window){document.body.classList.add('emb');enter('ea_u_'+__EU__.k,__EU__.n);H.dataset.t='sakin'}else showAuth();
 
 window.__PA=0;let __idle=0;function __paSet(v){window.__PA=v?1:0;__idle=0;const b=document.getElementById('pa');if(b&&!document.getElementById('ka')){b.innerHTML=ic(v?'stop':'play')+(v?' Durdur':' Dinle');b.setAttribute('aria-pressed',v?'true':'false')}}
@@ -1925,7 +1908,7 @@ function trv(){M.innerHTML=`<div class=trx>
 <div class=sh id=dl1>Arapça</div><textarea id=ti rows=4 maxlength=3000 placeholder="Yaz ya da konuş…"></textarea>
 <div class=bar><button data-tr=ls1>${ic('vol')} Dinle</button><button data-tr=cp1>Kopyala</button><button data-tr=dir id=dirb>Yön: Arapça → Türkçe</button><button data-tr=sw>Yer değiştir</button><button data-tr=ph>Fotoğraf</button><button data-tr=cl>Temizle</button><input type=file id=phf accept="image/*" hidden></div>
 <div class=sh id=dl2>Türkçe</div><div class=cd style="cursor:default;min-height:90px;display:block;animation:none" id=to></div>
-<div class=bar><button data-tr=ls2>${ic('vol')} Dinle</button><button data-tr=cp2>Kopyala</button><button id=aub>Otomatik ses: Kapalı</button><button data-tv id=hkt>${S.trv===0?'Harekeleri aç':'Harekeleri kapat'}</button></div><div class=bar><select id=rc aria-label="Ses hızı">${[.5,.7,.85,1,1.2,1.5].map(v=>`<option value=${v} ${(S.rTr||1)==v?'selected':''}>Hız ${v}x</option>`).join('')}</select><select data-vs=vTr id=vstr><option value=f>Ses: Leyla</option><option value=m>Ses: Emre</option></select><select data-vs=vAr id=vsar><option value=a>Arapça ses: Otomatik</option><option value=f>Arapça ses: Leyla</option><option value=m>Arapça ses: Emre</option></select></div><details class=trk><summary>Ses ve çeviri anahtarları</summary><div class=bar><input id=elk type=password placeholder="ElevenLabs API anahtarı (profesyonel ses için)" style="flex:1;min-width:220px"></div><div class=bar><input id=gmk type=password autocomplete=off placeholder="Gemini API anahtarı (çeviri, harekeleme, fotoğraftan yazı)" style="flex:1;min-width:220px"></div></details><small class=mu id=tst></small></div>`;trSet()}
+<div class=bar><button data-tr=ls2>${ic('vol')} Dinle</button><button data-tr=cp2>Kopyala</button><button id=aub>Otomatik ses: Kapalı</button><button data-tv id=hkt>${S.trv===0?'Harekeleri aç':'Harekeleri kapat'}</button></div><div class=bar><select id=rc aria-label="Ses hızı">${[.5,.7,.85,1,1.2,1.5].map(v=>`<option value=${v} ${(S.rTr||1)==v?'selected':''}>Hız ${v}x</option>`).join('')}</select><select data-vs=vTr id=vstr><option value=f>Ses: Leyla</option><option value=m>Ses: Emre</option></select><select data-vs=vAr id=vsar><option value=a>Arapça ses: Otomatik</option><option value=f>Arapça ses: Leyla</option><option value=m>Arapça ses: Emre</option></select></div><details class=trk><summary>Ses ve çeviri anahtarları</summary><p class=mu style="margin:6px 0">Ortak bilgisayarda ya da akıllı tahtada anahtar girme.</p><div class=bar><input id=elk type=password placeholder="ElevenLabs API anahtarı (profesyonel ses için)" style="flex:1;min-width:220px"></div><div class=bar><input id=gmk type=password autocomplete=off placeholder="Gemini API anahtarı (çeviri, harekeleme, fotoğraftan yazı)" style="flex:1;min-width:220px"></div></details><small class=mu id=tst></small></div>`;trSet()}
 function trSet(){trAr=trE=='ar';const g=(i)=>document.getElementById(i);if(!g('ti'))return;g('dl1').textContent=DL[trE][0];g('dl2').textContent=DL[trT][0];g('ti').dir=trS=='auto'&&!g('ti').value?'auto':sag(trE)?'rtl':'ltr';g('ti').classList.toggle('ar',trE=='ar'&&!!g('ti').value);g('to').dir=sag(trT)?'rtl':'ltr';g('to').classList.toggle('ar',trT=='ar');g('to').lang=trT;const ek=g('elk');if(ek)try{ek.value=localStorage.getItem('enesler_eleven')||''}catch(e){}const gk=g('gmk');if(gk)try{gk.value=localStorage.getItem('enesler_gemini')||''}catch(e){}const vt=g('vstr'),va=g('vsar');if(vt)vt.value=S.vTr||'f';if(va)va.value=S.vAr||'a';const b=g('dirb');if(b)b.textContent='Yön: '+DL[trE][0]+' → '+DL[trT][0];const h=g('hkt');if(h)h.style.display=trE=='ar'||trT=='ar'?'':'none'}
 /* Google sozlugu: kisa yazida butun anlamlar 1. 2. 3. diye; ana ceviriye dokunmaz, basligi acar/kapar */
 const TRP={noun:'isim',verb:'fiil',adjective:'sıfat',adverb:'zarf',pronoun:'zamir',preposition:'edat',conjunction:'bağlaç',interjection:'ünlem',phrase:'söz öbeği',abbreviation:'kısaltma',particle:'ilgeç',prefix:'ön ek',suffix:'son ek',article:'tanımlık'};
@@ -2224,10 +2207,10 @@ V.rd=rd;
   var draw=function(q){q=fold(q||'').trim();$('#ksl2').innerHTML=K.filter(function(s){return !q||fold(s.t).indexOf(q)>-1||String(s.n)==q||s.ar.indexOf(q)>-1}).map(card).join('')||'<p class=mu>Sonuç yok.</p>'};
   draw('');$('#ksq').oninput=function(e){draw(e.target.value)}};
  // Besmele: Tevbe suresinde yok
-}catch(e){console.log('quran patch',e)}})();
+}catch(e){0}})();
 </script>
 <script>
-(function(){try{var last=null;function chk(){var on=!!(M&&M.querySelector('#qr'));if(on!==last){last=on;try{parent.postMessage({akks:on},'*')}catch(e){}}}
+(function(){try{var last=null;function chk(){var on=!!(M&&M.querySelector('#qr'));if(on!==last){last=on;try{parent.postMessage({akks:on},window.origin||parent.location.origin)}catch(e){}}}
  new MutationObserver(chk).observe(M,{childList:true,subtree:true});chk();setInterval(chk,1000)}catch(e){}})();
 </script>
 <style>
@@ -2289,7 +2272,7 @@ V.rd=rd;
    (S.ev=S.ev||[]).unshift({t:Date.now(),k:'kc',id:s.n,s:s.t,m:m,c:c});S.ev=S.ev.slice(0,400);sv();prog();
    toast(c>=Y?s.t+' suresi: dinleme ödevi tamamlandı (%100)':s.t+' suresi: '+c+'/'+Y+' dinleme (%'+pct(c)+')')},function(){ka.removeEventListener('ended',h)});
   return p};
-}catch(e){console.log('kr patch',e)}})();
+}catch(e){0}})();
 </script>
 <style id=tezhip>
 /* Kur'an okuma: sade, tezhipsiz; her ayet ayrı kart (Elif Ba sadeliğinde) */
@@ -2326,10 +2309,10 @@ body.kq .tt{border-top:1px dashed var(--bd);text-align:center;font-size:.93rem;c
    if(n!=1&&n!=9&&A[0]){var w=A[0].split(' ');if(w[0].replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g,'')=='بسم')A[0]=w.slice(4).join(' ')}
    try{localStorage.setItem(key,JSON.stringify(A))}catch(e){}return A})}
  V.ks=function(n){_k(n);if(!EMB[n])return;get(n).then(function(A){if(document.getElementById('tx'))put(n,A)}).catch(function(){})};
-}catch(e){console.log('waqf patch',e)}})();
+}catch(e){0}})();
 </script>
 <script>
-(function(){try{var _g=go;go=function(v,a){_g(v,a);document.body.classList.toggle('kq',v=='kr'||v=='ks')}}catch(e){console.log('tezhip',e)}})();
+(function(){try{var _g=go;go=function(v,a){_g(v,a);document.body.classList.toggle('kq',v=='kr'||v=='ks')}}catch(e){0}})();
 </script>
 <script>(function(){if(window.SFX)return;var AC=null,MEM={tap:1,game:1};
 function cfg(){try{var j=JSON.parse(localStorage.getItem('enesler_sfx')||'null');if(j&&typeof j=='object')return j}catch(e){}return MEM}
@@ -2566,14 +2549,14 @@ window.__PRO=window.__PRO||0;
 const FREE=new Set(),seen={};D.forEach(d=>{if(!seen[d.lv]){seen[d.lv]=1;FREE.add(d.id)}});
 const LK='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>';
 const locked=a=>false;window.__PRO=1;
-function open(){try{if(parent&&parent.EA_PRO_OPEN)return parent.EA_PRO_OPEN('Bu diyalog')}catch(e){}try{parent.postMessage({proOpen:1},'*')}catch(e){}}
+function open(){try{if(parent&&parent.EA_PRO_OPEN)return parent.EA_PRO_OPEN('Bu diyalog')}catch(e){}try{parent.postMessage({proOpen:1},window.origin||parent.location.origin)}catch(e){}}
 const oRd=V.rd;V.rd=function(a){if(locked(a)){const d=D.find(x=>x.id==a)||{};M.innerHTML=`<div class=prolk><div class=pli>${LK.replace(/"13"/g,'"34"')}</div><b class="lv lvt">${d.lv||''}</b><h2>${d.t||'Bu diyalog'}</h2><p class=mu>Bu diyalog Pro'ya özel. Ücretsiz planda her seviyenin ilk diyaloğu açık; geri kalan 86 diyalog Pro üyelikle açılır.</p><div class=bar style="justify-content:center"><button class=pri id=proGo>Pro plana geç</button><button data-go=lib>Kütüphaneye dön</button></div></div>`;const g=document.getElementById('proGo');if(g)g.onclick=open;return}return oRd(a)};
 const oLs=ls;ls=function(){oLs();mark()};
 function mark(){document.querySelectorAll('#ls .dc[data-a]').forEach(x=>{const l=locked(x.dataset.a),t=x.querySelector('.plk');if(l&&!t)x.insertAdjacentHTML('beforeend','<span class=plk>'+LK+' PRO</span>');if(!l&&t)t.remove()})}
 function wf(f){return function(){if(window.__PRO)return f.apply(this,arguments);const all=D.slice();D.splice(0,D.length,...all.filter(d=>FREE.has(d.id)));try{return f.apply(this,arguments)}finally{D.splice(0,D.length,...all)}}}
 qs=wf(qs);V.dl=wf(V.dl);V.qz=(o=>function(){o.apply(this,arguments);if(!window.__PRO)M.insertAdjacentHTML('afterbegin','<p class=pnote>'+LK+' Ücretsiz planda sorular yalnızca açık 6 diyalogdan gelir. <a href=# id=proGo2>Pro ile 92 diyaloğun tamamı</a></p>'),(document.getElementById('proGo2')||{}).onclick=e=>{e.preventDefault();open()}})(V.qz);
 const oDl=V.dl;V.dl=function(){oDl.apply(this,arguments);if(!window.__PRO)M.insertAdjacentHTML('afterbegin','<p class=pnote>'+LK+' Ücretsiz planda yalnızca açık 6 diyalog dinlenebilir. <a href=# id=proGo3>Pro ile hepsini aç</a></p>'),(document.getElementById('proGo3')||{}).onclick=e=>{e.preventDefault();open()}};
-addEventListener('message',e=>{const d=e.data;if(!d||typeof d!='object'||!('pro' in d))return;const nv=d.pro?1:0;if(nv===window.__PRO)return;window.__PRO=nv;mark();if(nv&&document.querySelector('.prolk'))go('lib')});
+addEventListener('message',e=>{if(e.source!==parent)return;const d=e.data;if(!d||typeof d!='object'||!('pro' in d))return;const nv=d.pro?1:0;if(nv===window.__PRO)return;window.__PRO=nv;mark();if(nv&&document.querySelector('.prolk'))go('lib')});
 }catch(e){}})();
 </script>
 <style id=eaProAkCss>.dc{position:relative}.plk{position:absolute;top:8px;right:8px;display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:999px;background:linear-gradient(90deg,#f59e0b,#ef4444);color:#fff;font:800 11px/1.4 system-ui,sans-serif;box-shadow:0 3px 10px #0005;z-index:2}.prolk{text-align:center;padding:34px 16px;border:1px solid var(--bd);border-radius:20px;background:var(--cd);margin-top:10px}.prolk .pli{display:inline-grid;place-items:center;width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;margin-bottom:10px}.prolk h2{margin:8px 0}.pnote{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:10px 12px;border-radius:12px;background:#f59e0b22;border:1px solid #f59e0b66;font-size:.9rem}.pnote a{color:inherit;font-weight:700}</style>
@@ -2731,7 +2714,7 @@ ti.addEventListener('input',upd);x.addEventListener('click',function(){setTimeou
 if(typeof trSet==='function'){var os=trSet;trSet=function(){var r=os.apply(this,arguments);try{upd()}catch(e){}return r}}
 if(typeof V!=='undefined'&&V.tr){var ov=V.tr;V.tr=function(){var r=ov.apply(this,arguments);try{pro()}catch(e){console.error(e)}return r}}
 try{pro()}catch(e){}
-var lastV=null;setInterval(function(){var x=document.querySelector('.trx[data-pro]'),on=!!x,h=0;if(x){var b=0;var at=function(e){var y=0;while(e){y+=e.offsetTop||0;e=e.offsetParent}return y};for(var c=x.firstElementChild;c;c=c.nextElementSibling){if(c.offsetHeight)b=Math.max(b,at(c)+c.offsetHeight)}h=Math.ceil(b+14)}var pv=+(String(lastV).split(':')[1]||0);if(on&&Math.abs(pv-h)<=3&&String(lastV).charAt(0)==='1')h=pv;var k=(on?1:0)+':'+h;if(k!==lastV){lastV=k;try{parent.postMessage({eaTrv:on?1:0,eaTrvH:h},'*')}catch(e){}}},150);
+var lastV=null;setInterval(function(){var x=document.querySelector('.trx[data-pro]'),on=!!x,h=0;if(x){var b=0;var at=function(e){var y=0;while(e){y+=e.offsetTop||0;e=e.offsetParent}return y};for(var c=x.firstElementChild;c;c=c.nextElementSibling){if(c.offsetHeight)b=Math.max(b,at(c)+c.offsetHeight)}h=Math.ceil(b+14)}var pv=+(String(lastV).split(':')[1]||0);if(on&&Math.abs(pv-h)<=3&&String(lastV).charAt(0)==='1')h=pv;var k=(on?1:0)+':'+h;if(k!==lastV){lastV=k;try{parent.postMessage({eaTrv:on?1:0,eaTrvH:h},window.origin||parent.location.origin)}catch(e){}}},150);
 })();
 </script>
 <style id="unvPro">html body div.unvan.unvan{background:var(--cd)!important;background-image:none!important;border:1px solid color-mix(in srgb,var(--tx) 12%,transparent)!important;box-shadow:none!important;color:var(--tx)!important}html body div.unvan.unvan:before,html body div.unvan.unvan:after{display:none!important}html body div.unvan.unvan .uv-ar{color:var(--ac2,#e8b84a)!important;text-shadow:none!important}html body div.unvan.unvan h2{color:var(--tx)!important}html body div.unvan.unvan .uv-sub{color:var(--mu)!important}</style><style id=eaSatir>
