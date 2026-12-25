@@ -1,4 +1,4 @@
-@g Reported speech | Dolaylı anlatım
+@g Reported speech: statements | Dolaylı anlatım
 d: Birinin sözünü aktarırken, aktaran fiil geçmişteyse (said, told) cümledeki zaman genellikle bir basamak geriye gider. Kişi ve zaman sözcükleri de değişir.
 t: Doğrudan|Dolaylı
 t: “I am tired.”|She said she was tired.
@@ -14,7 +14,7 @@ q: “I am busy,” he said. → He said he ___ busy.|was|is|has been|am, geçmi
 q: She asked me where ___.|I worked|did I work|do I work|Dolaylı soruda düz cümle sırası.
 q: “I will call you.” → He said he ___ me.|would call|will call|called|will – would.
 q: The teacher told us ___ quiet.|to be|be|being|Emirler to + fiil ile aktarılır.
-q: They asked ___ we had finished.|if|that|what|Evet–hayır sorusu: if.
+q: They asked ___ we had finished.|if|that|did|Evet–hayır sorusu: if.
 @g Past Perfect | Geçmişten önceki geçmiş
 d: Geçmişteki iki olaydan daha önce olanı had + üçüncü hâl ile anlatılır. Olayların sırası zaten açıksa geçmiş zaman da yeterlidir.
 t: Yapı|Örnek
@@ -42,7 +42,7 @@ q: If I ___ your number, I would have called you.|had had|have had|would have|ha
 q: They would have come if you ___ them.|had invited|invited|have invited|if bölümü: had + üçüncü hâl.
 q: If he had saved his money, he ___ rich now.|would be|would have been|will be|now var: karma koşul.
 q: What ___ if you had seen the accident?|would you have done|will you do|did you do|Üçüncü tip soru.
-@g Gerund or infinitive | -ing mi, to mu?
+@g Gerund or infinitive? | -ing mi, to mu?
 d: Bazı fiillerden sonra -ing, bazılarından sonra to + fiil gelir. Edatlardan sonra her zaman -ing kullanılır.
 t: Ardından -ing|Ardından to + fiil
 t: enjoy, avoid, finish|want, decide, hope
@@ -56,7 +56,7 @@ q: He refused ___ the document.|to sign|signing|sign|refuse + to.
 q: She left without ___ goodbye.|saying|to say|say|Edattan sonra -ing.
 q: Please remember ___ the door when you leave.|to lock|locking|lock|Yapmayı unutmamak: to.
 q: I suggest ___ earlier tomorrow.|leaving|to leave|leave to|suggest + -ing.
-@g Future Continuous ve Future Perfect | Gelecekte sürecek ve bitmiş olacak
+@g Future Continuous or Future Perfect? | Gelecekte sürecek ve bitmiş olacak
 d: Will be + -ing gelecekte bir anda sürmekte olacak işi, will have + V3 o ana kadar tamamlanmış olacak işi anlatır.
 t: Yapı|Görevi|Örnek
 t: will be + -ing|o anda sürüyor olacak|At ten I'll be flying to Baku.
@@ -65,7 +65,7 @@ e: This time tomorrow we will be sitting in the exam. | Yarın bu saatte sınavd
 e: By June she will have finished the course. | Hazirana kadar kursu bitirmiş olacak.
 e: Don't call at eight; I'll be having dinner. | Sekizde arama, akşam yemeği yiyor olacağım.
 q: At noon tomorrow I ___ to Ankara.|will be driving|will have driven yet|drive|O anda sürüyor: will be + -ing.
-q: By 2030 they ___ the new bridge.|will have completed|will be completing|complete|By + zaman: tamamlanmış olacak.
+q: By 2030 they ___ the new bridge.|will have completed|have completed|complete|By + zaman: tamamlanmış olacak.
 q: ___ using the computer at six? I need it then.|Will you be|Will you have|Do you|O anda sürecek mi?
 q: She won't have ___ by then.|arrived|arriving|arrive|Have + V3.
 q: In an hour the guests ___ here; let's hurry.|will be|will have be|are being|Yalın gelecek yeterli: will be.
@@ -82,7 +82,7 @@ e: I wish you wouldn't shout. | Keşke bağırmasan.
 q: I wish I ___ taller. I can't reach it.|were|am|had been|Bugün: wish + were.
 q: She wishes she ___ that message yesterday.|hadn't sent|didn't send|doesn't send|Geçmiş: hadn't + V3.
 q: I wish the neighbours ___ so much noise.|wouldn't make|don't make|hadn't make|Yakınma: wouldn't.
-q: If only I ___ how to drive!|knew|know|had known|Bugün: past.
+q: If only I ___ how to drive; I could take you there now.|knew|know|had known|Bugün: past.
 q: We missed the bus. I wish we ___.|had hurried|hurried|would hurry|Geçmişe pişmanlık.
 q: Hangisi bugünkü bir durumla ilgili keşkedir?|I wish I lived by the sea.|I wish I had lived by the sea.|I lived by the sea.|Wish + past: bugün.
 @g Mixed conditionals | Karışık koşullar
@@ -99,7 +99,7 @@ q: If they ___ the medicine, they would feel better today.|had taken|took yester
 q: If I ___ you, I would have told the truth.|were|had been being|am|Genel durum: were.
 q: She would be a doctor now if she ___ school.|hadn't left|didn't left|hasn't left|Neden geçmişte.
 q: If we hadn't got up so early, we ___ so sleepy now.|wouldn't be|wouldn't have been|won't be|Sonuç bugün.
-@g have something done | Bir işi yaptırmak
+@g Causative: have something done | Bir işi yaptırmak
 d: İşi kendimiz yapmayıp başkasına yaptırıyorsak have + nesne + V3 kullanırız. Konuşmada have yerine get de olur.
 t: Cümle|Kim yaptı?|Türkçesi
 t: I cut my hair.|ben|Saçımı kestim.
@@ -129,7 +129,7 @@ q: I ___ play the ney, but I stopped.|used to|am used to|get used to|Eskiden: us
 q: They aren't used to ___ spicy food.|eating|eat|ate|To burada edattır: -ing.
 q: Are you ___ to driving on the left?|used|use|using|Alışkın olmak: be used to.
 q: I can't get used to ___ so far from home.|living|live|lived|Get used to + -ing.
-@g very cold, absolutely freezing | Derecelenen ve uç sıfatlar
+@g Gradable and non-gradable adjectives | Derecelenen ve uç sıfatlar
 d: Cold, big, tired derecelenebilir; very, quite, a bit ile kullanılır. Freezing, huge, exhausted zaten uçtadır; absolutely, completely ile güçlenir. Really ikisiyle de olur.
 t: Derecelenen|Uç|Türkçesi
 t: tired|exhausted|yorgun / bitkin
@@ -145,7 +145,7 @@ q: This box is ___ enormous.|absolutely|very|a bit|Enormous uçtadır.
 q: Uç sıfat hangisidir?|ancient|old|big|Ancient: çok eski.
 q: Her new flat is quite ___.|small|tiny enormous|exhausted|Quite derecelenen sıfatla.
 q: Hangisi iki türle de kullanılır?|really|very|absolutely|Really ikisiyle de olur.
-@g It is said that … | Kişisiz aktarma
+@g Passive reporting: it is said that | Kişisiz aktarma
 d: Kaynağı söylemeden genel kanıyı aktarmak için it is said / believed / thought that ya da he is said to kalıbını kullanırız. Haber dilinde sıktır.
 t: Yapı|Örnek|Ne zaman?
 t: It is said that + cümle|It is said that he is rich.|genel

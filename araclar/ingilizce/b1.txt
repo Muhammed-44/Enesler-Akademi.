@@ -1,4 +1,4 @@
-@g Past Continuous ve Past Simple | Geçmişte süren iş ve ani olay
+@g Past Simple or Past Continuous? | Geçmişte süren iş ve ani olay
 d: Geçmişte bir anda sürmekte olan işi was / were + -ing ile, onu bölen ya da ardından gelen kısa olayı geçmiş zamanla anlatırız.
 t: Yapı|Görevi|Örnek
 t: was / were + -ing|süren iş, ortam|I was reading a book.
@@ -8,7 +8,7 @@ e: While we were waiting, it started to snow. | Biz beklerken kar yağmaya başl
 e: I was having dinner when you called. | Sen aradığında yemek yiyordum.
 e: What were you doing at eight o'clock? | Saat sekizde ne yapıyordun?
 q: I ___ to school when I met Hasan.|was walking|walked|am walking|Süren iş: was walking.
-q: While she was cooking, the phone ___.|rang|was ringing|rings|Araya giren kısa olay: geçmiş zaman.
+q: While she was cooking, the phone ___.|rang|has rung|rings|Araya giren kısa olay: geçmiş zaman.
 q: ___ you sleeping when I called?|Were|Did|Was|You ile were.
 q: He opened the door and ___ inside.|went|was going|goes|Arka arkaya olaylar: geçmiş zaman.
 q: They ___ football when it began to rain.|were playing|was playing|have played|They + were + -ing.
@@ -26,7 +26,7 @@ q: If I ___ a bird, I would fly over the sea.|were|am|will be|Hayalî durum: wer
 q: What would you do if you ___ a lot of money?|found|will find|find|İkinci tipte if bölümü geçmiş zaman.
 q: We'll be late if we ___.|don't hurry|won't hurry|didn't hurry|if bölümünde will kullanılmaz.
 q: If she lived nearby, I ___ her every day.|would visit|will visit|visited|Sonuç: would + fiil.
-@g Passive | Edilgen yapı
+@g Passive: present, past and future | Edilgen yapı
 d: İşi kimin yaptığı bilinmiyorsa ya da önemli değilse edilgen kullanılır: be fiili + üçüncü hâl. Yapanı söylemek istersek by ekleriz.
 t: Zaman|Etken|Edilgen
 t: Geniş|They grow tea in Rize.|Tea is grown in Rize.
@@ -41,7 +41,7 @@ q: The bridge ___ in 1973.|was opened|opened by|is opened|Geçmişte edilgen: wa
 q: The letters ___ yesterday.|were sent|was sent|sent|Letters çoğul: were.
 q: The Selimiye Mosque was designed ___ Mimar Sinan.|by|from|with|Yapan kişi by ile söylenir.
 q: Your phone will ___ tomorrow.|be repaired|repaired|been repaired|will + be + üçüncü hâl.
-@g Relative clauses | who, which, that, where
+@g Relative clauses: who, which, that, where | who, which, that, where
 d: Bir kişi, eşya ya da yer hakkında aynı cümlede bilgi vermek için kullanılır. Türkçedeki “-en, -an, -diği” eklerinin görevini görür.
 t: Sözcük|Kullanıldığı yer|Örnek
 t: who / that|kişi|the man who lives next door
@@ -56,7 +56,7 @@ q: This is the restaurant ___ we met.|where|which|who|Yer için where.
 q: I need a bag ___ is light and strong.|which|who|where|Eşya için which.
 q: That's the girl ___ brother plays the violin.|whose|who|which|Onun kardeşi: whose.
 q: The film ___ we watched was boring.|that|where|whose|Eşya için that kullanılabilir.
-@g Present Perfect ya da Past Simple? | Bağı sürüyor mu, bitti mi?
+@g Present Perfect or Past Simple? | Bağı sürüyor mu, bitti mi?
 d: Ne zaman olduğu söyleniyorsa Past Simple gerekir. Zaman belirsizse ya da sonuç bugünü etkiliyorsa Present Perfect kullanılır.
 t: Zaman|İpucu|Örnek
 t: Past Simple|yesterday, in 2019, ago|I lost my key yesterday.
@@ -70,7 +70,7 @@ q: When ___ to this city?|did you move|have you moved|you moved|When kesin zaman
 q: Look! Somebody ___ the window.|has broken|broke yesterday|breaks|Sonuç şu an görünüyor.
 q: He ___ three emails so far today.|has written|wrote|writes|So far today: süre bitmedi.
 q: My grandparents ___ in 1975.|got married|have got married|are marrying|Kesin tarih: Past Simple.
-@g I have been waiting | Sürmekte olan iş
+@g Present Perfect Continuous | Sürmekte olan iş
 d: Geçmişte başlayıp süren ya da yeni biten işin süresini öne çıkarmak için have / has been + -ing kullanırız.
 d: Kaç tane, ne kadar tamamlandı diye sayıyorsak yalın Present Perfect kullanılır.
 t: Yapı|Neyi öne çıkarır?|Örnek
@@ -100,7 +100,7 @@ q: ___ you use to play with dolls?|Did|Do|Were|Geçmiş sorusu: Did.
 q: People used to ___ letters.|write|writing|wrote|Used to + yalın fiil.
 q: There ___ a river here, but it is dry now.|used to be|is used to|use to being|Eski durum: used to be.
 q: Hangisi eskiden olup artık olmayan bir durumu anlatır?|He used to have long hair.|He has long hair.|He is growing his hair.|Used to: artık değil.
-@g must be, might be, can't be | Tahmin ve çıkarım
+@g Modals of deduction: must be, might be, can't be | Tahmin ve çıkarım
 d: Kanıta bakıp neredeyse emin olduğumuzda must, olası gördüğümüzde might / may / could, olanaksız bulduğumuzda can't kullanırız.
 t: Sözcük|Eminlik|Örnek
 t: must|neredeyse kesin|He must be tired.
@@ -115,7 +115,7 @@ q: I'm not sure, but this ___ be Elif's bag.|might|must|can't|Emin değil: might
 q: They have been travelling all night. They ___ be exhausted.|must|can't|needn't|Neredeyse kesin: must.
 q: That ___ be the right answer. It's impossible.|can't|must|may|Olanaksız: can't.
 q: The phone is ringing. It ___ be my mother; she said she would call.|could|can't|mustn't|Olasılık: could.
-@g isn't it? don't you? | Eklenti soruları
+@g Question tags: isn't it? don't you? | Eklenti soruları
 d: Değil mi? demek için cümlenin sonuna kısa bir soru ekleriz. Cümle olumluysa ek olumsuz, olumsuzsa ek olumlu olur.
 t: Cümle|Eklenti|Kural
 t: You are ready,|aren't you?|be yinelenir
@@ -130,7 +130,7 @@ q: They live near here, ___?|don't they|aren't they|do they|Geniş zaman: don't 
 q: He was at home last night, ___?|wasn't he|didn't he|was he|Was → wasn't he.
 q: Let's take a break, ___?|shall we|don't we|will you|Let's ile shall we.
 q: You sent the email, ___?|didn't you|don't you|haven't you|Geçmiş zaman: didn't you.
-@g so ve such | O kadar, öyle
+@g so and such | O kadar, öyle
 d: So sıfat ya da zarftan, such ise ad öbeğinden önce gelir. Sonucu that ile bağlayabiliriz.
 t: Yapı|Örnek|Türkçesi
 t: so + sıfat|so beautiful|o kadar güzel

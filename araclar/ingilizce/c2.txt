@@ -89,7 +89,7 @@ q: Hangisi akademik yazıya daha uygundur?|The expansion of trade led to prosper
 q: We must consider the ___ of the evidence.|reliability|reliable|reliably|Reliable → reliability.
 q: An ___ of the results follows.|analysis|analyse|analytical|Analyse → analysis.
 q: Çok fazla ad yapısı kullanmanın sakıncası nedir?|Metni ağır ve uzak yapar.|Cümleyi yanlış yapar.|Zamanı değiştirir.|Denge gerekir.
-@g much as, albeit, be that as it may | İnce karşıtlık
+@g Concession: much as, albeit | İnce karşıtlık
 d: Bu yapılar bir noktayı kabul edip asıl görüşe geçmeye yarar. Albeit genellikle kısa bir öbekle, much as tam cümleyle kullanılır.
 t: Yapı|Anlamı|Örnek
 t: much as|her ne kadar … -se de|Much as I admire him, I disagree.

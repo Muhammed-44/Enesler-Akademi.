@@ -75,7 +75,7 @@ q: What did you ___ yesterday?|do|did|doing|Did varsa fiil yalın.
 q: ___ is your English teacher? – Ms Kaya.|Who|What|Where|Kişi sorulur: who.
 q: How ___ do you play football? – Twice a week.|often|long|many|Sıklık: how often.
 q: Why ___ you late yesterday?|were|did|do|Late sıfattır, be fiili gerekir.
-@g some, any ve sayılabilirlik | Biraz, hiç
+@g Countable and uncountable: some, any | Biraz, hiç
 d: Sayılabilen adların çoğulu vardır (apple, apples). Water, bread, rice gibi sayılamayanların çoğulu olmaz.
 d: Olumlu cümlede some, olumsuz ve soruda any kullanırız. İkram ve ricada soru olsa da some denir.
 t: Sözcük|Nerede?|Örnek
@@ -87,11 +87,11 @@ e: Are there any tomatoes? | Hiç domates var mı?
 e: I don't have any money with me. | Yanımda hiç param yok.
 q: We need ___ milk for the soup.|some|any|a|Olumlu ve sayılamaz: some.
 q: There aren't ___ lemons in the basket.|any|some|a|Olumsuz: any.
-q: Would you like ___ cake?|some|any|an|İkram: some.
+q: Would you like ___ cake?|some|a few|an|İkram: some.
 q: Hangisi sayılamaz?|bread|apple|egg|Bread sayılmaz: some bread.
 q: Is there ___ water in the bottle?|any|a|many|Soru: any.
 q: I bought ___ new shoes yesterday.|some|a|any|Çoğul ve olumlu: some.
-@g much, many, a lot of, a few, a little | Miktar bildirme
+@g Quantifiers: much, many, a few, a little | Miktar bildirme
 d: Many sayılabilenlerle, much sayılamayanlarla kullanılır; ikisi de daha çok soru ve olumsuzda geçer. A lot of her ikisiyle olur.
 d: A few birkaç (sayılabilen), a little biraz (sayılamayan) demektir.
 t: Sözcük|Adın türü|Örnek
@@ -107,7 +107,7 @@ q: I have ___ good friends at school.|a few|a little|much|Sayılabilen çoğul: 
 q: There is ___ of snow on the mountain.|a lot|many|a few|Kalıp: a lot of.
 q: Put ___ salt in the soup.|a little|a few|many|Salt sayılamaz: a little.
 q: We haven't got ___ homework today.|much|many|a few|Homework sayılamaz: much.
-@g me, him, her, us, them | Beni, ona, onları
+@g Object pronouns: me, him, her, us, them | Beni, ona, onları
 d: Özne işi yapandır (I, he, they). Fiilden ya da edattan sonra nesne biçimi gelir (me, him, them).
 t: Özne|Nesne|Örnek
 t: I|me|She called me.
@@ -123,7 +123,7 @@ q: These flowers are for my mother. She loves ___.|them|it|they|Flowers çoğul:
 q: ___ went to the museum with us.|They|Them|Their|Özne gerekir: They.
 q: Listen to ___. She knows the way.|her|she|hers|Edattan sonra nesne: her.
 q: Our neighbours invited ___ to dinner.|us|we|our|Nesne: us.
-@g Ali's book | 's ile sahiplik
+@g Possessive 's | 's ile sahiplik
 d: Kişilerin sahip olduğu şeyi ada 's ekleyerek söyleriz. Çoğul ad zaten -s ile bitiyorsa yalnız kesme işareti gelir.
 d: Cansızlarda çoğunlukla of kullanılır: the door of the room. Whose kimin demektir.
 t: Sahip|Yapı|Örnek
@@ -139,7 +139,7 @@ q: ___ pencil is this? – It's mine.|Whose|Who|Who's|Kimin: whose.
 q: The ___ books are on the shelf.|children's|childrens'|children|Düzensiz çoğul + 's.
 q: What is the name ___ this street?|of|'s|from|Cansız: of.
 q: My ___ name is Fatma.|aunt's|aunts|aunt|Tek teyze: aunt's.
-@g at, in, on (time) | Zaman edatları
+@g Prepositions of time: at, in, on | Zaman edatları
 d: Saatlerle at, günlerle on, ay, yıl, mevsim ve günün bölümleriyle in kullanılır.
 t: Edat|Neyle?|Örnek
 t: at|saat, night, the weekend|at seven, at night
@@ -154,7 +154,7 @@ q: It is very hot here ___ summer.|in|on|at|Mevsim: in.
 q: The exam is ___ 12 March.|on|in|at|Tarih: on.
 q: I do my homework ___ the evening.|in|on|at|Günün bölümü: in.
 q: The stars are bright ___ night.|at|in|on|Kalıp: at night.
-@g always, usually, never | Sıklık zarfları
+@g Adverbs of frequency: always, usually, never | Sıklık zarfları
 d: Bir şeyi ne sıklıkla yaptığımızı anlatır. Fiilden önce, be fiilinden sonra gelir.
 t: Zarf|Sıklık|Örnek
 t: always / usually|her zaman / genellikle|I always walk to school.
@@ -169,13 +169,13 @@ q: We go to the sea every summer. We ___ go to the sea in summer.|always|never|r
 q: I don't like fish, so I ___ eat it.|never|always|usually|Sevmiyor: never.
 q: How ___ do you brush your teeth?|often|always|usually|Sıklık sorusu: how often.
 q: She ___ her grandmother on Sundays.|often visits|visits often|is often visit|Zarf fiilden önce.
-@g a, the ya da hiçbiri | Tanımlık kullanımı
+@g Articles: a, the or no article | Tanımlık kullanımı
 d: İlk kez söylenen tek şey için a / an, bilinen ya da ikinci kez söylenen şey için the kullanırız.
 d: Genelleme yaparken, öğünlerde ve çoğu ülke adında tanımlık kullanılmaz.
 t: Sözcük|Ne zaman?|Örnek
 t: a / an|ilk kez, herhangi bir|I saw a bird.
 t: the|bilinen, tek olan|The bird was red. The sun is hot.
-t: –|genel, öğün, ülke|I like tea. I live in Turkey.
+t: –|genel, öğün, ülke|I like tea. I live in Türkiye.
 e: I bought a book. The book is about space. | Bir kitap aldım. Kitap uzay hakkında.
 e: Cats like milk. | Kediler süt sever.
 e: We have breakfast at eight. | Sekizde kahvaltı yaparız.

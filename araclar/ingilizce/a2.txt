@@ -10,12 +10,12 @@ t: bad|worse than|the worst
 e: Ankara is colder than Antalya. | Ankara Antalya'dan daha soğuktur.
 e: This is the most interesting book in the library. | Bu, kütüphanedeki en ilginç kitap.
 e: My car isn't as fast as yours. | Benim arabam seninki kadar hızlı değil.
-q: Mount Ağrı is ___ mountain in Turkey.|the highest|higher|highest than|En yüksek: the highest.
+q: Mount Ağrı is ___ mountain in Türkiye.|the highest|higher|highest than|En yüksek: the highest.
 q: English is ___ than Chinese for me.|easier|easy|the easiest|than karşılaştırma ister; easy – easier.
 q: This exam was ___ than the last one.|more difficult|difficulter|most difficult|Uzun sıfatlar more alır.
 q: Today is the ___ day of my life!|best|better|goodest|good – better – the best.
 q: She isn't as ___ as her brother.|tall|taller|tallest|as … as arasında sıfat yalındır.
-@g be going to ve will | Gelecek
+@g be going to or will? | Gelecek
 d: Önceden yapılmış planlar ve görünen belirtiler için be going to kullanılır. O anda verilen kararlar, sözler ve tahminler için will kullanılır.
 t: Durum|Örnek
 t: Plan|I'm going to visit my aunt on Friday.
@@ -63,7 +63,7 @@ q: You ___ use your phone in the exam. It is forbidden.|mustn't|don't have to|sh
 q: It's free. You ___ pay.|don't have to|mustn't|must|Gerek yok: don't have to.
 q: My brother ___ wear a uniform at work.|has to|have to|must to|He ile has to.
 q: You ___ eat so much sugar.|shouldn't|don't|haven't|Olumsuz öğüt: shouldn't.
-@g Present Simple ya da Continuous? | Geniş zaman mı, şimdiki zaman mı?
+@g Present Simple or Continuous? | Geniş zaman mı, şimdiki zaman mı?
 d: Alışkanlık ve genel doğrular geniş zamanla, şu anda ya da bu aralar süren işler şimdiki zamanla anlatılır.
 d: Know, like, want, need, believe gibi durum fiilleri -ing almaz.
 t: Zaman|İpucu|Örnek
@@ -95,7 +95,7 @@ q: Look, the train has ___ left!|just|yet|still|Az önce: just.
 q: It's midnight and he is ___ working.|still|yet|already|Hâlâ sürüyor: still.
 q: She hasn't answered my message ___.|yet|already|just|Olumsuz: yet.
 q: We have ___ our tickets.|already bought|bought already yet|yet bought|Have + already + V3.
-@g for ve since | Süre ve başlangıç
+@g for and since | Süre ve başlangıç
 d: For ne kadar sürdüğünü, since ne zaman başladığını söyler. İkisi de Present Perfect ile bugüne uzanan durumları anlatır.
 t: Sözcük|Neyle?|Örnek
 t: for|süre|for two years, for a week
@@ -108,9 +108,9 @@ q: She has been ill ___ Tuesday.|since|for|from|Başlangıç noktası: since.
 q: They have been friends ___ five years.|for|since|at|Süre: for.
 q: I haven't seen my cousin ___ a long time.|for|since|in|Süre: for.
 q: My uncle has worked there ___ 2015.|since|for|in|Yıl, başlangıç: since.
-q: ___ have you studied English?|How long|How much|How far|Süre sorusu: How long.
+q: ___ have you studied English?|How long|How old|How far|Süre sorusu: How long.
 q: We ___ this dog since last summer.|have had|have|had|Bugüne uzanıyor: have had.
-@g boring mi, bored mu? | -ing ve -ed sıfatları
+@g -ed and -ing adjectives: bored, boring | -ing ve -ed sıfatları
 d: -ing biçimi şeyin nasıl olduğunu, -ed biçimi kişinin ne hissettiğini anlatır.
 t: Sıfat|Kimi anlatır?|Örnek
 t: -ing|şeyi, olayı|The film was boring.
@@ -125,7 +125,7 @@ q: This map is ___. I can't understand it.|confusing|confused|confuse|Haritayı 
 q: My sister is ___ of spiders.|frightened|frightening|frighten|Hisseden kişi: -ed.
 q: The news was ___.|surprising|surprised|surprise|Haberi anlatıyor: -ing.
 q: Are you ___ in science?|interested|interesting|interest|Kişi: interested in.
-@g I went to buy bread | Amaç bildirme
+@g Infinitive of purpose: to buy bread | Amaç bildirme
 d: Neden yaptığımızı to + fiil ile söyleriz. Bir aletin işini anlatırken for + -ing kullanılır.
 t: Yapı|Görevi|Örnek
 t: to + fiil|amaç|She called to say thank you.
@@ -140,7 +140,7 @@ q: This pen is for ___ on glass.|writing|write|to write|Aletin işi: for + -ing.
 q: She got up early ___ the sunrise.|to see|for see|saw|Amaç: to see.
 q: They went out ___ a walk.|for|to|at|For + ad.
 q: Why did he call? – ___ about the exam.|To ask|For ask|Asked|Neden sorusuna kısa yanıt: To ask.
-@g want to do, enjoy doing | Fiilden sonra to mu, -ing mi?
+@g Verb + to or -ing: want to do, enjoy doing | Fiilden sonra to mu, -ing mi?
 d: Bazı fiillerden sonra to + fiil, bazılarından sonra -ing gelir. En iyi yol birlikte öğrenmektir.
 t: Tür|Fiiller|Örnek
 t: + to|want, decide, hope, learn, need, plan|We decided to stay.
@@ -155,7 +155,7 @@ q: They decided ___ by train.|to travel|travelling|travel|Decide + to.
 q: Have you finished ___ your essay?|writing|to write|write|Finish + -ing.
 q: We are planning ___ a tree.|to plant|planting|plant|Plan + to.
 q: Do you mind ___ the window?|opening|to open|open|Mind + -ing.
-@g Who called you? Who did you call? | Özne ve nesne soruları
+@g Subject and object questions: who called you? | Özne ve nesne soruları
 d: Soru sözü cümlenin öznesiyse do / does / did kullanılmaz ve sıra değişmez. Nesneyse yardımcı fiil gerekir.
 t: Soru|Neyi sorar?|Yanıt
 t: Who helped Ali?|özneyi|Omar helped Ali.
@@ -170,7 +170,7 @@ q: Who ___ in that house?|lives|does live|do live|Özne sorusu: lives.
 q: Who ___ at the party?|did you meet|you met|met you did|Nesne: kimle tanıştın?
 q: What ___ to your arm?|happened|did happen|does happened|What özne: happened.
 q: Hangisi “Seni kim aradı?” demektir?|Who called you?|Who did you call?|Who you called?|Arayan özne: did kullanılmaz.
-@g too ve enough | Fazla ve yeterli
+@g too and enough | Fazla ve yeterli
 d: Too gereğinden fazla, enough yeterince demektir. Too sıfattan önce, enough sıfattan sonra ama addan önce gelir.
 t: Yapı|Anlamı|Örnek
 t: too + sıfat|gereğinden fazla|It's too cold.

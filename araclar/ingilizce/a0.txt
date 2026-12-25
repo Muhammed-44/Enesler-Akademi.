@@ -1,4 +1,4 @@
-@g am / is / are | Olmak fiili
+@g Verb to be: am, is, are | Olmak fiili
 d: “Ben öğrenciyim, o doktor, onlar evde” gibi cümlelerde am, is, are kullanılır. Türkçedeki “-im, -dir” ekinin yerini tutar ve İngilizcede atlanmaz.
 t: Kişi|Fiil|Kısa hâli
 t: I|am|I'm
@@ -8,12 +8,12 @@ d: Olumsuz yapmak için arkasına not gelir: is not (isn't), are not (aren't). S
 e: I am a student. | Ben öğrenciyim.
 e: She is not at home. | O evde değil.
 e: Are they your friends? | Onlar senin arkadaşların mı?
-q: I ___ from Turkey.|am|is|are|“I” ile her zaman am kullanılır.
+q: I ___ from Türkiye.|am|is|are|“I” ile her zaman am kullanılır.
 q: My mother ___ a teacher.|is|am|are|My mother = she, bu yüzden is.
 q: Ali and Veli ___ brothers.|are|is|am|İki kişi var: they are.
 q: ___ you ready?|Are|Is|Am|Soruda are başa geçer.
 q: The book ___ on the table. It is on the chair.|isn't|aren't|am not|The book = it, olumsuzu isn't.
-@g a / an ve çoğul | Bir tane, birden çok
+@g a / an and plural nouns | Bir tane, birden çok
 d: Tek ve sayılabilen bir şeyden ilk kez söz ederken a ya da an kullanılır. Kelime ünlü sesle başlıyorsa an gelir.
 d: Birden çok şey için kelimenin sonuna -s eklenir. Bazı kelimeler kuralsızdır.
 t: Tekil|Çoğul|Not
@@ -29,7 +29,7 @@ q: There are three ___ in the bag.|books|book|a book|Üç tane olduğu için ço
 q: I have ___ dog.|a|an|two|Dog ünsüz sesle başlar.
 q: Two ___ are in the room.|children|childs|child|Child kelimesinin çoğulu children'dır.
 q: She has five ___.|boxes|boxs|box|-x ile biten kelime -es alır.
-@g this, that, these, those | Bu, şu, bunlar, şunlar
+@g Demonstratives: this, that, these, those | Bu, şu, bunlar, şunlar
 d: Yakındaki şeyler için this ve these, uzaktakiler için that ve those kullanılır.
 t: |Tek|Çok
 t: Yakın|this|these
@@ -42,7 +42,7 @@ q: ___ are my shoes. (yakın, çok)|These|This|That|Yakındaki çok şey: these.
 q: Look at ___ star! (uzak, tek)|that|those|these|Uzaktaki tek şey: that.
 q: ___ houses are old. (uzak, çok)|Those|That|This|Uzaktaki çok şey: those.
 q: Are ___ your books?|these|this|that|Books çoğuldur, are ile these gelir.
-@g my, your, his, her | İyelik sözcükleri
+@g Possessive adjectives: my, your, his, her | İyelik sözcükleri
 d: Bir şeyin kime ait olduğunu söylemek için bu sözcükler ismin önüne gelir. İsim çoğul olsa da sözcük değişmez.
 t: Kişi|İyelik|Türkçesi
 t: I|my|benim
@@ -90,7 +90,7 @@ q: ___ there a mosque in your street?|Is|Are|Has|Tek yer: Is there.
 q: There ___ any chairs in the room.|aren't|isn't|haven't|Çoğul ve olumsuz: aren't.
 q: Are there any eggs? – No, there ___.|aren't|isn't|don't|Kısa yanıt: there aren't.
 q: There ___ some milk in the fridge.|is|are|have|Milk sayılamaz, tekil sayılır.
-@g in, on, under, next to | Yer bildirme
+@g Prepositions of place: in, on, under, next to | Yer bildirme
 d: Bir şeyin nerede olduğunu bu küçük sözcüklerle anlatırız. Türkçede ek alırız, İngilizcede sözcük öne gelir.
 t: Sözcük|Anlamı|Örnek
 t: in|içinde|in the box
@@ -107,7 +107,7 @@ q: The ball is ___ the table, on the floor.|under|on|in|Yerde ve masanın altın
 q: The bakery is next ___ the bank.|to|of|at|Kalıp: next to.
 q: There is a garden in front ___ the house.|of|to|from|Kalıp: in front of.
 q: I can't see the boy. He is ___ the tree.|behind|on|in front of|Göremiyoruz, demek ki arkasında.
-@g Open your book! | Emir ve rica
+@g Imperatives: Open your book! | Emir ve rica
 d: Birinden bir şey yapmasını isterken fiilin yalın hâliyle başlarız; özne söylenmez.
 d: Yapma demek için don't kullanılır. Please eklersek cümle kibar olur. Let's birlikte yapmayı önerir.
 t: Yapı|Görevi|Örnek

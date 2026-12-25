@@ -1,0 +1,2248 @@
+# Grammar bölümü. %anahtar|İngilizce ad|Türkçe ad|simge başlığı açar; @SEVİYE Konu | alt ad konuyu başlık içindeki sırasıyla verir.
+# Konu seviye dosyasında (a0.txt …) varsa buradaki satırlar ona eklenir; d: ya da t: yazılmışsa anlatım tümüyle buradakiyle değişir. Yoksa yeni konudur.
+# d: açıklama  t: tablo  k: kullanım|örnek|Türkçe  z: zaman sözleri  e: örnek|Türkçe  h: yanlış|doğru|neden  n: not  c: zaman çizgisi  q: soru|doğru|yanlış|yanlış|açıklama
+%zaman|Tenses|Zamanlar|clock
+@A0 Verb to be: am, is, are
+h: He a teacher. | He is a teacher. | İngilizcede “olmak” fiili atlanmaz.
+h: I amn't tired. | I'm not tired. | am not kısalınca I'm not olur.
+@A1 Present Simple
+c: ps
+d: Her zaman ya da düzenli yapılan işleri, genel gerçekleri ve tarifeleri anlatır. he, she, it ile olumlu cümlede fiil -s alır; olumsuz ve soruda -s, do yerine gelen does üzerine geçer.
+t: Kişi|Olumlu|Olumsuz|Soru
+t: I / you / we / they|I work|I don't work|Do you work?
+t: he / she / it|She works|She doesn't work|Does she work?
+k: Alışkanlık | We walk to school every day. | Her gün okula yürürüz.
+k: Genel gerçek | The sun rises in the east. | Güneş doğudan doğar.
+k: Tarife, program | The first lesson starts at half past eight. | İlk ders sekiz buçukta başlar.
+k: Duygu ve düşünce | I think you are right. | Bence haklısın.
+z: every day; usually; often; on Mondays; twice a week; never
+n: Yazım: go – goes, watch – watches, study – studies, have – has.
+e: We live in a small town. | Küçük bir kasabada yaşıyoruz.
+e: He goes to school by bus. | Okula otobüsle gider.
+e: Do you like tea? | Çay sever misin?
+h: She don't like milk. | She doesn't like milk. | he, she, it ile doesn't gelir.
+h: Does he plays football? | Does he play football? | does gelince fiil yalın kalır.
+q: Water ___ at 100 degrees.|boils|boil|is boiling|Genel gerçek; tekil özne -s alır.
+q: My brother ___ up early on Sundays.|doesn't get|don't get|isn't get|brother = he: doesn't.
+q: ___ your parents live here?|Do|Does|Are|parents = they: Do.
+@A1 Present Continuous
+c: pc
+d: Şu anda ya da bu aralar sürmekte olan işleri anlatır. am, is, are + fiil-ing ile kurulur.
+t: Olumlu|Olumsuz|Soru
+t: I am reading|I'm not reading|Am I reading?
+t: She is reading|She isn't reading|Is she reading?
+t: They are reading|They aren't reading|Are they reading?
+k: Tam şu an | Be quiet! The baby is sleeping. | Sessiz ol! Bebek uyuyor.
+k: Bu aralar | I'm reading a book about the stars. | Bu aralar yıldızlar hakkında bir kitap okuyorum.
+k: Değişen durum | The days are getting longer. | Günler uzuyor.
+k: Kesinleşmiş plan | We are meeting at six. | Altıda buluşuyoruz.
+z: now; at the moment; today; this week; Look!; Listen!
+n: Yazım: write – writing, run – running, lie – lying.
+e: What are you doing? | Ne yapıyorsun?
+e: She is helping her father in the garden. | Bahçede babasına yardım ediyor.
+e: We usually walk, but today we are taking the bus. | Genelde yürürüz ama bugün otobüse biniyoruz.
+h: She reading now. | She is reading now. | am, is, are atlanmaz.
+h: I am wanting a glass of water. | I want a glass of water. | want gibi durum fiilleri -ing almaz.
+q: Look! The children ___ in the snow.|are playing|is playing|plays|children çoğul; iş şu an sürüyor.
+q: I can't talk now. I ___ dinner.|am having|have|having|Şu anda süren iş.
+@A2 Present Simple or Continuous?
+h: I am going to school by bus every day. | I go to school by bus every day. | every day alışkanlık bildirir.
+@B1 Stative verbs | -ing almayan fiiller
+d: know, want, belong gibi fiiller eylem değil durum bildirir ve sürekli zamanlarda kullanılmaz.
+t: Grup|Fiiller
+t: Düşünce|know, believe, understand, remember
+t: Duygu|like, love, hate, want, need
+t: Sahiplik|have, own, belong
+t: Duyu|see, hear, smell, taste
+d: Bazıları iki anlam taşır; eylem anlamında -ing alabilir:
+t: Fiil|Durum|Eylem
+t: think|I think it's true. (inanmak)|I'm thinking about it. (düşünmek)
+t: have|I have a bike. (sahip olmak)|I'm having lunch. (yemek)
+t: see|I see your point. (anlamak)|I'm seeing the doctor. (görüşmek)
+e: This bag belongs to my sister. | Bu çanta kız kardeşime ait.
+e: The soup smells wonderful. | Çorba harika kokuyor.
+e: I'm thinking of joining the chess club. | Satranç kulübüne katılmayı düşünüyorum.
+h: I'm not understanding this question. | I don't understand this question. | understand durum fiilidir.
+h: She is having two brothers. | She has two brothers. | Sahiplik anlamında -ing almaz.
+q: I ___ what you mean now.|understand|am understanding|understanding|Durum fiili yalın kalır.
+q: We can't talk; we ___ dinner.|are having|have|having|Burada have “yemek” anlamında, eylemdir.
+q: This coat ___ to my cousin.|belongs|is belonging|belong|belong durum fiilidir.
+q: Why ___ the soup? Is something wrong with it?|are you tasting|you taste|do you tasting|Tadına bakmak eylemdir.
+q: He ___ of changing schools.|is thinking|thinks to|thinking|Plan kurmak: is thinking of.
+q: I ___ your sister. She looks just like you!|remember|am remembering|remembering|remember durum fiilidir.
+@A1 was and were | “be” fiilinin geçmişi
+d: am ve is geçmişte was, are ise were olur. Soru ve olumsuzda did kullanılmaz; was ve were başa geçer ya da not alır.
+t: Kişi|Olumlu|Olumsuz|Soru
+t: I / he / she / it|She was ill|She wasn't ill|Was she ill?
+t: you / we / they|They were late|They weren't late|Were they late?
+z: yesterday; last night; two days ago; in 2015
+e: I was at home last night. | Dün gece evdeydim.
+e: The questions were not difficult. | Sorular zor değildi.
+e: Where were you this morning? | Bu sabah neredeydin?
+e: There was a long queue at the bakery. | Fırında uzun bir kuyruk vardı.
+h: We was tired. | We were tired. | we, you, they ile were gelir.
+h: Did you was at school? | Were you at school? | be fiilinin yanında did kullanılmaz.
+q: The weather ___ cold yesterday.|was|were|did|weather tekil: was.
+q: ___ your friends at the match?|Were|Was|Did|friends çoğul: Were.
+q: I ___ hungry, so I didn't eat.|wasn't|weren't|didn't|I ile wasn't gelir.
+q: Where ___ your phone?|was|were|did|phone tekil: was.
+q: There ___ twenty people in the room.|were|was|had|people çoğul: were.
+q: My grandparents ___ teachers.|were|was|did|Çoğul özne: were.
+@A1 Past Simple
+c: as
+d: Geçmişte başlayıp biten işleri anlatır. Düzenli fiiller -ed alır, düzensizlerin ikinci hâli öğrenilir. Olumsuz ve soruda did gelir, fiil yalın kalır.
+t: Tür|Olumlu|Olumsuz|Soru
+t: düzenli|She worked|She didn't work|Did she work?
+t: düzensiz|She went|She didn't go|Did she go?
+k: Biten iş | I visited my grandmother yesterday. | Dün büyükannemi ziyaret ettim.
+k: Art arda olaylar | He opened the door, looked around and smiled. | Kapıyı açtı, etrafa baktı ve gülümsedi.
+k: Geçmişteki alışkanlık | We played outside every day. | Her gün dışarıda oynardık.
+z: yesterday; last week; two years ago; in 2020; when I was five
+n: Yazım: live – lived, stop – stopped, study – studied. Düzensizler: go – went, have – had, see – saw.
+e: We didn't watch TV. | Televizyon izlemedik.
+e: Did you see the moon? | Ayı gördün mü?
+h: I didn't went to school. | I didn't go to school. | did'den sonra fiil yalın.
+h: Did you saw him? | Did you see him? | did geçmişi zaten bildirir.
+q: We ___ the match last night.|didn't watch|didn't watched|don't watched|didn't + yalın fiil.
+q: My uncle ___ this house in 2010.|bought|buyed|buys|buy düzensizdir: bought.
+q: What time ___ home?|did you get|you got|did you got|did + özne + yalın fiil.
+@A2 Past Continuous | Geçmişte sürmekte olan iş
+c: ac
+d: Geçmişte belli bir anda sürmekte olan işi anlatır. was ya da were + fiil-ing ile kurulur.
+t: Kişi|Olumlu|Olumsuz|Soru
+t: I / he / she / it|He was sleeping|He wasn't sleeping|Was he sleeping?
+t: you / we / they|We were waiting|We weren't waiting|Were you waiting?
+k: Belli bir an | At nine o'clock I was doing my homework. | Saat dokuzda ödevimi yapıyordum.
+k: Ortam anlatma | The sun was shining and birds were singing. | Güneş parlıyor, kuşlar ötüyordu.
+k: Bölünen iş | She was cooking when the lights went out. | Işıklar söndüğünde yemek yapıyordu.
+z: at eight o'clock last night; while; when; all morning; this time yesterday
+e: They were not listening to the teacher. | Öğretmeni dinlemiyorlardı.
+h: I was wait for you. | I was waiting for you. | was ve were sonrası -ing gelir.
+h: I was knowing the answer. | I knew the answer. | know gibi durum fiilleri -ing almaz.
+q: At ten last night we ___ a documentary.|were watching|was watching|are watching|we ile were + -ing.
+q: What ___ when I rang the bell?|were you doing|did you doing|you were doing|Soruda were başa geçer.
+q: It ___ hard, so we stayed inside.|was raining|were raining|was rain|it ile was + -ing.
+q: She ___ when the phone rang.|was sleeping|is sleeping|sleeping|Telefon çaldığında iş sürüyordu.
+q: They ___ to me while I was explaining.|weren't listening|wasn't listening|didn't listening|they ile weren't + -ing.
+q: This time yesterday I ___ to Konya.|was travelling|travel|am travelling|this time yesterday: o anda sürüyordu.
+@B1 Past Simple or Past Continuous?
+h: When I was arriving, they cooked. | When I arrived, they were cooking. | Kısa olay Past Simple, süren iş Past Continuous.
+@B1 used to
+h: I am used to play football as a child. | I used to play football as a child. | be used to “alışkın olmak” demektir.
+@B2 Past habits: used to, would | Eski alışkanlıkları anlatma
+d: Artık sürmeyen alışkanlıklar used to ya da would ile anlatılır. would yalnız tekrarlanan eylemler içindir; geçmişteki durumlarda (live, have, be) yalnız used to kullanılır.
+t: Yapı|Eylem|Durum
+t: used to|We used to fish here.|There used to be a mill here.
+t: would|We would fish here every summer.|kullanılmaz
+t: Past Simple|We fished here every summer.|There was a mill here.
+e: My grandfather would tell us the same story every winter. | Dedem her kış bize aynı öyküyü anlatırdı.
+e: Before the dam was built, this valley used to flood. | Baraj yapılmadan önce bu vadiyi sel basardı.
+e: She was always losing her keys in those days. | O günlerde durmadan anahtarlarını kaybederdi.
+n: was always + -ing, şikâyet ya da sevecen bir sitem taşır.
+h: We would have a dog when I was small. | We used to have a dog when I was small. | Sahiplik durumdur: used to.
+h: I used to went there. | I used to go there. | used to + yalın fiil.
+q: As children, we ___ for hours by the river.|would sit|would sat|used sit|Tekrarlanan eylem: would + yalın fiil.
+q: There ___ a market in this square, but it closed years ago.|used to be|would be|used to being|Durum bildirir: used to.
+q: He ___ always complaining about the noise.|was|would|used|was always + -ing: sitem.
+q: On winter evenings my aunt ___ chestnuts on the stove.|would roast|would roasted|use to roast|would + yalın fiil.
+q: I ___ really shy, but teaching changed me.|used to be|would be|was used to be|Durum bildirir: used to.
+q: Did people ___ letters more often in those days?|use to write|used to write|would write|did gelince used, use olur.
+@A2 Present Perfect
+c: pp
+d: Geçmişle bugünü bağlar: ne zaman olduğu söylenmez, sonuç ya da deneyim önemlidir. have ya da has + üçüncü hâl (V3) ile kurulur.
+t: Kişi|Olumlu|Olumsuz|Soru
+t: I / you / we / they|I have finished|I haven't finished|Have you finished?
+t: he / she / it|She has left|She hasn't left|Has she left?
+k: Deneyim | I have never been to London. | Londra'ya hiç gitmedim.
+k: Sonucu süren iş | I've lost my key, so I can't get in. | Anahtarımı kaybettim, bu yüzden giremiyorum.
+k: Süregelen durum | We have lived here for ten years. | On yıldır burada yaşıyoruz.
+k: Az önce olan | He has just left. | Az önce çıktı.
+z: ever; never; just; already; yet; for; since; so far; recently
+n: been to: gidip döndü. gone to: gitti, hâlâ orada.
+e: Has he finished his project yet? | Projesini bitirdi mi?
+e: She has read this book twice. | Bu kitabı iki kez okudu.
+h: I have seen him yesterday. | I saw him yesterday. | Belli bir zaman varsa Past Simple gerekir.
+h: She has went home. | She has gone home. | has sonrası V3: gone.
+q: She ___ her homework, so she can play.|has finished|have finished|has finish|she ile has + V3.
+q: Where is Ali? He ___ to the library.|has gone|has been|have gone|Hâlâ orada: gone.
+@A2 just, already, yet, still
+h: I haven't finished already. | I haven't finished yet. | Olumsuzda yet kullanılır.
+@A2 for and since
+h: I have lived here since three years. | I have lived here for three years. | Süre için for, başlangıç için since.
+@B1 Present Perfect or Past Simple?
+h: I have visited Bursa in 2022. | I visited Bursa in 2022. | Kesin tarih varsa Past Simple.
+@B1 Present Perfect Continuous
+c: ppc
+d: Geçmişte başlayıp şimdi süren ya da yeni biten işin süresini öne çıkarır. have / has been + fiil-ing ile kurulur.
+t: Kişi|Olumlu|Olumsuz|Soru
+t: I / you / we / they|I have been waiting|I haven't been waiting|Have you been waiting?
+t: he / she / it|It has been raining|It hasn't been raining|Has it been raining?
+k: Süren iş | She has been learning Arabic for a year. | Bir yıldır Arapça öğreniyor.
+k: Yeni biten, izi kalan | Your eyes are red. Have you been crying? | Gözlerin kızarmış. Ağlıyor muydun?
+k: Tekrarlanan iş | I've been calling you all morning. | Bütün sabah seni arıyorum.
+z: for two hours; since morning; all day; lately; how long
+e: It has been raining since morning. | Sabahtan beri yağmur yağıyor.
+e: How long have you been waiting here? | Ne zamandır burada bekliyorsun?
+h: I am waiting for an hour. | I have been waiting for an hour. | Süre veriliyorsa Present Continuous yetmez.
+h: I have been knowing her for years. | I have known her for years. | know durum fiilidir, -ing almaz.
+@B2 Present Perfect Simple or Continuous? | Sonuç mu, süre mi?
+d: Yalın biçim sonucu ve sayıyı, sürekli biçim işin kendisini ve süresini öne çıkarır. Durum fiilleriyle (know, believe, own) yalnız yalın biçim kullanılır.
+t: Ne vurgulanıyor?|Yapı|Örnek
+t: sonuç, sayı|have + V3|I've written three chapters.
+t: süre, süreç|have been + -ing|I've been writing since noon.
+t: iş tamam|have + V3|Somebody has eaten the cake. It's all gone.
+t: iş yarım olabilir|have been + -ing|Somebody has been eating the cake. A piece is missing.
+e: She has been practising all week, and it shows. | Bütün hafta çalışmış ve belli oluyor.
+e: They have repaired four of the seven bridges. | Yedi köprüden dördünü onardılar.
+e: How long have you been collecting stamps? | Ne zamandır pul biriktiriyorsun?
+h: I've been reading forty pages. | I've read forty pages. | Sayı varsa yalın biçim.
+h: How long have you been having this car? | How long have you had this car? | Sahiplik bildiren have -ing almaz.
+q: She's out of breath because she ___.|has been running|had run|runs|İzi kalan süreç: has been + -ing.
+q: We ___ six interviews so far.|have conducted|have been conducting|are conducting|Sayı ve sonuç: yalın biçim.
+q: How long ___ each other?|have you known|have you been knowing|do you know|know durum fiilidir.
+q: Look at your hands! ___ in the garden?|Have you been working|Had you worked|Do you work|İzi görünen süreç.
+q: The committee ___ this issue for months without reaching a decision.|has been discussing|is discussing|discusses|for months: sonuçlanmadan süren iş.
+q: I ___ the report; it's on your desk.|have finished|have been finishing|finish|Sonuç: iş tamam.
+@B2 Past Perfect
+c: ap
+d: Geçmişteki iki olaydan önce olanı anlatır: had + üçüncü hâl (V3). Sıra before ya da after ile zaten açıksa Past Simple da yeterlidir.
+t: Biçim|Örnek|Türkçesi
+t: Olumlu|The train had left.|Tren kalkmıştı.
+t: Olumsuz|I hadn't seen snow before.|Daha önce kar görmemiştim.
+t: Soru|Had you met before that day?|O günden önce tanışmış mıydınız?
+k: Daha önce olan | By the time the police came, the thief had escaped. | Polis geldiğinde hırsız kaçmıştı.
+k: Neden bildirme | She was nervous because she had never flown before. | Gergindi, çünkü daha önce hiç uçağa binmemişti.
+k: Gerçekleşmeyen umut | We had hoped to finish by Friday. | Cumaya kadar bitirmeyi ummuştuk.
+z: by the time; already; before; after; until then; no sooner … than
+e: The streets were white; it had snowed overnight. | Sokaklar bembeyazdı; gece kar yağmıştı.
+h: When I arrived, the film has started. | When I arrived, the film had started. | Geçmiş anlatımda has değil had.
+h: I had breakfast, then I had gone out. | I had breakfast, then I went out. | Sırayla anlatılan olaylarda Past Simple.
+@B2 Past Perfect Continuous | Geçmişte bir ana dek süren iş
+c: apc
+d: Geçmişteki bir ana kadar sürmüş işi ve süresini anlatır; çoğu kez o andaki bir durumun nedenini açıklar. had been + fiil-ing ile kurulur, bütün kişilerde aynıdır.
+t: Biçim|Örnek|Türkçesi
+t: Olumlu|She had been waiting for an hour.|Bir saattir bekliyordu.
+t: Olumsuz|He hadn't been feeling well.|Bir süredir kendini iyi hissetmiyordu.
+t: Soru|Had they been arguing?|Tartışmışlar mıydı?
+k: Süre | They had been driving for six hours before they stopped. | Durduklarında altı saattir yoldaydılar.
+k: Neden | The ground was wet because it had been raining. | Yer ıslaktı, çünkü yağmur yağmıştı.
+k: Bölünen süreç | I had been saving for a bike when my uncle gave me his. | Amcam bana kendi bisikletini verdiğinde bisiklet için para biriktiriyordum.
+z: for hours; since dawn; all night; before; until; how long
+e: The roads were wet because it had been raining all night. | Bütün gece yağmur yağdığı için yollar ıslaktı.
+e: How long had you been waiting when the bus came? | Otobüs geldiğinde ne kadardır bekliyordun?
+e: She was tired; she had been marking papers since noon. | Yorgundu; öğleden beri sınav kâğıdı okuyordu.
+h: He was tired because he has been working. | He was tired because he had been working. | Ana fiil geçmişte: had been.
+h: She had been owning the shop for years. | She had owned the shop for years. | own durum fiilidir.
+q: His clothes were dirty because he ___ the car.|had been repairing|has been repairing|repairs|Geçmişteki durumun nedeni.
+q: We ___ for twenty minutes before we realised we were on the wrong road.|had been walking|have been walking|are walking|Geçmişteki bir ana dek süren iş.
+q: How long ___ when the doctor finally arrived?|had she been waiting|has she been waiting|she had been waiting|Soruda had başa geçer.
+q: The negotiators ___ all night and looked exhausted.|had been talking|have been talking|are talking|looked geçmiş: had been + -ing.
+q: I ___ the director for years before we worked together.|had known|had been knowing|have known|know durum fiilidir: had known.
+q: Scientists ___ the volcano for decades when it finally erupted.|had been monitoring|have been monitoring|are monitoring|Patlamaya dek süren iş.
+@B2 Narrative tenses | Öykü anlatırken zamanlar
+d: Bir olayı anlatırken dört zaman birlikte çalışır: Past Simple olayları ilerletir, Past Continuous ortamı çizer, Past Perfect biçimleri daha önce olanı ekler.
+t: Zaman|Görevi|Örnek
+t: Past Simple|sıradaki olay|He locked the shop and walked home.
+t: Past Continuous|arka plan|Snow was falling quietly.
+t: Past Perfect|daha öncesi|He had forgotten his gloves.
+t: Past Perfect Continuous|öncesinde süren iş|He had been working since dawn.
+e: The bus had already left, so we decided to walk. | Otobüs çoktan kalkmıştı, biz de yürümeye karar verdik.
+e: While she was unpacking, she found a letter she had never opened. | Eşyalarını çıkarırken hiç açmadığı bir mektup buldu.
+e: It was getting dark when we finally reached the village. | Köye nihayet vardığımızda hava kararıyordu.
+h: He was opening the box and found a map. | He opened the box and found a map. | Art arda iki olay: Past Simple.
+h: I couldn't pay because I was forgetting my wallet. | I couldn't pay because I had forgotten my wallet. | Daha önce olmuş: Past Perfect.
+q: We were crossing the bridge when we ___ a strange noise.|heard|were hearing|had heard|Kısa, ani olay.
+q: She couldn't pay because she ___ her purse at home.|had left|was leaving|leaves|Ödemeden önce olmuş.
+q: The wind ___ and the old shutters were banging when he woke up.|was howling|had howled|howls|Arka plan: Past Continuous.
+q: He picked up the letter, read it twice and ___ it into the fire.|threw|was throwing|had thrown|Art arda gelen olay.
+q: By the time the rescue team arrived, the villagers ___ most of the road.|had cleared|have cleared|clear|By the time + geçmiş: Past Perfect.
+q: I recognised her at once, although we ___ for ten years.|hadn't met|didn't meet|weren't meeting|Tanıma anından önceki süre.
+@A2 Future Simple: will | Gelecek zaman
+c: fs
+d: will + yalın fiil ile kurulur; bütün kişilerde aynıdır. Olumsuzu won't.
+t: Olumlu|Olumsuz|Soru
+t: She will come|She won't come|Will she come?
+k: Anlık karar | The bell is ringing. I'll open the door. | Zil çalıyor. Kapıyı ben açarım.
+k: Tahmin | I think it will snow tonight. | Bence bu gece kar yağacak.
+k: Söz | I won't tell anyone. | Kimseye söylemem.
+k: Rica | Will you help me with this box? | Şu kutu için bana yardım eder misin?
+z: tomorrow; next week; soon; I think; probably; one day
+e: You will feel better tomorrow. | Yarın kendini daha iyi hissedeceksin.
+h: She will comes tomorrow. | She will come tomorrow. | will'den sonra fiil yalın.
+h: I will to help you. | I will help you. | will'den sonra to gelmez.
+q: Don't worry, I ___ your secret.|won't tell|don't tell|won't to tell|Söz: won't + yalın fiil.
+q: This bag is heavy. — I ___ it for you.|will carry|carry|am carrying|O anda verilen karar.
+q: ___ at the wedding tomorrow?|Will you be|Will be you|Do you will be|Will + özne + fiil.
+q: I'm sure they ___ the match.|will win|will to win|will wins|will + yalın fiil.
+q: I think people ___ on Mars one day.|will live|lives|living|Tahmin: will.
+q: My brother ___ probably be late.|will|is|does|Gelecek tahmini: will.
+@A2 be going to or will?
+h: Look at the sky! It will rain. | Look at the sky! It's going to rain. | Belirti görünüyorsa be going to.
+@B1 Present tenses for the future | Geniş ve şimdiki zamanla gelecek
+d: Ayarlanmış kişisel planlarda Present Continuous, tarife ve programlarda Present Simple gelecek anlamı taşır.
+t: Yapı|Ne zaman?|Örnek
+t: Present Continuous|ayarlanmış plan|I'm seeing the dentist at three.
+t: Present Simple|tarife, program|The train leaves at 7.40.
+t: be going to|niyet, belirti|I'm going to learn Arabic.
+t: will|anlık karar, tahmin|I'll call you back.
+e: We are flying to Sarajevo on Friday. | Cuma günü Saraybosna'ya uçuyoruz.
+e: The course begins on the first of March. | Kurs bir martta başlıyor.
+e: What are you doing this weekend? | Bu hafta sonu ne yapıyorsun?
+h: Hurry! The train is leave at nine. | Hurry! The train leaves at nine. | Tarife: Present Simple.
+h: I meet my cousin tonight. | I'm meeting my cousin tonight. | Kişisel randevu: Present Continuous.
+q: I can't come on Tuesday. I ___ my aunt at the airport.|'m meeting|meet|will meeting|Ayarlanmış plan.
+q: Hurry up! The ferry ___ at nine.|leaves|is leave|leaving|Tarife: Present Simple.
+q: ___ anything tonight?|Are you doing|Do you do|Will you doing|Kişisel plan sorusu.
+q: According to the timetable, the exam ___ at ten.|finishes|is finish|finishing|Program bilgisi.
+q: We ___ married in June. The hall is booked.|are getting|get|getting|Ayarlanmış plan.
+q: My flight ___ in Baku at 5.15.|lands|is land|landing|Uçuş tarifesi.
+@B1 Time clauses: when, until, as soon as | Zaman bağlaçları
+d: Gelecekten söz ederken when, as soon as, until, before, after bağlaçlarından sonra will değil geniş zaman kullanılır. will ana cümlede kalır.
+t: Bağlaç|Anlamı|Örnek
+t: when|-ince, -dığında|I'll call you when I get home.
+t: as soon as|-er -mez|As soon as it stops, we'll go out.
+t: until|-ene kadar|Wait here until I come back.
+t: while|-iken|Don't speak while she is reading.
+e: We will start the meeting as soon as everyone arrives. | Herkes gelir gelmez toplantıya başlayacağız.
+e: Please don't touch anything until the paint dries. | Boya kuruyana kadar lütfen hiçbir şeye dokunma.
+e: Check your answers before you hand in the paper. | Kâğıdı vermeden önce yanıtlarını denetle.
+h: I'll tell you when I will know. | I'll tell you when I know. | when'den sonra will gelmez.
+h: Wait until the bus will stop. | Wait until the bus stops. | until'den sonra geniş zaman.
+q: I'll send you a photo as soon as we ___.|arrive|will arrive|arrived|as soon as + geniş zaman.
+q: She won't leave until the doctor ___.|comes|will come|coming|until + geniş zaman.
+q: What will you do after you ___ school?|finish|will finish|finishing|after + geniş zaman.
+q: ___ I was crossing the street, I saw an old friend.|While|Until|As soon|Süren iş: while.
+q: Turn off the lights ___ you go out.|before|until|during|Çıkmadan önce.
+q: When the rain ___, we'll play outside.|stops|will stop|stopped|when + geniş zaman.
+@B2 Future Continuous | Gelecekte sürüyor olacak iş
+c: fc
+d: Gelecekte belli bir anda sürmekte olacak işi anlatır. Nazikçe plan sormak ve olağan akışı bildirmek için de kullanılır. will be + fiil-ing ile kurulur.
+t: Biçim|Örnek|Türkçesi
+t: Olumlu|We will be landing at noon.|Öğlen iniyor olacağız.
+t: Olumsuz|I won't be using the car.|Arabayı kullanıyor olmayacağım.
+t: Soru|Will you be joining us?|Bize katılacak mısınız?
+k: Belli bir an | This time tomorrow we will be sitting in the exam. | Yarın bu saatte sınavda oturuyor olacağız.
+k: Olağan akış | I'll be passing the chemist's, so I can pick it up. | Eczanenin önünden geçeceğim, onu alabilirim.
+k: Nazik soru | Will you be needing the projector this afternoon? | Öğleden sonra projektöre ihtiyacınız olacak mı?
+z: this time tomorrow; at ten o'clock tonight; in a year's time; when you arrive
+e: This time tomorrow we will be flying over the Black Sea. | Yarın bu saatlerde Karadeniz'in üzerinde uçuyor olacağız.
+e: Don't call at eight; they will be having dinner. | Sekizde arama; akşam yemeği yiyor olacaklar.
+e: Will you be using the car this afternoon? | Bu öğleden sonra arabayı kullanıyor olacak mısın?
+h: At eight I will have dinner, so don't call then. | At eight I will be having dinner, so don't call then. | O anda sürüyor olacak: will be + -ing.
+h: She will be knowing the result by then. | She will know the result by then. | know durum fiilidir.
+q: Don't ring at midnight; the baby ___.|will be sleeping|will sleeping|will be sleep|will be + -ing.
+q: In ten years' time, many of us ___ in jobs that do not yet exist.|will be working|will working|are worked|Gelecekte süren durum.
+q: ___ past the post office this afternoon, by any chance?|Will you be going|Will you going|Do you be going|Nazik plan sorusu.
+q: While you are lying on the beach, I ___ for my finals.|will be revising|will revising|have revised|Aynı anda sürecek iş.
+q: The manager ___ the branches next week, as she does every March.|will be visiting|will visiting|visited|Olağan akış.
+q: We can't use the hall at three. The choir ___ there.|will be rehearsing|will rehearsing|is rehearse|O anda sürüyor olacak.
+@B2 Future Perfect | Gelecekte tamamlanmış olacak iş
+c: fp
+d: Gelecekteki bir andan önce tamamlanmış olacak işi anlatır. will have + üçüncü hâl (V3) ile kurulur; by ile sık görülür.
+t: Biçim|Örnek|Türkçesi
+t: Olumlu|She will have finished by noon.|Öğlene bitirmiş olacak.
+t: Olumsuz|They won't have arrived by then.|O zamana dek varmış olmayacaklar.
+t: Soru|Will you have read it by Monday?|Pazartesiye okumuş olacak mısın?
+k: Bir ana dek biten | By June she will have completed the course. | Hazirana kadar kursu tamamlamış olacak.
+k: Süre dolması | Next month we will have lived here for twenty years. | Gelecek ay burada yirmi yılımız dolacak.
+k: Güçlü tahmin | You will have heard the news by now. | Haberi çoktan duymuşsundur.
+z: by tomorrow; by the time; by the end of the year; before; in two years' time
+e: By June they will have finished the new library. | Hazirana kadar yeni kütüphaneyi bitirmiş olacaklar.
+e: She will have read forty books by the end of the year. | Yıl sonuna kadar kırk kitap okumuş olacak.
+e: Will you have eaten by the time we arrive? | Biz varana kadar yemek yemiş olacak mısın?
+h: By 2040 they will build three metro lines already. | By 2040 they will have built three metro lines. | by 2040: o zamana dek bitmiş olacak.
+h: By the time you will arrive, we will have left. | By the time you arrive, we will have left. | Zaman yan cümlesinde will kullanılmaz.
+q: By the end of this century, several coastal towns ___ under the sea.|will have disappeared|will have disappear|will disappeared|will have + V3.
+q: The paint ___ by the time the guests arrive.|will have dried|dried|has dried|Gelecekte bitmiş olacak.
+q: ___ the report by Friday noon?|Will you have finished|Will have you finished|Have you will finished|Will + özne + have + V3.
+q: Next March he ___ here for thirty years.|will have worked|has worked|will works|Gelecekte dolacak süre.
+q: If the current trend continues, prices ___ by 2035.|will have doubled|have doubled|will doubled|by + gelecek tarih.
+q: Don't hurry. The shop ___ by the time we get there.|will have closed|has closed|closed|by the time + geniş zaman.
+@B2 Future Continuous or Future Perfect?
+h: By eight I will be finishing it already. | By eight I will have finished it. | by + biten iş: Future Perfect.
+@C1 Future Perfect Continuous | Gelecekte bir ana dek sürmüş olacak iş
+c: fpc
+d: Gelecekteki bir anda, işin o ana kadar ne süredir sürdüğünü anlatır. will have been + fiil-ing ile kurulur. Süre belirtilmezse anlamını yitirir; durum fiilleriyle Future Perfect kullanılır.
+t: Biçim|Örnek|Türkçesi
+t: Olumlu|By May I will have been studying here for five years.|Mayısta burada beş yıldır okuyor olacağım.
+t: Olumsuz|She won't have been working there long.|Orada uzun süredir çalışıyor olmayacak.
+t: Soru|How long will they have been negotiating?|Ne zamandır müzakere ediyor olacaklar?
+k: Süreyi öne çıkarma | By the time the bridge opens, engineers will have been working on it for a decade. | Köprü açıldığında mühendisler on yıldır üzerinde çalışıyor olacak.
+k: Neden tahmini | She'll be exhausted; she will have been travelling since dawn. | Bitkin olacak; şafaktan beri yolda olacak.
+z: by then; for ten years; since dawn; by the time; when … arrives
+e: Next autumn the orchestra will have been performing together for half a century. | Gelecek sonbahar orkestra yarım yüzyıldır birlikte çalıyor olacak.
+h: By noon we will be waiting for three hours. | By noon we will have been waiting for three hours. | Süre birikimi: will have been + -ing.
+h: In June I will have been knowing him for a year. | In June I will have known him for a year. | know durum fiilidir.
+q: When she retires next spring, Professor Kaya ___ at this university for thirty-five years.|will have been teaching|will be teaching|has been teaching|Gelecekteki ana dek biriken süre.
+q: By the time the verdict is announced, the jury ___ for almost a week.|will have been deliberating|will be deliberated|has deliberated|by the time + geniş zaman: gelecek.
+q: In a month's time the family ___ the company for exactly a century.|will have owned|will have been owning|will be owning|own durum fiilidir.
+q: How long ___ by the time the new evidence is examined?|will the case have been running|will the case running|the case will have been running|Soruda will özneden önce gelir.
+q: The volunteers will need a rest; they ___ since before sunrise.|will have been digging|will dig|are digging|Geçmişten o ana uzanan süre.
+q: By the end of the season the two teams ___ each other six times.|will have played|will have been playing|will be playing|Sayı varsa Future Perfect.
+@C1 Future in the past
+h: I knew she will come. | I knew she would come. | Geçmişten bakınca will, would olur.
+%isim|Nouns and articles|Adlar ve tanımlıklar|layers
+@A0 a / an and plural nouns
+h: She is teacher. | She is a teacher. | Tekil meslek adının önüne a ya da an gelir.
+h: He goes to an university. | He goes to a university. | Sözcük “yu” sesiyle başlar: a.
+@A1 Countable and uncountable: some, any
+h: I need an information. | I need some information. | information sayılamaz.
+@A1 Quantifiers: much, many, a few, a little
+h: How much books do you have? | How many books do you have? | Sayılabilen adla many.
+@B1 few or a few? little or a little? | Pek az mı, biraz mı?
+d: a few ve a little “biraz var” der, olumludur. few ve little “pek az, neredeyse yok” der, olumsuzdur. few sayılabilen, little sayılamayan adlarla kullanılır.
+t: Anlam|Sayılabilen|Sayılamayan
+t: biraz var|a few friends|a little time
+t: pek az|few friends|little time
+t: daha az|fewer mistakes|less noise
+e: I have a few questions for you. | Sana birkaç sorum var.
+e: Few people know this old path. | Bu eski patikayı pek az kişi bilir.
+e: There is little hope of finding them now. | Artık onları bulma umudu pek az.
+h: I have few money. | I have little money. | money sayılamaz.
+h: There are less cars today. | There are fewer cars today. | Sayılabilen adla fewer.
+q: Hurry! We have ___ time left.|little|few|a few|time sayılamaz; pek az kaldı.
+q: She is happy here because she has ___ good friends.|a few|few|a little|Olumlu anlam: a few.
+q: The exam was so hard that ___ students passed.|few|a few|little|Olumsuz anlam: pek az.
+q: Could I have ___ salt, please?|a little|a few|few|salt sayılamaz.
+q: ___ people agreed, so the plan was dropped.|Few|A few|Little|Plan düştü: olumsuz anlam.
+q: We should buy ___ plastic.|less|fewer|few|plastic sayılamaz: less.
+@A1 Possessive 's
+h: This is the book of Sara. | This is Sara's book. | Kişilerde 's kullanılır.
+@A1 Articles: a, the or no article
+h: The life is beautiful. | Life is beautiful. | Genel anlamda the kullanılmaz.
+@B1 the with places and names | Yer adlarında the
+d: Kişi, kent, göl ve dağ adlarının çoğu the almaz. Irmak, deniz, dağ sırası, takımada ve adında Kingdom, Republic, States geçen ülkeler the alır.
+t: the alır|the almaz
+t: the Nile, the Black Sea|Lake Van
+t: the Alps, the Taurus Mountains|Mount Ararat
+t: the United Kingdom, the Netherlands|Türkiye, Japan
+t: the Süleymaniye Mosque|Taksim Square
+e: The Danube flows through ten countries. | Tuna on ülkeden geçer.
+e: We climbed Mount Erciyes last winter. | Geçen kış Erciyes Dağı'na tırmandık.
+e: She studied in the United States. | Amerika Birleşik Devletleri'nde okudu.
+n: Yere asıl amacı için gidiliyorsa the kullanılmaz: go to school, go to bed, go to hospital.
+h: The Lake Van is very large. | Lake Van is very large. | Göl adları the almaz.
+h: They live in Netherlands. | They live in the Netherlands. | Bu ülke adı the alır.
+q: ___ Mediterranean is a warm sea.|The|A|–|Deniz adları the alır.
+q: Mount Everest is in ___ Himalayas.|the|a|–|Dağ sıraları the alır.
+q: He is in ___ bed because he is ill.|–|the|a|in bed: the kullanılmaz.
+q: My uncle works in ___ United Arab Emirates.|the|–|an|Emirates: the alır.
+q: ___ Lake Geneva lies between two countries.|–|The|A|Göl adları the almaz.
+q: The children go to ___ school by bus.|–|the|a|Amaç okumak: the kullanılmaz.
+@B1 all, each, every | Bütün, her bir, her
+d: every ve each tekil adla, all çoğul ya da sayılamayan adla kullanılır. each tek tek düşünür ve iki kişi için de olur; every bütün grubu anlatır.
+t: Sözcük|Ardından|Örnek
+t: every|tekil ad|Every child needs sleep.
+t: each|tekil ad ya da of + çoğul|Each of the twins has a key.
+t: all|çoğul ya da sayılamayan ad|All the shops are closed.
+t: whole|the + whole + tekil ad|We walked the whole day.
+e: Every room in the house has a view of the sea. | Evdeki her odanın deniz manzarası var.
+e: Each player gets seven cards. | Her oyuncu yedi kart alır.
+e: All my friends were there. | Bütün arkadaşlarım oradaydı.
+h: Every students have a book. | Every student has a book. | every + tekil ad, tekil fiil.
+h: I worked all the days yesterday. | I worked all day yesterday. | “Bütün gün”: all day.
+q: ___ of the two answers is correct.|Each|Every|All|İki şey: each of.
+q: ___ passenger has to wear a seat belt.|Every|All|Whole|Tekil ad: every.
+q: I've read ___ his books.|all|every|each|Çoğul ad: all.
+q: It rained the ___ week.|whole|all|every|the whole week.
+q: Every window and every door ___ closed.|was|were|are|every ile fiil tekildir.
+q: ___ the information you need is on this page.|All|Every|Each|Sayılamayan ad: all.
+@B1 both, either, neither | İkisi de, ikisinden biri, hiçbiri
+d: Üçü de iki şeyden söz eder. both ikisi de, either ikisinden biri, neither ikisi de değil demektir. neither olumsuzdur, ikinci bir not almaz.
+t: Sözcük|Örnek|Fiil
+t: both|Both answers are right.|çoğul
+t: either|Either day is fine for me.|tekil
+t: neither|Neither road is safe.|tekil
+e: Both of my parents work. | Annem de babam da çalışıyor.
+e: You can take either bus; they both stop here. | İki otobüse de binebilirsin; ikisi de burada durur.
+e: Neither of us knew the way. | İkimiz de yolu bilmiyorduk.
+h: Neither of them didn't come. | Neither of them came. | neither zaten olumsuzdur.
+h: Both my brother and my sister is here. | Both my brother and my sister are here. | both … and çoğul fiil ister.
+q: Tea or juice? — ___, thanks. I'm not thirsty.|Neither|Either|Both|İkisi de değil.
+q: ___ of my hands were cold.|Both|Either|Every|were çoğul: both.
+q: There are trees on ___ sides of the road.|both|either|neither|sides çoğul: both.
+q: I watched two films, but I didn't enjoy ___ of them.|either|neither|none|Olumsuz cümlede either.
+q: ___ Zeynep nor Ali has called.|Neither|Either|Both|neither … nor.
+q: We can meet on Monday or Tuesday. ___ day suits me.|Either|Both|Neither of|day tekil: either.
+@B1 another, other, the other | Başka, öteki
+d: another + tekil ad “bir tane daha, başka bir”; other + çoğul ad “başka”; the other geriye kalan demektir. others adın yerine geçer, ardından ad gelmez.
+t: Sözcük|Örnek|Türkçesi
+t: another|Have another biscuit.|Bir bisküvi daha al.
+t: other|Other people may disagree.|Başkaları aynı görüşte olmayabilir.
+t: the other|One shoe is here; where is the other one?|Teki burada, öteki nerede?
+t: others|Some like football; others prefer chess.|Kimi futbolu sever, kimi satrancı.
+e: Can we meet another day? | Başka bir gün buluşabilir miyiz?
+e: Two of the keys work; the others don't. | Anahtarların ikisi çalışıyor, ötekiler çalışmıyor.
+e: The two sisters help each other. | İki kız kardeş birbirine yardım eder.
+h: I need other pen. | I need another pen. | Tekil ad: another.
+h: Some students left; other stayed. | Some students left; others stayed. | Ad yoksa others.
+q: This cup is dirty. Can I have ___ one?|another|other|others|Başka bir tane: another.
+q: I have two brothers. One is a doctor and ___ is a pilot.|the other|another|other|İkiden kalan: the other.
+q: What ___ languages do you speak?|other|another|others|Çoğul ad: other.
+q: Some birds fly south; ___ stay all winter.|others|other|another|Ad yok: others.
+q: Let's wait ___ ten minutes.|another|other|the others|Süreyle another: on dakika daha.
+q: The twins always help ___.|each other|the other|another|Birbirine: each other.
+@B2 Compound nouns | Bileşik adlar
+d: İki ad yan yana gelince ilki sıfat gibi çalışır ve genellikle tekil kalır. Bazıları bitişik, bazıları ayrı, bazıları kısa çizgiyle yazılır.
+t: Tür|Örnekler
+t: ad + ad|bus stop, toothbrush, shoe shop
+t: -ing + ad|swimming pool, washing machine
+t: ad + edat|passer-by, runner-up
+t: fiil + edat|breakdown, checkout, take-off
+t: sayı + ad (sıfat)|a ten-page report
+e: She wrote a two-thousand-word essay on water shortages. | Su kıtlığı üzerine iki bin sözcüklük bir deneme yazdı.
+e: Several passers-by stopped to help. | Yoldan geçen birkaç kişi yardım etmek için durdu.
+e: The shoe shop next to the bus station is closing down. | Otogarın yanındaki ayakkabıcı kapanıyor.
+h: He is a five-years-old boy. | He is a five-year-old boy. | Sıfat görevindeki ad tekil kalır.
+h: Two passer-bys saw it. | Two passers-by saw it. | Çoğul eki asıl ada gelir.
+q: It was a ___ journey.|three-hour|three-hours|three hours|Sıfat görevinde tekil.
+q: We need a new ___ for the kitchen.|washing machine|wash machine|washed machine|-ing + ad: işlev.
+q: Both ___ received a small prize.|runners-up|runner-ups|runners-ups|Çoğul eki runner üzerine gelir.
+q: A coffee cup is a cup ___.|for coffee|full of coffee|made of coffee|coffee cup tür bildirir; a cup of coffee dolu fincandır.
+q: The police have set up a ___ on the motorway.|roadblock|block road|roads block|Niteleyen ad önce gelir ve tekildir.
+q: There has been a ___ in the talks between the two companies.|breakdown|downbreak|broken down|break down fiilinin adı: breakdown.
+@C2 Nominalisation
+h: The government's decide was criticised. | The government's decision was criticised. | Ad biçimi: decision.
+@C2 Complex noun phrases | Yoğun ad öbekleri
+d: Akademik dilde ve gazete dilinde bilgi fiillere değil ad öbeğine yüklenir. Baş adın önüne belirteç ve sıfatlar, arkasına edat öbeği, ortaç ya da ilgi cümlesi eklenir. Fiil, baş ada göre çekilir.
+t: Katman|Örnek
+t: baş ad|reforms
+t: ön niteleyici|the long-awaited electoral reforms
+t: art niteleyici|the long-awaited electoral reforms proposed by the commission in its final report
+t: koşuntu|the reforms, a compromise few had thought possible, …
+e: The growing reluctance of younger readers to finish demanding books has been widely noted. | Genç okurların zorlayıcı kitapları bitirmeye giderek daha isteksiz olduğu sık sık dile getiriliyor.
+e: Her first novel, a quiet account of two rival bakers, won three prizes. | İki rakip fırıncıyı sakin bir dille anlatan ilk romanı üç ödül kazandı.
+e: Any attempt to reduce the debate to a single cause misses the point. | Tartışmayı tek nedene indirgemeye yönelik her girişim asıl noktayı kaçırır.
+h: The quality of the photographs taken by the two probes were poor. | The quality of the photographs taken by the two probes was poor. | Baş ad quality: tekil fiil.
+h: The decision of closing the library angered residents. | The decision to close the library angered residents. | decision + to + fiil.
+q: The sheer number of objections raised during the consultations ___ the council by surprise.|has taken|have taken|are taking|Baş ad number: tekil fiil.
+q: One of the most frequently cited studies on the subject ___ since been withdrawn.|has|have|are|Baş ad one: tekil fiil.
+q: ___, a practice long taken for granted, is now being questioned.|Setting homework|To be set homework|Homework which|Koşuntu, öndeki ad öbeğini açıklar.
+q: The committee rejected the proposal ___ by the smallest of the three regions.|put forward|putting forward|which put forward|Edilgen anlam: V3 ile niteleme.
+q: Which version packs the same information into a single noun phrase?|the steady decline in river levels since 1990|river levels have declined steadily since 1990|since 1990, river levels declining steadily|Bilgi tek ad öbeğinde toplanmış.
+q: Their failure ___ the warning cost them dearly.|to heed|of heed|heeding to|failure + to + fiil.
+%zamir|Pronouns|Zamirler|pal
+@A0 Demonstratives: this, that, these, those
+h: This books are new. | These books are new. | Çoğul adla these.
+@A0 Possessive adjectives: my, your, his, her
+h: They are washing they hands. | They are washing their hands. | İyelik sözcüğü their.
+@A1 Object pronouns: me, him, her, us, them
+h: I like she. | I like her. | Fiilden sonra nesne zamiri gelir.
+@A1 Possessive pronouns: mine, yours, hers | Benimki, seninki, onunki
+d: Adı yinelememek için kullanılır; ardından ad gelmez.
+t: Ad ile|Tek başına|Türkçesi
+t: my book|mine|benimki
+t: your book|yours|seninki
+t: his book|his|onunki (erkek)
+t: her book|hers|onunki (kadın)
+t: our book|ours|bizimki
+t: their book|theirs|onlarınki
+e: This pen is not mine. | Bu kalem benim değil.
+e: Is this umbrella yours? | Bu şemsiye senin mi?
+e: Our house is small, but theirs is big. | Bizim evimiz küçük ama onlarınki büyük.
+h: This is mine book. | This is my book. | Ad varsa my.
+h: That bag is her. | That bag is hers. | Ad yoksa hers.
+q: Whose coat is this? — It's ___.|mine|my|me|Ardından ad yok: mine.
+q: Is this ___ phone?|your|yours|you|Ardından ad var: your.
+q: Our car is old. ___ is new.|Theirs|Their|Them|Onlarınki: theirs.
+q: This is not my bag. It's ___.|hers|her|she|Onunki: hers.
+q: ___ room is next to ours.|Their|Theirs|Them|Ardından ad var: their.
+q: These shoes are not mine. They are ___.|his|him|he|Onunki: his.
+@A2 Reflexive pronouns: myself, yourself | Kendim, kendin
+d: Özne ile nesne aynı kişiyse kullanılır. by myself “tek başıma” demektir.
+t: Tekil|Çoğul
+t: I – myself|we – ourselves
+t: you – yourself|you – yourselves
+t: he – himself|they – themselves
+t: she – herself, it – itself|they – themselves
+e: I cut myself with a knife. | Bıçakla elimi kestim.
+e: She taught herself to play the piano. | Piyano çalmayı kendi kendine öğrendi.
+e: Did you make this cake by yourself? | Bu keki tek başına mı yaptın?
+h: He hurt hisself. | He hurt himself. | Doğru biçim himself.
+h: We met ourselves at the station. | We met at the station. | Buluşmak için dönüşlü zamir gerekmez.
+q: My grandmother lives by ___.|herself|her|himself|Tek başına: by herself.
+q: Be careful! Don't burn ___.|yourself|you|your|Özne ile nesne aynı kişi.
+q: The children enjoyed ___ at the park.|themselves|them|theirselves|Doğru biçim themselves.
+q: We painted the room ___.|ourselves|us|our|Kendimiz: ourselves.
+q: The cat is washing ___.|itself|it|its|Kendini: itself.
+q: I looked at ___ in the mirror.|myself|me|my|Kendime: myself.
+@A2 something, anybody, nowhere | Bir şey, kimse, hiçbir yer
+d: some- olumlu cümlede, any- olumsuz ve soruda, no- tek başına olumsuz anlamda kullanılır. Hepsi tekil fiil ister.
+t: Ek|Kişi|Şey|Yer
+t: some-|somebody|something|somewhere
+t: any-|anybody|anything|anywhere
+t: no-|nobody|nothing|nowhere
+t: every-|everybody|everything|everywhere
+e: There is somebody at the door. | Kapıda biri var.
+e: I didn't eat anything this morning. | Bu sabah hiçbir şey yemedim.
+e: Nobody knows the answer. | Yanıtı kimse bilmiyor.
+n: Sıfat sonradan gelir: something new. Teklif ve ricada some- kullanılır: Would you like something to drink?
+h: I don't know nobody here. | I don't know anybody here. | İki olumsuz yan yana gelmez.
+h: Everybody are ready. | Everybody is ready. | Tekil fiil gerekir.
+q: I can't find my glasses ___.|anywhere|nowhere|somewhere|Olumsuz cümlede any-.
+q: Would you like ___ to eat?|something|nothing|anywhere|Teklif: something.
+q: ___ called you this morning. A woman, I think.|Somebody|Anybody|Nobody|Olumlu cümlede some-.
+q: There is ___ in the fridge. It's empty.|nothing|anything|something|Boş: nothing.
+q: Everything ___ ready for the trip.|is|are|be|Tekil fiil.
+q: Let's do ___ this weekend.|something different|different something|different anything|Sıfat something'den sonra gelir.
+@A2 one and ones | Olanı, olanları
+d: Daha önce geçen sayılabilir adı yinelememek için tekilde one, çoğulda ones kullanılır.
+t: Kullanım|Örnek
+t: sıfat + one|the red one
+t: which one|Which one do you want?
+t: the one + yer|the one on the table
+t: çoğul|the new ones
+e: I don't like this shirt. I prefer the blue one. | Bu gömleği sevmedim. Mavi olanı tercih ederim.
+e: These apples are sour. The green ones are better. | Bu elmalar ekşi. Yeşil olanlar daha iyi.
+e: Which ones are yours? | Hangileri senin?
+h: I want the big. | I want the big one. | Sıfat tek başına kalmaz.
+h: This water is cold. I want a warm one. | This water is cold. I want some warm water. | Sayılamayan adın yerine one gelmez.
+q: My phone is old. I need a new ___.|one|ones|it|Tekil: one.
+q: Which shoes do you like? — The black ___.|ones|one|them|Çoğul: ones.
+q: There are two bags here. ___ one is yours?|Which|Who|Whose of|Hangisi: which one.
+q: This book is boring, but that ___ is great.|one|ones|it|Tekil: one.
+q: The best seats are the ___ at the front.|ones|one|them|Çoğul: ones.
+q: Do you want a large pizza or a small ___?|one|ones|it|Tekil: one.
+%sifat|Adjectives and adverbs|Sıfatlar ve zarflar|star
+@A1 Adverbs of frequency: always, usually, never
+h: I go always to school by bus. | I always go to school by bus. | Sıklık zarfı asıl fiilden önce gelir.
+@A2 Adverbs of manner: quickly, well | Nasıl yaptığını anlatma
+d: Sıfata -ly ekleyerek yapılır ve fiili niteler. good sıfatının zarfı well'dir; fast ve hard değişmez.
+t: Sıfat|Zarf|Not
+t: quick|quickly|+ -ly
+t: easy|easily|-y yerine -ily
+t: good|well|düzensiz
+t: fast, hard|fast, hard|değişmez
+n: hardly “neredeyse hiç” demektir: I hardly know him.
+e: She speaks English very well. | İngilizceyi çok iyi konuşur.
+e: He closed the door quietly. | Kapıyı sessizce kapattı.
+e: They worked hard all day. | Bütün gün çok çalıştılar.
+h: He drives careful. | He drives carefully. | Fiili niteleyen sözcük zarf olmalı.
+h: She sings good. | She sings well. | good'un zarfı well.
+q: Please speak more ___.|slowly|slow|slowness|Fiili niteler: zarf.
+q: My father cooks ___.|well|good|goodly|good'un zarfı well.
+q: He ran ___ and caught the bus.|fast|fastly|faster than|fast değişmez.
+q: The children are playing ___.|happily|happy|happyly|-y yerine -ily.
+q: You look ___. Are you OK?|sad|sadly|sadness|look'tan sonra sıfat gelir.
+q: She answered all the questions ___.|correctly|correct|correction|Fiili niteler: zarf.
+@A2 Comparatives and superlatives
+h: She is more taller than me. | She is taller than me. | -er varsa more kullanılmaz.
+h: He is the most tall boy in the class. | He is the tallest boy in the class. | Kısa sıfat -est alır.
+@A2 as … as, less than | Eşitlik ve daha az
+d: İki şey eşitse as + sıfat + as, değilse not as … as kullanılır. less, uzun sıfatlarda “daha az” demektir.
+t: Yapı|Örnek|Türkçesi
+t: as … as|He is as tall as his father.|Babası kadar uzun.
+t: not as … as|Today isn't as cold as yesterday.|Bugün dünkü kadar soğuk değil.
+t: less … than|This book is less interesting than the film.|Bu kitap filmden daha az ilginç.
+t: the same as|Your bag is the same as mine.|Çantan benimkiyle aynı.
+e: My room is not as big as yours. | Odam seninki kadar büyük değil.
+e: She can run as fast as her brother. | Ağabeyi kadar hızlı koşabilir.
+e: Run as quickly as you can! | Olabildiğince hızlı koş!
+h: He is as taller as me. | He is as tall as me. | as … as arasında sıfat yalın kalır.
+h: Your phone is same as mine. | Your phone is the same as mine. | Kalıp: the same as.
+q: Winter here is not as cold ___ in Erzurum.|as|than|like|not as … as.
+q: This question is ___ difficult than the last one.|less|as|least|Daha az: less … than.
+q: My sister is as ___ as my mother.|tall|taller|tallest|as … as arasında yalın sıfat.
+q: Your answer is ___ as mine.|the same|same|similar|Kalıp: the same as.
+q: The bus isn't ___ fast as the train.|as|than|more|not as … as.
+q: Call me as soon as ___.|you can|you will can|can you|Olabildiğince çabuk.
+@B2 Modifying comparatives: much better, the more … the more | Karşılaştırmayı derecelendirme
+d: Farkın büyüklüğünü much, far, considerably; küçüklüğünü slightly, a bit, marginally gösterir. the + karşılaştırma, the + karşılaştırma “ne kadar … o kadar” demektir.
+t: Derece|Sözcük|Örnek
+t: büyük fark|far, much, considerably|far more efficient
+t: küçük fark|slightly, a little, marginally|slightly cheaper
+t: eşitliğe yakın|nearly, almost, not quite|not quite as reliable as
+t: kat|twice, three times|three times as heavy as
+e: The more you practise, the more confident you become. | Ne kadar çok çalışırsan o kadar özgüvenli olursun.
+e: The new route is considerably shorter but slightly more dangerous. | Yeni güzergâh epeyce daha kısa ama biraz daha tehlikeli.
+e: This battery lasts twice as long as the old one. | Bu pil eskisinin iki katı dayanıyor.
+h: It is very cheaper online. | It is much cheaper online. | Karşılaştırmadan önce very kullanılmaz.
+h: The more I read, more I learn. | The more I read, the more I learn. | İki yanda da the gerekir.
+q: The second version is ___ more convincing than the first.|far|very|so|Büyük fark: far more.
+q: ___ the problem, the more creative the solutions have to be.|The harder|Harder|The more hard|the + karşılaştırma, the + karşılaştırma.
+q: The new stadium holds ___ as many people as the old one.|twice|double|two|Kat: twice as many as.
+q: Her results were only ___ better than mine.|marginally|considerable|by far|only: küçük fark.
+q: This is ___ the most thorough study on the subject.|by far|far more|much more|En üstünlükte by far.
+q: Electric buses are not ___ as noisy as diesel ones.|nearly|slightly|more|not nearly as … as: hiç o kadar değil.
+@A2 -ed and -ing adjectives: bored, boring
+h: I'm very interesting in science. | I'm very interested in science. | Kişinin duygusu -ed ile anlatılır.
+@A2 too and enough
+h: He isn't enough tall. | He isn't tall enough. | enough sıfattan sonra gelir.
+@B1 so and such
+h: It was so cold day. | It was such a cold day. | Ardından ad varsa such a.
+@B1 Order of adjectives | Sıfatların sırası
+d: Birden çok sıfat varsa görüş öne, malzeme sona gelir: görüş, boyut, yaş, şekil, renk, köken, malzeme, ad.
+t: Görüş|Boyut|Yaş|Renk|Malzeme|Ad
+t: lovely|small|old|–|wooden|box
+t: beautiful|long|–|black|–|hair
+t: ugly|big|new|grey|concrete|building
+e: She was wearing a beautiful long red coat. | Güzel, uzun, kırmızı bir palto giyiyordu.
+e: They live in a lovely old stone house. | Hoş, eski bir taş evde yaşıyorlar.
+e: I found a small round silver box. | Küçük, yuvarlak bir gümüş kutu buldum.
+h: He has a red big car. | He has a big red car. | Boyut renkten önce gelir.
+h: We ate an Italian delicious soup. | We ate a delicious Italian soup. | Görüş kökenden önce gelir.
+q: He bought a ___ table.|nice small wooden|wooden nice small|small wooden nice|Görüş, boyut, malzeme.
+q: It was a ___ morning.|beautiful sunny|sunny beautiful|sun beautiful|Önce görüş.
+q: She has ___ eyes.|big brown|brown big|browned big|Boyut renkten önce.
+q: We saw an ___ castle.|enormous old stone|old enormous stone|old stone enormous|Boyut, yaş, malzeme.
+q: I'd like that ___ jacket.|cheap blue cotton|blue cheap cotton|cotton blue cheap|Görüş, renk, malzeme.
+q: Which order is correct?|opinion, size, colour|colour, size, opinion|size, colour, opinion|Görüş hep öne gelir.
+@B1 Adjective + preposition | Sıfattan sonra edat
+d: Birçok sıfat kendine özgü bir edat ister. Edattan sonra ad ya da -ing gelir.
+t: Edat|Sıfatlar
+t: at|good, bad, brilliant
+t: of|afraid, proud, tired, full
+t: in|interested, successful
+t: for|famous, responsible, ready
+t: with|angry, pleased, bored
+t: diğer|different from, similar to, worried about
+e: She is really good at drawing maps. | Harita çizmekte gerçekten iyidir.
+e: Are you interested in history? | Tarihe ilgin var mı?
+e: We are proud of our school team. | Okul takımımızla gurur duyuyoruz.
+h: I'm interested with music. | I'm interested in music. | Kalıp: interested in.
+h: He is good in maths. | He is good at maths. | Kalıp: good at.
+q: The town is famous ___ its cheese.|for|with|of|famous for.
+q: My little sister is afraid ___ the dark.|of|from|with|afraid of.
+q: I'm tired ___ hearing the same excuse.|of|with|at|tired of: bıkmış.
+q: Who is responsible ___ this project?|for|of|from|responsible for.
+q: Are you worried ___ the exam?|about|with|from|worried about.
+q: Your answer is different ___ mine.|from|with|of|different from.
+@B2 Gradable and non-gradable adjectives
+h: It was very freezing. | It was absolutely freezing. | Uç sıfat very almaz.
+%fiil|Verb patterns|Fiil kalıpları|wand
+@A0 have got / has got
+h: She have got a cat. | She has got a cat. | he, she, it ile has got.
+@A0 there is / there are
+h: There is two chairs. | There are two chairs. | Çoğul adla there are.
+@A0 Imperatives: Open your book!
+h: Don't to run! | Don't run! | don't + yalın fiil.
+@A1 like and would like | Sevmek ve istemek
+d: like genel beğeniyi, would like şu anki isteği anlatır. would like daha kibardır ve ardından to + fiil gelir.
+t: Yapı|Örnek|Türkçesi
+t: like + ad ya da -ing|I like reading.|Okumayı severim.
+t: would like + ad|I'd like some water.|Biraz su isterim.
+t: would like + to|I'd like to read this book.|Bu kitabı okumak isterim.
+e: Do you like cats? | Kedileri sever misin?
+e: Would you like some tea? | Biraz çay ister misin?
+e: She would like to be a doctor. | Doktor olmak istiyor.
+h: I would like go home. | I would like to go home. | would like to + fiil.
+h: He would likes some soup. | He would like some soup. | would'dan sonra fiil yalın.
+q: ___ you like some soup?|Would|Are|Have|Teklif: Would you like.
+q: I'd like ___ a ticket, please.|to buy|buy|buying|would like to + fiil.
+q: He ___ swimming. He goes every week.|likes|would like|like|Genel beğeni: likes.
+q: I ___ like a glass of water, please.|would|am|have|Kibar istek: would like.
+q: My sister likes ___ photos.|taking|take|took|like + -ing.
+q: We ___ to see the manager, please.|would like|like|liking|Şu anki istek: would like to.
+@A2 Infinitive of purpose: to buy bread
+h: I came here for learn English. | I came here to learn English. | Amaç: to + fiil.
+@A2 Verb + to or -ing: want to do, enjoy doing
+h: I enjoy to read. | I enjoy reading. | enjoy + -ing.
+h: She wants going home. | She wants to go home. | want + to + fiil.
+@B2 Gerund or infinitive?
+h: I look forward to meet you. | I look forward to meeting you. | Buradaki to edattır: -ing gelir.
+@B1 make, let, allow | Yaptırmak, izin vermek
+d: make ve let ardından yalın fiil; allow, force, want, ask ardından to + fiil gelir.
+t: Fiil|Ardından|Örnek
+t: make|kişi + yalın fiil|The film made me cry.
+t: let|kişi + yalın fiil|They let us use the gym.
+t: allow|kişi + to + fiil|They allowed us to use the gym.
+t: help|kişi + (to) + fiil|She helped me (to) carry it.
+n: Edilgende make, to alır: We were made to wait.
+e: My parents let me stay up late on Saturdays. | Ailem cumartesileri geç yatmama izin verir.
+e: The teacher made us rewrite the essay. | Öğretmen denemeyi bize yeniden yazdırdı.
+e: Nobody asked you to pay. | Kimse senden ödemeni istemedi.
+h: She made me to wait. | She made me wait. | make + kişi + yalın fiil.
+h: They let us to go. | They let us go. | let + kişi + yalın fiil.
+q: This song always makes me ___.|smile|to smile|smiling|make + kişi + yalın fiil.
+q: Does your school allow you ___ phones?|to use|use|using|allow + kişi + to + fiil.
+q: Let me ___ you something.|show|to show|showing|let + kişi + yalın fiil.
+q: I want you ___ to me carefully.|to listen|listen|listening|want + kişi + to + fiil.
+q: The rain forced us ___ the match.|to stop|stop|stopping|force + kişi + to + fiil.
+q: We were made ___ the whole text again.|to copy|copy|copying|Edilgende: made to.
+@B1 look, look like, look as if | Görünmek, benzemek
+d: look, sound, smell, taste, feel fiillerinden sonra sıfat gelir. Ad gelecekse like, cümle gelecekse as if kullanılır.
+t: Kalıp|Ardından|Örnek
+t: look|sıfat|You look tired.
+t: look like|ad|He looks like his father.
+t: look as if|cümle|It looks as if it's going to rain.
+e: That sounds interesting. | Kulağa ilginç geliyor.
+e: This cake tastes like honey. | Bu kekin tadı bala benziyor.
+e: You look as if you need a rest. | Dinlenmeye ihtiyacın var gibi görünüyorsun.
+h: She looks happily. | She looks happy. | look'tan sonra sıfat gelir.
+h: You look like tired. | You look tired. | Sıfattan önce like gelmez.
+q: The soup smells ___.|delicious|deliciously|like delicious|smell + sıfat.
+q: That cloud looks ___ an elephant.|like|as if|as|Ardından ad var: like.
+q: He sounds ___ he has a cold.|as if|as|like to|Ardından cümle var: as if.
+q: This material feels ___.|soft|softly|like soft|feel + sıfat.
+q: You look ___ your grandmother in this photo.|just like|just as|as if|Benzerlik: like + ad.
+q: It ___ as if nobody is at home.|looks|look|looking|it tekil: looks as if.
+@B1 Phrasal verbs
+h: Turn off it, please. | Turn it off, please. | Zamir araya girer.
+@B1 Verb + preposition | Fiilden sonra edat
+d: Bazı fiiller belli bir edatla kullanılır; Türkçe karşılığına bakarak tahmin etmek yanıltır.
+t: Edat|Fiiller
+t: for|wait, look, ask, pay, apologise
+t: to|listen, belong, talk, happen
+t: on|depend, concentrate, spend money
+t: about|think, worry, dream
+t: at|look, laugh, arrive (durak, bina)
+t: of / in|consist of, believe in, succeed in
+e: It depends on the weather. | Havaya bağlı.
+e: Stop laughing at your brother. | Kardeşine gülmeyi bırak.
+e: She apologised for being late. | Geç kaldığı için özür diledi.
+h: Listen me, please. | Listen to me, please. | Kalıp: listen to.
+h: I'm waiting you. | I'm waiting for you. | Kalıp: wait for.
+q: Who does this bag belong ___?|to|for|with|belong to.
+q: We arrived ___ the station at noon.|at|to|on to|arrive at.
+q: How much did you pay ___ that jacket?|for|to|with|pay for.
+q: You should concentrate ___ your work.|on|at|for|concentrate on.
+q: The course consists ___ ten lessons.|of|from|in|consist of.
+q: You can do it. Believe ___ yourself.|in|to|at|believe in.
+@B2 be used to, get used to
+h: I'm used to get up early. | I'm used to getting up early. | Buradaki to edattır: -ing gelir.
+@B2 Subject–verb agreement | Özne ile fiilin uyumu
+d: Fiil, en yakındaki ada değil öznenin baş adına uyar. Bazı özneler çoğul görünüp tekil, bazıları tekil görünüp çoğul fiil alır.
+t: Özne|Fiil|Örnek
+t: everyone, each of|tekil|Each of the doors has a code.
+t: a number of|çoğul|A number of seats are free.
+t: the number of|tekil|The number of seats is limited.
+t: süre, para, uzaklık|tekil|Ten kilometres is a long way.
+t: news, physics|tekil|The news was a shock.
+t: the police, people|çoğul|The police have arrived.
+e: The results of the survey were published yesterday. | Anketin sonuçları dün yayımlandı.
+e: Neither the manager nor the players were willing to comment. | Ne teknik direktör ne de oyuncular yorum yapmak istedi.
+e: Twenty minutes is enough time for this section. | Bu bölüm için yirmi dakika yeterli.
+h: The list of names are on the door. | The list of names is on the door. | Baş ad list: tekil.
+h: The police is looking for him. | The police are looking for him. | police çoğuldur.
+q: A number of errors ___ been found in the report.|have|has|is|a number of çoğuldur.
+q: The number of visitors ___ risen sharply.|has|have|are|the number of tekildir.
+q: Mathematics ___ taught in every school.|is|are|were|Ders adı tekildir.
+q: One of my cousins ___ in Malaysia.|lives|live|are living|Baş ad one: tekil.
+q: Five hundred metres ___ nothing to her; she runs every day.|is|are|were|Uzaklık tekil sayılır.
+q: Neither the teacher nor the students ___ the change.|were expecting|was expecting|is expecting|Yakın özne students: çoğul.
+@C1 Infinitive forms: to be doing, to have done | Mastarın zamanları
+d: Mastar da zaman ve çatı taşır. to have done önceliği, to be doing o anda sürmeyi, to be done edilgeni bildirir. seem, appear, claim, happen ve be said fiilleriyle sık görülür.
+t: Biçim|Kuruluş|Örnek
+t: yalın|to do|He seems to know everyone.
+t: sürekli|to be doing|She appeared to be hiding something.
+t: bitmişlik|to have done|They claim to have found a cure.
+t: edilgen|to be done|The rules need to be rewritten.
+t: edilgen bitmişlik|to have been done|The vase seems to have been broken on purpose.
+e: The suspect is thought to have left the country before dawn. | Şüphelinin şafaktan önce ülkeden ayrıldığı düşünülüyor.
+e: I would love to have seen their faces. | Yüzlerini görmüş olmayı çok isterdim.
+e: Nothing appears to have been taken. | Hiçbir şey alınmış görünmüyor.
+h: He seems to left already. | He seems to have left already. | Daha önce olmuş: to have + V3.
+h: The gate is needing to repair. | The gate needs to be repaired. | Edilgen: to be + V3.
+q: The manuscript is believed ___ in the ninth century.|to have been written|to be writing|to have written|Edilgen ve öncelikli.
+q: She pretended ___ when her mother came in.|to be reading|to reading|to have being read|O anda sürüyor: to be + -ing.
+q: They claim ___ the signal as early as 1998, though no record survives.|to have detected|to be detected|having detected|claim + to have + V3.
+q: He is rumoured ___ with two rival publishers at the moment.|to be negotiating|to have been negotiated|to negotiating|at the moment: to be + -ing.
+q: The documents appear ___ with before they reached the court.|to have been tampered|to have tampered|to be tampering|Edilgen ve öncelikli.
+q: I was to ___ the opening speech, but my flight was cancelled.|have given|gave|be given|was to have + V3: gerçekleşmeyen plan.
+%kip|Modal verbs|Kip fiilleri|compass
+@A1 can / can't
+h: He cans swim. | He can swim. | Kip fiili -s almaz.
+@A2 could and was able to | Geçmişte yapabilmek
+d: Geçmişteki genel yetenek için could, bir kez başarılan belli bir iş için was able to kullanılır. Olumsuzda ikisi de olur.
+t: Durum|Yapı|Örnek
+t: genel yetenek|could|I could swim when I was five.
+t: tek seferlik başarı|was able to|The door was stuck, but we were able to open it.
+t: olumsuz|couldn't|I couldn't find my keys.
+t: gelecek|will be able to|You will be able to speak well soon.
+e: My grandmother could read Arabic when she was seven. | Büyükannem yedi yaşında Arapça okuyabiliyordu.
+e: The firefighters were able to save everyone. | İtfaiyeciler herkesi kurtarabildi.
+e: I haven't been able to sleep lately. | Son zamanlarda uyuyamıyorum.
+h: I could to see the sea. | I could see the sea. | could + yalın fiil.
+h: I will can come tomorrow. | I will be able to come tomorrow. | İki kip fiili yan yana gelmez.
+q: When he was four, he ___ ride a bike.|could|can|was able|Geçmişteki genel yetenek.
+q: The test was hard, but she ___ finish it in time.|was able to|could to|can|Tek seferlik başarı.
+q: I'm sorry, I ___ come to your concert yesterday.|couldn't|can't|wasn't able|Geçmiş, olumsuz: couldn't.
+q: One day people ___ live on Mars.|will be able to|will can|are able|Gelecek: will be able to.
+q: ___ you speak English when you were ten?|Could|Can|Were|Geçmiş: could.
+q: She has never ___ drive.|been able to|could|can|have + been able to.
+@A2 Requests and offers: could you, shall I | Rica ve teklif
+d: Rica için Can you, Could you; izin için Can I, May I; teklif için Shall I, Would you like kullanılır. could ve would daha kibardır.
+t: Amaç|Kalıp|Örnek
+t: rica|Could you …?|Could you open the window, please?
+t: izin|May I …?|May I come in?
+t: teklif|Shall I …?|Shall I carry your bag?
+t: davet|Would you like to …?|Would you like to join us?
+t: kibar rica|Would you mind + -ing?|Would you mind waiting a moment?
+e: Could you say that again, please? | Bunu tekrar söyler misiniz lütfen?
+e: Shall we meet at the library? | Kütüphanede buluşalım mı?
+e: Would you mind closing the door? | Kapıyı kapatmanızın sakıncası var mı?
+h: Could you to help me? | Could you help me? | could + yalın fiil.
+h: Would you mind to wait? | Would you mind waiting? | mind + -ing.
+q: ___ I help you with that box?|Shall|Would|Am|Teklif: Shall I.
+q: ___ you pass me the salt, please?|Could|Shall|May|Rica: Could you.
+q: Would you mind ___ your music down?|turning|to turn|turn|mind + -ing.
+q: ___ I use your phone, please?|May|Would|Do|İzin: May I.
+q: Would you like ___ with us?|to eat|eat|eating|would like to + fiil.
+q: ___ we go for a walk?|Shall|Would|Are|Öneri: Shall we.
+@A2 may, might, could | Belki, olabilir
+d: Kesin olmayan olasılıkları may, might ve could ile anlatırız: “belki, -ebilir”. Ardından yalın fiil gelir. Olumsuzu may not ya da might not; couldn't “olamaz” demektir.
+t: Kesinlik|Sözcük|Örnek
+t: kesin|will|It will rain.
+t: olası|may, might, could|It might rain.
+t: olmayabilir|may not, might not|She might not come.
+e: Take an umbrella. It might rain. | Şemsiye al. Yağmur yağabilir.
+e: We may go to the museum on Sunday. | Pazar günü müzeye gidebiliriz.
+e: He might not know the address. | Adresi bilmiyor olabilir.
+h: She mights be late. | She might be late. | Kip fiili -s almaz.
+h: It may to snow. | It may snow. | may'den sonra to gelmez.
+q: I'm not sure, but I ___ be late.|might|will to|am|Olasılık: might.
+q: Ask Zeynep. She ___ know the answer.|may|may to|is|may + yalın fiil.
+q: Don't wait for me. I ___ come.|might not|might don't|not might|Olumsuzu might not.
+q: Where's Ali? — He ___ be in the library.|could|could to|is|could + yalın fiil.
+q: ___ a good idea, but I need to think.|It might be|It maybe|Might it is|maybe zarftır; burada fiil gerekir.
+q: We ___ go camping this summer. We haven't decided.|may|will|are|Karar verilmemiş: may.
+@A2 should, must, have to
+h: You should to rest. | You should rest. | should + yalın fiil.
+@B1 mustn't or don't have to? | Yasak mı, gerek yok mu?
+d: must ile have to olumluda yakın anlamlıdır ama olumsuzları ayrılır: mustn't yasak, don't have to gerek yok demektir.
+t: Yapı|Anlam|Örnek
+t: mustn't|yasak|You mustn't park here.
+t: don't have to|gerek yok|You don't have to pay.
+t: needn't|gerek yok|You needn't bring anything.
+t: had to|geçmişte zorunda kalmak|I had to wait for an hour.
+e: You mustn't touch the paintings. | Resimlere dokunmamalısın.
+e: We don't have to wear a uniform on Fridays. | Cuma günleri üniforma giymek zorunda değiliz.
+e: Did you have to wait long? | Uzun süre beklemek zorunda kaldın mı?
+h: Yesterday I must stay at home. | Yesterday I had to stay at home. | must'ın geçmişi had to.
+h: You don't must shout. | You mustn't shout. | must, do ile kullanılmaz.
+q: It's free. You ___ buy a ticket.|don't have to|mustn't|haven't to|Gerek yok: don't have to.
+q: You ___ use your phone in the exam. It's forbidden.|mustn't|don't have to|needn't|Yasak: mustn't.
+q: She ___ get up early yesterday.|had to|must|has to|Geçmiş: had to.
+q: ___ you have to work on Saturdays?|Do|Must|Are|have to, do ile sorulur.
+q: We've got plenty of time, so we ___ hurry.|needn't|mustn't|hadn't|Gerek yok: needn't.
+q: Drivers ___ stop at a red light.|must|needn't|don't have to|Zorunluluk: must.
+@B1 had better, ought to, be supposed to | Uyarı, öneri ve beklenti
+d: had better güçlü bir uyarı taşır (yoksa kötü olur), ought to “should” gibidir, be supposed to kuralı ya da beklentiyi anlatır.
+t: Yapı|Anlam|Örnek
+t: had better|uyarı|You'd better see a doctor.
+t: had better not|olumsuz uyarı|You'd better not be late.
+t: ought to|öneri|You ought to apologise.
+t: be supposed to|kural, beklenti|We're supposed to be quiet here.
+e: We had better leave now, or we'll miss the train. | Şimdi çıksak iyi olur, yoksa treni kaçıracağız.
+e: You ought to thank her. | Ona teşekkür etmelisin.
+e: I was supposed to call him yesterday, but I forgot. | Dün onu aramam gerekiyordu ama unuttum.
+h: You had better to go. | You had better go. | had better + yalın fiil.
+h: You hadn't better wait. | You had better not wait. | not, better'dan sonra gelir.
+q: It's getting dark. We ___ go home.|had better|have better|would better|Kalıp: had better.
+q: You'd better ___ that again.|not do|don't do|not to do|had better not + yalın fiil.
+q: You ___ to eat more vegetables.|ought|should|had better|ought to.
+q: Shoes off, please. You're ___ to wear shoes inside.|not supposed|supposed not|don't suppose|Kural: not supposed to.
+q: The bus was ___ to come at six, but it's late.|supposed|suppose|supposing|Beklenti: was supposed to.
+q: You had better ___ your password.|change|to change|changing|had better + yalın fiil.
+@B1 Modals of deduction: must be, might be, can't be
+h: The lights are off. She mustn't be at home. | The lights are off. She can't be at home. | Olumsuz çıkarım: can't.
+@B2 needn't have or didn't need to? | Boşuna mı yaptı, gerekmedi mi?
+d: needn't have + V3, gereksiz yere yapılmış işi anlatır. didn't need to gerek olmadığını söyler; iş çoğu kez yapılmamıştır.
+t: Yapı|Ne oldu?|Örnek
+t: needn't have + V3|yapıldı, boşunaydı|You needn't have cooked; we've eaten.
+t: didn't need to + fiil|gerek yoktu|I didn't need to cook, so I rested.
+t: should have + V3|yapılmadı, yapılmalıydı|You should have told me.
+e: She needn't have worried, because the exam was postponed. | Boşuna endişelendi, çünkü sınav ertelendi.
+e: We didn't need to queue, as we had booked online. | İnternetten ayırttığımız için kuyruğa girmemiz gerekmedi.
+e: You needn't have printed it; a digital copy would have been enough. | Yazdırmana gerek yoktu; dijital kopyası yeterdi.
+h: You needn't had bought bread. | You needn't have bought bread. | needn't have + V3.
+h: I didn't needed to pay. | I didn't need to pay. | didn't + yalın fiil.
+q: I ___ so much food; only three people came.|needn't have made|didn't need make|needn't to have made|Boşuna yapıldı: needn't have + V3.
+q: The door was open, so we ___ ring the bell.|didn't need to|needn't have|didn't need|Gerek yoktu: didn't need to.
+q: You ___ all those books home. We're using the library copies.|needn't have carried|needn't carried|didn't need carry|needn't have + V3.
+q: “She needn't have taken a taxi” means that she ___.|took one unnecessarily|didn't take one|had to take one|Yaptı ama gerek yoktu.
+q: As it turned out, they ___ an interpreter: everybody spoke English.|needn't have hired|needn't have hire|mustn't have hired|Boşuna tuttular.
+q: He ___ a visa, so he booked his flight straight away.|didn't need|needn't have|hadn't need|Gerek yoktu: didn't need.
+@C1 Past modals: must have, should have
+h: You should told me. | You should have told me. | should have + V3.
+h: He must forgot the meeting. | He must have forgotten the meeting. | Geçmişe çıkarım: must have + V3.
+@C2 Modal nuances: will, would, may | Kip fiillerinde ince anlamlar
+d: Kip fiilleri yalnız izin ve olasılık bildirmez; huy, sitem, ödün verme ve direnç gibi ince anlamlar da taşır. Bu anlamlar çoğu kez vurguyla ve bağlamla sezilir.
+t: Kullanım|Örnek|Sezdirdiği
+t: will (can sıkan huy)|He will leave the lights on.|Söylüyorum ama dinlemiyor.
+t: would (ondan beklenir)|She would say that, wouldn't she?|Hiç şaşırmadım.
+t: may … but (ödün)|It may be cheap, but it won't last.|Haklısın, yine de …
+t: might have (sitem)|You might have told me!|Söyleyebilirdin.
+t: must (bıkkınlık)|Must you make that noise?|Şart mı?
+t: can (zaman zaman)|Winters here can be brutal.|Her zaman değil, bazen.
+e: Accidents will happen, however careful we are. | Ne kadar dikkatli olsak da kazalar olur.
+e: The plan may lack glamour, but it has the merit of being feasible. | Plan gösterişsiz olabilir ama uygulanabilir olma erdemi var.
+e: You might at least have let us know you were leaving. | Gideceğini en azından haber verebilirdin.
+e: However hard we pushed, the gate simply wouldn't open. | Ne kadar itersek itelim kapı bir türlü açılmadı.
+h: You might told me earlier. | You might have told me earlier. | Geçmişe sitem: might have + V3.
+h: It may lacks polish, but it is honest. | It may lack polish, but it is honest. | may'den sonra fiil yalın.
+q: He ___ keep interrupting, no matter how often we ask him to wait his turn.|will|shall|ought|will: can sıkan huy.
+q: “She would say that, wouldn't she?” suggests that the speaker is ___.|not at all surprised|deeply impressed|asking for proof|would: tam ondan beklenir.
+q: The proposal ___ have its flaws, but it is the only one that addresses the cause.|may|ought|shall|Ödün: may … but.
+q: You ___ have warned me that the meeting had been moved!|might|may|must|Sitem: might have + V3.
+q: Try as I might, the lid ___ come off.|wouldn't|mustn't|needn't|Direnç: wouldn't.
+q: “The desert can be bitterly cold” means that it is cold ___.|on some occasions|at all times|only in theory|can: zaman zaman.
+%edilgen|The passive|Edilgen yapı|history
+@B1 Passive: present, past and future
+h: The house was build in 1950. | The house was built in 1950. | be + V3: built.
+@B2 Passive in all tenses | Bütün zamanlarda edilgen
+d: Edilgende zamanı be fiili taşır, asıl fiil hep üçüncü hâldedir (V3). Zamanı değiştirmek için yalnız be değişir.
+t: Zaman|Etken|Edilgen
+t: Present Simple|They clean the room.|The room is cleaned.
+t: Present Continuous|They are cleaning it.|It is being cleaned.
+t: Present Perfect|They have cleaned it.|It has been cleaned.
+t: Past Simple|They cleaned it.|It was cleaned.
+t: Past Continuous|They were cleaning it.|It was being cleaned.
+t: Past Perfect|They had cleaned it.|It had been cleaned.
+t: Future Simple|They will clean it.|It will be cleaned.
+t: be going to|They are going to clean it.|It is going to be cleaned.
+t: Future Perfect|They will have cleaned it.|It will have been cleaned.
+n: Perfect Continuous zamanlarda edilgen pek kullanılmaz; cümle etken kurulur.
+e: The old theatre is being restored by local craftsmen. | Eski tiyatro yerel ustalarca onarılıyor.
+e: Two suspects have been questioned so far. | Şimdiye dek iki şüpheli sorgulandı.
+e: The bridge had been closed before the flood arrived. | Köprü sel gelmeden önce kapatılmıştı.
+h: The road is repairing now. | The road is being repaired now. | Süren edilgen: is being + V3.
+h: The letter has sent. | The letter has been sent. | has been + V3.
+q: Please use the stairs; the lift ___.|is being repaired|is repairing|has repaired|Şu an onarılıyor: is being + V3.
+q: By the time we arrived, all the tickets ___.|had been sold|had sold|have been sold|Geçmişten önce: had been + V3.
+q: The documents ___ to the lawyer yesterday.|were sent|have been sent|sent|yesterday: Past Simple edilgen.
+q: A new hospital ___ here next year.|is going to be built|is going to build|will built|be going to + be + V3.
+q: The suspect ___ when he confessed.|was being questioned|was questioning|is being questioned|O anda sürüyordu: was being + V3.
+q: By 2030 the last coal plant ___.|will have been closed|will have closed it|will been closed|will have been + V3.
+@B2 Passive with modals | Kip fiilleriyle edilgen
+d: Kip fiilinden sonra be + V3 gelir. Geçmişe ilişkin çıkarım ve eleştiride have been + V3 kullanılır.
+t: Yapı|Örnek|Türkçesi
+t: can be + V3|It can be recycled.|Geri dönüştürülebilir.
+t: must be + V3|The form must be signed.|Form imzalanmalı.
+t: should have been + V3|He should have been told.|Ona söylenmeliydi.
+t: might have been + V3|It might have been stolen.|Çalınmış olabilir.
+e: This medicine must be kept in a cool place. | Bu ilaç serin yerde saklanmalı.
+e: The mistake could have been avoided. | Hata önlenebilirdi.
+e: Should phones be banned in schools? | Telefonlar okullarda yasaklanmalı mı?
+h: The homework must done today. | The homework must be done today. | must be + V3.
+h: It can't be repair. | It can't be repaired. | be + V3.
+q: All visitors ___ at the gate.|must be registered|must registered|must be register|must be + V3.
+q: The parcel isn't here. It ___ to the wrong address.|may have been delivered|may have delivered|may been delivered|Geçmişe olasılık: may have been + V3.
+q: Nothing ___ without the patient's consent.|can be done|can do|can been done|can be + V3.
+q: The fire ___ by a faulty wire; that's what the report suggests.|might have been caused|might have caused|might be causing|might have been + V3.
+q: These rules ___ years ago.|should have been changed|should be change|should been changed|Eleştiri: should have been + V3.
+q: The bridge ___ from the castle.|can be seen|can see|can be saw|can be + V3.
+@B2 Causative: have something done
+h: I had cut my hair at the barber's. | I had my hair cut at the barber's. | have + nesne + V3.
+@B2 Passive reporting: it is said that
+h: He is said that he is rich. | He is said to be rich. | özne + is said to + fiil.
+@C1 Advanced passive: two objects, being, get | İleri edilgen yapılar
+d: İki nesneli fiillerde (give, offer, award, show) özne genellikle kişi olur. -ing ya da mastar gereken yerlerde edilgen being + V3 ve to be + V3 ile kurulur; get + V3 konuşma dilinde beklenmedik olayları anlatır.
+t: Yapı|Örnek|Not
+t: kişi özne|She was offered a scholarship.|en doğal seçim
+t: nesne özne|A scholarship was offered to her.|to gerekir
+t: being + V3|He hates being interrupted.|-ing isteyen fiiller
+t: to be + V3|She deserves to be heard.|mastar isteyen fiiller
+t: get + V3|Our flight got cancelled.|konuşma dili
+e: The witnesses were shown a series of photographs. | Tanıklara bir dizi fotoğraf gösterildi.
+e: Nobody enjoys being told that they are wrong. | Kimse yanıldığının söylenmesinden hoşlanmaz.
+e: Several fishing boats got damaged in the storm. | Fırtınada birkaç balıkçı teknesi hasar gördü.
+h: I was explained the rules. | The rules were explained to me. | explain, kişiyi özne yapmaz.
+h: She avoided to be seen. | She avoided being seen. | avoid + being + V3.
+q: The winners ___ a small grant to continue their research.|were awarded|have awarded|awarding|Kişi özne: were awarded.
+q: He resented ___ like a child.|being treated|to be treated|treating|resent + being + V3.
+q: It was suggested ___ that we postpone the launch.|to us|us|for us|suggest: to + kişi.
+q: The proposal is unlikely ___ before the summer recess.|to be approved|being approved|to approve|unlikely + to be + V3.
+q: Be careful with that vase; it might ___.|get broken|get breaking|be broke|get + V3.
+q: After ___ twice, she was finally given the post.|being turned down|having turned down|turning down|Edilgen: being + V3.
+%kosul|Conditionals and wishes|Koşul ve dilek|swap
+@B1 Zero conditional | Genel gerçekler için koşul
+d: Her zaman geçerli sonuçları anlatır. İki bölümde de geniş zaman kullanılır; if yerine when gelebilir.
+t: if bölümü|Sonuç|Kullanım
+t: If you heat ice,|it melts.|bilimsel gerçek
+t: If I drink coffee late,|I can't sleep.|kişisel gerçek
+t: If the light is red,|stop.|talimat
+e: If you mix blue and yellow, you get green. | Mavi ile sarıyı karıştırırsan yeşil olur.
+e: Plants die if they don't get enough water. | Bitkiler yeterince su almazsa ölür.
+e: If the alarm rings, leave the building. | Alarm çalarsa binadan çık.
+h: If you will heat ice, it melts. | If you heat ice, it melts. | if bölümünde will olmaz.
+h: Water freezes if the temperature fall below zero. | Water freezes if the temperature falls below zero. | temperature tekil: falls.
+q: If you ___ a plant in the dark, it grows badly.|keep|will keep|kept|Genel gerçek: geniş zaman.
+q: Metal expands if it ___ hot.|gets|will get|got|Genel gerçek: geniş zaman.
+q: If my baby brother is hungry, he ___.|cries|cried|would cry|Her zaman olan sonuç.
+q: ___ the door if someone knocks.|Open|Will open|Opens|Talimat: emir kipi.
+q: What happens if you ___ this button?|press|will press|would press|if bölümünde will olmaz.
+q: I get a headache if I ___ enough.|don't sleep|won't sleep|didn't sleep|Kişisel gerçek: geniş zaman.
+@B1 First and second conditional
+h: If it will rain, we'll stay in. | If it rains, we'll stay in. | if bölümünde will olmaz.
+h: If I would have a car, I would drive. | If I had a car, I would drive. | if bölümünde would olmaz.
+@B2 Third conditional
+h: If I would have known, I would have come. | If I had known, I would have come. | if bölümünde had + V3.
+@B2 Mixed conditionals
+h: If I had studied medicine, I would have been a doctor now. | If I had studied medicine, I would be a doctor now. | Sonuç bugün: would be.
+@B2 I wish, if only
+h: I wish I can fly. | I wish I could fly. | Bugünkü dilek geçmiş biçimle kurulur.
+@C1 Unreal past: it's time, I'd rather
+h: It's time you go to bed. | It's time you went to bed. | it's time + özne + geçmiş biçim.
+@C1 Advanced conditionals: provided that, unless, should you
+h: Unless you don't hurry, you'll miss it. | Unless you hurry, you'll miss it. | unless zaten olumsuzdur.
+@C2 The subjunctive
+h: It is essential that every member is be informed. | It is essential that every member be informed. | Yalın biçim: be.
+%aktarim|Reported speech|Dolaylı anlatım|chat
+@B1 say or tell? | Söylemek için iki fiil
+d: tell, kime söylendiğini hemen ister: tell me. say kişi almadan kullanılır; kişi eklenecekse to gerekir: say to me.
+t: Fiil|Kalıp|Örnek
+t: say|say + cümle|She said she was tired.
+t: say to|say + söz + to + kişi|He said goodbye to everyone.
+t: tell|tell + kişi + cümle|She told me she was tired.
+t: tell (kalıp)|a story, the truth, a lie, the time|Tell me the truth.
+e: My teacher told us an old story. | Öğretmenimiz bize eski bir öykü anlattı.
+e: What did you say? I didn't hear you. | Ne dedin? Seni duymadım.
+e: Can you tell me the time? | Saati söyler misin?
+h: She said me her name. | She told me her name. | Kişi varsa tell.
+h: He told that he was busy. | He said that he was busy. | Kişi yoksa say.
+q: He ___ he was from Ordu.|said|told|said me|Kişi yok: said.
+q: Please ___ me what happened.|tell|say|speak|Kişi var: tell.
+q: She ___ hello to my parents.|said|told|spoke|Kalıp: say hello to.
+q: Are you ___ the truth?|telling|saying|talking|Kalıp: tell the truth.
+q: They ___ us to wait outside.|told|said|spoke|tell + kişi + to + fiil.
+q: What did the doctor ___ to you?|say|tell|told|to you: say to.
+@B2 Reported speech: statements
+d: Aktaran fiil geçmişteyse (said, told) cümledeki zaman bir basamak geriye gider. Kişi, yer ve zaman sözcükleri de aktarana göre değişir.
+t: Doğrudan|Dolaylı|Değişim
+t: “I work here.”|She said she worked there.|Present Simple → Past Simple
+t: “I am working.”|She said she was working.|Present Cont. → Past Cont.
+t: “I have finished.”|She said she had finished.|Present Perfect → Past Perfect
+t: “I finished.”|She said she had finished.|Past Simple → Past Perfect
+t: “I was working.”|She said she had been working.|Past Cont. → Past Perfect Cont.
+t: “I will help.”|She said she would help.|will → would
+t: “I can swim.”|She said she could swim.|can → could
+t: “I must go.”|She said she had to go.|must → had to
+d: Zaman ve yer sözcükleri de uzaklaşır:
+t: Doğrudan|Dolaylı
+t: now, today|then, that day
+t: tomorrow|the next day
+t: yesterday|the day before
+t: here, this|there, that
+n: Söylenen hâlâ geçerliyse zaman değişmeyebilir: She said her name is Elif.
+e: He told me he had never seen the sea. | Bana denizi hiç görmediğini söyledi.
+e: She said she would call the next day. | Ertesi gün arayacağını söyledi.
+e: They said they couldn't hear us. | Bizi duyamadıklarını söylediler.
+h: He said he will come the next day. | He said he would come the next day. | will, would olur.
+h: She told she was ill. | She said she was ill. | tell kişi ister.
+q: “I'm leaving tomorrow,” said Omar. → Omar said he ___ the next day.|was leaving|is leaving|had left|Present Cont. → Past Cont.
+q: “We have sold the house.” → They said they ___ the house.|had sold|have been sold|would sell|Present Perfect → Past Perfect.
+q: “I can't find my ticket.” → She said she ___ find her ticket.|couldn't|can't|didn't can|can't → couldn't.
+@B2 Reported speech: questions | Soruları aktarma
+d: Aktarılan soru düz cümle sırasına döner; do, does, did düşer, soru işareti kalkar. Evet–hayır sorularında if ya da whether kullanılır.
+t: Doğrudan|Dolaylı
+t: “Where do you live?”|He asked me where I lived.
+t: “Are you ready?”|She asked if I was ready.
+t: “Did you see it?”|They asked whether I had seen it.
+t: “Who broke the glass?”|She asked who had broken the glass.
+e: He asked me where I lived. | Bana nerede yaşadığımı sordu.
+e: They wanted to know if the shop was open. | Dükkânın açık olup olmadığını öğrenmek istediler.
+e: The officer asked us what we were carrying. | Memur bize ne taşıdığımızı sordu.
+h: She asked me where did I live. | She asked me where I lived. | Düz cümle sırası gerekir, did düşer.
+h: He asked that I was ready. | He asked if I was ready. | Evet–hayır sorusu: if.
+q: “What time is it?” → She asked me what time ___.|it was|was it|is it|Düz cümle sırası.
+q: “Do you speak Arabic?” → He asked me ___ Arabic.|if I spoke|did I speak|that I spoke|Evet–hayır sorusu: if.
+q: “Where have you been?” → My mother asked where ___.|I had been|had I been|have I been|Düz cümle sırası, had been.
+q: The journalist wanted to know ___ the minister would resign.|whether|that|does|Evet–hayır sorusu: whether.
+q: “Who paid the bill?” → I asked ___ the bill.|who had paid|who did pay|that who paid|Past Simple → Past Perfect.
+q: “How long will it take?” → We asked how long it ___.|would take|will take it|is taken|will → would.
+@B2 Reported speech: commands and requests | Emir ve ricaları aktarma
+d: Emir ve ricalar tell, ask, order, warn + kişi + to + fiil ile aktarılır. Olumsuzda to'dan önce not gelir.
+t: Doğrudan|Dolaylı
+t: “Open your books.”|She told us to open our books.
+t: “Don't touch it.”|He warned me not to touch it.
+t: “Could you help me, please?”|She asked me to help her.
+t: “Let's leave.”|He suggested leaving.
+e: She told us not to be late. | Bize geç kalmamamızı söyledi.
+e: The doctor advised him to rest for a week. | Doktor ona bir hafta dinlenmesini öğütledi.
+e: They asked the neighbours to turn the music down. | Komşulardan müziğin sesini kısmalarını istediler.
+h: He told me don't worry. | He told me not to worry. | Olumsuz emir: not to + fiil.
+h: She asked to me to wait. | She asked me to wait. | ask + kişi.
+q: “Close the door.” → He told me ___ the door.|to close|close|closing|tell + kişi + to + fiil.
+q: “Don't run.” → The teacher told them ___.|not to run|don't run|to not running|Olumsuz emir: not to.
+q: “Please send me the file.” → She asked me ___ her the file.|to send|send|for send|ask + kişi + to + fiil.
+q: “Don't swim here; it's dangerous.” → The guard warned us ___ there.|not to swim|to don't swim|not swimming|warn + kişi + not to.
+q: The captain ordered the crew ___ the ship.|to abandon|abandon|abandoning|order + kişi + to + fiil.
+q: “Let's take a break.” → Kerem suggested ___ a break.|taking|to take|us take|suggest + -ing.
+@C1 Reporting verbs | Aktarma fiilleri
+d: said yerine niyeti de bildiren fiiller metni zenginleştirir; ama her fiilin kendi kalıbı vardır.
+t: Kalıp|Fiiller|Örnek
+t: + to + fiil|agree, refuse, threaten, offer|She refused to comment.
+t: + kişi + to + fiil|urge, persuade, remind, forbid|He urged them to reconsider.
+t: + -ing|admit, deny, recommend|They denied leaking the report.
+t: + edat + -ing|apologise for, insist on, boast about|He insisted on paying.
+t: + kişi + edat + -ing|accuse of, blame for, congratulate on|She accused him of cheating.
+t: + that|claim, concede, point out, maintain|Critics concede that it works.
+e: The minister acknowledged that the forecasts had been overly optimistic. | Bakan, tahminlerin fazla iyimser olduğunu kabul etti.
+e: She talked him out of resigning. | Onu istifa etmekten vazgeçirdi.
+e: The company was accused of misleading investors. | Şirket yatırımcıları yanıltmakla suçlandı.
+h: He suggested me to apply. | He suggested that I apply. | suggest, kişi + to almaz.
+h: She accused him for lying. | She accused him of lying. | Kalıp: accuse of.
+q: The spokesman flatly denied ___ of the risks.|having been informed|to have informed|to be informed|deny + -ing, edilgen ve öncelikli.
+q: Environmental groups urged the council ___ the decision.|to reverse|reversing|that reverse|urge + kişi + to + fiil.
+q: She reluctantly ___ that her earlier estimate had been wide of the mark.|conceded|urged|accused|İsteksizce kabul etmek: concede that.
+q: He congratulated the team ___ the impossible.|on achieving|for achieve|to achieve|congratulate on + -ing.
+q: They threatened ___ unless their demands were met.|to walk out|walking out|us walk out|threaten + to + fiil.
+q: The report blames the delay ___ poor planning rather than bad weather.|on|for|of|blame something on something.
+%ilgi|Relative and participle clauses|İlgi ve ortaç cümleleri|code
+@B1 Relative clauses: who, which, that, where
+h: The man which lives here is old. | The man who lives here is old. | Kişi için who.
+h: The book that I bought it is good. | The book that I bought is good. | Nesne ikinci kez söylenmez.
+@B2 Non-defining relative clauses | Ek bilgi veren ilgi cümleleri
+d: Zaten belli olan bir ad hakkında ek bilgi verir ve virgülle ayrılır. Çıkarılsa da cümle anlamlı kalır. that kullanılmaz, zamir düşürülemez.
+t: Tür|Örnek|Anlamı
+t: belirleyen|My brother who lives in Bonn is a nurse.|birden çok kardeşim var
+t: ek bilgi|My brother, who lives in Bonn, is a nurse.|tek kardeşim var
+t: bütün cümle|He passed, which surprised everyone.|which önceki cümleyi karşılar
+e: Mimar Sinan, who served three sultans, designed hundreds of buildings. | Üç padişaha hizmet eden Mimar Sinan yüzlerce yapı tasarladı.
+e: The museum, which opened last year, is already too small. | Geçen yıl açılan müze şimdiden küçük geliyor.
+e: The train was cancelled, which meant we had to drive. | Tren iptal edildi, bu da arabayla gitmemiz demekti.
+h: Ankara, that is the capital, is in Central Anatolia. | Ankara, which is the capital, is in Central Anatolia. | Virgülden sonra that gelmez.
+h: My car, I bought last year, is broken. | My car, which I bought last year, is broken. | Bu türde zamir düşmez.
+q: Dr Aydın, ___ I met in Izmir, has written two books on bees.|whom|that|which|Kişi, nesne konumunda: whom.
+q: Lake Van, ___ water is salty, has no outlet to the sea.|whose|which|that|İyelik: whose.
+q: She forgot to save the file, ___ was a disaster.|which|what|that|Bütün cümleyi karşılar: which.
+q: Our school, ___ was built in 1925, needs a new roof.|which|that|where|Virgülden sonra which.
+q: The town of Mudurnu, ___ my parents met, is famous for its old houses.|where|which|that|Yer: where.
+q: “My sister, who is a pilot, lives in Rome.” How many sisters does the speaker have?|one|two|it is not clear|Virgüller ek bilgiyi gösterir: tek kız kardeş.
+@B2 Reduced relative clauses | Kısaltılmış ilgi cümleleri
+d: Özne görevindeki who, which, that ve be düşürülerek yan cümle kısaltılır. Etken anlamda -ing, edilgen anlamda V3, sıra ve en üstünlükten sonra to + fiil kullanılır.
+t: Uzun|Kısa
+t: the man who is sitting there|the man sitting there
+t: a bridge that was built in 1560|a bridge built in 1560
+t: the first person who arrived|the first person to arrive
+t: passengers who have tickets|passengers with tickets
+e: The people living next door are very friendly. | Yan tarafta oturanlar çok cana yakın.
+e: The documents found in the attic date from 1890. | Tavan arasında bulunan belgeler 1890'dan kalma.
+e: She was the only student to finish on time. | Zamanında bitiren tek öğrenciydi.
+h: The man stood at the door is my uncle. | The man standing at the door is my uncle. | Etken anlam: -ing.
+h: The songs singing by the choir were beautiful. | The songs sung by the choir were beautiful. | Edilgen anlam: V3.
+q: Anyone ___ to join the trip should sign here.|wishing|wished|wishes|who wishes → wishing.
+q: The goods ___ last week were damaged.|delivered|delivering|which delivered|which were delivered → delivered.
+q: He was the last ___ the building.|to leave|leave|left|the last + to + fiil.
+q: The road ___ the two villages is closed.|linking|linked|links|which links → linking.
+q: Most of the suggestions ___ at the meeting were practical.|made|making|were made|which were made → made.
+q: Students ___ the exam early may leave quietly.|finishing|finished|finish|who finish → finishing.
+@C1 Relative clauses with prepositions and quantifiers | Edatlı ve miktar bildiren ilgi cümleleri
+d: Resmî dilde edat zamirin önüne geçer: to whom, in which. Bu konumda who ve that kullanılmaz. Miktar için some of whom, most of which gibi kalıplar vardır.
+t: Günlük|Resmî
+t: the person who I spoke to|the person to whom I spoke
+t: the way that it was done|the way in which it was done
+t: She has two sons. Both are doctors.|She has two sons, both of whom are doctors.
+t: the point when …|the point at which …
+e: The conditions under which they worked were appalling. | Çalıştıkları koşullar korkunçtu.
+e: He cited forty studies, few of which had been replicated. | Kırk çalışmaya atıf yaptı; pek azı yinelenmişti.
+e: She is a writer for whose patience I have the utmost respect. | Sabrına sonsuz saygı duyduğum bir yazardır.
+h: The colleague with who I share an office is away. | The colleague with whom I share an office is away. | Edattan sonra whom.
+h: They interviewed ten people, most of them were students. | They interviewed ten people, most of whom were students. | Virgül iki cümleyi bağlamaz: most of whom.
+q: The theory ___ this argument rests has been challenged.|on which|which|on that|rest on: on which.
+q: The jury consisted of twelve members, three of ___ had legal training.|whom|them|who|three of whom.
+q: We have reached a stage ___ further delay would be irresponsible.|at which|which|at that|at a stage: at which.
+q: The novel, the first draft of ___ ran to nine hundred pages, took a decade to finish.|which|that|whose|of which.
+q: The speed ___ the rumour spread astonished everyone.|with which|which|in that|with speed: with which.
+q: He is the scholar to ___ work we are all indebted.|whose|whom|which|Ardından ad var: whose work.
+@C1 Participle clauses
+h: Walking home, the rain started. | Walking home, I got caught in the rain. | Ortacın öznesi ana cümleyle aynı olmalı.
+@C1 whatever, whoever, however
+h: However it is difficult, we will try. | However difficult it is, we will try. | however + sıfat + özne + fiil.
+%soru|Questions|Sorular|quiz
+@A1 Question forms
+h: Where you live? | Where do you live? | Soruda do gerekir.
+@A2 Subject and object questions: who called you?
+h: Who did break the window? | Who broke the window? | Özne sorusunda did kullanılmaz.
+@A2 So do I, neither do I | Ben de, ben de değil
+d: Olumlu söze katılmak için so, olumsuz söze katılmak için neither kullanılır. Yardımcı fiil özneden önce gelir ve ilk cümledeki zamana uyar.
+t: Söz|Yanıt|Türkçesi
+t: I like tea.|So do I.|Ben de severim.
+t: I'm tired.|So am I.|Ben de yorgunum.
+t: I don't eat meat.|Neither do I.|Ben de yemem.
+t: I can't swim.|Neither can I.|Ben de yüzemem.
+t: I went home.|So did she.|O da gitti.
+e: Ali plays chess, and so does his sister. | Ali satranç oynar, kız kardeşi de.
+e: My father doesn't drive, and neither does my mother. | Babam araba kullanmaz, annem de.
+e: I was late yesterday, and so were you. | Dün geç kaldım, sen de.
+h: I like tea. — So I do. | I like tea. — So do I. | Yardımcı fiil özneden önce gelir.
+h: I don't like it. — So do I. | I don't like it. — Neither do I. | Olumsuz söze neither.
+q: I love football. — So ___ I.|do|am|have|Present Simple: do.
+q: I'm not ready. — Neither ___ I.|am|do|have|am ile kurulan cümle: am.
+q: She can play the guitar. — So ___ he.|can|does|is|can yinelenir.
+q: I didn't see the film. — Neither ___ we.|did|do|were|Past Simple: did.
+q: My parents live here, and so ___ my uncle.|does|do|is|uncle tekil: does.
+q: I've finished. — So ___ I.|have|do|am|Present Perfect: have.
+@A2 What is it like? How …? | “Nasıl?” sorularının türleri
+d: What is … like? bir şeyin nasıl olduğunu, What does … look like? görünüşünü, How is …? sağlık ve durumu sorar.
+t: Soru|Ne sorar?|Yanıt
+t: What is she like?|kişilik|She's kind and funny.
+t: What does she look like?|görünüş|She's tall, with dark hair.
+t: How is she?|sağlık, durum|She's fine, thanks.
+t: What does she like?|sevdikleri|She likes music.
+n: How + sıfat: how old, how far, how long, how often, how deep.
+e: What was the weather like? | Hava nasıldı?
+e: What does your new teacher look like? | Yeni öğretmenin nasıl biri, nasıl görünüyor?
+e: How far is it to the station? | İstasyona ne kadar var?
+h: How is your city like? | What is your city like? | like varsa what.
+h: What does he looks like? | What does he look like? | does'tan sonra yalın fiil.
+q: What ___ your school like?|is|does|do|What is … like?
+q: What does your brother ___ like?|look|looks|is|does'tan sonra yalın fiil.
+q: ___ is your grandmother? — Much better, thanks.|How|What|Who|Sağlık sorusu: how.
+q: ___ was the film like? — Very funny.|What|How|Which|like varsa what.
+q: ___ do you go swimming? — Twice a week.|How often|How long|How far|Sıklık: how often.
+q: ___ does the journey take? — Two hours.|How long|How far|How often|Süre: how long.
+@B1 Indirect questions | Kibar, dolaylı sorular
+d: Could you tell me, Do you know, I wonder gibi girişlerden sonra soru düz cümle sırasına döner; do, does, did kullanılmaz. Evet–hayır sorularında if gelir.
+t: Doğrudan|Dolaylı, kibar
+t: Where is the bank?|Could you tell me where the bank is?
+t: What time does it open?|Do you know what time it opens?
+t: Is he at home?|I wonder if he is at home.
+e: Could you tell me how much this costs? | Bunun ne kadar olduğunu söyler misiniz?
+e: Do you know where the nearest chemist is? | En yakın eczanenin nerede olduğunu biliyor musunuz?
+e: I wonder why they left so early. | Acaba neden bu kadar erken gittiler?
+h: Can you tell me where is the station? | Can you tell me where the station is? | Düz cümle sırası gerekir.
+h: Do you know what does this word mean? | Do you know what this word means? | does düşer, fiil -s alır.
+q: Could you tell me what time ___?|the museum closes|does the museum close|closes the museum|Düz cümle sırası.
+q: Do you know where ___?|my keys are|are my keys|is my keys|Düz cümle sırası.
+q: I'd like to know ___ there is a discount for students.|if|that|does|Evet–hayır sorusu: if.
+q: Can you remember who ___ that book?|wrote|did wrote|does write|who özne: did kullanılmaz.
+q: I wonder how long ___ to get there.|it takes|does it take|takes it|Düz cümle sırası.
+q: Would you mind telling me why ___ late?|you were|were you|did you|Düz cümle sırası.
+@B1 Question tags: isn't it? don't you?
+h: You are tired, isn't it? | You are tired, aren't you? | Eklenti, cümledeki fiile ve özneye uyar.
+%edat|Prepositions|Edatlar|sq
+@A0 Prepositions of place: in, on, under, next to
+h: The book is in the table. | The book is on the table. | Üstünde: on.
+@A1 Prepositions of time: at, in, on
+h: I was born at 2012. | I was born in 2012. | Yılda in kullanılır.
+h: We have a test in Monday. | We have a test on Monday. | Günde on kullanılır.
+@A2 Prepositions of movement: to, into, across | Hareket bildirme
+d: Bir yere doğru hareketi anlatır. Varılan yer için to, içine into, dışına out of, karşıya across, içinden through kullanılır.
+t: Edat|Anlamı|Örnek
+t: to|-e, -a|walk to school
+t: into / out of|içine / dışına|get into the car
+t: across|karşıya|swim across the river
+t: through|içinden|drive through the tunnel
+t: along|boyunca|walk along the beach
+t: past|önünden geçip|go past the bank
+n: home sözcüğünden önce to gelmez: go home, come home.
+e: The cat jumped onto the table. | Kedi masanın üstüne atladı.
+e: Go past the school and turn left. | Okulu geç ve sola dön.
+e: They walked through the forest. | Ormanın içinden yürüdüler.
+h: I went to home. | I went home. | home'dan önce to gelmez.
+h: We arrived to the airport. | We arrived at the airport. | Kalıp: arrive at.
+q: The bridge is closed, so we can't go ___ the river.|across|into|onto|Bir yandan öbür yana: across.
+q: She ran ___ the house and locked the door.|into|across|along|İçine: into.
+q: The train goes ___ a long tunnel.|through|across|onto|İçinden: through.
+q: Walk ___ this street for five minutes.|along|into|onto|Boyunca: along.
+q: We drove ___ your school this morning.|past|onto|out|Önünden: past.
+q: He got ___ the bus and walked home.|off|along|across|Otobüsten inmek: get off.
+@B1 during, while, by, until | Sırasında, -iken, -e kadar
+d: during adla, while cümleyle kullanılır. until işin o ana dek sürdüğünü, by en geç o ana dek biteceğini söyler.
+t: Sözcük|Ardından|Örnek
+t: during|ad|during the lesson
+t: while|özne + fiil|while I was sleeping
+t: for|süre|for three days
+t: until|-e kadar (sürer)|We waited until six.
+t: by|en geç|Finish it by six.
+e: Nobody spoke during the film. | Film boyunca kimse konuşmadı.
+e: I'll be at work until five o'clock. | Saat beşe kadar işte olacağım.
+e: Please return the books by Friday. | Lütfen kitapları en geç cumaya kadar geri getir.
+h: I slept during two hours. | I slept for two hours. | Süre için for.
+h: Send it until Monday, please. | Send it by Monday, please. | En geç: by.
+q: My phone rang ___ the exam.|during|while|for|Ardından ad var: during.
+q: She listened to music ___ she was cooking.|while|during|by|Ardından cümle var: while.
+q: The shop is open ___ nine in the evening.|until|by|during|Sürer: until.
+q: You must hand in your project ___ Monday morning.|by|until|while|En geç: by.
+q: We stayed in Konya ___ a week.|for|during|by|Süre: for.
+q: I can't go out ___ I finish this.|until|by|during|-ene kadar: until.
+%baglac|Linking words|Bağlaçlar|plus
+@A1 and, but, or, so, because | Cümle bağlama
+d: and ekler, but karşıtlık, or seçenek, so sonuç, because neden bildirir.
+t: Sözcük|Anlamı|Örnek
+t: and|ve|I have a cat and a bird.
+t: but|ama|It is small but comfortable.
+t: or|ya da|Tea or coffee?
+t: so|bu yüzden|It was late, so we went home.
+t: because|çünkü|We went home because it was late.
+e: I'm tired, but I'm happy. | Yorgunum ama mutluyum.
+e: He was hungry, so he made a sandwich. | Acıkmıştı, bu yüzden sandviç yaptı.
+e: She is late because she missed the bus. | Geç kaldı, çünkü otobüsü kaçırdı.
+h: Because it was cold, so I wore a coat. | It was cold, so I wore a coat. | because ile so birlikte kullanılmaz.
+h: She is ill because of she ate too much. | She is ill because she ate too much. | Cümleden önce because.
+q: I like apples, ___ I don't like oranges.|but|or|because|Karşıtlık: but.
+q: Take a coat ___ it's cold outside.|because|so|or|Neden: because.
+q: It was raining, ___ we took a taxi.|so|because|or|Sonuç: so.
+q: Do you want milk ___ juice?|or|but|so|Seçenek: or.
+q: She opened the door ___ said hello.|and|or|because|Ekleme: and.
+q: I can't buy it ___ I don't have any money.|because|so|or|Neden: because.
+@B1 although, despite, however
+h: Despite it was raining, we went out. | Although it was raining, we went out. | Cümleden önce although.
+h: Although it was late, but we continued. | Although it was late, we continued. | although ile but birlikte olmaz.
+@B1 so that, in order to | Amaç anlatma
+d: Amacı to ya da in order to + fiil ile; özne değişiyorsa ya da can, could, will, would gerekiyorsa so that + cümle ile anlatırız.
+t: Yapı|Ardından|Örnek
+t: to|fiil|I went out to get some air.
+t: in order to|fiil|He spoke slowly in order to be clear.
+t: so as not to|fiil|She whispered so as not to wake him.
+t: so that|özne + can, could, will, would|Speak up so that everyone can hear.
+t: for|ad|I went out for some air.
+e: I wrote it down so that I wouldn't forget. | Unutmayayım diye yazdım.
+e: They left early in order to avoid the traffic. | Trafiğe kalmamak için erken çıktılar.
+e: Keep quiet so as not to frighten the birds. | Kuşları ürkütmemek için sessiz ol.
+h: I study for to pass. | I study to pass. | for to denmez.
+h: She left early for avoid the traffic. | She left early to avoid the traffic. | Amaç: to + fiil.
+q: I'll give you my number ___ you can call me.|so that|in order to|for|Ardından cümle var: so that.
+q: She turned off the TV ___ concentrate.|in order to|so that|for|Ardından fiil var: in order to.
+q: We whispered ___ wake the baby.|so as not to|so that not|for not|Olumsuz amaç: so as not to.
+q: He went to the shop ___ some bread.|for|to|so that|Ardından ad var: for.
+q: They built a wall so that the animals ___ escape.|couldn't|can't to|not|so that + couldn't.
+q: You need a key ___ this door.|to open|for open|opening|Amaç: to + fiil.
+@B1 as or like? | Olarak mı, gibi mi?
+d: like + ad “gibi, benzer” demektir. as + ad görev ya da işlev bildirir: “olarak”. as + cümle “-dığı gibi” anlamı verir.
+t: Yapı|Örnek|Türkçesi
+t: like + ad|He runs like the wind.|Rüzgâr gibi koşar.
+t: as + görev|She works as a nurse.|Hemşire olarak çalışır.
+t: as + cümle|Do as I say.|Dediğim gibi yap.
+t: such as (örnek)|fruit such as apples|elma gibi meyveler
+e: My sister sings like a professional. | Kız kardeşim profesyonel gibi şarkı söyler.
+e: I used my coat as a pillow. | Paltomu yastık olarak kullandım.
+e: As you know, the exam is on Friday. | Bildiğin gibi sınav cuma günü.
+h: She looks as her mother. | She looks like her mother. | Benzerlik: like.
+h: He works for the bank like an accountant. | He works for the bank as an accountant. | Görev: as.
+q: She got a job ___ a translator.|as|like|such|Görev: as.
+q: This cheese tastes ___ rubber.|like|as|such as|Benzerlik: like.
+q: Do exactly ___ the instructions say.|as|like to|such|-dığı gibi: as.
+q: I love winter sports ___ skiing.|such as|as|as if|Örnek verme: such as.
+q: He uses that box ___ a table.|as|as if|such as|İşlev: as.
+q: ___ most teenagers, he sleeps late on Sundays.|Like|As|Such|Benzerlik: like.
+@B2 because of, due to, as a result | Neden ve sonuç
+d: because, since, as ardından cümle; because of, due to, owing to ardından ad gelir. Sonuç therefore, as a result, consequently ile yeni cümlede verilir.
+t: Görev|+ cümle|+ ad
+t: neden|because, since, as|because of, due to, owing to
+t: sonuç|so, therefore, consequently|as a result of
+e: The match was cancelled due to heavy snow. | Maç yoğun kar nedeniyle iptal edildi.
+e: Since nobody objected, the plan was approved. | Kimse karşı çıkmadığı için plan onaylandı.
+e: The river has dried up. As a result, many farmers have left. | Nehir kurudu. Bunun sonucunda birçok çiftçi ayrıldı.
+e: The delay resulted from a technical fault. | Gecikme teknik bir arızadan kaynaklandı.
+h: The flight was late because the fog. | The flight was late because of the fog. | Ardından ad varsa because of.
+h: Due to it was icy, the school closed. | Because it was icy, the school closed. | Ardından cümle varsa because.
+q: ___ the strike, no trains ran on Monday.|Owing to|Because|Since|Ardından ad var: owing to.
+q: Unemployment rose; ___, spending fell.|consequently|because of|due to|Sonuç: consequently.
+q: ___ the evidence was weak, the case was dropped.|As|Due to|Because of|Ardından cümle var: as.
+q: The drought ___ serious food shortages.|resulted in|resulted from|was due to|Sonuç: result in.
+q: Her success is largely ___ hard work.|due to|because|since|Ardından ad var: due to.
+q: ___ of the storm, two villages lost power.|As a result|Consequently|Therefore|as a result of + ad.
+@B2 not only … but also, either … or | İkili bağlaçlar
+d: Aynı türden iki öğeyi birleştirir: iki ad, iki fiil ya da iki cümle. Fiil yakındaki özneye uyar; both … and her zaman çoğuldur.
+t: Bağlaç|Anlamı|Örnek
+t: both … and|hem … hem|Both the cost and the risk are high.
+t: either … or|ya … ya|Either you apologise or I leave.
+t: neither … nor|ne … ne|Neither the map nor the guide was useful.
+t: not only … but also|yalnız … değil, üstelik|She not only sings but also writes.
+t: whether … or not|-se de -mese de|Whether you like it or not, it is true.
+e: The new law affects not only drivers but also cyclists. | Yeni yasa yalnız sürücüleri değil bisikletlileri de etkiliyor.
+e: You can pay either by card or in cash. | Kartla ya da nakit ödeyebilirsin.
+e: He neither called nor wrote. | Ne aradı ne yazdı.
+h: She not only speaks Arabic but also Persian. | She speaks not only Arabic but also Persian. | Aynı türden öğeler yan yana gelmeli.
+h: Neither he nor his friends doesn't know. | Neither he nor his friends know. | neither zaten olumsuzdur.
+q: The film is both moving ___ funny.|and|or|also|both … and.
+q: Neither the driver ___ the passengers were hurt.|nor|or|and|neither … nor.
+q: ___ we leave now or we miss the last ferry.|Either|Neither|Both|either … or.
+q: Not only ___ the exam, but she also came first.|did she pass|she passed|she did pass|Başa gelince devrik yapı.
+q: Either the twins or their father ___ coming to collect the key.|is|are|were|Yakın özne father: tekil.
+q: He had to decide ___ to stay or to go.|whether|either|neither|whether … or.
+@C1 Linking words for essays: whereas, moreover | Deneme dilinde bağlayıcılar
+d: Akademik metinde bağlayıcı süs değildir; iki fikir arasındaki ilişkiyi adlandırır. Zarf bağlayıcılar iki cümleyi virgülle bağlayamaz: nokta ya da noktalı virgül gerekir.
+t: İlişki|Cümle içi|Cümle başı
+t: karşıtlık|whereas, while|By contrast, Conversely
+t: ekleme|as well as|Moreover, Furthermore
+t: ödün|even though, albeit|Nevertheless, That said
+t: neden ve sonuç|in that, given that|Hence, Accordingly
+t: açıklama|namely, that is|In other words, Put differently
+e: Rural schools are losing pupils, whereas urban ones are overcrowded. | Kırsal okullar öğrenci kaybederken kentlerdekiler aşırı kalabalık.
+e: The sample was small; nevertheless, the pattern is striking. | Örneklem küçüktü; yine de örüntü çarpıcı.
+e: Given that the data are incomplete, any conclusion must be tentative. | Veriler eksik olduğundan her sonuç geçici olmak zorunda.
+h: The results were clear, moreover they were consistent. | The results were clear; moreover, they were consistent. | moreover iki cümleyi virgülle bağlamaz.
+h: On the contrary of my friend, I enjoy maths. | Unlike my friend, I enjoy maths. | Benzemezlik: unlike + ad.
+q: The first study relied on interviews, ___ the second used sensors.|whereas|nevertheless|hence|Cümle içinde karşıtlık: whereas.
+q: The drug reduces pain; ___, it has serious side effects.|that said|likewise|namely|Ödün: that said.
+q: Only one species survived, ___ the grey owl.|namely|hence|whereas|Açıklama: namely.
+q: ___ the small sample, the findings should be treated with caution.|Given|Although|Whereas|Given + ad: göz önüne alınırsa.
+q: Wages have stagnated. ___, household debt has soared.|Meanwhile|For instance|In other words|Aynı sırada olan: meanwhile.
+q: The method is flawed ___ it assumes that all participants are honest.|in that|despite|namely|in that: şu bakımdan ki.
+@C2 Concession: much as, albeit
+h: Much as I like him, but I disagree. | Much as I like him, I disagree. | İkinci bağlaç eklenmez.
+@C2 Discourse markers | Söylemi yönlendiren sözler
+d: Ustaca konuşma ve yazı, dinleyeni yönlendiren küçük işaretlerle akar. Bunlar bilgiyi değil, konuşanın bilgiye bakışını ve sözün nereye gittiğini bildirir.
+t: Görev|Sözler|Örnek
+t: yumuşatma|as it were, so to speak|He was, as it were, the glue of the team.
+t: düzeltme|or rather, I mean|She resigned, or rather, she was asked to.
+t: konuya dönme|be that as it may, anyway|Be that as it may, we need a decision.
+t: karşı yanı ekleme|mind you, then again|It's expensive. Mind you, it lasts.
+t: hakkını verme|admittedly, to be fair|Admittedly, the timing was poor.
+t: genelleme|by and large, all things considered|By and large, the reform has worked.
+e: The reviews were, by and large, favourable. | Eleştiriler genel olarak olumluydu.
+e: Admittedly, the evidence is circumstantial, but it all points one way. | Kanıtların dolaylı olduğu doğru ama hepsi aynı yönü gösteriyor.
+e: He apologised, or rather, he expressed regret that we had been offended. | Özür diledi, daha doğrusu, alınmış olmamıza üzüldüğünü söyledi.
+h: As a matter of the fact, I disagree. | As a matter of fact, I disagree. | Kalıpta ikinci the yoktur.
+h: By the large, it succeeded. | By and large, it succeeded. | Kalıp: by and large.
+q: The exhibition is small. ___, every piece in it is a masterpiece.|Mind you|Namely|Hence|Karşı yanı ekler: mind you.
+q: She left the firm, ___, the firm left her.|or rather|as though|likewise|Düzeltme: or rather.
+q: ___, the committee acted in good faith; its haste is another matter.|To be fair|As it were|For instance|Hakkını verme: to be fair.
+q: The treaty is, ___, the least bad of the available options.|all things considered|as a matter of course|in no way|Genel değerlendirme.
+q: “The library is, so to speak, the lungs of the school.” The marker signals that the phrase is ___.|figurative|factually exact|a quotation|so to speak: mecaz işareti.
+q: You may well be right. ___, we cannot reopen the case now.|Be that as it may|As it were|Likewise|Öyle bile olsa.
+%vurgu|Emphasis and style|Vurgu ve üslup|flame
+@C1 Inversion
+h: Never I have seen such a mess. | Never have I seen such a mess. | Olumsuz zarf başa gelince yardımcı fiil özneden önce gelir.
+@C1 Cleft sentences
+h: What I need it is a rest. | What I need is a rest. | What yan cümlesi zaten öznedir.
+@C1 Emphatic do
+h: She does likes it. | She does like it. | does'tan sonra fiil yalın.
+@C2 Fronting
+h: In the corner stood it a lamp. | In the corner stood a lamp. | Yer öğesi başa gelince fiil özneden önce gelir.
+@C2 Ellipsis and substitution
+h: I haven't read it, but I hope to do. | I haven't read it, but I hope to. | to tek başına yeterlidir.
+@C2 Hedging
+h: The data may suggests a link. | The data may suggest a link. | may'den sonra fiil yalın.
+@C2 Register and collocation
+h: They made a research on sleep. | They did research on sleep. | Eşdizim: do research; research sayılamaz.
+%temel|Sentence basics|Cümle bilgisi|file
+@A1 Parts of speech | Sözcük türleri
+d: İngilizcede sözcükler görevlerine göre türlere ayrılır. Aynı sözcük iki ayrı türde olabilir: an answer (ad), to answer (fiil).
+t: Tür|Görevi|Örnek
+t: noun (ad)|kişi, varlık, yer|teacher, book, Konya
+t: pronoun (zamir)|adın yerine geçer|I, she, them
+t: verb (fiil)|iş, oluş, durum|run, be, have
+t: adjective (sıfat)|adı niteler|big, happy
+t: adverb (zarf)|fiili ya da sıfatı niteler|quickly, very
+t: preposition (edat)|yer, zaman, ilişki|in, on, after
+t: conjunction (bağlaç)|sözcükleri ve cümleleri bağlar|and, but, because
+t: determiner (belirteç)|adın önüne gelir|a, the, this, my
+t: interjection (ünlem)|duygu bildirir|Oh! Wow!
+e: The old man walked slowly to the mosque. | Yaşlı adam yavaşça camiye yürüdü.
+e: Your answer is right. | Yanıtın doğru.
+e: Please answer the next question. | Lütfen sonraki soruyu yanıtla.
+h: She sings beautiful. | She sings beautifully. | Fiili zarf niteler.
+h: I have happy. | I am happy. | happy sıfattır; be ile kullanılır.
+q: In “She has a red bag”, the word red is ___.|an adjective|a noun|an adverb|Adı niteler: sıfat.
+q: In “They run every day”, the word run is ___.|a verb|a noun|a preposition|İş bildirir: fiil.
+q: In “He lives in Bursa”, the word in is ___.|a preposition|a conjunction|a pronoun|Yer bildirir: edat.
+q: In “I was tired, so I slept”, the word so is ___.|a conjunction|an adjective|a noun|İki cümleyi bağlar: bağlaç.
+q: In “She speaks clearly”, the word clearly is ___.|an adverb|an adjective|a noun|Fiili niteler: zarf.
+q: Which word is a pronoun?|them|table|under|Adın yerine geçer: them.
+@A1 Word order | Cümlede sözcük sırası
+d: İngilizcede sıra sabittir: özne, fiil, nesne, yer, zaman. Fiil sona gelmez, nesne fiilden ayrılmaz.
+t: Özne|Fiil|Nesne|Nerede?|Ne zaman?
+t: I|read|a book|in the garden|yesterday.
+t: My sister|drinks|tea|at home|in the morning.
+t: We|play|football|at school|on Fridays.
+n: Zaman sözü başa da gelebilir: Yesterday I read a book.
+e: She does her homework in her room every evening. | Her akşam odasında ödevini yapar.
+e: On Fridays we visit our grandfather. | Cuma günleri dedemizi ziyaret ederiz.
+e: My father speaks Arabic very well. | Babam çok iyi Arapça konuşur.
+h: I like very much tea. | I like tea very much. | Nesne fiilden ayrılmaz.
+h: I yesterday went to the market. | I went to the market yesterday. | Zaman sözü sona ya da başa gelir.
+q: Which sentence is correct?|We eat breakfast at seven.|We breakfast eat at seven.|Eat we breakfast at seven.|Özne, fiil, nesne, zaman.
+q: She speaks ___.|English very well|very well English|English well very|Nesne fiilden hemen sonra gelir.
+q: I met ___.|Ali at school yesterday|at school Ali yesterday|yesterday Ali at school|Nesne, yer, zaman.
+q: ___ in the library every day.|He studies|Studies he|He in studies|Özne fiilden önce gelir.
+q: My mother ___ on Sundays.|bakes bread|bread bakes|bake the bread|Fiil nesneden önce gelir.
+q: They ___ last year.|moved to Izmir|to Izmir moved|moved Izmir to|Fiil, yer, zaman.
+@A1 Capital letters and punctuation | Büyük harf ve noktalama
+d: Cümle başı, özel adlar, I zamiri, günler, aylar, diller ve uyruklar büyük harfle başlar. Mevsimler küçük yazılır.
+t: Büyük harf|Örnek
+t: I zamiri|My brother and I
+t: gün ve ay|on Monday, in March
+t: dil ve uyruk|She speaks Turkish. He is Egyptian.
+t: kişi, kent, ülke|Ayşe lives in Ankara.
+d: Temel noktalama işaretleri:
+t: İşaret|Adı|Örnek
+t: .|full stop|I am ready.
+t: ?|question mark|Are you ready?
+t: !|exclamation mark|Be careful!
+t: ,|comma|I bought eggs, milk and bread.
+t: ’|apostrophe|It's Ali's pen.
+e: My birthday is on Tuesday, the third of May. | Doğum günüm üç mayıs salı günü.
+e: We learn Arabic and English at school. | Okulda Arapça ve İngilizce öğreniriz.
+h: i live in istanbul. | I live in Istanbul. | I ve kent adları büyük yazılır.
+h: We start in september. | We start in September. | Ay adları büyük harfle başlar.
+q: Which sentence is correct?|She speaks French.|She speaks french.|she speaks French.|Dil adı ve cümle başı büyük yazılır.
+q: We have a test on ___.|Monday|monday|MonDay|Gün adları büyük harfle başlar.
+q: Which one is correct?|My sister and I|My sister and i|my Sister and I|I zamiri hep büyüktür.
+q: Where do you live ___|?|.|,|Soru cümlesi soru işaretiyle biter.
+q: I like ___.|summer|Summer|SUMMER|Mevsimler küçük harfle yazılır.
+q: Which sentence is correct?|It's cold today.|Its cold today.|Its' cold today.|It is kısalınca It's olur.
+@A2 it and there as subjects | Boş özne: it ve there
+d: İngilizcede cümle öznesiz kalmaz. Hava, saat, uzaklık ve “… yapmak kolay” gibi cümlelerde it; bir şeyin var olduğunu söylerken there kullanılır.
+t: Kullanım|Örnek
+t: hava|It is raining.
+t: saat, gün|It is half past six. It is Friday.
+t: uzaklık, süre|It is ten kilometres. It takes an hour.
+t: it + be + sıfat + to|It is easy to learn this song.
+t: var, yok|There is a problem. There was a storm.
+e: It takes twenty minutes to walk to school. | Okula yürümek yirmi dakika sürer.
+e: It is important to sleep well. | İyi uyumak önemlidir.
+e: There is a new bakery near our house. | Evimizin yakınında yeni bir fırın var.
+h: Is cold today. | It is cold today. | Özne atlanmaz.
+h: It is a bank in this street. | There is a bank in this street. | Var olduğunu söylerken there.
+q: ___ is very hot in August.|It|There|He|Hava: it.
+q: ___ are two parks near here.|There|It|They|Var olmak: there.
+q: It ___ an hour to get there by bus.|takes|makes|has|Süre: it takes.
+q: It is difficult ___ this box.|to lift|lift|lifted|it + be + sıfat + to.
+q: ___ was nobody at home.|There|It|He|Var olmak: there.
+q: ___ is five kilometres to the next village.|It|There|This|Uzaklık: it.
+@B2 Sentence types: simple, compound, complex | Basit, sıralı ve birleşik cümle
+d: Ana cümle tek başına durabilir. İki ana cümle and, but, so, or ile bağlanınca sıralı cümle; ana cümleye tek başına duramayan bir yan cümle eklenince birleşik cümle olur.
+t: Tür|Kuruluş|Örnek
+t: simple|bir ana cümle|The lights went out.
+t: compound|ana + ana|The lights went out, and everyone laughed.
+t: complex|ana + yan|When the lights went out, everyone laughed.
+t: compound-complex|iki ana + yan|When the lights went out, we laughed, but the baby cried.
+n: İki ana cümleyi yalnız virgülle bağlamak yazım yanlışıdır (comma splice).
+e: Although the path was steep, we reached the top before noon. | Patika dik olsa da öğleden önce zirveye vardık.
+e: The shop was closed, so we walked to the next village. | Dükkân kapalıydı, biz de sonraki köye yürüdük.
+e: Nobody understood why he had left. | Neden ayrıldığını kimse anlamadı.
+h: The rain stopped, we went out. | The rain stopped, so we went out. | Virgül iki ana cümleyi tek başına bağlamaz.
+h: We stayed at home. Because the road was icy. | We stayed at home because the road was icy. | Yan cümle tek başına durmaz.
+q: “He missed the bus because he overslept.” The clause that cannot stand alone is “___”.|because he overslept|He missed the bus|neither of them|Yan cümle because ile başlar.
+q: Which is a compound sentence?|I called, but nobody answered.|When I called, nobody answered.|I called my aunt yesterday.|İki ana cümle but ile bağlanmış.
+q: Which is a complex sentence?|If you need help, ring the bell.|You need help, so ring the bell.|Ring the bell for help.|if ile kurulan yan cümle.
+q: Which sentence is punctuated correctly?|It was late, so we left.|It was late, we left.|It was late so, we left.|Virgül bağlaçtan önce gelir.
+q: Which one is not a complete sentence?|Which was very surprising.|It was very surprising.|The result surprised us.|Yan cümle tek başına durmaz.
+q: ___ he had studied hard, he was nervous.|Although|But|So|Yan cümle başa gelince although.
+@B2 Punctuation: comma, semicolon, colon, dash | Virgül, noktalı virgül, iki nokta, çizgi
+d: Noktalama, sözlü dildeki duraklamanın değil cümle yapısının işaretidir. Yanlış yerdeki bir virgül anlamı değiştirebilir.
+t: İşaret|Kullanım|Örnek
+t: ,|öndeki yan cümleden sonra, ek bilgide, sıralamada|If it rains, we'll stay in.
+t: ;|yakın iki ana cümle arasında|It was late; nobody was tired.
+t: :|açıklama ya da liste öncesinde|Bring two things: water and a hat.
+t: –|araya giren ya da vurgulanan bilgide|The bridge – all forty metres of it – collapsed.
+t: “ ”|doğrudan sözde|“Sit down,” she said.
+t: ’|sahiplik ve kısaltmada|the students’ books, it’s late
+e: My aunt, who lives abroad, visits us every summer. | Yurt dışında yaşayan teyzem her yaz bizi ziyaret eder.
+e: There is only one way to find out: ask her. | Öğrenmenin tek yolu var: ona sor.
+e: The plan was simple; the problem was the weather. | Plan basitti; sorun havaydı.
+h: The dog wagged it's tail. | The dog wagged its tail. | its iyelik bildirir, it's = it is.
+h: I like: tea, coffee and milk. | I like tea, coffee and milk. | Fiille nesnesi arasına iki nokta girmez.
+q: The room of two boys is “___”.|the boys’ room|the boy’s room|the boys room|Çoğul sahiplik: s’.
+q: You need three things ___ flour, eggs and sugar.|:|;|?|Liste öncesinde iki nokta.
+q: I love winter ___ my sister prefers summer.|;|,|:|İki ana cümle arasında noktalı virgül.
+q: When the bell rang ___ everyone stood up.|,|;|:|Öndeki yan cümleden sonra virgül.
+q: Which one is correct?|“Wait here,” he said.|“Wait here” he said.|“Wait here.” he said.|Söz virgülle kapanır, virgül tırnağın içinde kalır.
+q: The company has changed ___ name.|its|it's|its'|İyelik: its.
+%turet|Word formation|Sözcük türetme|spark
+@B1 Prefixes: un-, re-, dis-, mis- | Ön ekler
+d: Ön ek sözcüğün başına gelir; anlamını değiştirir ama türünü genellikle değiştirmez.
+t: Ön ek|Anlamı|Örnek
+t: un-, in-, im-, il-, ir-|olumsuz|unhappy, incorrect, impossible, illegal, irregular
+t: dis-|tersi|disagree, disappear
+t: re-|yeniden|rewrite, rebuild
+t: mis-|yanlış|misunderstand, misspell
+t: over-, under-|fazla, eksik|oversleep, underpaid
+t: pre-, post-|önce, sonra|preview, postwar
+e: It's impossible to get lost here. | Burada kaybolmak imkânsız.
+e: I misunderstood the question. | Soruyu yanlış anladım.
+e: They are rebuilding the old bridge. | Eski köprüyü yeniden yapıyorlar.
+h: This is unpossible. | This is impossible. | p ile başlayan sıfatlarda im-.
+h: I am disagree. | I disagree. | disagree fiildir; am gerekmez.
+q: The opposite of “legal” is ___.|illegal|unlegal|dislegal|l ile başlayana il-.
+q: Your handwriting is hard to read. Please ___ this page.|rewrite|miswrite|unwrite|Yeniden: re-.
+q: I ___ this morning and missed the bus.|overslept|undersleep|misslept|Fazla: over-.
+q: He was very ___ to the guests; he didn't even say hello.|impolite|unpolite|dispolite|p ile im-.
+q: The magician made the coin ___.|disappear|unappear|misappear|Tersi: dis-.
+q: An ___ verb does not follow the -ed rule.|irregular|unregular|disregular|r ile ir-.
+@B1 Suffixes: -ness, -ful, -less, -er | Son ekler
+d: Son ek sözcüğün türünü değiştirir: fiilden ad, addan sıfat, sıfattan zarf yapar.
+t: Oluşan tür|Son ekler|Örnek
+t: ad (kişi)|-er, -or, -ist|teacher, actor, artist
+t: ad (soyut)|-ness, -ment, -tion, -ity|kindness, movement, invention, ability
+t: sıfat|-ful, -less, -able, -ous, -y|careful, careless, washable, famous, sunny
+t: fiil|-ise, -en, -ify|organise, widen, simplify
+t: zarf|-ly|quickly
+e: Thank you for your kindness. | İnceliğin için teşekkür ederim.
+e: Be careful with that knife. | O bıçağa dikkat et.
+e: This jacket is washable. | Bu ceket yıkanabilir.
+h: My uncle is a cooker. | My uncle is a cook. | cooker “ocak” demektir.
+h: The happy of my family is important. | The happiness of my family is important. | Ad gerekir: happiness.
+q: My uncle is a famous ___. He paints landscapes.|artist|arter|artor|Kişi eki -ist.
+q: The instructions were ___. I didn't understand anything.|useless|useful|usely|İşe yaramaz: -less.
+q: The ___ of the telephone changed the world.|invention|invent|inventful|Ad gerekir: -tion.
+q: We need to ___ the road; it's too narrow.|widen|wideness|widely|Fiil gerekir: -en.
+q: It was a ___ day, so we had lunch outside.|sunny|sunless|sunly|Güneşli: -y.
+q: His ___ surprised everyone.|kindness|kindly|kindful|Ad gerekir: -ness.
+@B2 Word families: decide, decision, decisive | Sözcük aileleri
+d: Bir kökten ad, fiil, sıfat ve zarf türetilebilir. Boşluğun önüne ve ardına bakarak hangi türün gerektiğini bul.
+t: Fiil|Ad|Sıfat|Zarf
+t: decide|decision|decisive|decisively
+t: succeed|success|successful|successfully
+t: rely|reliability|reliable|reliably
+t: argue|argument|arguable|arguably
+t: benefit|benefit|beneficial|beneficially
+t: economise|economy|economic, economical|economically
+n: economic “ekonomiyle ilgili”, economical “hesaplı” demektir.
+e: Her decision came as a surprise. | Kararı sürpriz oldu.
+e: The treatment proved highly successful. | Tedavi son derece başarılı oldu.
+e: These figures are not entirely reliable. | Bu rakamlar tümüyle güvenilir değil.
+h: We must make a decide. | We must make a decision. | a'dan sonra ad gelir.
+h: He success in the exam. | He succeeded in the exam. | Fiil gerekir.
+q: The ___ of the new vaccine took ten years.|development|develop|developed|the … of: ad gerekir.
+q: She handled the crisis ___.|professionally|professional|profession|Fiili zarf niteler.
+q: There is a strong ___ between sleep and memory.|relationship|relate|related|a strong …: ad gerekir.
+q: The old heating system is not very ___; it wastes fuel.|economical|economic|economy|Hesaplı: economical.
+q: The witness gave a ___ account of the accident.|convincing|conviction|convincingly|Adı sıfat niteler.
+q: They ___ the risks before signing.|analysed|analysis|analytical|Fiil gerekir.
+@C1 Roots: inter-, sub-, chron-, -ology | Latince ve Yunanca kökler
+d: Akademik sözcüklerin çoğu Latince ve Yunanca kökenlidir. Kökü tanımak, ilk kez gördüğün bir sözcüğü çözmeni sağlar.
+t: Parça|Anlamı|Örnekler
+t: inter-|arasında|intervene, interdependent
+t: sub-|altında|submerge, subordinate
+t: trans-|öteye|transcend, transmit
+t: bene- / mal-|iyi / kötü|benevolent, malfunction
+t: chron-|zaman|chronological, synchronise
+t: -ology|bilim|archaeology, etymology
+t: omni- / poly-|her / çok|omnipresent, polyglot
+e: The two economies are highly interdependent. | İki ekonomi birbirine çok bağımlı.
+e: The ruins were submerged when the dam was built. | Baraj yapılınca kalıntılar sular altında kaldı.
+e: Arrange the events in chronological order. | Olayları oluş sırasına göre diz.
+h: The machine disfunctioned during the test. | The machine malfunctioned during the test. | Kötü çalışmak: mal-.
+h: The letters are filed in chronic order. | The letters are filed in chronological order. | chronic “süreğen” demektir.
+q: A person who speaks many languages is a ___.|polyglot|monologue|polygon|poly- çok, glot dil.
+q: ___ is the study of word origins.|Etymology|Entomology|Ecology|Sözcük kökeni bilimi.
+q: The mediator was asked to ___ in the dispute.|intervene|subvert|transcribe|inter-: araya girmek.
+q: Her ___ nature made her loved by all.|benevolent|malevolent|ambivalent|bene- iyi.
+q: To make two clocks show the same time is to ___ them.|synchronise|subordinate|transmit|syn- birlikte, chron- zaman.
+q: The wreck lay ___ for three centuries before divers found it.|submerged|transcended|interposed|sub- altında.
+%zamir|Pronouns|Zamirler|pal
+@A0 Subject pronouns: I, you, he, she, it, we, they | Özne zamirleri
+d: Özne zamiri, işi yapanın adının yerine geçer ve atlanmaz. he erkek, she kadın, it hayvan ve eşya içindir.
+t: Tekil|Çoğul
+t: I (ben)|we (biz)
+t: you (sen)|you (siz)
+t: he, she, it (o)|they (onlar)
+e: She is my teacher. | O benim öğretmenim.
+e: They are in the garden. | Onlar bahçede.
+e: It is a small cat. | O küçük bir kedi.
+h: My mother she is a nurse. | My mother is a nurse. | Özne iki kez söylenmez.
+h: Is a good book. | It is a good book. | Özne atlanmaz.
+q: This is Ali. ___ is my friend.|He|She|It|Erkek: he.
+q: Look at the cat! ___ is black.|It|They|We|Hayvan: it.
+q: My sister is a student. ___ is twelve.|She|He|It|Kadın: she.
+q: Ayşe and Zeynep are here. ___ are sisters.|They|We|She|Birden çok kişi: they.
+q: You and I are friends. ___ are in the same class.|We|They|You|Sen ve ben: we.
+q: ___ am from Türkiye.|I|He|We|am yalnız I ile gelir.
+@B2 one, you, they: people in general | Genel özneler
+d: Belli bir kişiden değil herkesten söz ederken günlük dilde you, resmî dilde one, yetkililer ve insanlar için they kullanılır.
+t: Zamir|Kullanım|Örnek
+t: you|günlük, herkes|You can't see many stars in the city.
+t: one|resmî, herkes|One should always check the source.
+t: they|yetkililer, insanlar|They are building a new road.
+t: they (tekil)|cinsiyeti bilinmeyen kişi|Someone has left their umbrella.
+e: They say it will be a cold winter. | Kışın soğuk geçeceği söyleniyor.
+e: One does not become a scholar overnight. | İnsan bir gecede âlim olmaz.
+e: If anyone calls, tell them I'm out. | Biri ararsa dışarıda olduğumu söyle.
+h: One are never too old to learn. | One is never too old to learn. | one tekildir.
+h: Someone has left its bag here. | Someone has left their bag here. | Kişi belirsizse their.
+q: ___ should drink enough water in hot weather.|You|It|There|Herkes: you.
+q: ___ are going to close the old station next year.|They|One|It|Yetkililer: they.
+q: Somebody left ___ keys on the desk.|their|its|one's|Kişi belirsiz: their.
+q: One must be honest with ___.|oneself|itself|them|one ile oneself.
+q: Which sentence is the most formal?|One cannot predict the future.|You can't predict the future.|Nobody can tell what's coming.|one resmî dildedir.
+q: When a student is ill, ___ should inform the office.|they|it|one's|Cinsiyeti bilinmeyen kişi: they.
+@C1 Reference: this, such, the former, the latter | Metinde gönderme
+d: İyi bir metin, daha önce söylenene gönderme yaparak akar. this + özet ad önceki fikri toparlar; the former iki şeyden ilkini, the latter ikincisini karşılar.
+t: Araç|Örnek
+t: this + ad|Sales fell by half. This decline alarmed investors.
+t: such + ad|Floods and fires are frequent. Such disasters are costly.
+t: the former / the latter|Of wind and coal, the former is cleaner.
+t: those who|Those who arrived late had to stand.
+t: that of / those of|The climate of Rize is wetter than that of Ankara.
+t: so|He may resign. If so, who will lead?
+e: The population of the island is smaller than that of a single district. | Adanın nüfusu tek bir ilçeninkinden az.
+e: Tea and coffee are both popular, but the latter is more expensive. | Çay da kahve de seviliyor ama ikincisi daha pahalı.
+h: The prices in Ankara are lower than Istanbul. | The prices in Ankara are lower than those in Istanbul. | Fiyat, fiyatla karşılaştırılır: those.
+h: Of the three options, the latter is best. | Of the three options, the last is best. | the latter yalnız iki şey içindir.
+q: The teeth of a beaver are far stronger than ___ of a mouse.|those|that|them|teeth çoğul: those.
+q: The company cut two hundred jobs. ___ decision was widely criticised.|This|It|Such|this + özet ad.
+q: Ants and spiders differ: the former have six legs, ___ eight.|the latter|the last|the later|İkiden ikincisi: the latter.
+q: ___ who ignore the warning do so at their own risk.|Those|They|Them|those who.
+q: He lied to the court. ___ behaviour cannot be excused.|Such|So|Such a|behaviour sayılamaz: such.
+q: The quality of the copy is inferior to ___ of the original.|that|those|it|quality tekil: that.
+%isim|Nouns and articles|Adlar ve tanımlıklar|layers
+@A1 Irregular plurals: men, children, feet | Düzensiz çoğullar
+d: Çoğu ad -s ya da -es alır; bazı adlar ise içten değişir, bazıları hiç değişmez.
+t: Tekil|Çoğul|Türkçesi
+t: man / woman|men / women|adam / kadın
+t: child|children|çocuk
+t: person|people|kişi
+t: foot / tooth|feet / teeth|ayak / diş
+t: mouse|mice|fare
+t: sheep / fish|sheep / fish|koyun / balık
+n: Yazım: bus – buses, baby – babies, leaf – leaves, potato – potatoes, photo – photos.
+e: The children are brushing their teeth. | Çocuklar dişlerini fırçalıyor.
+e: There are six people in my family. | Ailemde altı kişi var.
+e: The leaves are yellow in autumn. | Yapraklar sonbaharda sarıdır.
+h: Two childs are playing. | Two children are playing. | child çoğulu children.
+h: I saw three mans. | I saw three men. | man çoğulu men.
+q: My ___ are cold. I need warm socks.|feet|foots|foot|foot çoğulu feet.
+q: There are fifty ___ on the farm.|sheep|sheeps|sheepes|sheep değişmez.
+q: Those ___ are doctors.|women|woman|womans|Çoğul: women.
+q: The cat is looking for ___.|mice|mouses|mices|mouse çoğulu mice.
+q: We need three ___ for this salad.|tomatoes|tomatos|tomato|Sondaki -o -es alır: tomatoes.
+q: Many ___ visit the museum at weekends.|people|person|peoples|person çoğulu people.
+@A1 a cup of, a piece of | Ölçü ve parça sözleri
+d: Sayılamayan adları saymak için ölçü sözü kullanılır: a + ölçü + of + ad. Çoğulda ölçü sözü değişir, ad değişmez.
+t: Ölçü|Örnek|Türkçesi
+t: a cup of|a cup of tea|bir fincan çay
+t: a glass of|a glass of milk|bir bardak süt
+t: a piece of|a piece of paper|bir parça kâğıt
+t: a slice of|a slice of bread|bir dilim ekmek
+t: a bottle of|a bottle of water|bir şişe su
+t: a loaf of|a loaf of bread|bir somun ekmek
+t: a kilo of|a kilo of rice|bir kilo pirinç
+e: Can I have a glass of water, please? | Bir bardak su alabilir miyim lütfen?
+e: I ate two slices of cake. | İki dilim kek yedim.
+e: She gave me a piece of advice. | Bana bir öğüt verdi.
+h: I drank two glass of water. | I drank two glasses of water. | Ölçü sözü çoğul olur.
+h: Give me a paper piece. | Give me a piece of paper. | Sıra: ölçü + of + ad.
+q: Would you like a ___ of tea?|cup|slice|loaf|Çay: a cup of.
+q: We need two ___ of bread.|loaves|loafs|loaf|Çoğul: loaves.
+q: He bought a ___ of water.|bottle|slice|piece|Su: a bottle of.
+q: I need a ___ of paper to write on.|piece|glass|bottle|Kâğıt: a piece of.
+q: Three ___, please.|cups of coffee|cup of coffees|cups coffee|Ölçü sözü çoğul, ad tekil.
+q: My mother cut the cake into ___.|slices|bottles|loaves|Kek: slices.
+@B1 no, none, not any | Hiç
+d: no adla, none tek başına kullanılır; ikisi de cümleyi olumsuz yapar, fiil olumlu kalır. not … any aynı anlamı verir.
+t: Yapı|Örnek
+t: no + ad|There is no milk.
+t: not any + ad|There isn't any milk.
+t: none|How much milk is left? — None.
+t: none of + çoğul|None of my friends came.
+e: We have no homework today. | Bugün hiç ödevimiz yok.
+e: None of these keys fits the door. | Bu anahtarların hiçbiri kapıya uymuyor.
+e: I looked for eggs, but there were none. | Yumurta aradım ama hiç yoktu.
+h: I don't have no money. | I don't have any money. | İki olumsuz yan yana gelmez.
+h: No of the answers is right. | None of the answers is right. | of'tan önce none.
+q: There are ___ buses after midnight.|no|none|any|Ardından ad var: no.
+q: I wanted some bread, but there was ___ left.|none|no|any|Ad yok: none.
+q: ___ of the students had a pen.|None|No|Every|of'tan önce none.
+q: There isn't ___ sugar in my tea.|any|no|none|isn't zaten olumsuz: any.
+q: He has ___ brothers or sisters.|no|none|not|Ardından ad var: no.
+q: We had three tickets, but now we have ___.|none|no|any|Ad yok: none.
+%sifat|Adjectives and adverbs|Sıfatlar ve zarflar|star
+@A2 Adverbs of degree: very, really, quite, a bit | Ne kadar?
+d: Derece zarfı sıfattan ya da zarftan önce gelir ve gücünü ayarlar.
+t: Derece|Sözcük|Örnek
+t: çok güçlü|extremely, so|extremely cold
+t: güçlü|very, really|very useful
+t: orta|quite, pretty, fairly|quite good
+t: az|a bit, a little, slightly|a bit tired
+t: hiç|not … at all|not hungry at all
+n: Fiilde very tek başına olmaz: I like it very much.
+e: The film was really funny. | Film gerçekten komikti.
+e: I'm a bit nervous about tomorrow. | Yarın için biraz gerginim.
+e: The test wasn't difficult at all. | Sınav hiç zor değildi.
+h: I very like this song. | I really like this song. | Fiilden önce really kullanılır.
+h: I'm a bit of tired. | I'm a bit tired. | a bit + sıfat.
+q: I ___ like your new shoes.|really|very|a bit of|Fiilden önce really.
+q: She isn't shy ___.|at all|a bit|very|not … at all.
+q: It's ___ cold today. Take a jacket.|a bit|at all|much|a bit + sıfat.
+q: Thank you ___.|very much|very|much very|Fiille very much.
+q: The lake was ___ deep, so nobody could touch the bottom.|extremely|slightly|a bit|Çok güçlü: extremely.
+q: My room is ___ small, but I like it.|quite|at all|very much|Orta derece: quite.
+@B1 Position of adverbs | Zarfın cümledeki yeri
+d: Zarfın türü yerini belirler. Sıklık ve kesinlik zarfları ortada, tarz ve zaman zarfları sonda, yorum zarfları başta durur.
+t: Yer|Zarflar|Örnek
+t: başta|luckily, maybe, yesterday|Luckily, nobody was hurt.
+t: ortada|always, already, probably, also, just|She has probably left.
+t: sonda|well, slowly, here, today|He speaks slowly.
+n: Ortadaki yer: be fiilinden sonra, asıl fiilden önce, yardımcı fiilden sonra.
+e: I have never seen such a big fish. | Hiç bu kadar büyük bir balık görmedim.
+e: Unfortunately, the match was cancelled. | Ne yazık ki maç iptal edildi.
+e: She is always on time. | O hep vaktinde gelir.
+h: She drives carefully her car. | She drives her car carefully. | Zarf, fiille nesnenin arasına girmez.
+h: Always I forget my keys. | I always forget my keys. | Sıklık zarfı ortada durur.
+q: Which sentence is correct?|She has already eaten lunch.|She already has eat lunch.|She has eaten already lunch.|has ile eaten arasında.
+q: They played ___.|the game well|well the game|good the game|Zarf nesneden sonra gelir.
+q: ___, the ambulance came quickly.|Luckily|Lucky|Luck|Yorum zarfı başta durur.
+q: We ___ go there again.|will probably|will probable|probable will|will ile fiil arasında.
+q: I ___ finished my homework.|have just|just had have|have justly|have ile V3 arasında.
+q: He ___ late for class.|is often|often is being|is oftenly|be fiilinden sonra.
+@B2 hard or hardly, late or lately | İki biçimli zarflar
+d: Bazı zarfların hem yalın hem -ly'li biçimi vardır ve anlamları ayrılır.
+t: Yalın|Anlamı|-ly'li|Anlamı
+t: hard|çok, sıkı|hardly|neredeyse hiç
+t: late|geç|lately|son zamanlarda
+t: near|yakına|nearly|neredeyse
+t: high|yükseğe|highly|son derece
+t: deep|derine|deeply|içten, derinden
+t: free|ücretsiz|freely|serbestçe
+e: I could hardly hear the speaker. | Konuşmacıyı neredeyse hiç duyamadım.
+e: Have you seen Kerem lately? | Son zamanlarda Kerem'i gördün mü?
+e: She is highly respected in her field. | Alanında son derece saygı görüyor.
+h: He works hardly to support his family. | He works hard to support his family. | hardly “neredeyse hiç” demektir.
+h: I went to bed lately last night. | I went to bed late last night. | “Geç”: late.
+q: It was so foggy that we could ___ see the road.|hardly|hard|harder|Neredeyse hiç: hardly.
+q: The eagle flew ___ above the valley.|high|highly|height|Yükseğe: high.
+q: We have ___ finished; just one page left.|nearly|near|nearby|Neredeyse: nearly.
+q: Children under six travel ___.|free|freely|freedom|Ücretsiz: free.
+q: I haven't been sleeping well ___.|lately|late|latest|Son zamanlarda: lately.
+q: They had to dig ___ to find water.|deep|deeply|depth|Derine: deep.
+@B2 the rich, the elderly, the unknown | Ad gibi kullanılan sıfatlar
+d: the + sıfat, o özellikteki insanların tümünü anlatır ve çoğul fiil alır. Soyut kavramlarda (the unknown, the unexpected) fiil tekildir.
+t: Kullanım|Örnek|Fiil
+t: insan topluluğu|The elderly need support.|çoğul
+t: uyruk|The Japanese are known for their courtesy.|çoğul
+t: soyut kavram|The unexpected often happens.|tekil
+e: The injured were taken to hospital. | Yaralılar hastaneye kaldırıldı.
+e: The city should do more for the unemployed. | Kent işsizler için daha fazlasını yapmalı.
+e: Most people fear the unknown. | Çoğu insan bilinmeyenden korkar.
+h: The poors need help. | The poor need help. | Çoğul eki almaz.
+h: I met a blind on the bus. | I met a blind man on the bus. | Tek kişi için ad gerekir.
+q: The homeless ___ given food and blankets.|were|was|is|Topluluk: çoğul fiil.
+q: This ramp was built for ___.|the disabled|the disableds|a disabled|the + sıfat.
+q: ___ often have more time to read than the young.|The retired|A retired|The retireds|the + sıfat.
+q: A ___ was waiting at the door.|deaf boy|deaf|the deaf|Tek kişi: sıfat + ad.
+q: The impossible ___ sometimes achieved by ordinary people.|is|are|were|Soyut kavram: tekil.
+q: ___ have a rich tradition of storytelling.|The Irish|An Irish|The Irishes|the + uyruk.
+%fiil|Verb patterns|Fiil kalıpları|wand
+@A2 do or make? | Yapmak: do mu, make mi?
+d: do iş ve görevler, make ise ortaya bir şey çıkarmak içindir. Birçok kalıp ezberlenir.
+t: do|make
+t: do homework|make a cake
+t: do the washing-up|make a mistake
+t: do a job|make a decision
+t: do exercise|make friends
+t: do your best|make a noise
+t: do someone a favour|make a plan
+e: I always do my homework before dinner. | Ödevimi hep akşam yemeğinden önce yaparım.
+e: She made a lot of friends at the camp. | Kampta çok arkadaş edindi.
+e: Just do your best. | Sen elinden geleni yap.
+h: I made my homework. | I did my homework. | Kalıp: do homework.
+h: He did a mistake. | He made a mistake. | Kalıp: make a mistake.
+q: Can you ___ me a favour?|do|make|take|Kalıp: do a favour.
+q: Please don't ___ a noise. The baby is asleep.|make|do|take|Kalıp: make a noise.
+q: Who ___ the cooking in your family?|does|makes|do|Ev işi: do the cooking.
+q: We need to ___ a decision today.|make|do|have to|Kalıp: make a decision.
+q: My father ___ exercise every morning.|does|makes|do|Kalıp: do exercise.
+q: Let's ___ a plan for the holiday.|make|do|to make|Kalıp: make a plan.
+@B1 The many uses of get | get fiilinin anlamları
+d: get konuşma dilinin en sık fiillerindendir; ardından gelene göre anlamı değişir.
+t: Kalıp|Anlamı|Örnek
+t: get + ad|almak, edinmek|I got a letter.
+t: get + sıfat|olmak, -leşmek|It's getting dark.
+t: get to + yer|varmak|What time did you get to school?
+t: get + V3|başına gelmek|They got lost.
+t: get up, get on, get off|kalkmak, binmek, inmek|Get off at the next stop.
+t: get it|anlamak|I don't get it.
+e: My grandfather is getting better. | Dedem iyileşiyor.
+e: Where did you get that book? | O kitabı nereden aldın?
+e: We got home at midnight. | Eve gece yarısı vardık.
+h: I got to home late. | I got home late. | home'dan önce to gelmez.
+h: She is getting tiredly. | She is getting tired. | get + sıfat.
+q: Put on a coat or you'll ___ cold.|get|take|do|get + sıfat.
+q: How do I ___ to the post office?|get|arrive|reach|Varmak: get to.
+q: The days are getting ___ now.|longer|long more|the longest|get + karşılaştırma.
+q: We ___ on the wrong train by mistake.|got|took|caught|Binmek: get on.
+q: Can you explain that again? I don't ___ it.|get|take|do|Anlamak: get it.
+q: Two climbers got ___ in the storm.|lost|lose|losing|get + V3.
+@B1 prefer and would rather | Tercih bildirme
+d: prefer genel tercihi, would rather ve would prefer şu anki tercihi anlatır.
+t: Yapı|Ardından|Örnek
+t: prefer A to B|ad ya da -ing|I prefer tea to coffee.
+t: would prefer to|fiil|I'd prefer to stay at home.
+t: would rather|yalın fiil|I'd rather stay at home.
+t: would rather … than|yalın fiil|I'd rather walk than wait.
+e: She prefers reading to watching TV. | Kitap okumayı televizyon izlemeye yeğler.
+e: Would you rather sit outside? | Dışarıda oturmayı mı yeğlersin?
+e: I'd rather not talk about it. | Bundan söz etmemeyi yeğlerim.
+h: I'd rather to go by bus. | I'd rather go by bus. | would rather + yalın fiil.
+h: I prefer tea than coffee. | I prefer tea to coffee. | Kalıp: prefer A to B.
+q: I'd rather ___ home than take a taxi.|walk|to walk|walking|would rather + yalın fiil.
+q: He prefers swimming ___ running.|to|than|from|Kalıp: prefer A to B.
+q: Would you prefer ___ now or later?|to eat|eat|eaten|would prefer to.
+q: I'd rather ___ anything tonight. I'm tired.|not do|don't do|not to do|would rather not + yalın fiil.
+q: They ___ play outside than sit at home.|would rather|would prefer|prefer|would rather … than.
+q: Which do you ___, the sea or the mountains?|prefer|rather|would rather|prefer + nesne.
+@B2 see someone do or doing | Algı fiilleri
+d: see, hear, watch, feel, notice fiillerinden sonra yalın fiil işin bütününü, -ing sürmekte olan bir parçasını anlatır.
+t: Yapı|Anlam|Örnek
+t: kişi + yalın fiil|baştan sona|I saw him cross the road.
+t: kişi + -ing|sürerken bir an|I saw him crossing the road.
+t: edilgen + to|edilgende to gelir|He was seen to enter the building.
+e: We heard someone shouting outside. | Dışarıda birinin bağırdığını duyduk.
+e: She felt the ground shake. | Yerin sarsıldığını hissetti.
+e: I watched the craftsman finish the bowl. | Ustanın kâseyi bitirişini izledim.
+h: I saw him to leave. | I saw him leave. | Etken cümlede to gelmez.
+h: I heard she singing. | I heard her singing. | Nesne zamiri gerekir.
+q: I heard the door ___ and then there was silence.|slam|to slam|slams|Kısa ve bitmiş iş: yalın fiil.
+q: As I passed the gym, I saw them ___.|practising|to practise|practised|Sürerken görülen iş: -ing.
+q: The suspect was seen ___ the building at nine.|to leave|leave|left|Edilgende to gelir.
+q: Did you notice anyone ___ near the gate?|standing|to stand|stood|Sürmekte olan durum: -ing.
+q: We watched ___ the tree from start to finish.|him climb|he climbed|him to climb|Baştan sona: yalın fiil.
+q: I could smell something ___.|burning|to burn|burns|Sürmekte olan iş: -ing.
+%zaman|Tenses|Zamanlar|clock
+@B2 be about to, be due to, be bound to | Geleceği anlatmanın öteki yolları
+d: will ve be going to dışında, geleceğin ne kadar yakın, kesin ya da planlı olduğunu gösteren kalıplar da vardır.
+t: Yapı|Anlamı|Örnek
+t: be about to|-mek üzere|The train is about to leave.
+t: be due to|programa göre|The plane is due to land at six.
+t: be bound to|kesin olacak|She is bound to win.
+t: be likely to|olası|It is likely to snow.
+t: be to|resmî düzenleme|The minister is to visit Cairo.
+e: Sit down; the film is about to start. | Otur; film başlamak üzere.
+e: The new bridge is due to open in May. | Yeni köprünün mayısta açılması planlanıyor.
+e: With so little sleep, you're bound to make mistakes. | Bu kadar az uykuyla kesin hata yaparsın.
+h: I'm about leaving. | I'm about to leave. | be about to + fiil.
+h: It likely to rain. | It is likely to rain. | be likely to: be atlanmaz.
+q: Be quiet. The president ___ speak.|is about to|is about|about to|be about to + fiil.
+q: The ferry is ___ to arrive at 8.45, according to the timetable.|due|bound|sure|Tarife: due to.
+q: “She's bound to win” means that she ___.|will certainly win|might win|has already won|bound to: kesin.
+q: Take an umbrella; it's ___ to rain later.|likely|probably|maybe|Kalıp: be likely to.
+q: The two leaders ___ meet in Geneva next week.|are to|are|will to|Resmî düzenleme: be to.
+q: I was just ___ to call you when you rang.|about|bound|likely|Tam o sırada: just about to.
+@C1 Tenses with special meanings | Zamanların özel kullanımları
+d: Bir zaman biçimi, adının söylediğinden başka bir amaçla da kullanılabilir: canlı anlatım, kibarlık, sitem ya da şimdiki bir tahmin.
+t: Kullanım|Örnek|Etkisi
+t: öyküde geniş zaman|So he walks in and says …|olayı canlandırır
+t: kibar geçmiş|I was wondering if you could help.|isteği yumuşatır
+t: always + -ing|He's always losing things.|sitem ya da sevecenlik
+t: will ile çıkarım|That will be the postman.|şimdiki bir tahmin
+t: gazete başlığı|Minister resigns|yakın geçmişi geniş zamanla verir
+e: I was hoping you might have a minute. | Bir dakikanız var mı diye soracaktım.
+e: Don't get up; that will be my brother. | Kalkma; o kardeşimdir.
+e: She's always bringing home stray cats. | Durmadan eve sokak kedisi getirir.
+h: I was wondering that you could help. | I was wondering if you could help. | Kalıp: wonder if.
+h: The bell? That is being the postman. | The bell? That will be the postman. | Şimdiki tahmin: will.
+q: “I was wondering if I could leave early.” The past tense makes the request ___.|more polite|more urgent|about yesterday|Kibar geçmiş.
+q: The phone's ringing. — That ___ Dad; he said he'd call at six.|will be|is being|would have been|Şimdiki tahmin: will.
+q: He's ___ interrupting people. It drives me mad.|always|ever|usual|always + -ing: sitem.
+q: The headline “Storm hits coast” describes ___.|a recent event|a habit|a plan|Gazete başlığında geniş zaman.
+q: Which request is the most tentative?|I was hoping you could give me some advice.|Give me some advice, please.|Can you give me some advice?|Geçmiş sürekli biçim isteği yumuşatır.
+q: “So this man comes up to me and asks for the time …” The speaker is ___.|telling a story vividly|describing a routine|making a prediction|Öyküde geniş zaman.
+%kosul|Conditionals and wishes|Koşul ve dilek|swap
+@B1 unless, in case, as long as | Koşul bağlaçları
+d: unless “-mezse”, in case “olur da … diye”, as long as “-diği sürece” demektir. Gelecekten söz ederken üçünden sonra da geniş zaman gelir.
+t: Bağlaç|Anlamı|Örnek
+t: unless|-mezse|We'll be late unless we hurry.
+t: in case|olur da … diye|Take a map in case you get lost.
+t: as long as|-diği sürece|You can borrow it as long as you return it.
+e: I won't go unless you come with me. | Sen gelmezsen gitmem.
+e: Write down my number in case you need it. | Gerekir diye numaramı yaz.
+e: You can stay up as long as you are quiet. | Sessiz olduğun sürece ayakta kalabilirsin.
+h: Unless you don't study, you will fail. | Unless you study, you will fail. | unless zaten olumsuzdur.
+h: Take a torch in case it will get dark. | Take a torch in case it gets dark. | Geniş zaman gerekir.
+q: You can't enter ___ you have a ticket.|unless|in case|as long as|Biletin yoksa giremezsin: unless.
+q: I'll take some food ___ we get hungry.|in case|unless|as long as|Olur da acıkırsak: in case.
+q: You can use my bike ___ you're careful.|as long as|unless|in case|-diği sürece: as long as.
+q: The plants will die unless you ___ them.|water|don't water|will water|unless + olumlu geniş zaman.
+q: She always carries a spare key in case she ___ hers.|loses|will lose|losing|in case + geniş zaman.
+q: “Unless it rains” means “___”.|if it doesn't rain|if it rains|because it rains|unless = if not.
+%baglac|Linking words|Bağlaçlar|plus
+@A2 first, then, after that, finally | Sıralama sözleri
+d: Bir olayı ya da yapılış sırasını anlatırken kullanılır ve cümlenin başına gelir.
+t: Sıra|Söz|Örnek
+t: ilk|First|First, wash the vegetables.
+t: ara|Then, Next, After that|Then cut them into small pieces.
+t: son|Finally|Finally, add some salt.
+n: before ve after cümle de alır: Before I sleep, I read.
+e: First, turn on the computer. | Önce bilgisayarı aç.
+e: After that, we visited the castle. | Ondan sonra kaleyi gezdik.
+e: Finally, they found the key. | Sonunda anahtarı buldular.
+h: We ate. After, we went home. | We ate. After that, we went home. | Cümle başında after that kullanılır.
+h: At finally, we won. | Finally, we won. | finally tek başına yeter.
+q: ___, boil the water. Then add the tea.|First|Finally|After|İlk adım: first.
+q: Mix the eggs and the milk. ___, add the flour.|Next|First|Before|Sonraki adım: next.
+q: We looked everywhere. ___, we found it under the bed.|Finally|First|Before|Son: finally.
+q: ___ dinner, we washed the dishes.|After|After that|Then|Ardından ad var: after.
+q: Brush your teeth ___ you go to bed.|before|after that|then|Yatmadan önce: before.
+q: We had lunch. ___ that, we went for a walk.|After|Next|Then|Kalıp: after that.
+%edat|Prepositions|Edatlar|sq
+@A1 by bus, on foot, at home | Kalıplaşmış edat öbekleri
+d: Bazı edat öbekleri hep aynı biçimde kullanılır; çoğunda the yoktur.
+t: Edat|Öbekler
+t: by|by bus, by car, by plane, by phone
+t: on|on foot, on holiday, on the phone, on time
+t: at|at home, at school, at work, at night
+t: in|in bed, in a hurry, in the morning
+e: I go to school on foot. | Okula yürüyerek giderim.
+e: My father is at work now. | Babam şu an işte.
+e: We travelled by train. | Trenle yolculuk ettik.
+h: I go to school with bus. | I go to school by bus. | Taşıt: by.
+h: She is in home. | She is at home. | Kalıp: at home.
+q: We went to Antalya ___ plane.|by|with|at|Taşıt: by.
+q: My brother is still ___ bed.|in|at|by|Kalıp: in bed.
+q: The bus is never ___ time.|on|at|by|Kalıp: on time.
+q: She isn't ___ home. She's at the library.|at|in|on|Kalıp: at home.
+q: It's only five minutes ___ foot.|on|with|at|Kalıp: on foot.
+q: They are ___ holiday in Trabzon.|on|in|at|Kalıp: on holiday.
+@A2 at, in, on for places | Yer için at, in, on
+d: at bir noktayı, in bir alanın içini, on bir yüzeyi ya da çizgiyi anlatır.
+t: Edat|Kullanım|Örnek
+t: at|nokta, buluşma yeri|at the bus stop, at the door
+t: in|kapalı alan, kent, ülke|in the kitchen, in Cairo
+t: on|yüzey, kat, yol|on the wall, on the second floor
+n: Taşıtta: in a car, in a taxi; ama on a bus, on a train, on a plane.
+e: I'll wait for you at the entrance. | Seni girişte beklerim.
+e: Their flat is on the third floor. | Daireleri üçüncü katta.
+e: She lives in a small village in Egypt. | Mısır'da küçük bir köyde yaşıyor.
+h: He lives at Istanbul. | He lives in Istanbul. | Kent ve ülke: in.
+h: There is a picture in the wall. | There is a picture on the wall. | Yüzey: on.
+q: Let's meet ___ the bus stop.|at|in|to|Nokta: at.
+q: My office is ___ the fifth floor.|on|in|to|Kat: on.
+q: There were forty people ___ the bus.|on|at|to|Toplu taşıt: on.
+q: She was born ___ a small town.|in|on|to|Kasaba, kent: in.
+q: The mosque is ___ the end of the street.|at|in|onto|Kalıp: at the end of.
+q: There is a fly ___ the ceiling.|on|in|into|Yüzey: on.
+@B1 Preposition + -ing | Edattan sonra -ing
+d: Edattan sonra gelen fiil -ing alır: before going, without saying, by working.
+t: Edat|Örnek|Türkçesi
+t: before / after|after finishing school|okulu bitirdikten sonra
+t: without|without saying a word|tek söz etmeden
+t: by|by practising every day|her gün çalışarak
+t: instead of|instead of walking|yürümek yerine
+t: for|a machine for making bread|ekmek yapma makinesi
+e: She left without saying goodbye. | Hoşça kal demeden gitti.
+e: You can learn words by reading a lot. | Çok okuyarak sözcük öğrenebilirsin.
+e: Instead of complaining, let's find a solution. | Yakınmak yerine bir çözüm bulalım.
+h: Thank you for help me. | Thank you for helping me. | for + -ing.
+h: Before to leave, lock the door. | Before leaving, lock the door. | before + -ing.
+q: He passed the exam by ___ hard.|working|work|to work|by + -ing.
+q: Check the address before ___ the letter.|posting|post|to post|before + -ing.
+q: I'm thinking of ___ a new language.|learning|learn|to learn|of + -ing.
+q: Why don't you help instead of just ___ there?|sitting|sit|to sit|instead of + -ing.
+q: This knife is for ___ bread.|cutting|cut|to cut|for + -ing: işlev.
+q: She walked past without ___ us.|seeing|see|to see|without + -ing.
+@B2 Noun + preposition | Addan sonra edat
+d: Birçok ad belli bir edatla kullanılır; aynı kökten fiilin edatından farklı olabilir: affect something ama an effect on something.
+t: Edat|Adlar
+t: for|reason, need, demand, respect
+t: in|increase, fall, interest, change
+t: of|cause, advantage, example, lack
+t: to|solution, answer, damage, key
+t: between|difference, relationship, link
+t: on|effect, report, tax, ban
+e: There has been a sharp increase in food prices. | Gıda fiyatlarında keskin bir artış oldu.
+e: What was the reason for the delay? | Gecikmenin nedeni neydi?
+e: The storm caused serious damage to the roof. | Fırtına çatıya ciddi zarar verdi.
+h: Nobody knows the reason of the accident. | Nobody knows the reason for the accident. | Kalıp: reason for.
+h: We need a solution of this problem. | We need a solution to this problem. | Kalıp: solution to.
+q: There is a growing demand ___ electric cars.|for|to|at|demand for.
+q: Smoking has a harmful effect ___ the lungs.|on|to|at|effect on.
+q: What is the difference ___ a crocodile and an alligator?|between|of|from|difference between.
+q: The project failed because of a lack ___ money.|of|for|in|lack of.
+q: Nobody has found the answer ___ this question yet.|to|of|on|answer to.
+q: We've seen a steady fall ___ unemployment.|in|to|at|fall in.
+%soru|Questions|Sorular|quiz
+@A0 Question words: who, what, where, when | Soru sözcükleri
+d: Soru sözcüğü cümlenin başına gelir, ardından fiil gelir.
+t: Sözcük|Anlamı|Örnek
+t: What|ne|What is this?
+t: Who|kim|Who is she?
+t: Where|nerede|Where is my pen?
+t: When|ne zaman|When is the test?
+t: How|nasıl|How are you?
+t: How old|kaç yaşında|How old are you?
+t: Why|neden|Why are you sad?
+e: What is your name? | Adın ne?
+e: Where are you from? | Nerelisin?
+e: Who is that man? | Şu adam kim?
+h: Where you are? | Where are you? | Fiil özneden önce gelir.
+h: How years old are you? | How old are you? | Kalıp: How old.
+q: ___ is your birthday? — In May.|When|Where|Who|Zaman: when.
+q: ___ is that girl? — My sister.|Who|What|When|Kişi: who.
+q: ___ is the library? — Next to the park.|Where|When|Who|Yer: where.
+q: ___ old is your brother? — Ten.|How|What|Who|Yaş: how old.
+q: ___ is in your bag? — A book.|What|Where|When|Şey: what.
+q: ___ are you? — Fine, thanks.|How|Who|What|Hâl hatır: how.
+@A1 Short answers: Yes, I do. No, she isn't. | Kısa yanıtlar
+d: Evet–hayır sorusuna yalnız yes ya da no demek kaba kaçabilir. Yanıtta sorudaki yardımcı fiil yinelenir.
+t: Soru|Olumlu|Olumsuz
+t: Are you tired?|Yes, I am.|No, I'm not.
+t: Do you like tea?|Yes, I do.|No, I don't.
+t: Does he work here?|Yes, he does.|No, he doesn't.
+t: Can she swim?|Yes, she can.|No, she can't.
+t: Did they win?|Yes, they did.|No, they didn't.
+e: Do you play chess? Yes, I do. | Satranç oynar mısın? Evet, oynarım.
+e: Is it cold outside? No, it isn't. | Dışarısı soğuk mu? Hayır, değil.
+h: Do you like fish? — Yes, I like. | Do you like fish? — Yes, I do. | Yardımcı fiil yinelenir.
+h: Are you ready? — Yes, I'm. | Are you ready? — Yes, I am. | Olumlu kısa yanıtta kısaltma olmaz.
+q: Is your father a teacher? — Yes, ___.|he is|he does|he's|is yinelenir, kısaltılmaz.
+q: Do they live in Rize? — No, ___.|they don't|they aren't|they not|do ile sorulan: don't.
+q: Can you drive? — No, I ___.|can't|don't|am not|can ile sorulan: can't.
+q: Does your sister speak Arabic? — Yes, she ___.|does|is|do|does yinelenir.
+q: Are we late? — Yes, ___.|we are|we're|we do|Olumlu kısa yanıtta kısaltma olmaz.
+q: Did you see the match? — No, I ___.|didn't|don't|wasn't|did ile sorulan: didn't.
+@B2 Negative and rhetorical questions | Olumsuz ve yanıt beklemeyen sorular
+d: Olumsuz soru şaşkınlık, sitem ya da onay beklentisi taşır. Yanıt beklemeyen (rhetorical) soru ise bir düşünceyi vurgular.
+t: Amaç|Örnek|Sezdirdiği
+t: onay bekleme|Isn't it a beautiful day?|Bence öyle, sen de katıl.
+t: şaşkınlık|Didn't you know?|Bildiğini sanıyordum.
+t: sitem|Why didn't you call?|Aramalıydın.
+t: öneri|Why don't we walk?|Yürüyelim.
+t: vurgu|Who knows?|Kimse bilmiyor.
+n: Yanıtta yes olumluyu, no olumsuzu doğrular: Didn't you eat? — No, I didn't.
+e: Haven't we met before? | Daha önce tanışmamış mıydık?
+e: Don't you think it's too expensive? | Sence de fazla pahalı değil mi?
+e: What difference does it make? | Ne fark eder ki?
+h: Why you didn't tell me? | Why didn't you tell me? | didn't özneden önce gelir.
+h: Do not you like it? | Don't you like it? | Başa kısaltılmış biçim gelir.
+q: ___ this your jacket? I thought it was.|Isn't|Don't|Not is|Onay bekleyen olumsuz soru.
+q: Why ___ ask the teacher?|don't you|you don't|not you|Öneri: Why don't you.
+q: “Who wouldn't want to live here?” means “___.”|Everyone would|Nobody would|I wouldn't|Yanıt beklemeyen soru.
+q: Didn't you lock the door? — ___. I forgot.|No, I didn't|Yes, I didn't|No, I did|Olumsuzu no doğrular.
+q: ___ anyone tell you about the change?|Didn't|Don't|Hasn't|Geçmiş, yalın fiil: didn't.
+q: How many times ___ told you not to run inside?|have I|I have|I've|Sitem sorusu: devrik sıra.
+%kip|Modal verbs|Kip fiilleri|compass
+@C1 Semi-modals: need, dare, be to | Yarı kip fiilleri
+d: need ve dare hem kip fiili (to almadan) hem sıradan fiil gibi çekilebilir. be to resmî talimat, plan ya da sonradan gerçekleşeni bildirir.
+t: Yapı|Örnek|Kullanım
+t: needn't + fiil|You needn't apologise.|kip gibi
+t: don't need to + fiil|You don't need to apologise.|sıradan fiil gibi
+t: How dare you|How dare you speak like that!|kip gibi
+t: dare (to) + fiil|Nobody dared (to) move.|iki biçim de olur
+t: be to|All pupils are to report at nine.|resmî talimat
+t: was to|He was to become a great architect.|sonradan gerçekleşen
+e: I dare say you are right. | Sanırım haklısın.
+e: Passengers are not to lean out of the windows. | Yolcuların pencereden sarkması yasaktır.
+e: She was never to see her home town again. | Memleketini bir daha hiç görmeyecekti.
+h: You needn't to wait. | You needn't wait. | Kip gibi kullanılınca to almaz.
+h: How do you dare speak to me like that! | How dare you speak to me like that! | Kalıp: How dare you.
+q: Need I ___ you that the deadline is tomorrow?|remind|to remind|reminding|Kip gibi: yalın fiil.
+q: The delegates ___ meet again in the spring.|are to|are|have|be to: resmî plan.
+q: None of them dared ___ the director's decision.|question|questioning|questioned|dare (to) + yalın fiil.
+q: “No one is to leave the room” is ___.|an order|a prediction|a suggestion|Resmî talimat.
+q: Little did he know that he ___ to live in that town for forty years.|was|would|did|was to: sonradan gerçekleşen.
+q: You ___ have gone to so much trouble; a simple note would have done.|needn't|daren't|aren't to|needn't have + V3.
+%vurgu|Emphasis and style|Vurgu ve üslup|flame
+@A2 What a day! How lovely! | Ünlem cümleleri
+d: Şaşkınlık ve beğeni için What + (a) + sıfat + ad ya da How + sıfat kullanılır. Özne fiilden önce gelir.
+t: Kalıp|Örnek
+t: What a + tekil ad|What a beautiful garden!
+t: What + çoğul ya da sayılamayan ad|What lovely flowers! What bad weather!
+t: How + sıfat|How kind!
+t: How + sıfat + özne + fiil|How tall you are!
+e: What a surprise! | Ne sürpriz!
+e: What delicious bread! | Ne lezzetli ekmek!
+e: How fast she runs! | Ne hızlı koşuyor!
+h: What beautiful day! | What a beautiful day! | Tekil ad: what a.
+h: How a nice idea! | What a nice idea! | Ardından ad varsa what.
+q: ___ a clever answer!|What|How|Which|Ad var: what a.
+q: ___ cold it is today!|How|What|What a|Yalnız sıfat: how.
+q: What ___ weather!|terrible|a terrible|the terrible|weather sayılamaz: a gelmez.
+q: What ___!|big eyes you have|big eyes have you|a big eyes you have|Özne fiilden önce gelir.
+q: How ___ of you to help!|kind|kindly|kindness|How + sıfat.
+q: ___ long queue!|What a|How|What|Tekil ad: what a.
+@C2 Older and very formal English: shall, lest, thou | Eski ve çok resmî İngilizce
+d: Edebî metinlerde, yasalarda ve atasözlerinde bugün konuşulmayan biçimlere rastlanır. Bunları kullanman değil, tanıman gerekir.
+t: Biçim|Bugünkü karşılığı|Örnek
+t: thou, thee, thy|you, you, your|Know thyself.
+t: -eth, -est|geniş zaman ekleri|He speaketh the truth.
+t: shall (yasada)|must|The tenant shall pay the rent monthly.
+t: lest|-mesin diye|Write it down, lest you forget.
+t: hereby|bununla|I hereby declare the meeting open.
+t: were it not for|olmasaydı|Were it not for him, we'd be lost.
+e: Speak softly, lest you wake the child. | Çocuğu uyandırmamak için yavaş konuş.
+e: The committee shall consist of seven members. | Komisyon yedi üyeden oluşur.
+e: Fear not, for the worst is over. | Korkma, en kötüsü geride kaldı.
+h: Hide it lest he will find it. | Hide it lest he find it. | lest'ten sonra yalın fiil ya da should gelir.
+h: To who it may concern | To whom it may concern | Edattan sonra whom.
+q: In an old poem, “thy garden” means ___.|your garden|their garden|that garden|thy = your.
+q: In a contract, “The seller shall deliver the goods” expresses ___.|an obligation|a prediction|an offer|Yasada shall zorunluluk bildirir.
+q: He spoke in a whisper, ___ anyone should overhear.|lest|unless|albeit|lest … should.
+q: “I know not what he wants” in modern English is “I ___ what he wants”.|don't know|didn't know|must know|Eski olumsuz yapı.
+q: I ___ certify that the above is a true copy.|hereby|therein|whereas|Resmî beyan: hereby.
+q: “Whither goest thou?” asks ___.|where you are going|who you are|why you are leaving|whither = where to, thou = you.

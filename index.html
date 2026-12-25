@@ -9126,7 +9126,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261225200646';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261225210924';(function(){
 var busy=false,lastChk=0,pend='',DOK=0;['pointerdown','keydown','wheel'].forEach(function(k){addEventListener(k,function(e){if(e.target&&e.target.closest&&e.target.closest('#fxSplash'))return;DOK=1},{capture:true,passive:true})});
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9839,13 +9839,15 @@ var n=0,iv=setInterval(function(){if(!window.EA_ME){if(++n>240)clearInterval(iv)
 })();</script>
 
 <script id="eaIngilizceKur">/* Ingilizce Dil Akademisi: TASLAK. Yalniz ogretmen ve yoneticiler gorur; herkese acmak icin HERKES=1 yap. js/ingilizce.js ve ingilizce/*.json gerektiginde iner */
-(function(){var HERKES=0,INV='6a7f4641',D=0,n=0,K='ingilizce';
+(function(){var HERKES=0,INV='6362541c',D=0,n=0,K='ingilizce';
 function kur(){var m=document.querySelector('#sidebar .nav a[data-page="mushaf"]'),tp=document.getElementById('page-tecvid');if(!m||!tp||document.getElementById('page-'+K))return;
 var nv=document.createElement('nav'),lb=document.createElement('div'),s=document.createElement('section'),a=document.createElement('a');
 lb.className='navlabel';lb.textContent='İNGİLİZCE DİL AKADEMİSİ';nv.className='nav';m.closest('nav').after(lb,nv);
 try{titles[K]='İngilizce Dil Akademisi'}catch(e){}s.className='page';s.id='page-'+K;tp.parentNode.appendChild(s);
 a.href='#'+K;a.dataset.page=K;a.innerHTML='<span><svg class=ic><use href=#i-school></use></svg></span>İngilizce Dersleri'+(HERKES?'':'<em>Taslak</em>');nv.appendChild(a);
-a.addEventListener('click',function(e){e.preventDefault();if(window.eaIngilizce)eaIngilizce.bas();showPage(K)});
+var a2=document.createElement('a');a2.href='#'+K;a2.dataset.page=K+'-grammar';a2.innerHTML='<span><svg class=ic><use href=#i-bulb></use></svg></span>Grammar'+(HERKES?'':'<em>Taslak</em>');nv.appendChild(a2);
+window.__enMenu=function(g){var o=s.classList.contains('active');a.classList.toggle('active',o&&!g);a2.classList.toggle('active',o&&!!g)};
+[a,a2].forEach(function(x,i){x.addEventListener('click',function(e){e.preventDefault();var g=i?'gram':'';if(window.eaIngilizce)eaIngilizce.bas(g);else window.__enIlk=g;showPage(K);__enMenu(i)})});
 function yuk(){if(window.eaIngilizce)return eaIngilizce.ac();if(!s.firstChild)s.innerHTML='<p class="muted">Yükleniyor…</p>';if(D)return;D=1;
 var c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='js/ingilizce.css?v='+INV;document.head.appendChild(c);j.src='js/ingilizce.js?v='+INV;j.onload=bak;j.onerror=function(){D=0;j.remove();c.remove();s.innerHTML='<p class="muted">Yüklenemedi. İnternet bağlantını kontrol edip sayfayı yeniden aç.</p>'};document.body.appendChild(j)}
 function bak(){if(s.classList.contains('active'))yuk();else if(window.eaIngilizce)eaIngilizce.kapan()}

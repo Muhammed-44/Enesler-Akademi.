@@ -28,7 +28,7 @@ q: It was my grandfather ___ taught me to read.|who|what|which|Kişi vurgulanıy
 q: All she wanted ___ a chance to explain.|was|were|be|All … tekil fiil alır.
 q: It ___ not until midnight that they arrived.|was|did|had|It was not until … that kalıbı.
 q: What surprised us ___ how calm he was.|was|were|is being|What ile başlayan özne tekildir.
-@g Modals in the past | Geçmişe ilişkin çıkarım
+@g Past modals: must have, should have | Geçmişe ilişkin çıkarım
 d: Geçmişteki bir olay hakkında tahmin, çıkarım ya da eleştiri bildirmek için kip fiili + have + üçüncü hâl kullanılır.
 t: Yapı|Anlam
 t: must have done|kesine yakın çıkarım: yapmış olmalı
@@ -59,7 +59,7 @@ q: ___ the book before, I knew the ending.|Having read|Reading|Read|Önce okunmu
 q: Not ___ what to say, she remained silent.|knowing|known|knew|Olumsuz: not + -ing.
 q: The paintings ___ in the attic were very old.|found|finding|having found|Bulunmuş tablolar: found.
 q: Which sentence is correct?|Walking home, I saw a rainbow.|Walking home, a rainbow appeared.|Walked home, I saw a rainbow.|Yürüyen kişi ana cümlenin öznesi olmalı.
-@g It's time, I'd rather | Gerçek dışı geçmiş biçimler
+@g Unreal past: it's time, I'd rather | Gerçek dışı geçmiş biçimler
 d: It's time, I'd rather, as if, suppose gibi kalıplardan sonra gelen geçmiş biçim geçmişi değil, gerçek dışı ya da istenen durumu anlatır.
 t: Kalıp|Yapı|Örnek
 t: it's (high) time|+ past|It's time we left.
@@ -69,12 +69,12 @@ e: It's high time you started revising. | Tekrar yapmaya başlamanın vakti çok
 e: I'd rather you came tomorrow. | Yarın gelmeni yeğlerim.
 e: Suppose you lost your passport; what would you do? | Diyelim ki pasaportunu kaybettin, ne yapardın?
 q: It's high time we ___ a decision.|made|make|have made|It's high time + past.
-q: I'd rather you ___ on that chair.|didn't sit|don't sit|not sit|Başka özne: past.
+q: I'd rather you ___ on that chair.|didn't sit|don't sit|not sitting|Başka özne: past.
 q: She treats me as if I ___ a child.|were|am being|have been|Gerçek dışı: were.
 q: I'd rather ___ at home tonight.|stay|stayed|to stay|Özne aynıysa yalın fiil.
 q: Suppose he ___ the truth; how would he react?|knew|knows yet|had know|Varsayım: past.
 q: It's time ___ home.|to go|went|we go to|Özne yoksa to + fiil.
-@g was going to, was to | Geçmişten bakınca gelecek
+@g Future in the past | Geçmişten bakınca gelecek
 d: Geçmişteki bir noktadan sonrasını anlatırken will would'a, is going to was going to'ya döner. Was to yazılı dilde, sonradan gerçekleşeni bildirir.
 t: Yapı|Görevi|Örnek
 t: was going to|niyet, çoğu kez gerçekleşmedi|I was going to call you.
@@ -89,7 +89,7 @@ q: He left the village in 1920. He ___ never to return.|was|would|will|Was never
 q: They were ___ to announce the results when the power went out.|about|going|soon|Tam o sırada: be about to.
 q: I thought the shop ___ open.|would be|will be|is going|Geçmişten bakış: would be.
 q: Hangisi gerçekleşmemiş bir plandır?|I was going to visit you.|I visited you.|I would visit you every week.|Was going to: niyet vardı.
-@g I do understand | Yardımcı fiille vurgu
+@g Emphatic do | Yardımcı fiille vurgu
 d: Olumlu cümlede do / does / did eklemek karşı çıkmaya ya da güçlü duyguya vurgu katar. Fiil yalın kalır. Konuşmada bu sözcük vurgulu okunur.
 t: Düz|Vurgulu|Görevi
 t: I like it.|I do like it.|içtenlik
@@ -119,7 +119,7 @@ q: Choose ___ colour you prefer.|whichever|whoever|however|Seçenekler arasında
 q: Call me ___ you need help.|whenever|whatever|whoever|Zaman: whenever.
 q: ___ you decide, we will support you.|Whatever|However|Whoever|Decide'ın nesnesi: whatever.
 q: However ___, he never complains.|difficult it is|it is difficult|is it difficult|However + sıfat + özne + fiil.
-@g provided that, unless, should you | İleri koşul yapıları
+@g Advanced conditionals: provided that, unless, should you | İleri koşul yapıları
 d: If yerine as long as, provided that, on condition that, unless kullanılabilir. Resmî dilde if düşer ve yardımcı fiil başa geçer.
 t: Yapı|Anlamı|Örnek
 t: provided that / as long as|yeter ki|You can go provided that you return by six.
