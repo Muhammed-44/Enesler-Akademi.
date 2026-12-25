@@ -369,3 +369,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Tema geçiş animasyonu `eaThxJs` içindeki `P` tablosundan gelir; yeni tema eklenince oraya da satır yaz (Sade eksik kalmıştı).
   Küçük parçalar da cam: menü satırları (iki ton aynı rengin açık/koyusu, gri yok), input/select, `.eo-av`, `.btn.light`, sekme şeritleri `eaCam` sonundaki listelerde. Mat kalanı `$S/mat.js` benzeri taramayla ara.
   Açık ve Sade de cam: zemin açık kalır, köşelerde hafif renk; değişkenler `--lg/--l1/--l2/--lt0/--lp/--lw` (`eaCam` sonu).
+  Açık/Sade ışık renkleri Okuma Kütüphanesi'ne `__akth` içindeki `--l1/--l2/--lw` ile gider; değişince iki yerde birden değiştir.
