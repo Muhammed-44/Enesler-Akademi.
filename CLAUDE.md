@@ -365,3 +365,5 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
   Son kademe "çok çok parlak" (kullanıcı isteği, siyah dahil): `--cb1` zemin ışığı, `--cb4` açık çekirdek, `--cb3/--cb2` düğme. Parlak zemine düşen yazı koyu gölgeyle okunur; parlaklığı kısma. Açık/Sade'de yalnız düğmeler camsı.
   Renkli zemin `html` öğesinde (body'de `fixed` uzun sayfada büyüyordu), body saydam.
   Kart saydamlığı kullanıcı isteğiyle %50 (`--cz`), tonu koyu; daha dolgun yapma.
+  SON HÂL (2026-12-25): renkli temalar da siyah gibi kurulu: çok koyu zemin `--cd0` + köşelerde neon ışık `--cb1/--cb4` + %42 kart + yansıma temanın renginde (beyaz yansıma ve baştan başa açık zemin rengi soldurdu, geri dönme).
+- Tema geçiş animasyonu `eaThxJs` içindeki `P` tablosundan gelir; yeni tema eklenince oraya da satır yaz (Sade eksik kalmıştı).
