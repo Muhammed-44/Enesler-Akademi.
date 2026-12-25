@@ -337,5 +337,5 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Seri kutlama kartı (`#eaSeriK`) ve paneldeki seri düğmesi her temada o temanın kart/vurgu rengini kullanır; tek sabit renkli (kahverengi/altın) kart yapma, kullanıcı "arka plandan alakasız" dedi.
 - VERSE katılma ekranı: `.kt0/.kt1`, QR alanı `.qv` her cihazda KARE (en çok 340px / 46vh), geniş ekranda QR solda PIN sağda; durumlar `ac` (açılıyor) ve `on` (canlı), `#jx` kamerayı kapatır.
 - Yönetim Paneli sekmeleri (`#admTabs`) yapışkan DEĞİL (relative); `top` verme, 75px kayıyordu. Tema renkleri `eaAdmTema`. Test: `gorA.js` + `fakeA.js` (am_i_admin=true).
-- Seri alevi `seri-alev.svg` (kendi çizimimiz, katmanlı; `#k` ile açılınca oynar). Gün şeridi `.sr-g` + hedef çubuğu `.sr-h` panel ve kutlama kartında ortak.
+- Seri alevi: Google Noto Animated Emoji 1f525 (CC BY 4.0, atıf Telif Hakları metninde; silme). `seri-alev.webp` durağan (panel, günler), `seri-alev-canli.webp` hareketli (kutlama kartı). Gün şeridi `.sr-g` + hedef çubuğu `.sr-h` panel ve kutlama kartında ortak.
 - Bildirim metinleri: `js/bildirim.js` (`eaCanli`), sunucudan gelen sade metni emojili hâle çevirir; sw.js (importScripts) ve `eaNotify` kullanır. push/index.ts'deki başlık/gövde kalıpları değişirse burayı da güncelle. Emoji `\\uXXXX` yazılır. Denetim uyarıları bilerek sade kalır.
