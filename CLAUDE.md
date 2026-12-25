@@ -349,3 +349,5 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - `ea_push_call` `x-ea-key` gönderir; push fonksiyonu `streak/chat/sys` için bunu ister. `tts` oturum ister.
 - index.html ve verse.html başında CSP var: yeni dış betik kaynağı eklenirse `script-src`ye yaz. `Function()`/`eval` kullanma. Pencereler arası iletide kaynak denetlenir.
 - Tarayıcıda şifre tutulmaz; eski yerel giriş kaldırıldı. Yapımcı e-postaları yalnız özet olarak durur.
+- Profil fotoğrafı koruması yönetici dahil herkese uygulanır (yalnız kendi fotoğrafı hariç; kullanıcı isteği 2026-12-25). Android'de `FotoActivity` açılmazsa fotoğraf yerine `#eaPfK` güncelleme kartı çıkar, korumasız `#eaPfV` açılmaz. HD kaydı olmayan fotoğraf küçük ve yuvarlak gösterilir; sahibine `hdBak()` bir kez "yeniden yükle" der.
+- Çerçeve resimleri koyu zemine göre çizilmiş; profil penceresinde koyu kapak `.ea-pfh` üstünde durur. Onarım: `araclar/cerceve_onar.py` (asıl resim sayfası elde yok, git geçmişindeki ilk hâlden çalıştır).
