@@ -319,7 +319,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Yönetici ve admin (`ea_any_admin_id`) bütün sohbet/Bilge sınırlarından ve mesaj denetiminden muaf. v42 yeniden çalışırsa v44 ve v45 de çalıştırılmalı.
 - `chat_got_push(ep)`: bildirim cihaza ulaşınca `sw.js` çağırır, "iletildi" yazılır; anon açıktır, yalnız kayıtlı bildirim adresiyle çalışır.
 - Grup ayarları `grp()`, sınıflar `gx-*`. `eaGrpSheet` dışarı dokununca kapatır; ayarlardan açılan pencereler (`#v3Rd`, `#eaTs`) hariç tutulmalı. Geri tuşu yığını `SUBS`/`K`.
-- `eaGizJs`: başkasının profili açıkken pencere odağı gidince siyah ekran. Telefonda ekran görüntüsünü web sayfası ya da TWA engelleyemez.
+- Profil penceresi `#eaPf` (`<style id="eaPfPro">`), fotoğrafa dokununca tam ekran `#eaPfV` (WhatsApp mantığı). `eaGizJs`: yalnız `#eaPfV` açıkken pencere odağı gidince siyah ekran (yönetici ve kendi fotoğrafı hariç). Yeni avatar rengi kuralı yazarken `:not(.ph)` ekle, yoksa harf fotoğrafın üstüne biner. Telefonda ekran görüntüsünü web sayfası ya da TWA engelleyemez.
 - `v45.sql` tek dosyadır: v43 + v44 + v45 içinde (`v43_44_45_kurulum_tamam`).
 
 ## "Sade" teması (anahtar `akademi`)
