@@ -17,6 +17,7 @@ def sade(t):
 os.makedirs('araclar/ingilizce/zaman', exist_ok=True); os.makedirs('ingilizce/oku', exist_ok=True)
 L = K.metinler() + K.parcalar(K.dersler()); L.sort(key=lambda x: (x['tur'] in 'kg', K.LV.index(x['sv']), x['id'][-1:]))
 if len(sys.argv) > 4: L = [x for x in L if x['tur'] in sys.argv[4]]
+L = [x for x in L if not os.path.exists('araclar/ingilizce/zaman/%s.json' % x['id'])]; L.sort(key=lambda x: (-sum(len(p['e']) for p in x['p']), x['id']))
 for n, x in enumerate(L):
     if n % N != I: continue
     kim, S = [], []; kd = {p['k']: p['c'] for p in x['p'] if p.get('k')}

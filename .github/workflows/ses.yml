@@ -1,0 +1,62 @@
+name: Ses kaydi
+# Ingilizce metinlerin seslerini uretir; sonuc ses-cikti dalina yazilir. Yalniz bu dalda calisir.
+on:
+  push:
+    branches: [ses-uretim]
+permissions:
+  contents: read
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        p: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q kokoro-onnx==0.6.1 onnxruntime==1.32.0 numpy==2.5.5 phonemizer==3.6.0 espeakng-loader==0.2.4
+          mkdir m && cd m
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSfL --retry 4 -O "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"; done
+          echo "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx" | sha256sum -c
+          echo "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin" | sha256sum -c
+      - run: |
+          T=$(cat ses-tur.txt); touch damga; pids=""
+          for k in 0 1 2 3; do python -B araclar/ingilizce_ses.py m $(( ${{ matrix.p }} * 4 + k )) 80 $T & pids="$pids $!"; done
+          for i in $pids; do wait $i || exit 1; done
+          mkdir -p cik && find araclar/ingilizce/zaman ingilizce/oku -newer damga -type f \( -name '*.mp3' -o -path '*zaman*' \) -exec cp --parents {} cik/ \;
+          find cik -type f | wc -l
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ses-${{ matrix.p }}
+          path: cik
+          if-no-files-found: ignore
+          retention-days: 1
+  topla:
+    needs: uret
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v5
+        with:
+          pattern: ses-*
+          merge-multiple: true
+          path: cik
+      - run: |
+          git checkout --orphan ses-cikti && git rm -rfq --cached . && git add -f cik
+          git -c user.name=ses -c user.email=ses@users.noreply.github.com commit -qm "Ses ciktisi" && git push -qf origin ses-cikti
