@@ -5,7 +5,7 @@
 @font-face{font-family:'EA Baslik';src:url(../fonts/baslik.woff2) format('woff2');font-weight:400 900;font-display:swap}
 @@{--bf:'EA Baslik',Impact,'Arial Narrow',sans-serif;--dv:'EA Dev','EA Baslik',Impact,'Arial Narrow',sans-serif;--z1:#a8a79b;--z2:#b4b3a8;--sb:#e5c4a9;--sa:#f0dccb;--bo:#530506;--bp:#730f12;--ku:#2a0a09;
 --lk:70%;--lg:#969588;--l1:#969588;--l2:#969588;--lt0:#530506;--lp:#969588;--lw:#a8a79b;--ls:#2a0a09;--g1:#e5c4a9;--g2:#530506;--g3:#530506;--g4:#350203;--pz:#969588;--hb:#530506;--ta:#a8a79b;--tb:#a8a79b;--sv:#6a0b0d;--ea-a1:#730f12;--ea-a2:#530506;--line:#7d7b6e;--panel:#a8a79b;--pale:#b4b3a8;--gold:#6a0b0d;--altin:#6a3a1c;--inbg:#f0dccb;--inink:#2a0a09;--ink:#2a0a09;--muted:#43211d;--gk:#2a0405;--gy:#3f0a0b;--gu:#5a1517;
---bd1:#530506;--by:#f0dccb;--bg1:none;--bk:#a8a79b;--kg:none;--b1:#3a0304;--b2:#530506;--b3:#8a1316;--ba:#e5c4a9;--bd:#1c0102;--bs:#530506}
+--bd1:#530506;--by:#f0dccb;--bg1:none;--bk:#a8a79b;--kg:none;--b1:#3a0304;--b2:#530506;--b3:#8a1316;--bd:#1c0102}
 /* zemin ve bant: bant body'nin kendi katmaninda, ust cubuk ayni bandi kaldigi yerden surdurur (--cx yan panel, --cw kalan genislik) */
 @@,@@ body{background:#969588!important}
 @@::before{display:none!important}
@@ -184,3 +184,47 @@
 @@ ## .main #qrRoot .qr-side .qr-sst,@@ ## .main #qrRoot .qr-side>:first-child{background:#a8a79b!important}
 @media(min-width:1051px) and (max-width:1300px){@@ ##:not(.sbhide) .main #page-dashboard>.page-head h1::after{display:none!important}}
 @@ ## .main .page :is(#mzCal .dw,.mz-card svg text,.dv-wm small,.dv-wm.hid small){color:#1c0504!important;fill:#1c0504!important;opacity:1!important}
+/* Bilge: iki renkli duz robot, koseli etiket */
+@@ .nb{--nb:#530506;--na:#530506;--ns:#e5c4a9;--ne:#530506}
+@@ ## #nuriGo svg{filter:none!important}
+@@ ## #nuri #nuriGo span{background:#530506!important;color:#f0dccb!important;border-radius:3px!important}
+@@ .v3-bav .k1{fill:#f0dccb}@@ .v3-bav .k2{fill:#c9a68a}
+@@ ## .avatar.v3-bav{border-radius:3px!important}
+/* seri kutusu: bordo kareler, bej alev; golge ve yuvarlak kose yok */
+@@ ## #sidebar#sidebar #streak#streak{--al:#530506;--ab:#530506;--ay:#f0dccb;padding:14px!important;gap:12px!important}
+@@ ## #sidebar#sidebar #streak#streak #stTxt{font:400 25px/1 var(--bf)!important;letter-spacing:.02em;text-transform:uppercase}
+@@ ## :is(#streak,#eaSeriK) .sr-g{--r:0px;gap:3px;padding:0;border-radius:0;background:none;box-shadow:none}
+@@ ## :is(#streak,#eaSeriK) .sr-g span{background:#d3ac8d}
+@@ ## :is(#streak,#eaSeriK) .sr-g .v{background:#530506;color:#f0dccb}
+@@ ## :is(#streak,#eaSeriK) .sr-g .v i{filter:grayscale(1) sepia(.75) brightness(1.32) saturate(1.25)}
+@@ ## :is(#streak,#eaSeriK) .sr-g .b.v:after{border-radius:0;background:#f0dccb}
+@@ ## :is(#streak,#eaSeriK) .sr-h :is(span,i){border-radius:0}
+@@ ## :is(#streak,#eaSeriK) .sr-h span{background:#cda485}
+@@ ## #sidebar#sidebar #streak#streak #stPress:not(:disabled){border-radius:3px!important;box-shadow:none!important}
+@@ ## #sidebar#sidebar #streak#streak.yan .sr-f{padding:5px 7px;background:#530506;filter:none}
+@@ ## #sidebar#sidebar #streak#streak.yan .sr-f{width:32px;content:url(../seri-alev-bej.webp)}
+/* kutlama karti: ust yari bordo afis, alt yari bej */
+@@ #eaSeriK{--c1:#e5c4a9;--c2:#e5c4a9;--kn:#e5c4a9;--tx:#2a0a09;--t2:#530506;--sy:#f0dccb;--al:#530506;--ab:#530506;--ay:#f0dccb;--pr:#1c0504a6}
+@@ ## #eaSeriK .kt{padding:22px 22px 24px;border:0;border-radius:3px;box-shadow:none;background:#e5c4a9}
+@@ ## #eaSeriK :is(.hz,.kvl){display:none}
+@@ ## #eaSeriK .kt::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:322px;background:#530506;clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
+@@ ## #eaSeriK img{filter:grayscale(1) sepia(.75) brightness(1.32) saturate(1.25)}
+@@ ## #eaSeriK .kt>b{margin-top:8px;font:400 112px/.84 var(--bf);letter-spacing:.01em}
+@@ ## #eaSeriK strong{margin-top:8px;font:400 30px/1 var(--bf);letter-spacing:.03em;text-transform:uppercase;color:#f0dccb}
+@@ ## #eaSeriK .sr-g{margin:52px 0 14px}
+@@ ## #eaSeriK .pu{width:100%;box-sizing:border-box;padding:11px;border-radius:3px;font-size:15px}
+@media(max-height:500px){@@ ## #eaSeriK .kt{padding:12px 20px 14px}@@ ## #eaSeriK .kt::before{height:188px;clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}@@ ## #eaSeriK .kt>b{margin-top:4px;font-size:60px}@@ ## #eaSeriK strong{font-size:22px;margin-top:3px}@@ ## #eaSeriK .sr-g{margin:28px 0 9px}@@ ## #eaSeriK .pu{padding:6px}}
+/* sesli ekran: duz bordo zemin, robot bej tonlu, koseli cubuk */
+@@ #bvO{background:#530506!important}
+@@ ## #bvO .bv-face{filter:grayscale(1) sepia(.6)!important}
+@@ ## #bvO :is(.bv-ask,.bv-b){border-radius:3px!important}
+@@ ## #bvO .bv-ask{background:#6d2422!important;color:#f0dccb!important}
+@@ ## #bvO .bv-b{background:#6d2422;color:#f0dccb}
+@@ ## #bvO .bv-b.x{background:#e5c4a9;color:#530506}
+/* ENESLER VERSE karti: bordo zemin, tek renk bej logo */
+@@ ## #page-oyunlar #eaVs{background:#530506!important;border:0!important;color:#f0dccb!important}
+@@ ## #page-oyunlar #eaVs img{filter:grayscale(1) brightness(1.9) sepia(.35)}
+@@ ## #page-oyunlar #eaVs .oy-vt b{font-family:var(--bf);font-size:30px;font-weight:700;line-height:1;text-transform:uppercase;color:#f0dccb!important}
+@@ ## #page-oyunlar #eaVs .oy-vt p{color:#e5c4a9!important;opacity:1}
+@@ ## #page-oyunlar #eaVs .oy-vb button{background:none!important;border:1px solid #e5c4a9!important;color:#f0dccb!important}
+@@ ## #page-oyunlar #eaVs .oy-vb button:first-child{background:#f0dccb!important;color:#530506!important}

@@ -15,8 +15,10 @@ html.tema-akd[data-tema] body .main .topbar.topbar.topbar{border-bottom-color:#e
 html.tema-akd body #page-dashboard>.welcome{background:#fffcf5!important}
 html.tema-akd body #page-dashboard .dt-ar{background:#f8f2e4!important}
 html.tema-akd[data-tema] body #sidebar#sidebar #streak{background:#f8efdb!important;border-color:#dcc48f!important;color:#22355c!important}
-html.tema-akd[data-tema] body #sidebar#sidebar #streak #stPress:not(:disabled){background:#b38b43!important;border-color:#b38b43!important;color:#1b2540!important}
+html.tema-akd[data-tema=beyaz] body #sidebar#sidebar #streak#streak{--al:#b38b43;--ab:#c79a48;--ay:#1b2540}
 html.tema-akd[data-tema] body #sidebar#sidebar #streak button:not(#stPress){background:transparent!important;border-color:#dcc48f!important;color:#22355c!important}
 html.tema-akd[data-tema] body #v3G .v3-code .v3-cdt b,html.tema-akd[data-tema] body .v3-code .v3-cdt b{color:#21407a!important}
 html.tema-akd[data-tema] body #v3G [data-gx=add],html.tema-akd[data-tema] body #v3G [data-gx=add] *{color:#2b5096!important}
 html.tema-akd body :is(.v3-lg.big,#v3Lg){background:linear-gradient(160deg,#fffcf5,#eee4cf)!important;color:#21407a!important}
+html.tema-akd[data-tema=beyaz] #eaSeriK{--c1:#fffcf5;--c2:#f6eedb;--kn:#d9c69c;--tx:#1c2f55;--t2:#50596b;--sy:#8f6a24;--al:#b38b43;--ab:#c79a48;--ay:#1b2540;--pr:#2b2a2680;--hz:#b38b4326}
+html.tema-akd[data-tema=beyaz] body #page-oyunlar #eaVs .oy-vb button:first-child{background:#2b5096;color:#fff}
