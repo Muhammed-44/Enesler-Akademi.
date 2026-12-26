@@ -197,7 +197,7 @@
 @@ ## #nuriGo svg{filter:none!important}
 @@ ## #nuri #nuriGo span{background:#530506!important;color:#f0dccb!important;border-radius:3px!important}
 @@ .v3-bav .k1{fill:#f0dccb}@@ .v3-bav .k2{fill:#c9a68a}
-@@ ## .avatar.v3-bav{border-radius:3px!important}
+@@ ## .avatar.v3-bav.v3-bav{border-radius:3px!important;border:0!important;box-shadow:0 0 0 1px #f0dccb,0 0 0 2.5px #530506,0 0 0 4px #cdcebd!important}
 /* seri kutusu: bordo kareler, bej alev; golge ve yuvarlak kose yok */
 @@ ## #sidebar#sidebar #streak#streak{--al:#530506;--ab:#530506;--ay:#f0dccb;padding:14px!important;gap:12px!important}
 @@ ## #sidebar#sidebar #streak#streak #stTxt{font:400 25px/1 var(--bf)!important;letter-spacing:.02em;text-transform:uppercase}
