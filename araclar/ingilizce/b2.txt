@@ -199,3 +199,49 @@ m: Introduction. The aim of this report is to describe the situation in the scho
 c: Raporu başlıklara böldüm.
 c: Bulgular için sayı ya da örnek verdim.
 c: Önerilerimi gerekçeleriyle yazdım.
+@s Veri yorumlamak | Grafik ve eğilim anlat
+f: The figures show a steady rise over the past decade. | Rakamlar son on yılda istikrarlı bir artış gösteriyor.
+f: What strikes me most is the sharp drop in 2020. | Beni en çok çarpan, 2020'deki keskin düşüş.
+f: This can be explained largely by changes in transport. | Bu, büyük ölçüde ulaşımdaki değişikliklerle açıklanabilir.
+f: We should be careful not to confuse correlation with cause. | Birlikte değişmeyi nedenle karıştırmamaya dikkat etmeliyiz.
+f: The survey was based on a relatively small sample. | Anket nispeten küçük bir örnekleme dayanıyordu.
+f: Overall, the trend is encouraging, though far from uniform. | Genel olarak eğilim umut verici, ama her yerde aynı değil.
+@s Zor bir konuşma | Geri bildirim ver ve al
+f: Could I give you some honest feedback? | Sana dürüst bir geri bildirim verebilir miyim?
+f: Your argument is strong, but the ending feels rushed. | Savın güçlü ama son bölüm aceleye gelmiş gibi.
+f: I appreciate you pointing that out. | Bunu belirttiğin için teşekkür ederim.
+f: I hadn't looked at it from that angle. | Olaya o açıdan bakmamıştım.
+f: What would you have done differently? | Sen neyi farklı yapardın?
+f: I'll bear that in mind next time. | Bir dahaki sefere bunu aklımda tutacağım.
+@s Münazara | Savını kur, karşı savı yanıtla
+f: The main argument against this proposal is its cost. | Bu öneriye karşı ana sav, maliyetidir.
+f: However, that overlooks the long-term savings. | Ancak bu, uzun vadeli tasarrufu göz ardı ediyor.
+f: Even if that were the case, the benefits would outweigh the risks. | Durum öyle olsaydı bile yararlar risklere ağır basardı.
+f: There is little evidence to support that claim. | Bu iddiayı destekleyecek pek kanıt yok.
+f: To put it another way, we can't afford to wait. | Başka bir deyişle, beklemeyi göze alamayız.
+f: I rest my case. | Söyleyeceklerim bu kadar, karar sizin.
+@s Kültürler arası | Farkları incelikle konuş
+f: Where I come from, guests are always offered tea first. | Benim geldiğim yerde konuklara her zaman önce çay ikram edilir.
+f: Is it considered rude to arrive late here? | Burada geç gelmek kabalık sayılır mı?
+f: It took me a while to get used to the silence. | Sessizliğe alışmam biraz zaman aldı.
+f: I didn't mean to offend anyone. | Kimseyi kırmak istememiştim.
+f: It's not so much a rule as a habit. | Bu bir kuraldan çok bir alışkanlık.
+f: We have more in common than you might expect. | Sandığından daha çok ortak yanımız var.
+@w Haber yazısı | 150–170 kelime
+g: Okulunda ya da mahallende gerçekleşen bir gelişmeyi haber diliyle yaz. En önemli bilgiyi ilk cümlede ver, en az bir kişiden alıntı yap.
+m: A group of secondary-school students has turned an abandoned plot of land into a community garden, which was opened to the public on Saturday. The project, which took seven months to complete, was funded entirely by a second-hand book sale. According to the students, the idea emerged when a geography lesson on soil loss led to an uncomfortable question: what could they do about the wasteland beside their own school? “We expected to be told that it was impossible,” said Hatice Demir, 16, who coordinated the volunteers. “Instead, neighbours started turning up with tools.” More than sixty residents are now believed to be involved, and part of the harvest is to be given to families in need. Not everyone was convinced at first. Some feared that the garden would be neglected once the school year ended. A weekly rota has since been drawn up, and local shopkeepers have agreed to water the beds in August. A second garden is already being planned on the other side of the river.
+c: İlk cümlede kim, ne, nerede, ne zaman var.
+c: Edilgen yapı kullandım (was funded, is to be given).
+c: Alıntıyı doğru noktaladım ve sahibini yazdım.
+@w Karşılaştırmalı deneme | 160–180 kelime
+g: Basılı kitap ile ekrandan okumayı karşılaştır. İki tarafın da hakkını ver, sonunda gerekçeli bir yargıya var.
+m: Few people under twenty would hesitate to look up a fact on a screen, yet many of them still prefer to study from paper. This apparent contradiction suggests that the two forms of reading serve different purposes. Digital texts are unquestionably convenient. They can be searched in seconds, enlarged for tired eyes and carried by the thousand in a single pocket. Printed books, by contrast, offer something harder to measure. Their fixed pages give the reader a sense of place, and there are no notifications competing for attention. It would be a mistake, however, to assume that paper automatically leads to deeper understanding; a bored student can daydream over a book just as easily as over a tablet. What seems to matter is the kind of attention a task demands. For quick reference, the screen is hard to beat. For a long argument that has to be followed step by step, paper still has the edge. Rather than choosing between them, we would do better to learn when to use each.
+c: Karşıtlık bağlaçları kullandım (by contrast, whereas, however).
+c: İki tarafın da güçlü yanını yazdım.
+c: Son paragrafta yalnız özetlemedim, bir yargıya vardım.
+@w Resmî şikâyet | 150–170 kelime
+g: İnternetten alınan bir ürün için sorunlu geçen süreci anlat, haklı olduğunu kanıtla ve net bir çözüm iste. Sakin ve kararlı bir dil kullan.
+m: Dear Customer Services Manager, I am writing to express my dissatisfaction with the desk lamp I ordered on 3 March (order 48213). Although your website guaranteed delivery within three days, the parcel did not arrive until 17 March. Moreover, when I opened it, I discovered that the base was cracked and that the instructions were missing. I contacted your helpline the same afternoon and was assured that a replacement would be sent at once. Despite two further calls, nothing has arrived. I have enclosed copies of the order, the photographs I took on opening the box and the dates of my calls. I would be grateful if you could either send an undamaged lamp or refund the full amount within ten days. Should this not be possible, I will have no choice but to take the matter to the consumer arbitration committee. I trust that it can be settled without such a step, and I look forward to your prompt reply. Yours faithfully, Murat Aydın
+c: Tarih, sipariş numarası gibi somut bilgiler verdim.
+c: İsteğimi ve süreyi açıkça yazdım.
+c: Kırıcı söz kullanmadan kararlı kaldım.

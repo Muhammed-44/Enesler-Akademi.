@@ -173,3 +173,49 @@ m: Some novels entertain us for an afternoon; others quietly rearrange the furni
 c: Konuyu ele vermeden merak uyandırdım.
 c: Hem güçlü hem zayıf yanını belirttim.
 c: Kitabı kime önerdiğimi yazdım.
+@s Belirsizliği yönetmek | Ölçülü konuş
+f: The evidence, while suggestive, is by no means conclusive. | Kanıtlar düşündürücü olsa da kesinlikle belirleyici değil.
+f: I'd be wary of reading too much into a single study. | Tek bir araştırmadan fazla anlam çıkarmaktan çekinirim.
+f: It remains to be seen whether the policy will hold. | Bu politikanın tutup tutmayacağını zaman gösterecek.
+f: As far as I can tell, no one has tested that assumption. | Anlayabildiğim kadarıyla o varsayımı kimse sınamadı.
+f: That's broadly true, with one notable exception. | Dikkate değer bir istisna dışında bu genel olarak doğru.
+f: Let me qualify that slightly. | Bunu biraz sınırlandırayım.
+@s Soru yanıt bölümü | Sunumdan sonra
+f: That's a question I was hoping someone would ask. | Birinin sormasını umduğum soru buydu.
+f: If I've understood you correctly, you're questioning the method. | Sizi doğru anladıysam yöntemi sorguluyorsunuz.
+f: I don't have the exact figure to hand, but I can send it to you. | Kesin rakam şu an elimde yok ama size gönderebilirim.
+f: That falls slightly outside the scope of this talk. | Bu, konuşmanın kapsamının biraz dışında kalıyor.
+f: Perhaps we could take that up afterwards. | Belki bunu sonrasında ele alabiliriz.
+f: Allow me to rephrase what I said earlier. | Az önce söylediğimi başka türlü ifade edeyim.
+@s Etik bir ikilem | Değerleri tartmak
+f: There's a tension here between privacy and safety. | Burada mahremiyet ile güvenlik arasında bir gerilim var.
+f: We need to ask who bears the cost of this decision. | Bu kararın bedelini kimin ödediğini sormalıyız.
+f: Just because we can do it doesn't mean we ought to. | Yapabiliyor olmamız, yapmamız gerektiği anlamına gelmez.
+f: I can see the appeal, but the precedent worries me. | Çekici yanını görüyorum ama oluşturacağı emsal beni kaygılandırıyor.
+f: Had we been consulted, we would have raised this sooner. | Bize danışılsaydı bunu daha önce dile getirirdik.
+f: On balance, I'd err on the side of caution. | Her şeyi tartınca temkinli olmayı yeğlerim.
+@s Deyimlerle anlatmak | Doğal ve renkli dil
+f: We've only scratched the surface of the problem. | Sorunun henüz yüzeyini kazıdık.
+f: The plan looks good on paper, but the devil is in the detail. | Plan kâğıt üzerinde iyi görünüyor ama asıl zorluk ayrıntılarda.
+f: She has a knack for putting people at ease. | İnsanları rahatlatmak gibi bir yeteneği var.
+f: Let's not jump the gun. | Acele etmeyelim.
+f: He took the criticism in his stride. | Eleştiriyi olgunlukla karşıladı.
+f: It's high time we addressed the root cause. | Asıl nedeni ele almamızın vakti çoktan geldi.
+@w Tartışmacı deneme | 200–230 kelime
+g: “Yapay zekâ çeviri yaparken yabancı dil öğrenmek hâlâ gerekli mi?” sorusunu tartış. Karşı görüşü en güçlü hâliyle ver, sonra yanıtla.
+m: It is tempting to conclude that, now that a telephone can translate a menu, a contract or a bedtime story in seconds, learning a language has become an elaborate hobby. The case deserves to be taken seriously. Machine translation is cheap, tireless and, for routine purposes, remarkably accurate; to spend a decade acquiring what a free application supplies on demand looks, on the face of it, irrational. Yet the argument rests on a narrow view of what a language is for. If words were merely labels, swapping one set for another would indeed suffice. In practice, meaning lives in what is left unsaid: the hesitation before a refusal, the proverb that softens a criticism, the joke that proves you belong. A device may convey the sentence and still miss the relationship. There is a further consideration, less often voiced. To learn a language is to discover that one's own way of dividing up the world is only one among many, and that discovery cannot be outsourced. None of this is an argument against translation tools, which have opened doors for millions. It is an argument against mistaking the door for the room. We should use the machines gladly, and go on learning, precisely because the two do different things.
+c: Karşı görüşü küçümsemeden, en güçlü hâliyle verdim.
+c: Savımı somut örneklerle geliştirdim.
+c: Son cümlem yazının ana düşüncesini yeni bir biçimde söylüyor.
+@w Araştırma özeti | 180–200 kelime
+g: Okulunda yapılmış (ya da yapılabilecek) küçük bir araştırmanın özetini akademik dille yaz: amaç, yöntem, bulgu, sınırlılık, öneri.
+m: This study set out to examine whether a short daily period of silent reading affects the concentration of fourteen-year-old pupils. Two parallel classes took part over ten weeks. One read a book of their own choosing for fifteen minutes before the first lesson, while the other followed the usual timetable. Concentration was assessed by means of a brief standardised task administered at the beginning and at the end of the period, and teachers were asked to keep weekly notes. Pupils in the reading group completed the final task with noticeably fewer errors, whereas the results of the second group remained largely unchanged. Teachers also reported a calmer start to the day, although this impression could not be measured directly. The findings should be interpreted with caution. The sample was small, the classes were not randomly assigned, and it is conceivable that the novelty of the activity, rather than the reading itself, accounts for part of the improvement. A longer study involving several schools would be needed to settle the matter. In the meantime, given that the activity costs nothing and disrupts little, there appears to be a reasonable case for extending it.
+c: Amaç, yöntem, bulgu ve sınırlılık bölümleri var.
+c: Kesin olmayan bulguları ölçülü dille yazdım (it is conceivable that).
+c: I yerine edilgen ya da nesnel anlatım kullandım.
+@w Anı yazısı | 200–220 kelime
+g: Seni değiştiren küçük bir anı yaz. Duyguyu adını koyarak değil, ayrıntıyla göster; bugünden geriye bakarak bir anlam çıkar.
+m: The workshop smelt of walnut and machine oil, and my grandfather did not look up when I came in. I had broken the handle of his favourite chisel, the one with the dark patch where his thumb had rested for forty years, and I had spent the walk from the house rehearsing excuses. None of them survived the doorway. I put the two pieces on the bench. He turned them over slowly, the way one examines a letter written in an unfamiliar hand, and reached for a block of ash. “You had better learn how these are made,” he said. We worked until the light went. Mine split twice before it held; the third was crooked, and he fitted it to the blade without a word. It was only years later, clearing the shelves, that I found the chisel again and noticed what I had been too relieved to see at the time. There were other handles hanging in the drawer beneath it, straight ones, better ones. He had gone on using mine. I have since been forgiven more eloquently, and for worse, but I have never been forgiven so completely.
+c: Duyguyu adlandırmak yerine davranış ve nesneyle gösterdim.
+c: Geçmiş ile bugünü past perfect ve present perfect ile bağladım.
+c: Tek bir anda kaldım, konuyu dağıtmadım.

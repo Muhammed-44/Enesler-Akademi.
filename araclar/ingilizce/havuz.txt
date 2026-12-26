@@ -1,98 +1,57 @@
 #A2
-We had three tries and failed each time.|Üç denememiz vardı ve her seferinde başarısız olduk.
-Can you figure out this problem?|Bu sorunu çözebilir misin?
-This tape recorder is not new.|Bu kasetçalar yeni değil.
-How much does this tie cost?|Bu kravat ne kadar?
-He came even though the weather was bad.|Hava kötü olduğu halde geldi.
-What do you suggest I do then?|Öyleyse ne yapmamı önerirsiniz?
+We took the early train because the later one was full.|Sonraki tren dolu olduğu için erken trene bindik.
+My brother has never seen snow in April.|Kardeşim nisanda hiç kar görmedi.
+You should put the milk back in the fridge.|Sütü buzdolabına geri koymalısın.
+She was reading when the lights went out.|Işıklar gittiğinde kitap okuyordu.
+This road is longer, but it is much safer.|Bu yol daha uzun ama çok daha güvenli.
 #B1
-You should stay in the hospital for treatment.|Tedavi için hastanede kalmalısın.
-He may use my bicycle whenever he wants.|Canı istediğinde bisikletimi kullanabilir.
-The trip was canceled because of the terrible storm.|Şiddetli fırtına sebebiyle seyahat iptal edildi.
-All of the rules must be in line with company policy.|Tüm kurallar şirket politikası ile uyumlu olmalı.
-He had no appetite because of his illness.|Hastalığı yüzünden iştahsızdı.
-This offer is available for a limited time only.|Bu teklif sadece sınırlı bir süre için geçerli.
-Luckily, I didn't have to make that decision.|Neyse ki o kararı vermek zorunda kalmadım.
+If the rain stops, we'll finish painting the fence.|Yağmur dinerse çiti boyamayı bitiririz.
+I've been looking for my library card since this morning.|Sabahtan beri kütüphane kartımı arıyorum.
+The bridge that connects the two villages is being repaired.|İki köyü birbirine bağlayan köprü onarılıyor.
+She asked me where I had learnt to cook.|Bana yemek yapmayı nerede öğrendiğimi sordu.
+He used to be afraid of speaking in public.|Eskiden topluluk önünde konuşmaktan korkardı.
 #B2
-It's his job to pull the weeds in the garden.|Bahçedeki yabani otları çekmek onun işi.
-There was a controversy about the location of the new school.|Yeni okulun yeriyle ilgili ihtilaf vardı.
-The management said that a wage increase was out of the question.|Yönetim, ücret artışının söz konusu olmadığını söyledi.
-Because of a short circuit, we were suddenly in the dark.|Kısa devre yüzünden aniden karanlıktaydık.
-The union and the company have agreed upon a new contract.|Sendika ve şirket yeni sözleşme konusunda anlaşmaya vardı.
-She went to school in spite of the pain in her leg.|Bacağındaki ağrıya rağmen o, okula gitti.
-My grades didn't come up to my father's expectations.|Notlarım babamın beklentilerini karşılamadı.
-Many accidents resulted from the icy conditions of the road.|Birçok kaza, yolun buzlu koşullarından kaynaklanıyordu.
+Had the warning come earlier, the harvest could have been saved.|Uyarı daha erken gelseydi ürün kurtarılabilirdi.
+The committee is expected to announce its decision by Friday.|Komitenin kararını cumaya kadar açıklaması bekleniyor.
+Not only did she design the bridge, but she also supervised its construction.|Köprüyü tasarlamakla kalmadı, yapımını da denetledi.
+What surprised us was how quickly the wetlands recovered.|Bizi şaşırtan, sulak alanların ne kadar çabuk toparlandığıydı.
+The more complex the system becomes, the harder it is to repair.|Sistem ne kadar karmaşıklaşırsa onarımı o kadar zorlaşır.
+He is said to have refused the award on principle.|Ödülü ilke gereği geri çevirdiği söyleniyor.
 #C1
-Just because something is legal, it doesn't mean that it's ethical.|Bir şeyin yasal olması, etik olduğu anlamına gelmez.
-Home is the place we love best and grumble the most.|En çok sevdiğimiz ve en çok homurdandığımız yer evdir.
-Since I had suffered from hay fever for many years, this medicine was truly like a salvation.|Uzun yıllardır saman nezlesi çektiğim için bu ilaç gerçekten bir kurtuluş gibiydi.
-Having made an unwavering decision, he started to make plans to fulfill his dreams.|Değişmez bir karar verdikten sonra, o, hayallerini gerçekleştirmek için planlar yapmaya başladı.
-Some people think that eating grapefruit with every meal will help you lose weight.|Bazı insanlar her yemekle birlikte greyfurt yemenin kilo vermenize yardım edeceğini düşünüyor.
-During the day it's very nice, but the nights are chilly.|Gündüzleri çok güzel oluyor ama akşamları serin oluyor.
-Though timid in some respects, he was very bold in others.|Bazı konularda çekingen olsa da bazılarında çok cesurdu.
-Will humanity be able to prevent the degradation of ecosystems?|İnsanlar ekosistemin bozulmasını önleyebilecek mi?
-Especially during times of economic crisis, price becomes a dominant factor in deciding whether to buy any product.|Özellikle ekonomik kriz dönemlerinde, herhangi bir ürünü alıp almayacağımıza karar verirken fiyat baskın faktör haline gelir.
-Is it ethical to give him the interview questions in advance?|Ona önceden mülakat soruları vermek etik midir?
-Some people think that advertising is a form of brainwashing.|Bazı insanlar reklamın bir beyin yıkama biçimi olduğunu düşünüyorlar.
-Because of the storm, we were obliged to stay at home.|Fırtına yüzünden evde kalmak zorundaydık.
-The rich are apt to look down upon the poor.|Zenginlerin fakirleri hor görme eğilimleri vardır.
-The anthropologist says odd customs do persist in the region.|Antropolog bölgede tuhaf geleneklerin devam ettiğini söylüyor.
-You have a latent problem here that will cause trouble in the future.|Burada ileride sorun çıkaracak gizli bir problemin var.
-This article analyzes both the benefits and the drawbacks of reducing military spending.|Bu makale hem askeri harcamaları azaltmanın sakıncalarını hem de faydalarını analiz eder.
-He only takes candid pictures, so he doesn't ask people to pose.|O sadece samimi resimler çeker, bu yüzden o, insanların poz vermesini istemez.
-The main idea of the book relied on a false premise.|Kitabın ana fikri yanlış bir öncüle dayanıyordu.
-Whilst walking on the beach, he found a message in a bottle.|Sahilde yürüyüş yaparken şişe içinde bir mesaj buldu.
-Without a basic understanding of certain norms, communication is impossible.|Bazı normlarla ilgili temel bir anlayış olmadan, iletişim mümkün değildir.
-This species of deer is so elusive that only two have ever been photographed in the wild.|Bu geyik türlerinin yakalanması o kadar zor ki yabanda şu ana kadar sadece iki tanesinin resmi çekildi.
-How do you know if your email account has been hacked?|E-posta hesabınızın saldırıya uğradığını nasıl anladınız?
-Leaders are trying to do away with impediments to economic growth.|Liderler, ekonomik büyümenin önündeki engelleri ortadan kaldırmaya çalışıyorlar.
-If the situation doesn't improve, I'll be obliged to take measures.|Eğer durum düzelmezse, önlem almak zorunda kalacağım.
-Don't let yourself be provoked into saying something that you'll regret.|Pişman olacağınız bir şey söylemek için tahriklere kapılmayın.
-Near the end of his life, he started to worry a lot about what his legacy would be.|Hayatının sonlarına yakın, mirasının ne olacağı hakkında çok endişelenmeye başladı.
-If ignorance is bliss, there should be more happy people.|Cehalet mutluluksa, daha fazla mutlu insanlar olmalı.
-Though I was sitting in the sun, I still felt chilly.|Güneşte oturmama rağmen ben hâlâ üşüyordum.
-Nowadays we are apt to forget the benefits of nature.|Bugünlerde doğanın faydalarını unutmaya meyilliyiz.
-We are the pioneers of this new branch of science.|Biz bu yeni bilim dalının öncüleriyiz.
-His poor reading ability impedes his progress in the class.|Onun kötü okuma yeteneği sınıftaki ilerlemesini engelliyor.
-If you don't keep the silverware polished, it'll lose its luster.|Gümüş eşyaları cilalı tutmazsan parlaklığını kaybederler.
-He really does detest giving speeches in front of large audiences.|Kalabalık önünde konuşma yapmaktan gerçekten nefret ediyor.
-You imagine yourself to be far more knowledgeable than you really are.|Kendini olduğundan çok daha bilgili sanıyorsun.
-Well over three thousand people signed to prevent the demolition of this historic building.|Bu tarihi binanın yıkımını önlemek için üç binin oldukça üzerinde kişi imza attı.
-The city is famous for the fossils in its museums.|Şehir, müzelerindeki fosilleriyle ünlüdür.
-We view this as an integral part of the scientific research we are doing.|Bunu, yaptığımız bilimsel araştırmanın ayrılmaz bir parçası olarak görüyoruz.
-We own a few hundred acres between the three of us.|Üçümüz arasında birkaç yüz dönümlük bir alanımız var.
-It is impossible to depict that by means of words.|Bunu kelimelerle tasvir etmek olanaksızdır.
-In the scientific world, there is a lot of intellectual hypocrisy.|Bilim dünyasında, birçok entellektüel ikiyüzlülük vardır.
-You must not base your estimation of a person on rumor alone.|Bir kişi hakkındaki tahmininizi sadece söylentilere dayandırmamalısınız.
+Rarely has a single map caused so much disagreement among historians.|Tek bir haritanın tarihçiler arasında bu kadar görüş ayrılığı yarattığı pek görülmemiştir.
+The report stops short of recommending an outright ban.|Rapor, tümden yasaklamayı önerme noktasına kadar varmıyor.
+Her silence was taken as agreement, which it most certainly was not.|Sessizliği onay sayıldı, oysa kesinlikle öyle değildi.
+The scheme was well intentioned but hopelessly underfunded.|Tasarı iyi niyetliydi ama ödeneği umutsuz ölçüde yetersizdi.
+It would be naive to assume that everyone stands to gain equally.|Herkesin eşit kazançlı çıkacağını varsaymak saflık olur.
+Whatever its shortcomings, the method has stood the test of time.|Eksikleri ne olursa olsun yöntem zamana karşı kendini kanıtladı.
+The harbour owes its prosperity to a treaty few people remember.|Liman, zenginliğini pek az kişinin hatırladığı bir antlaşmaya borçludur.
+So persuasive was the argument that even its critics fell silent.|Sav o kadar ikna ediciydi ki karşı çıkanlar bile sustu.
+They went to great lengths to keep the findings confidential.|Bulguları gizli tutmak için ellerinden geleni yaptılar.
+The findings lend weight to the view that habits are formed early.|Bulgular, alışkanlıkların erken yaşta oluştuğu görüşünü güçlendiriyor.
+Were the glacier to vanish, three rivers would run dry by August.|Buzul yok olsa üç ırmak ağustosa kalmadan kurur.
+Her account differs from the official version in one crucial respect.|Onun anlattıkları resmî anlatımdan önemli bir noktada ayrılıyor.
+The new law has done little to ease public concern.|Yeni yasa, halkın kaygısını gidermekte pek işe yaramadı.
+Having weighed the alternatives, the board opted for a gradual approach.|Seçenekleri tartan kurul, aşamalı bir yol izlemeyi yeğledi.
+The translation is faithful to the letter but not to the spirit of the poem.|Çeviri, şiirin sözüne sadık ama ruhuna değil.
+Under no circumstances should the samples be exposed to direct light.|Örnekler hiçbir koşulda doğrudan ışığa tutulmamalıdır.
+What began as a temporary shelter has become a lasting landmark.|Geçici bir barınak olarak başlayan yapı kalıcı bir simgeye dönüştü.
+The gap between promise and practice has seldom been wider.|Söz ile uygulama arasındaki uçurum nadiren bu kadar büyük olmuştur.
 #C2
-This is one of the most venomous spiders in the world.|Bu, dünyadaki en zehirli örümceklerden biri.
-There was a great deal of conjecture as to what would happen.|Ne olacağı konusunda çok fazla tahmin vardı.
-When you send a telegram, brevity is essential because you will be charged for every word.|Bir telgraf gönderdiğinde, kısalığı önemli çünkü her kelime için ücretlendirileceksin.
-If you explain everything in medical jargon, it's impossible that everyone understands immediately.|Her şeyi medikal jargonla açıklarsan, herkesin onu hemen anlaması imkansız.
-We chose a hotel in the vicinity of the museum.|Müzenin çevresinde bir otel seçtik.
-This phrase should only be used colloquially, never in a formal setting.|Bu ifade sadece konuşma dilinde kullanılmalı, resmi olarak asla.
-Many people did not want to believe that this was a fabricated story.|Bunun uydurma bir hikaye olduğuna birçok kişi inanmak istemedi.
-An immense monument was erected in honor of the eminent philosopher.|Büyük filozofun şerefine muazzam bir anıt dikildi.
-How do you know that the patient is not feigning illness?|Hastanın hasta numarası yapmadığını nasıl biliyorsunuz?
-Heavy rain throughout the night has hampered efforts to rescue survivors from the stricken ferry.|Gece boyu süren sağanak yağış, mahsur kalan feribottaki kazazedeleri kurtarma çalışmalarına sekte vurdu.
-These days we look back wistfully towards our lost youth.|Bu günlerde kaybolmuş gençliğimize hasretli bir şekilde geri dönüp bakıyoruz.
-This celebration is an intrinsic part of the culture of our country.|Bu kutlama ülkemizin kültürünün esas parçasıdır.
-Those books look as if they're going to topple over any minute.|Şu kitaplar her an devrileceklermiş gibi görünüyor.
-If you stipulate that these things are true, I will sign the contract.|Bu şeylerin doğru olmasını şart koşarsan, sözleşmeyi imzalayacağım.
-The old woman is ninety years old, but her cognitive abilities are impressive.|Yaşlı kadın doksan yaşında ama onun zihinsel yetenekleri etkileyici.
-This is unequivocally the worst meal I have ever had.|Bu tartışmasız bir biçimde şimdiye kadar yediğim en kötü yemek.
-Pollutants like this derive mainly from the combustion of fuel in car engines.|Böyle kirleticiler çoğunlukla otomobil motorlarındaki yakıt tüketiminden kaynaklanmaktadır.
-He likes to spend some time in solitude every day.|Her gün bir süre yalnız yaşamaktan hoşlanır.
-Salt was a rare and costly commodity in ancient times.|Eski çağlarda tuz az bulunan ve maliyetli bir metaydı.
-Such things are often a result of accident rather than malice.|Bu tür şeyler çoğunlukla kötülükten daha ziyade bir kaza sonucudur.
-Interrogative pronouns can be difficult to master in a foreign language.|Soru zamirleri, yabancı bir dilde ustalaşmak için zor olabilir.
-Once they computerize the process, it will all be easier.|Süreci bilgisayara aktarır aktarmaz, her şey daha kolay olacak.
-He has an incongruous sounding name which is hard to remember.|Onun hatırlaması zor saçma görünen bir adı var.
-One of the most painful places to get a splinter is under the fingernail.|El tırnak altları, kıymık batmasının en acı verdiği yerlerden biridir.
-In order to overcome the data gap, I developed a simple methodology.|Veri açığının üstesinden gelmek için, basit bir yöntem geliştirdim.
-The football manager tried an elaborate new tactic but it didn't come off.|Futbol yöneticisi ayrıntılı bir yeni taktik denedi, ancak başarıya ulaşmadı.
-Your plans will never come to fruition unless you make them more realistic.|Planlarını daha gerçekçi yapmazsan asla sonuç elde edemezsin.
-We went all the way to the service station in torrential rain.|Biz sağanak yağmurda benzin istasyonuna kadar tüm yolu gittik.
-Have you ever asked me a question that wasn't rhetorical?|Sen hiç bana cevabı beklenmeyen bir soru sordun mu?
-Seals are clumsy and ponderous on land, but very graceful in the water.|Foklar karada sakar ve hantal, suda ise çok zariftir.
-Despite her nonchalant air, she is paying close attention to everything you say.|Onun soğukkanlı havasına rağmen, söylediğin her şeyle yakından ilgileniyor.
+Such was his reticence that colleagues of thirty years knew nothing of the prize.|Öylesine ketumdu ki otuz yıllık iş arkadaşlarının ödülden haberi yoktu.
+The essay is at its best when it resists the urge to conclude.|Deneme, sonuca varma dürtüsüne direndiği yerlerde en iyi hâlini buluyor.
+To call the outcome a compromise would be to flatter both parties.|Bu sonuca uzlaşma demek iki tarafı da pohpohlamak olur.
+The minister's reply was a masterpiece of saying nothing at length.|Bakanın yanıtı, uzun uzun hiçbir şey söylememenin bir başyapıtıydı.
+However well disguised, the old assumption keeps creeping back in.|Ne kadar iyi gizlenirse gizlensin eski varsayım sinsice geri dönüp duruyor.
+Nothing in the archive bears out the story she was so fond of telling.|Arşivdeki hiçbir şey, anlatmayı pek sevdiği o öyküyü doğrulamıyor.
+The village wears its history lightly, and is all the more eloquent for it.|Köy, geçmişini gösterişsizce taşır ve bu yüzden daha da çok şey anlatır.
+It is one thing to forgive a debt and quite another to forget it.|Bir borcu bağışlamak başka, unutmak bambaşka bir şeydir.
+Precision, pursued for its own sake, can become a way of avoiding the question.|Yalnızca kendisi için aranan kesinlik, sorudan kaçmanın bir yolu olabilir.
+The witness was not lying so much as remembering in his own favour.|Tanık yalan söylemekten çok, kendi lehine hatırlıyordu.
+Few reputations could have survived so thorough a defence.|Bu denli kapsamlı bir savunmadan sağ çıkabilecek pek az saygınlık vardır.
+She had the rare gift of making disagreement feel like hospitality.|Karşı çıkışı konukseverlik gibi hissettirmek gibi az bulunur bir yeteneği vardı.
+The silence that followed was of the kind that takes sides.|Ardından gelen sessizlik, taraf tutan türdendi.
+We are apt to mistake the familiar for the self-evident.|Alışılmış olanı apaçık olan sanmaya yatkınızdır.
+The footnote quietly dismantles everything the chapter has asserted.|Dipnot, bölümün ileri sürdüğü her şeyi sessizce yıkıyor.
+Lest the point be missed, he made it three times, each less clearly than the last.|Gözden kaçmasın diye bunu üç kez, her seferinde öncekinden daha az açık söyledi.
+A rule that admits of no exception is generally one that nobody has tried.|İstisna tanımayan bir kural çoğunlukla kimsenin denemediği kuraldır.
+There is a modesty that asks to be contradicted.|Karşı çıkılmayı bekleyen bir alçak gönüllülük de vardır.

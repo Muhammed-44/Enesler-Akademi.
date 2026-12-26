@@ -224,3 +224,49 @@ m: Last winter my brother and I got lost in the snow. We were walking home from 
 c: Olayları sırayla anlattım.
 c: Bağlaç kullandım (when, but, suddenly).
 c: Sonunda ne hissettiğimi yazdım.
+@s Seyahat hazırlığı | Bilet ve yolculuk
+f: I'd like a return ticket to Ankara, please. | Ankara'ya gidiş dönüş bir bilet istiyorum, lütfen.
+f: Which platform does the train leave from? | Tren hangi perondan kalkıyor?
+f: Is there anywhere I can leave my luggage? | Bavulumu bırakabileceğim bir yer var mı?
+f: How long does the journey take? | Yolculuk ne kadar sürüyor?
+f: The train has been delayed by twenty minutes. | Tren yirmi dakika gecikti.
+f: Have a safe trip! | İyi yolculuklar!
+@s Deneyimler | Hiç yaptın mı?
+f: Have you ever been abroad? | Hiç yurt dışında bulundun mu?
+f: No, I haven't, but I've always wanted to go. | Hayır, bulunmadım ama hep gitmek istedim.
+f: I've just finished my project. | Projemi az önce bitirdim.
+f: She has never eaten Japanese food. | O hiç Japon yemeği yemedi.
+f: What was the best part of the trip? | Gezinin en güzel yanı neydi?
+f: It was much better than I expected. | Beklediğimden çok daha iyiydi.
+@s Kurallar ve öğütler | must, should, have to
+f: You must wear a helmet when you ride a bike. | Bisiklete binerken kask takmalısın.
+f: You don't have to come early. | Erken gelmek zorunda değilsin.
+f: You shouldn't stay up so late. | Bu kadar geç saate kadar oturmamalısın.
+f: If I were you, I would ask the teacher. | Yerinde olsam öğretmene sorardım.
+f: Are we allowed to take photos here? | Burada fotoğraf çekmemize izin var mı?
+f: Why don't you make a study plan? | Neden bir çalışma planı yapmıyorsun?
+@s Bir sorunu çöz | Mağazada değişim
+f: Excuse me, I bought this yesterday, but it doesn't work. | Affedersiniz, bunu dün aldım ama çalışmıyor.
+f: Could I exchange it for another one? | Başka biriyle değiştirebilir miyim?
+f: Have you got the receipt with you? | Fişiniz yanınızda mı?
+f: I'm afraid I've lost it. | Korkarım onu kaybettim.
+f: Let me see what I can do. | Ne yapabileceğime bakayım.
+f: That's very kind of you. | Çok naziksiniz.
+@w Kasabamı tanıtıyorum | 80–90 kelime
+g: Yaşadığın yeri hiç bilmeyen birine tanıt. Neresi güzel, ne yapılabilir, başka bir yerle karşılaştırınca nasıl?
+m: I live in a small town near the sea. It is quieter than the city, but it is not boring. In the centre there is an old market where you can buy fresh fish and local cheese. The most beautiful place is the castle on the hill, because you can see the whole bay from there. If you like walking, you should follow the path along the coast in the early morning. In summer the town gets crowded, so spring is the best time to visit. You will not want to leave!
+c: En az bir karşılaştırma yaptım (quieter than).
+c: Okura öneri verdim (you should…).
+c: Neden sorusunu because ya da so ile yanıtladım.
+@w Bir özür mesajı | 70–80 kelime
+g: Arkadaşının buluşmasına gidemedin. Özür dile, nedenini açıkla ve durumu telafi edecek bir öneride bulun.
+m: Hi Emre, I am really sorry that I missed our meeting yesterday. I was leaving home when my little brother fell and hurt his arm. I had to take him to the clinic with my mother, and my phone was at home, so I could not call you. He is fine now. Can we meet on Saturday instead? I will bring the photos and I will help you finish the poster. I hope you are not angry with me. Selim
+c: Neden gelemediğimi was/were + -ing ve geçmiş zamanla anlattım.
+c: Yeni bir gün önerdim.
+c: Sıcak ama nazik bir dil kullandım.
+@w Tarif yazısı | 70–90 kelime
+g: Sevdiğin basit bir yemeği nasıl yaptığını adım adım yaz. Önce malzemeleri, sonra adımları ver.
+m: You can make lentil soup in half an hour. You need one cup of red lentils, an onion, a carrot, some oil, salt and six cups of water. First, chop the onion and the carrot. Then fry them in a little oil for five minutes. Next, wash the lentils and add them to the pot with the water. Cook everything until the lentils are soft. After that, mix the soup until it is smooth. Finally, add some salt and serve it with lemon.
+c: Sıra sözcükleri kullandım (first, then, next, finally).
+c: Adımlara fiille başladım (chop, fry, add).
+c: Miktarları doğru yazdım (one cup of, some, a little).

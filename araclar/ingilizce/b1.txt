@@ -215,3 +215,49 @@ m: The person I admire most is my grandmother. She was born in a village where t
 c: Kişiyi somut örneklerle anlattım.
 c: En az bir ilgi cümlesi kullandım (who, which, where).
 c: Neden örnek aldığımı açıkladım.
+@s Haberleri konuşmak | Duyduğunu aktar
+f: Have you heard about the new recycling project? | Yeni geri dönüşüm projesini duydun mu?
+f: Apparently, they've already collected two tonnes of paper. | Anlaşılan şimdiden iki ton kâğıt toplamışlar.
+f: She told me that the event had been postponed. | Bana etkinliğin ertelendiğini söyledi.
+f: Where did you hear that? | Bunu nereden duydun?
+f: I'm not sure whether it's true. | Doğru olup olmadığından emin değilim.
+f: Let's check it before we share it. | Paylaşmadan önce doğrulayalım.
+@s Görüşme | Kulüp ya da staj başvurusu
+f: Could you tell us a little about yourself? | Bize biraz kendinizden bahseder misiniz?
+f: I've been playing chess since I was eight. | Sekiz yaşımdan beri satranç oynuyorum.
+f: I'm good at organising things and working in a team. | Düzenleme yapmakta ve ekip çalışmasında iyiyim.
+f: What made you apply for this club? | Bu kulübe başvurmana ne sebep oldu?
+f: I'd like to improve my public speaking. | Topluluk önünde konuşmamı geliştirmek istiyorum.
+f: When will I find out the result? | Sonucu ne zaman öğreneceğim?
+@s Nazik karşı çıkış | Kırmadan itiraz et
+f: I see your point, but I don't completely agree. | Ne demek istediğini anlıyorum ama tam olarak katılmıyorum.
+f: That may be true, but what about the cost? | Bu doğru olabilir ama ya maliyeti?
+f: I used to think so too. | Ben de eskiden böyle düşünürdüm.
+f: Don't you think we should ask the others first? | Sence önce diğerlerine sormamız gerekmez mi?
+f: You've got a point there. | Bu konuda haklısın.
+f: Let's agree to disagree. | Aynı fikirde olmadığımızı kabul edelim.
+@s Nasıl çalışır? | Bir süreci açıkla
+f: First of all, the water is pumped from the river. | Her şeyden önce su nehirden pompalanır.
+f: After that, it passes through several filters. | Ardından birkaç filtreden geçer.
+f: This is the part where the dirt is removed. | Kirin giderildiği bölüm burasıdır.
+f: As a result, the water becomes safe to drink. | Sonuç olarak su içilebilir hâle gelir.
+f: What happens if a filter breaks? | Bir filtre bozulursa ne olur?
+f: In that case, the system stops automatically. | O durumda sistem kendiliğinden durur.
+@w Olay anlatısı | 110–130 kelime
+g: Beklenmedik biçimde sonuçlanan bir günü anlat. Ortamı kur, gerilimi yükselt ve sonucu sona sakla.
+m: It had been raining since dawn, and the road to the village was almost empty. My uncle and I were driving home when the engine suddenly went silent. There was no signal, and it was getting dark. We had been waiting for nearly an hour when we saw a small light moving towards us. It was an old farmer on a tractor. Without asking a single question, he tied a rope to our car and pulled us to his house. His wife brought us hot soup while he repaired the engine. When my uncle tried to pay him, he just smiled and said, “One day you will stop for somebody else.” Two months later, on the same road, we did exactly that.
+c: Ortamı past continuous ya da past perfect ile kurdum.
+c: Doğrudan bir konuşma cümlesi kullandım.
+c: Sonu başlangıca bağladım.
+@w Blog yazısı | 110–130 kelime
+g: Ekransız geçirdiğin (ya da geçirmek istediğin) bir gün hakkında blog yazısı yaz. Ne yaptığını, neyin zor olduğunu ve ne öğrendiğini anlat.
+m: Last Sunday I decided to spend a whole day without a screen. The first hour was the hardest, because my hand kept reaching for a phone that was not there. Then something changed. I noticed how loud the birds were in our street, and I finally finished a book which I had started in winter. In the afternoon my grandmother taught me how to make bread, and we talked about her childhood for two hours. I did miss a few messages, but none of them were urgent. I am not saying that phones are bad. However, I have learnt that being bored for a while is not a problem; it is often the beginning of a good idea. Why don't you try it next weekend?
+c: Okura doğrudan bir soru ya da çağrı yönelttim.
+c: Zıtlığı however ya da but ile kurdum.
+c: Neler hissettiğimi örnekle gösterdim.
+@w Başvuru mektubu | 100–120 kelime
+g: Yazın yapılacak bir bilim kampına başvur. Neden katılmak istediğini ve kampa ne katabileceğini yaz.
+m: Dear Sir or Madam, I am writing to apply for the summer science camp which was announced on our school website. I am fourteen years old and I have been interested in electronics for about three years. Last spring my team built a simple weather station, and it is still used by our geography teacher. I would like to join the camp because I want to learn how real researchers plan an experiment. I work well in a team, and I am patient when something does not work the first time. I would be happy to send you photos of our project if you need more information. I look forward to hearing from you. Yours faithfully, Elif Yılmaz
+c: Resmî bir giriş ve kapanış kullandım.
+c: Deneyimimi present perfect ile anlattım.
+c: Kısaltma kullanmadım (I am, do not).

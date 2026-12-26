@@ -143,3 +143,49 @@ m: The two writers under discussion both begin from the observation that young p
 c: İki görüşü de tarafsız aktardım.
 c: Asıl ayrımı kendi cümlemle ortaya koydum.
 c: Aktarma fiilleri kullandım (argues, concedes, disputes).
+@s Zarif itiraz | İnceltilmiş eleştiri
+f: I wonder whether we aren't conflating two quite separate issues. | Acaba birbirinden epeyce ayrı iki konuyu birbirine mi karıştırıyoruz?
+f: The proposal has much to commend it, its brevity not least. | Önerinin övülecek çok yanı var, kısalığı da bunların başında geliyor.
+f: Far be it from me to dictate terms, but the timing seems unfortunate. | Koşul dayatmak bana düşmez ama zamanlama talihsiz görünüyor.
+f: That is a charitable reading, to say the least. | Bu, en hafif deyimiyle iyi niyetli bir yorum.
+f: One might be forgiven for thinking the matter had been settled in advance. | İnsan, konunun önceden karara bağlandığını düşünse yeridir.
+f: I say this with some reluctance. | Bunu biraz istemeyerek söylüyorum.
+@s Doğaçlama konuşma | Hazırlıksız söz almak
+f: I hadn't planned to speak, but silence would be misleading. | Konuşmayı düşünmemiştim ama susmak yanlış anlaşılırdı.
+f: Bear with me while I think aloud for a moment. | Bir an sesli düşünmeme izin verin.
+f: What I'm driving at is this. | Varmak istediğim nokta şu.
+f: Let me come at it from the other end. | Konuya öbür ucundan yaklaşayım.
+f: That brings me, by a rather roundabout route, to my point. | Bu da beni epey dolambaçlı bir yoldan asıl noktama getiriyor.
+f: I'll leave it there, lest I undo what little good I've done. | Yaptığım azıcık iyiliği de bozmamak için burada bırakıyorum.
+@s Kelimelerin gölgesi | Üslup farkını kullan
+f: Thrifty is praise; stingy is a complaint about the same purse. | Tutumlu övgüdür, cimri ise aynı kese hakkında bir yakınma.
+f: The report was not so much wrong as wilfully incomplete. | Rapor yanlış olmaktan çok bile bile eksik bırakılmıştı.
+f: Call it a setback if you like; I would call it a warning. | İsterseniz aksilik deyin, ben ona uyarı derdim.
+f: She chose the word advisedly. | O sözcüğü bilerek seçti.
+f: His apology was, shall we say, economical. | Özrü, nasıl desek, pek tutumluydu.
+f: The phrase has long outlived the world that produced it. | Bu deyiş, onu doğuran dünyadan çok daha uzun yaşadı.
+@s Kapanış konuşması | Toparla ve iz bırak
+f: If there is one thread running through today, it is patience. | Bugünün içinden geçen tek bir iplik varsa o da sabırdır.
+f: We set out to find answers and have come away with better questions. | Yanıt bulmak için yola çıktık, daha iyi sorularla dönüyoruz.
+f: Little did we suspect how much would hinge on that decision. | Bu kadar çok şeyin o karara bağlı olacağını hiç düşünmemiştik.
+f: Credit is due above all to those whose names never appear. | Övgü en çok, adı hiç geçmeyenlere aittir.
+f: What we do next will matter more than anything said here. | Bundan sonra yapacaklarımız, burada söylenen her şeyden önemli olacak.
+f: And on that note, I thank you all. | Ve bu sözle hepinize teşekkür ederim.
+@w İnceltilmiş yergi | 230–260 kelime
+g: Gündelik bir alışkanlığı ya da kurum dilini ölçülü bir ironiyle eleştir. Kimseyi aşağılama; söylemek istediğini söylemeden sezdir.
+m: Our office has been transformed. I know this because a notice in the lift says so, and the notice has been laminated. It informs us that we no longer hold meetings; we convene “touchpoints”. Nobody is late, though several colleagues are “running slightly behind the conversation”. The photocopier, which has been broken since the autumn, is not broken at all but “temporarily offering a reduced service”, a description that could be applied with equal justice to most of us by four in the afternoon. I do not wish to appear ungrateful. The old vocabulary was undeniably blunt. When Mr Harland told you that your report was poor, you were left in no doubt that he had read it. Today a report is “a really exciting first iteration”, and one must study the sender's punctuation for signs of despair. We have been spared a good deal of pain, and, in the process, a good deal of information. What troubles me is not that the new words are ugly, for some are positively upholstered, but that they are so comfortable. A problem that has been called a challenge may be admired from several angles; a problem that has been called a problem has, sooner or later, to be solved. I raised this at the last touchpoint. My contribution was warmly welcomed, described as valuable, and placed in the car park, where I understand it has been joined by the photocopier.
+c: Yergimi örneklerin içine yerleştirdim, “bu saçma” demedim.
+c: Ciddi bir düşünceyi hafif bir üslupla taşıdım.
+c: Son cümlem baştaki bir ayrıntıya geri döndü.
+@w Düşünce yazısı | 250–280 kelime
+g: Soyut bir kavram (sabır, sessizlik, unutmak, ölçü…) üzerine düşünsel bir deneme yaz. Yaygın bir kanıyla başla, onu sorgula ve okuru beklemediği bir yere götür.
+m: We speak of patience as though it were a kind of waiting, and praise it chiefly in those who have no alternative. The passenger on the stranded train is patient; so, we are told, is the stone. But the stone is not waiting for anything, and the passenger, more often than not, is merely quiet. If patience amounted to nothing more than the absence of complaint, it would scarcely deserve to be called a virtue; it would be a form of good manners, or of fatigue. Watch, instead, someone mending a clock. There is nothing passive in the scene. Every few seconds a decision is made and, as often as not, reversed. The hand advances, meets resistance and withdraws, not because it has given up but because it has been told something. Haste would not hear it. What we are looking at is attention that has consented to work at the pace of its object, and this, I would suggest, is patience properly so called: not the endurance of time but the refusal to impose one's own time on things that have theirs. Seen in this light, its opposite is not eagerness, with which it lives quite happily, but a certain deafness. The impatient are not those who want the thing too much. They are those who have stopped listening to it. It follows, a little awkwardly, that one may sit perfectly still for an hour in a state of utter impatience, and be patient at a run. The nurse in the crowded ward, moving faster than anyone else in the building, knows this. She has not a moment to spare, and she gives each of them away whole.
+c: Yaygın kanıyı hakkını vererek sundum, sonra çözdüm.
+c: Soyut düşünceyi en az bir somut sahneyle taşıdım.
+c: Kavramı sonda, baştakinden farklı bir anlama ulaştırdım.
+@w Konuşma metni | 220–250 kelime
+g: Bir mezuniyet ya da açılış töreni için konuşma metni yaz. Yinelemeyi, üçlemeyi ve kısa cümleyi bilinçli kullan; kalıp sözlerden kaçın.
+m: Teachers, families, graduates: I have been asked to be brief, and I have been asked to be wise, and I regret to say that I can only promise the first. When you arrived here, you were handed a map of the building. It was out of date. The library had moved, the east staircase led nowhere in particular, and the room marked “store” turned out to be where the best conversations took place. You managed. You asked, you got lost, you asked again. I should like to suggest that nothing we have taught you since will prove more useful. For you are about to be handed other maps, by people who love you, and by people who would like to sell you something. They will be drawn in good faith and in confident colours. They will show you the shortest road to a respectable life. Some of them will even be right. But the staircase will have moved. It always has. When that happens, do not conclude that you are lost. Conclude that you have arrived somewhere the map-maker never went, and do what you did here on your first morning. Ask. Ask those who sweep the corridor as readily as those whose portraits hang in it. Ask before you are certain, and go on asking when you are. We do not send you out today because you are finished. We send you out because you have begun. Go well.
+c: Dinleyene doğrudan seslendim ve tek bir imgeyi sonuna kadar taşıdım.
+c: Yineleme ya da üçleme kullandım.
+c: Uzun cümleleri kısa cümlelerle dengeledim.

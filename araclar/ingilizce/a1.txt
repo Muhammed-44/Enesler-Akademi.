@@ -224,3 +224,49 @@ m: Hi Selim, It's my birthday on Friday. Would you like to come to my house? We 
 c: Günü ve saati doğru edatla yazdım (on, at).
 c: Kibar bir soru sordum.
 c: Mesajı uygun biçimde bitirdim.
+@s Yarın için plan | Gelecekten söz et
+f: What are you going to do tomorrow? | Yarın ne yapacaksın?
+f: I am going to visit my grandparents. | Büyükannemle büyükbabamı ziyaret edeceğim.
+f: Would you like to come with us? | Bizimle gelmek ister misin?
+f: I'd love to, but I have to study. | Çok isterim ama ders çalışmam gerekiyor.
+f: How about Sunday afternoon? | Pazar öğleden sonraya ne dersin?
+f: Great! Let's meet at two o'clock. | Harika! Saat ikide buluşalım.
+@s Doktorda | Şikâyetini söyle
+f: What's the matter? | Neyin var?
+f: I have a headache and a sore throat. | Başım ağrıyor ve boğazım acıyor.
+f: How long have you felt like this? | Ne zamandır böyle hissediyorsun?
+f: Since yesterday evening. | Dün akşamdan beri.
+f: You should drink warm water and rest. | Ilık su içip dinlenmelisin.
+f: I hope you feel better soon. | Umarım yakında iyileşirsin.
+@s Telefonda | Not bırak, nazikçe konuş
+f: Hello, this is Zeynep speaking. | Merhaba, ben Zeynep.
+f: Can I speak to Ali, please? | Ali ile görüşebilir miyim, lütfen?
+f: I'm sorry, he isn't at home right now. | Üzgünüm, şu an evde değil.
+f: Can I leave a message? | Not bırakabilir miyim?
+f: Please tell him to call me back. | Lütfen beni geri aramasını söyleyin.
+f: Of course. Goodbye! | Elbette. Hoşça kal!
+@s Yetenekler ve izin | can, could, may
+f: Can you swim? | Yüzebiliyor musun?
+f: I can swim, but I can't dive. | Yüzebilirim ama dalamam.
+f: Could you open the window, please? | Pencereyi açar mısınız, lütfen?
+f: May I come in? | Girebilir miyim?
+f: You can use my dictionary. | Benim sözlüğümü kullanabilirsin.
+f: My sister can speak three languages. | Ablam üç dil konuşabiliyor.
+@w En iyi arkadaşım | 50–60 kelime
+g: En iyi arkadaşını tanıt. Görünüşünü, huyunu ve birlikte ne yaptığınızı yaz.
+m: My best friend is Kerem. He is thirteen years old. He is tall and he has got brown eyes. He is funny and very helpful. We go to the same school and we always sit together. At weekends we ride our bikes in the park. Last week he helped me with my maths homework. I am happy to have a friend like him.
+c: He ya da she ile fiile -s ekledim (he helps).
+c: Sıfat kullandım (tall, funny, helpful).
+c: Birlikte yaptığımız en az iki şey yazdım.
+@w Yaz tatili planım | 50–60 kelime
+g: Bu yaz ne yapacağını yaz. Nereye, kiminle ve ne kadar süreyle gideceğini anlat.
+m: This summer I am going to visit my grandparents in Rize. I am going to travel by bus with my family. We are going to stay there for three weeks. I am going to help my grandfather in the tea garden. In the evenings we are going to walk by the sea. I am not going to use my phone very much.
+c: be going to kullandım.
+c: Bir olumsuz cümlem var.
+c: Nereye, kiminle ve ne kadar sorularını yanıtladım.
+@w Kayıp eşya ilanı | 40–50 kelime
+g: Okulda bir eşyanı kaybettin. Eşyayı tarif eden, nerede ve ne zaman kaybettiğini söyleyen kısa bir ilan yaz.
+m: LOST! I lost my green water bottle yesterday. It was in the school garden near the big tree. It is a small metal bottle and my name is on it. My grandfather gave it to me, so it is very important. If you find it, please bring it to class 7B. Thank you!
+c: Eşyanın rengini ve boyutunu yazdım.
+c: Nerede ve ne zaman kaybolduğunu geçmiş zamanla yazdım.
+c: Bulanın ne yapması gerektiğini söyledim.

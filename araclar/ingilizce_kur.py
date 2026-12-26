@@ -76,7 +76,7 @@ def basvuru():
     return B
 def uclu(f): return ', '.join([f[1], 'was, were' if f[1] == 'be' else f[2].split(' / ')[0], f[3].split(' / ')[0]])
 def dersler():
-    R = {}
+    R = {}; KTP = metinler()
     for l in LV:
         f = 'araclar/ingilizce/%s.txt' % l.lower(); J = {k: [] for k in 'gsw'}; c = None
         for x in open(f, encoding='utf-8'):
@@ -107,6 +107,12 @@ def dersler():
             if w[0].lower() not in g: g.add(w[0].lower()); W.append([y.strip() for y in w])
         J['v'] = [{'ad': 'Kelime seti %d' % (i // 10 + 1), 'alt': ', '.join(w[0] for w in W[i:i + 3]) + '…', 'k': W[i:i + 10]} for i in range(0, len(W) // 10 * 10, 10)]
         if len(W) % 10: J['v'][-1]['k'] += W[len(W) // 10 * 10:]
+        E = []
+        for x in KTP:
+            if x['sv'] != l: continue
+            for w in x.get('w', []):
+                if len(w) > 2 and w[2] and w[0].lower() not in g: g.add(w[0].lower()); E.append(w[:3])
+        for i in range(0, len(E) // 10 * 10, 10): J['v'].append({'ad': 'Kelime seti %d' % (len(J['v']) + 1), 'alt': ', '.join(w[0] for w in E[i:i + 3]) + '…', 'k': E[i:i + 10] if i + 20 <= len(E) else E[i:]})
         T = []
         if l != 'C2':
             for y in bolum('araclar/verse_ders/ingilizce.txt', l):
@@ -124,7 +130,8 @@ def parcalar(R):
         J, T = R[l], []
         for z in J['s']: T += [f[0] for f in z['f']]
         for z in J['v']:
-            for w in z['k']: T += [w[0], w[2]]
+            for w in z['k']:
+                if len(w) > 3: T += [w[0], w[2]]
         for z in J['w']: T.append(z['m'])
         T += [x.split('|')[0] for x in bolum('araclar/ingilizce/havuz.txt', l)]
         ek('k' + l.lower(), l, 'k', T)
@@ -183,7 +190,7 @@ if __name__ == '__main__':
         if x['tur'] in 'kg':
             sr, n0 = {}, 0
             for p, q in zip(P, x['p']): sr[q['e']] = n0 if len(p['e']) == 1 else None; n0 += len(p['e'])
-            J = R[x['sv']]; C = [f for g in J['s'] for f in g['f']] + [w[2:4] for g in J['v'] for w in g['k']] + [y.split('|') for y in bolum('araclar/ingilizce/havuz.txt', x['sv'])] if x['tur'] == 'k' else [] if x['id'] == 'gx' else [r[1:] if b[0] == 'k' else r for g in J['g'] for b in g['b'] if b[0] in 'ek' for r in b[1:]]
+            J = R[x['sv']]; C = [f for g in J['s'] for f in g['f']] + [w[2:4] for g in J['v'] for w in g['k'] if len(w) > 3] + [y.split('|') for y in bolum('araclar/ingilizce/havuz.txt', x['sv'])] if x['tur'] == 'k' else [] if x['id'] == 'gx' else [r[1:] if b[0] == 'k' else r for g in J['g'] for b in g['b'] if b[0] in 'ek' for r in b[1:]]
             H[x['sv']] += [[a, b, x['id'], sr[a]] for a, b in C if sr.get(a) is not None and 1 < len(a.split()) < 17]
         else:
             i0 = LV.index(x['sv']); gl = {y[0].lower() for y in x.get('w', [])}

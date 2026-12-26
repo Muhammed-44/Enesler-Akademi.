@@ -162,3 +162,49 @@ m: This is my family. My father's name is Hasan. He is forty years old and he is
 c: He / she sözcüklerini doğru kullandım.
 c: Yaşı is ile söyledim.
 c: Nokta koymayı unutmadım.
+@s Okulda bir gün | Yer ve saat söyle
+f: What time is it? | Saat kaç?
+f: It is nine o'clock. | Saat dokuz.
+f: Where is the library? | Kütüphane nerede?
+f: It is next to our classroom. | Sınıfımızın yanında.
+f: We have two lessons today. | Bugün iki dersimiz var.
+f: See you tomorrow! | Yarın görüşürüz!
+@s Sevdiğim şeyler | Beğenini anlat
+f: I like apples. | Elmayı severim.
+f: I do not like cold tea. | Soğuk çayı sevmem.
+f: Do you like football? | Futbolu sever misin?
+f: Yes, I do. | Evet, severim.
+f: My favourite colour is green. | En sevdiğim renk yeşil.
+f: What is your favourite lesson? | En sevdiğin ders ne?
+@s Yiyecek ve içecek | Nazikçe iste
+f: I am hungry. | Açım.
+f: Can I have some water, please? | Biraz su alabilir miyim, lütfen?
+f: Here you are. | Buyurun.
+f: Thank you very much. | Çok teşekkür ederim.
+f: The soup is hot. | Çorba sıcak.
+f: Do you want some bread? | Biraz ekmek ister misin?
+@s Nasıl görünüyor? | Kişi ve eşya anlat
+f: She is tall and kind. | O uzun boylu ve naziktir.
+f: He has got short hair. | Onun kısa saçı var.
+f: My bag is big and blue. | Çantam büyük ve mavi.
+f: Whose pencil is this? | Bu kimin kalemi?
+f: It is my sister's pencil. | Kız kardeşimin kalemi.
+f: This box is very small. | Bu kutu çok küçük.
+@w Çantam | 4–5 cümle
+g: Çantanın rengini ve içinde neler olduğunu yaz. Kaç tane olduğunu da söyle.
+m: This is my school bag. It is big and blue. There are four books and two notebooks in my bag. There is a pencil case, too. My pencil case is red.
+c: There is ve there are kullandım.
+c: Birden çok şey için sözcüğün sonuna -s ekledim (four books).
+c: Çantanın rengini yazdım.
+@w Sevdiğim yiyecekler | 4–5 cümle
+g: Sevdiğin ve sevmediğin yiyecekleri yaz. Ailenden birinin sevdiği bir yiyeceği de ekle.
+m: I like soup and rice. I do not like onions. My favourite fruit is watermelon. My brother likes oranges. We like tea with breakfast.
+c: Sevdiğim bir şeyi I like ile yazdım.
+c: Sevmediğim bir şeyi I do not like ile yazdım.
+c: He, she ya da my brother için likes yazdım.
+@w Sınıfım | 4–5 cümle
+g: Sınıfını anlat. Eşyaların yerini in, on, under, next to ile göster.
+m: This is my classroom. It is on the first floor. There are twenty desks in the room. The board is next to the door. My bag is under my desk.
+c: En az iki yer sözcüğü kullandım (in, on, under, next to).
+c: Her cümleye büyük harfle başladım.
+c: Her cümlenin sonuna nokta koydum.
