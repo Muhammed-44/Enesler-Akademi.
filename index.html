@@ -1402,7 +1402,7 @@ html.tema-acik body .msg.bot button{color:#4b5563!important}
 html.tema-acik .pp-tag{background:linear-gradient(90deg,#b45309,#b91c1c)!important}
 html.tema-acik .mz-h,html.tema-acik .mz-h small,html.tema-acik .mz-h *{color:var(--sv)!important}
 .kudus-hero{background:linear-gradient(135deg,#1e293b,#0f172a)}#page-kudus .kudus-title h2{text-shadow:0 2px 12px rgba(0,0,0,.6)}
-body[data-sf=asistan]:not(#_h) #eaEdBtn{display:none!important}
+body[data-sf=asistan]:not(#_h) #eaEdBtn,body.ea-trv[data-sf=akademi]:not(#_h) #eaEdBtn{display:none!important}
 #v3G:not([hidden]){position:fixed!important;left:0;right:0;bottom:0;top:auto;max-height:86dvh;overflow:auto;z-index:2147482000;margin:0!important;border:0!important;border-radius:26px 26px 0 0!important;background:var(--panel,#111827)!important;color:var(--ink,#fff);padding:26px 18px calc(env(safe-area-inset-bottom,0px) + 22px)!important;box-shadow:0 0 0 100vmax rgba(0,0,0,.55),0 -10px 30px rgba(0,0,0,.35)!important;animation:v3Up .22s ease-out;-webkit-overflow-scrolling:touch}
 html.tema-acik #v3G:not([hidden]){background:#fff!important;color:#16181d}
 #v3G:not([hidden])::before{content:"";position:absolute;top:9px;left:50%;width:42px;height:5px;margin-left:-21px;border-radius:9px;background:rgba(127,127,127,.45)}
@@ -4912,7 +4912,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();let iv,ia;f.onload=()=>{f.style.opacity='';pending===iv&&pa===ia?send():send(pending,pa)};
-  fetch('ak.html?v=432037b7').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
+  fetch('ak.html?v=485d4fcd').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
  }
  window.akGo=function(v,a){
   pending=v||'lib';pa=a;
@@ -6437,11 +6437,11 @@ if(!RM){wake();setInterval(bak,1500)}
  function keyCard(){var pg=document.getElementById('page-asistan');if(!pg)return;var c=document.getElementById('eaKeyCard');
   if(!c){c=document.createElement('div');c.className='card';c.id='eaKeyCard';var h=pg.querySelector('.page-head');h?h.insertAdjacentElement('afterend',c):pg.prepend(c)}
   var k=key();
-  if(k){c.innerHTML='<h3>Bilge güçlü modda</h3><p class="muted" style="margin:4px 0 0">Google Gemini bağlı: cevaplar daha doğru ve hızlı, çeviri ve harekeleme de bu anahtarı kullanır. <span id="eakSt"></span></p><div class="eak-row"><button class="btn light small" type="button" id="eakTest">Bağlantıyı dene</button><button class="btn light small" type="button" id="eakDel">Anahtarı kaldır</button></div>';
+  if(k){c.innerHTML='<h3>Bilge güçlü modda</h3><p class="muted" style="margin:4px 0 0">Google Gemini bağlı: cevaplar daha doğru ve hızlı, harekeleme de bu anahtarı kullanır. <span id="eakSt"></span></p><div class="eak-row"><button class="btn light small" type="button" id="eakTest">Bağlantıyı dene</button><button class="btn light small" type="button" id="eakDel">Anahtarı kaldır</button></div>';
    c.querySelector('#eakTest').onclick=function(){var st=c.querySelector('#eakSt');st.className='';st.textContent='Deneniyor…';test(k).then(function(ok){st.className=ok?'eak-ok':'eak-bad';st.textContent=ok?'Anahtar çalışıyor ✓':'Anahtar çalışmıyor; yenisini ekle.'},function(){st.className='eak-bad';st.textContent='Bağlantı kurulamadı.'})};
    c.querySelector('#eakDel').onclick=function(){if(!confirm('Gemini anahtarı bu cihazdan silinsin mi?'))return;try{localStorage.removeItem('enesler_gemini')}catch(e){}var a=document.getElementById('aiKey');if(a)a.value='';keyCard();toast('Anahtar silindi')};
    return}
-  c.innerHTML='<h3>Bilge\'yi güçlendir (ücretsiz)</h3><p class="muted" style="margin:4px 0 0">Bilge şu an ücretsiz ama kararsız bir servisle çalışıyor; bu yüzden bazen geç ya da zayıf cevap veriyor. Google\'ın ücretsiz Gemini anahtarını eklersen cevaplar çok daha doğru ve hızlı olur; çeviri ve harekeleme de iyileşir.</p>'+
+  c.innerHTML='<h3>Bilge\'yi güçlendir (ücretsiz)</h3><p class="muted" style="margin:4px 0 0">Bilge şu an ücretsiz ama kararsız bir servisle çalışıyor; bu yüzden bazen geç ya da zayıf cevap veriyor. Google\'ın ücretsiz Gemini anahtarını eklersen cevaplar çok daha doğru ve hızlı olur; harekeleme de iyileşir.</p>'+
    '<ol><li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener"><b>aistudio.google.com/apikey</b></a> adresini aç ve Google hesabınla giriş yap.</li><li><b>Create API key</b> (API anahtarı oluştur) düğmesine dokun ve çıkan anahtarı kopyala (AIza ile başlar).</li><li>Aşağıdaki kutuya yapıştırıp <b>Kaydet ve dene</b>\'ye dokun.</li></ol>'+
    '<div class="eak-row"><input id="eakIn" type="password" autocomplete="off" placeholder="AIza…"><button class="btn small" type="button" id="eakSave">Kaydet ve dene</button></div><p class="muted" style="font-size:12.5px;margin:8px 0 0" id="eakSt">Anahtar yalnızca bu cihazda saklanır. Ortak bilgisayarda ya da akıllı tahtada anahtar girme.</p>';
   c.querySelector('#eakSave').onclick=function(){var v=(c.querySelector('#eakIn').value||'').trim(),st=c.querySelector('#eakSt');
@@ -7504,7 +7504,9 @@ function kb(n){return n>1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.rou
   var TL='',TRS={},TRC={},TRN={ar:'Arapça',tr:'Türkçe',en:'İngilizce'};
   function trGo(q,tl){var k=tl+'|'+q;if(TRC[k])return Promise.resolve(TRC[k]);
    function get(u){return new Promise(function(ok,no){var t=setTimeout(no,8000);fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){clearTimeout(t);ok(j)}).catch(function(e){clearTimeout(t);no(e)})})}
-   return get('https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl='+tl+'&dt=t&q='+encodeURIComponent(q)).then(function(j){var t=(j[0]||[]).map(function(x){return x[0]||''}).join('').trim();if(!t)throw 0;TRC[k]=t;return t}).catch(function(){return ''})}
+   var L=['single?client=dict-chrome-ex','single?client=gtx','single?client=at','t?client=gtx','t?client=at'];
+   function dene(i){return get('https://translate.googleapis.com/translate_a/'+L[i]+'&sl=auto&tl='+tl+'&dt=t&q='+encodeURIComponent(q)).then(function(j){var t=(i>2?[].concat(j[0])[0]:(j[0]||[]).map(function(x){return x[0]||''}).join('')).trim();if(!t)throw 0;TRC[k]=t;return t}).catch(function(){return i<4&&navigator.onLine!==false?dene(i+1):''})}
+   return dene(0)}
   function trSend(t,tl){var at=[],ln=[],q=t.replace(/https?:\/\/\S+/g,function(x){ln.push(x);return ' '}).replace(/(^|\s)(@[A-Za-z0-9._]{3,20})/g,function(a,b,c){at.push(c);return ' '}).replace(/\s+/g,' ').trim();if(!/[^\W\d_]|[^\x00-\x7f]/.test(q))return Promise.resolve(t);
    return trGo(q,tl).then(function(x){return x?at.concat([x],ln).join(' '):''})}
   var ENW=' the you your are is am was were what where when how why who this that these those have has had will would can could should do does did not dont and but for with from about my me we they he she it his her our their hello hi hey good morning night evening thanks thank please yes sorry love like need want know think see go going come today tomorrow yesterday homework lesson teacher student friend friends very much many of to in on at an ',TRW=' ve bir bu şu ne mi mı de da için ile ben sen biz siz var yok evet hayır hocam merhaba selam nasıl çok ama gibi ders ödev tamam teşekkürler iyi ';
@@ -9181,7 +9183,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261226121338';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261226135241';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}

@@ -403,3 +403,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - İlerleme önce `updated_at` ile denetlenir (`pull`), denetim bitmeden sunucuya yazılmaz (`esitle`). Başka cihazdan yeni veri geldiyse sayfa yenilenir ve aynı sayfaya dönülür (`sessionStorage.ea_don`).
 - Boş liste yazısı ("Henüz mesaj yok" vb.) yalnız veri gerçekten geldiyse gösterilir; gelmediyse `EA_BKL('mesajlar')`.
 - Çıkış internet yokken de çalışır; `ea_kimlik` ve oturum anahtarı silinir.
+
+## Çeviri yalnız Google (2026-12-26)
+- Kullanıcı isteği: çeviri doğrudan Google'dan. MyMemory, kelime kelime sözlük (`offline`) ve Gemini ile değiştirme (`gemTr`) KALDIRILDI, geri koyma. Gemini anahtarı yalnız harekeleme/fotoğraf/konuşma içindir.
+- Google aynı istek türünü sık gelince 302 ile geri çevirir. `goo()` (ak.html) ve `trGo` (sohbet, index.html) aynı adresin beş türünü sırayla dener; yanıtlar bellekte saklanır. Hiçbiri olmazsa `trYine` aralıklarla ve `online` olunca yeniden dener.
