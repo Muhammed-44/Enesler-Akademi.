@@ -308,8 +308,8 @@ html body .msg.bot{background:linear-gradient(135deg,color-mix(in srgb,var(--b2)
 html body .msg.explain{border-left:4px solid var(--ba)!important}
 html body .msg.bot b,html body #page-asistan .msg.bot.explain b{color:inherit!important}
 html body .ai-tools button,html body .ai-chip{background:linear-gradient(135deg,var(--b2),var(--b1))!important;border:1px solid var(--ba)!important;color:#fff!important;box-shadow:0 4px 10px rgba(0,0,0,.45)}
-html body #nuri #nuriGo{display:grid;place-items:center;width:50px;height:50px;margin:0 0 0 auto;border-radius:50%;background:var(--b2)}html body #nuri #nuriGo span,#nuriGo .n1,#nuriGo .arm{display:none}#nuriGo .nb{--nb:#fff;--ns:var(--b2)}
-html body #nuri #nuriGo svg{width:42px;filter:none}
+html body #nuri #nuriGo span{background:var(--b2);color:#fff}
+html body #nuriGo svg{filter:drop-shadow(0 3px 4px #0006)}
 html body .tb-m.me{background:linear-gradient(135deg,var(--b3),var(--b2))}
 html body .tb-m.bot{background:linear-gradient(135deg,color-mix(in srgb,var(--b2) 34%,var(--bd)),color-mix(in srgb,var(--b1) 55%,var(--bd)));color:#fff}
 </style>
@@ -2430,7 +2430,7 @@ html body #bgSet .bgs{background-attachment:scroll!important}
 <style id="eaPcCalm">
 @media (hover:hover) and (pointer:fine){
 html body #nuri .eye,html body #nuri .arm,html body #nuriGo{animation:none!important}
-
+html body #nuri:hover #nuriGo{animation:nz 2.4s ease-in-out infinite!important}
 html body #nuri:hover .eye{animation:nb 4s infinite!important}
 html body #nuri:hover .arm{animation:nw 1.2s ease-in-out infinite!important}
 html[data-tema=varsayilan] body :is(.quran-banner,.login-art){animation:none!important;background-position:135% 0,0 0,0 0!important}
@@ -4588,7 +4588,7 @@ function lt0(hex,i){var c=px(hex),r=c[0],g=c[1],b=c[2],a=c[3],mx=Math.max(r,g,b)
  var L=1-l;L=L>.5?Math.min(.995,.9+L*.1):Math.max(.12,L*.75);return 'hsl('+h.toFixed(0)+' '+(s*40).toFixed(1)+'% '+(L*100).toFixed(1)+'% / '+a.toFixed(2)+')'}
 function blk(hex,i){var c=px(hex),r=c[0],g=c[1],b=c[2],a=c[3].toFixed(2),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn,h=0,s=0;if(i==4)return 'hsl(0 82% 36% / '+a+')';if(i==5)return 'hsl(0 84% 60% / '+a+')';if(i==10)return 'hsl(0 70% 60% / '+a+')';if(l>.97||l<.03)return hex;if(d){s=l>.5?d/(2-mx-mn):d/(mx+mn);h=mx==r?(g-b)/d+(g<b?6:0):mx==g?(b-r)/d+2:(r-g)/d+4;h*=60}if(s>.25&&(h<15||h>340))return hex;if(l<.5)return 'hsl(0 0% '+(Math.max(1.5,(l*100-12)*.72+1.5)).toFixed(1)+'% / '+a+')';var L=l>.8?Math.max(l,.88):.5+(l-.5)*.95;return 'hsl(34 '+(l>.8?26:9)+'% '+(L*100).toFixed(1)+'% / '+a+')'}
 var cur='varsayilan';
-function apply(n){var t=TH.filter(function(x){return x[0]==n})[0]||TH[0];cur=t[0];document.documentElement.dataset.tema=t[4]==='L'?'beyaz':cur;document.documentElement.classList.toggle('tema-akd',cur=='akademi');document.documentElement.classList.toggle('tema-adc',cur=='adacayi');if(cur=='adacayi'&&!document.getElementById('eaAdc')){var ad=document.createElement('link');ad.id='eaAdc';ad.rel='stylesheet';ad.href='js/tema-adacayi.css?v=98114d1f';ad.onerror=function(){ad.remove()};document.body.appendChild(ad)}var s=document.documentElement.style;
+function apply(n){var t=TH.filter(function(x){return x[0]==n})[0]||TH[0];cur=t[0];document.documentElement.dataset.tema=t[4]==='L'?'beyaz':cur;document.documentElement.classList.toggle('tema-akd',cur=='akademi');document.documentElement.classList.toggle('tema-adc',cur=='adacayi');if(cur=='adacayi'&&!document.getElementById('eaAdc')){var ad=document.createElement('link');ad.id='eaAdc';ad.rel='stylesheet';ad.href='js/tema-adacayi.css?v=dcfceac5';ad.onerror=function(){ad.remove()};document.body.appendChild(ad)}var s=document.documentElement.style;
  BASE.forEach(function(h,i){s.setProperty('--c'+i,t[0]==='varsayilan'?blk(h,i):t[4]==='L'?lt(h,i):t[4]===undefined?tr(h,t[2],t[3]):vivid(h,t,i))});document.documentElement.classList.toggle('tema-acik',t[4]==='L');
  var v=function(h){return t[0]==='varsayilan'?blk(h,h=='#86b9a8'?5:h=='#cdb88c'?10:-1):t[4]==='L'?lt(h,h=='#86b9a8'?5:h=='#cdb88c'?10:h=='#1f2a2c'?-2:-1):t[4]===undefined?tr(h,t[2],t[3]):vivid(h,t,h=='#86b9a8'?5:h=='#cdb88c'?10:-1)};
  window.__akth=cur=='adacayi'?{'--l1':'#e5c4a9','--l2':'#e5c4a9','--lw':'transparent','--lo':'0','--kb':'#b1b0a4','--kc':'#b1b0a4','--bf':"'EA Baslik',Impact,sans-serif",'--bj':'2.1rem','--bi':'1.6rem','--bh':'1.25rem','--bt':'uppercase','--bc':'#530506','--cz':'#530506','--cy':'#ffeadb','--bg':'#a8a79b','--cd':'#b1b0a4','--tx':'#2a0a09','--mu':'#43211d','--ac':'#530506','--ac2':'#6a0b0d','--bd':'#8a897d','--on':'#ffeadb'}:cur=='akademi'?{'--l1':'#ffdb85','--l2':'#ffd38a','--lw':'#fffefa','--bg':'#fffdf6','--cd':'#fffcf5','--tx':'#1c2f55','--mu':'#50596b','--ac':'#2b5096','--ac2':'#566585','--bd':'#e5dcc9','--on':'#ffffff'}:t[4]==='L'?{'--l1':'#3fe8a4','--l2':'#4cc3ff','--lw':'#fff','--bg':'#ffffff','--cd':'#ffffff','--tx':'#1d2020','--mu':'#4a5654','--ac':'#2a7d57','--ac2':'#315d78','--bd':'#d0d9d5','--on':'#ffffff'}:{'--bg':v('#1f2a2c'),'--cd':v('#28363a'),'--tx':v('#dbe4e2'),'--mu':v('#9db0ae'),'--ac':v('#86b9a8'),'--ac2':v('#cdb88c'),'--bd':v('#3a4a4d'),'--on':v('#1f2a2c')};
@@ -5326,7 +5326,7 @@ function bas(){setTimeout(function(){draw();hook()},900)}if(document.readyState=
 
 
 
-<div id="nuri"><button type="button" id="nuriGo" aria-label="Bilge ile konuş"><svg class="nb" viewBox="0 0 80 80" aria-hidden="true"><line x1="40" y1="16" x2="40" y2="6" class="n1" stroke-width="3"/><circle cx="40" cy="6" r="5" class="n1"/><rect x="12" y="15" width="56" height="50" rx="22" class="n2"/><rect x="19" y="24" width="42" height="29" rx="13" class="n3"/><circle class="eye n4" cx="31" cy="36" r="5"/><circle class="eye n4" cx="49" cy="36" r="5"/><path d="M33 45q7 6 14 0" class="n4" stroke-width="3" stroke-linecap="round"/><path class="arm n2" d="M68 50q10-3 9-15" stroke-width="6" stroke-linecap="round"/><rect x="26" y="66" width="28" height="9" rx="4" class="n1"/></svg><span>Bilge</span></button></div>
+<div id="nuri"><button type="button" id="nuriGo" aria-label="Bilge ile konuş"><svg class="nb" viewBox="0 0 80 80" aria-hidden="true"><line x1="40" y1="16" x2="40" y2="6" class="n1" stroke-width="3"/><circle cx="40" cy="6" r="5" class="n1"/><rect x="12" y="15" width="56" height="50" rx="8" class="n2"/><rect x="19" y="24" width="42" height="29" rx="4" class="n3"/><circle class="eye n4" cx="31" cy="36" r="5"/><circle class="eye n4" cx="49" cy="36" r="5"/><path d="M33 45q7 6 14 0" class="n4" stroke-width="3" stroke-linecap="round"/><path class="arm n2" d="M68 50q10-3 9-15" stroke-width="6" stroke-linecap="round"/><rect x="26" y="66" width="28" height="9" rx="1.5" class="n1"/></svg><span>Bilge</span></button></div>
 <script>
 (function(){var g=function(i){return document.getElementById(i)};
  g('nuriGo').onclick=function(){showPage('asistan')};})();
@@ -9148,7 +9148,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261226203624';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261226204035';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}

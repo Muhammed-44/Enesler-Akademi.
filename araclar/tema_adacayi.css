@@ -186,8 +186,8 @@
 @@ ## .main .page :is(#mzCal .dw,.mz-card svg text,.dv-wm small,.dv-wm.hid small){color:#1c0504!important;fill:#1c0504!important;opacity:1!important}
 /* Bilge: iki renkli duz robot, koseli etiket */
 @@ .nb{--nb:#530506;--na:#530506;--ns:#e5c4a9;--ne:#530506}
-@@ #nuriGo .nb{--nb:#f0dccb;--ns:#530506;--ne:#f0dccb}
-@@ ## #nuri #nuriGo{background:#530506!important;border-radius:3px!important}
+@@ ## #nuriGo svg{filter:none!important}
+@@ ## #nuri #nuriGo span{background:#530506!important;color:#f0dccb!important;border-radius:3px!important}
 @@ .v3-bav .k1{fill:#f0dccb}@@ .v3-bav .k2{fill:#c9a68a}
 @@ ## .avatar.v3-bav{border-radius:3px!important}
 /* seri kutusu: bordo kareler, bej alev; golge ve yuvarlak kose yok */
@@ -228,7 +228,5 @@
 @@ ## #page-oyunlar #eaVs .oy-vt p{color:#e5c4a9!important;opacity:1}
 @@ ## #page-oyunlar #eaVs .oy-vb button{background:none!important;border:1px solid #e5c4a9!important;color:#f0dccb!important}
 @@ ## #page-oyunlar #eaVs .oy-vb button:first-child{background:#f0dccb!important;color:#530506!important}
-/* avatar cerceveleri: temanin bordo-bej tonunda, parlamasiz; sekilleri ayni */
-@@ ## .fr{--g:#530506!important}
-@@ ## .fr::after{animation:none!important;filter:grayscale(1) contrast(1.15) sepia(1) hue-rotate(-38deg) saturate(2.1) brightness(.72)!important}
-@@ ## .fr::before{animation:none!important;background:none!important}
+/* yalniz Kara Buz cercevesi temaya uyar (kullanici istegi); obur cerceveler kendi renginde */
+@@ ## .fr.fr-buz::after{animation:none!important;filter:grayscale(1) contrast(1.15) sepia(1) hue-rotate(-38deg) saturate(2.1) brightness(.78)!important}
