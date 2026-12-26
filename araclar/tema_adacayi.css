@@ -231,8 +231,8 @@
 /* yalniz Kara Buz cercevesi temaya uyar (kullanici istegi); obur cerceveler kendi renginde */
 @@ ## .fr.fr-buz::after{animation:none!important;filter:grayscale(1) contrast(1.15) sepia(1) hue-rotate(-38deg) saturate(2.1) brightness(.78)!important}
 /* koseli Bilge robotu yalniz bu temada */
-@@ .nb rect.n2{rx:8px;ry:8px}
-@@ .nb rect.n3{rx:4px;ry:4px}
+@@ .nb rect.n2{rx:5px;ry:5px}
+@@ .nb rect.n3{rx:2px;ry:2px}
 @@ .nb rect.n1{rx:1.5px;ry:1.5px}
-@@ .nb rect.n4{rx:1px;ry:1px}
+@@ ## .nb rect.n4{rx:1px;ry:1px;transform-box:fill-box;transform-origin:center;transform:scale(.5,.9);animation:none!important}
 @@ .nb path{stroke-linecap:butt}
