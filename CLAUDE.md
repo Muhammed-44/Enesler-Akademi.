@@ -268,7 +268,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Yan panel: 1050 px ve altı (telefon + dik tablet) üstten açılan çekmece, 1051 ve üstü sabit panel + `body.sbhide`. Sınır CSS ve JS'te aynı kalmalı (`wide`, `mobile()`, `mob()`).
 - Logo: kullanıcının EneslerVerse logosu (`QV_LOGO('simge'|'yazi'|'')`, `verse/logo.svg`). Dosyada koyu kutu yok, çizim saydam zeminde; Oyunlar kartında açık temalarda CSS filtresiyle koyulaşır, Adaçayı'nda bej olur. Tema 8/9 = marka sahnesi koyu/açık.
 - VERSE renkleri uygulamanın temasından gelir: `verse.js` `tema()` `localStorage.enesler_theme` okur, `html[data-tm=…]` değişkenleri `verse.html` sonunda. Menüler (`body.menu`, uygulama içinde zemin saydam) ve varsayılan oyun sahnesi 14 "Uygulama teması" (`body.dz`, düz, resimsiz) böyle boyanır; resimli sahneler 0–13 değişmez. Yeni tema eklenirse `TMA` listesine ve `verse.html`e bir satır.
-- Sağ alttaki Bilge: tam robot (anten, kol, "Bilge" yazısı) ama kafası köşeli; yalnız yüzlü sade düğme denendi, kullanıcı fazla basit buldu. Adaçayı temasında yalnız Kara Buz çerçevesi bordo-bakır tonda; öbür avatar çerçeveleri kendi renginde kalır.
+- Sağ alttaki Bilge: tam robot (anten, kol, "Bilge" yazısı) ; kafası yalnız Adaçayı temasında köşeli, öbürlerinde yuvarlak. Adaçayı temasının kullanıcıya görünen adı artık "Bordo" (kod adı `adacayi` aynı). Yalnız yüzlü sade düğme denendi, kullanıcı fazla basit buldu. Adaçayı temasında yalnız Kara Buz çerçevesi bordo-bakır tonda; öbür avatar çerçeveleri kendi renginde kalır.
 - Temaya bağlı parçalar: Bilge robotu `.nb` (n1–n4, renkler `--b1..--b3,--ba,--bd`), seri kutusu ve kartı `--al/--ab/--ay`, sesli görüşme ekranı `--vz/--vm/--vh/--vg`; sabit renk yazma.
 - Henüz yok: süreli ödev yarışması, turnuva.
 
