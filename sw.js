@@ -15,8 +15,8 @@ function sayfaAl(enAz) {
 }
 // Acildiktan sonra arka planda yeni surum var mi bakilir; varsa bir sonraki acilisa hazirlanir
 function tazele(c) {
-  // acilisla yarismasin diye 5 sn beklenir
-  return new Promise(function (r) { setTimeout(r, 5000); }).then(function () { return Promise.all([fetch(KOK + 'surum.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }), c.match(KOK + '__surum').then(function (r) { return r ? r.text() : ''; })]).then(function (x) {
+  // acilisla ve ilk acilan sayfayla yarismasin diye beklenir
+  return new Promise(function (r) { setTimeout(r, 12000); }).then(function () { return Promise.all([fetch(KOK + 'surum.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }), c.match(KOK + '__surum').then(function (r) { return r ? r.text() : ''; })]).then(function (x) {
     var y = x[0].trim(); if (/^\d{14}$/.test(y) && y > x[1]) return sayfaAl(y);
   }); }).catch(function () {});
 }
@@ -38,13 +38,26 @@ self.addEventListener('install', function (e) {
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (l) { return Promise.all(l.map(function (k) { if (/^ea-\d+$/.test(k) && k !== DEPO) return caches.delete(k); })); }).catch(function () {}).then(function () { return self.clients.claim(); }));
 });
+// Acik uygulama yeni surum gordugunde haber verir; indirme arkada yapilir
+var inen = '';
+self.addEventListener('message', function (e) {
+  var v = e.data && e.data.eaYeni; if (!/^\d{14}$/.test(v || '') || inen === v) return;
+  inen = v; e.waitUntil(sayfaAl(v).catch(function () { inen = ''; }));
+});
 self.addEventListener('fetch', function (e) {
   var q = e.request; if (q.method !== 'GET' || q.headers.has('range')) return;
   var u = new URL(q.url); if (u.origin !== self.location.origin || q.url.indexOf(KOK) !== 0) return;
   var yol = u.pathname, ad = q.url.slice(KOK.length).split(/[?#]/)[0];
   if (q.mode === 'navigate') {
     if (ad !== '' && ad !== 'index.html') return;
-    if (u.searchParams.has('eav')) return e.respondWith(sayfaAl().catch(function () { return caches.match(KOK).then(function (r) { return r || Response.error(); }); }));
+    if (u.searchParams.has('eav')) return e.respondWith(caches.open(DEPO).then(function (c) {
+      // eski surumlerin guncelleme adresi: saklanan sayfa hemen acilir, yenisi arkadan iner
+      return Promise.all([c.match(KOK), c.match(KOK + '__surum').then(function (r) { return r ? r.text() : ''; })]).then(function (x) {
+        if (!x[0]) return sayfaAl();
+        if (x[1] < u.searchParams.get('eav')) e.waitUntil(tazele(c));
+        return x[0];
+      });
+    }).catch(function () { return fetch(q); }));
     return e.respondWith(caches.open(DEPO).then(function (c) {
       return c.match(KOK).then(function (r) { if (!r) return sayfaAl(); e.waitUntil(tazele(c)); return r; });
     }).catch(function () { return fetch(q); }));

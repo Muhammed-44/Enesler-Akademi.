@@ -1,2 +1,3 @@
 Kelime kelime Turkce karsiliklar: Tarteel AI Quranic Universal Library (QUL) Turkce kelime kelime ceviri #99, duzeltilmis surum: https://github.com/furkancemalcaliskan/qul-turkish-wbw-translation
 Kokler ve dil bilgisi: Quranic Arabic Corpus Morphology v0.4 (corpus.quran.com, GNU GPL), duzeltilmis catal: https://github.com/mustafa0x/quran-morphology
+Arapca metin (quran-uthmani, Tanzil Projesi, tanzil.net; harfi harfine) ve okunus (tr.transliteration): api.alquran.cloud uzerinden alindi -> kuran/m
