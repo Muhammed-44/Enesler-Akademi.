@@ -1,4 +1,4 @@
-// Kara Buz avatar cercevesi (ozgun cizim): node araclar/cerceve_buz.js cikti.png, sonra 420px webp -> cerceve/buz.webp
+// Taş Yıldız avatar cercevesi (ozgun cizim): node araclar/cerceve_buz.js cikti.png, sonra 420px webp -> cerceve/buz.webp
 const {chromium}=require('playwright'),fs=require('fs');let t=11;const r=(a,b)=>{t=(t*16807)%2147483647;return a+(b-a)*t/2147483647};
 const d=a=>'M'+a.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join('L')+'Z',P=(a,c)=>`<path d="${d(a)}" class="${c}"/>`,fx=a=>a.map(([x,y])=>[512-x,y]);
 const iki=(a,c)=>P(a,c)+P(fx(a),c);
