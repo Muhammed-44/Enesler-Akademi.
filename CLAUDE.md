@@ -204,7 +204,7 @@ Kodla ilgili kısmı (D) Claude yapar; panel adımlarında yol gösterir.
 - logo.jpg artık yalnız amblem (yazısı kesildi; orijinali git geçmişinde). Ad, HTML yazısı olarak altında: açılışta .fx-ad, girişte h1. logo_s.jpg ve icon-192.png zaten yazısız. Kapak stili: `eaKapak`; tanıtım listesi gerçek menüyle aynı olmalı.
 - Kullanıcı kuralı (2026-12-22): uygulamada öncelik ARAPÇA. Her yerde Arapça önce, Kur'an sonra yazılır. Bölüm adları: **Arapça Dil Akademisi** ve **Kur'an Akademisi**. Menü kodu başlığı `indexOf('ARAPÇA')` ile buluyor (Oyunlar düğmesini oraya taşır); başlık adını değiştirirken kontrol et.
 - Giriş ekranında hiçbir alan doldurulmamışsa yeni sürüm hemen yüklenir (surum.txt denetimi, `ilk`); giriş yapmış kullanıcıda eskisi gibi arka planda.
-- Giriş kapağında "İngilizce Dil Akademisi – Yakında" duyurusu var (li.lg-yk, telefonda .lg-yk2). Bölüm henüz yapılmadı; açılınca etiketi kaldır.
+- Giriş kapağında İngilizce Dil Akademisi öbür akademilerle aynı yazılır ("Yakında" 2026-12-26'da kullanıcı isteğiyle kalktı); bölüm herkese açık (`eaIngilizceKur` → `HERKES=1`).
 
 ## Kısa komutlar: 1, 2, 3 (2026-12-22, kullanıcı tanımladı)
 - **1** = yapılan işi PC, Android, iPhone, Pardus (akıllı tahta, eski tarayıcı) ve APK'nın hepsi için yap ve kontrol et. Kullanıcı bunun HER işte geçerli olmasını istedi; "1" yazmasa da uygula. (iPhone: Safari/WebKit; `-webkit-` önekleri, güvenli alan boşlukları, 16px'ten küçük input'ta yakınlaşma, sesin dokunuşla başlaması. Pardus: ES2018'den yeni sözdizimi yok.)
@@ -394,3 +394,12 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - **Güncelleme açılışı bekletmez:** `eaAutoUpd` açık sayfayı yenilemez; `sw.js`ye `{eaYeni:sürüm}` gönderir, yeni sayfa arkada iner. Geçiş bir sonraki açılışta ya da uygulama 30 dk arkada kalıp dönünce (`gec`). Eski `?eav=` adresi saklanan sayfayı açar. Açılışta `location.replace` ya da ağdan sayfa bekleme GERİ KOYMA (yavaş hatta 12+ sn bekletiyordu).
 - **Sure metni uygulamada:** `kuran/m/NNN.json` = `[[arapça,okunuş,cüz,sayfa],…]` (quran-uthmani harfi harfine; besmele istemcide `strip` ile ayrılır). Yalnız meal alquran.cloud'dan gelir; `load(n,once)` metni hemen çizer, `mealDoldur` meali sonradan ekler. 30 ayetten uzun surede ilk 12 ayet hemen, kalanı ardından çizilir. Dua ve Sureler (`stext(it,once)`) de aynı.
 - Açılışta dış istek yok: GitHub sürüm bilgisi 15 sn, kılavuz sayısı 12 sn, sürüm denetimi 20 sn sonra.
+
+## Hesap cihazda hatırlanır (2026-12-26)
+- **Neden:** Sohbet, Arkadaşlar ve paneller eskiden yalnız sunucu yanıt verince ekleniyordu; zayıf internette menüden kayboluyor, `super_init` hatası yöneticinin çerçevelerini kilitliyordu.
+- `localStorage.ea_kimlik` = `{k:kullanıcı, me:{…profil}, adm, sup}`. Açılışta `EA_ME` buradan kurulur, modüller sunucuyu beklemez; `onay()` gelen gerçek profille tazeler (rol ya da kimlik değiştiyse bir kez yeniler). Yetki yalnız görünüm içindir, gerçek denetim sunucudadır.
+- `EA_YETKI('adm'|'sup'[,değer])`: yalnız sunucunun KESİN yanıtıyla değişir, ağ hatasında ASLA `false` yazma. Her yönetici için `__ALLFR`/`ea_allfr` açılır (çerçeveler kilitlenmez). `EA_YONQ()`: tek, ortak `am_i_admin` sözü.
+- `agIste()` (supabase istemcisinin `fetch`i): `OKU` listesindeki OKUMA istekleri kopunca kendiliğinden yinelenir. Yazan istekleri bu listeye EKLEME, iki kez gönderilir.
+- İlerleme önce `updated_at` ile denetlenir (`pull`), denetim bitmeden sunucuya yazılmaz (`esitle`). Başka cihazdan yeni veri geldiyse sayfa yenilenir ve aynı sayfaya dönülür (`sessionStorage.ea_don`).
+- Boş liste yazısı ("Henüz mesaj yok" vb.) yalnız veri gerçekten geldiyse gösterilir; gelmediyse `EA_BKL('mesajlar')`.
+- Çıkış internet yokken de çalışır; `ea_kimlik` ve oturum anahtarı silinir.
