@@ -105,14 +105,22 @@ def dersler():
         for w in H:
             assert len(w) == 4, w
             if w[0].lower() not in g: g.add(w[0].lower()); W.append([y.strip() for y in w])
+        KS = []  # konulu setler (kelime.txt) once gelir; ayni kelime sonraki listelerden duser
+        for y in open('araclar/ingilizce/kelime.txt', encoding='utf-8').read().split('\n'):
+            if y[:1] == '@': KS.append((y[1:3], {'ad': y[4:], 'k': []}))
+            elif y and y[0] != '#': r = [q.strip() for q in y.split('|')]; assert len(r) == 4, y; KS[-1][1]['k'].append(r)
+        KS = [z for a, z in KS if a == l]; g |= {w[0].lower() for z in KS for w in z['k']}
+        W = [w for w in W if w[0].lower() not in {q[0].lower() for z in KS for q in z['k']}]
+        for z in KS: z['alt'] = ', '.join(w[0] for w in z['k'][:3]) + '…'
         J['v'] = [{'ad': 'Kelime seti %d' % (i // 10 + 1), 'alt': ', '.join(w[0] for w in W[i:i + 3]) + '…', 'k': W[i:i + 10]} for i in range(0, len(W) // 10 * 10, 10)]
         if len(W) % 10: J['v'][-1]['k'] += W[len(W) // 10 * 10:]
+        J['v'] = KS + J['v']
         E = []
         for x in KTP:
             if x['sv'] != l: continue
             for w in x.get('w', []):
                 if len(w) > 2 and w[2] and w[0].lower() not in g: g.add(w[0].lower()); E.append(w[:3])
-        for i in range(0, len(E) // 10 * 10, 10): J['v'].append({'ad': 'Kelime seti %d' % (len(J['v']) + 1), 'alt': ', '.join(w[0] for w in E[i:i + 3]) + '…', 'k': E[i:i + 10] if i + 20 <= len(E) else E[i:]})
+        for i in range(0, len(E) // 10 * 10, 10): J['v'].append({'ad': 'Kelime seti %d' % (len(J['v']) - len(KS) + 1), 'alt': ', '.join(w[0] for w in E[i:i + 3]) + '…', 'k': E[i:i + 10] if i + 20 <= len(E) else E[i:]})
         T = []
         if l != 'C2':
             for y in bolum('araclar/verse_ders/ingilizce.txt', l):
@@ -125,13 +133,16 @@ def dersler():
 
 def parcalar(R):
     # hazir ses dosyalari: k<seviye> kelimeler, konusma, yazma; g<seviye> grammar ornekleri; gx duzensiz fiiller ve phrasal verbs
-    o = []; ek = lambda i, l, t, T: o.append({'id': i, 'sv': l, 'tur': t, 'ad': '', 'tr': '', 'kr': {}, 'p': [{'e': x, 't': '', 'r': 0} for x in dict.fromkeys(T)]})
+    o = []; PB = 110  # dosya basina soz
+    def ek(i, l, t, T):
+        T = list(dict.fromkeys(T))
+        for n in range(0, len(T), PB): o.append({'id': '%s-%d' % (i, n // PB + 1), 'sv': l, 'tur': t, 'ad': '', 'tr': '', 'kr': {}, 'p': [{'e': x, 't': '', 'r': 0} for x in T[n:n + PB]]})
     for l in LV:
         J, T = R[l], []
         for z in J['s']: T += [f[0] for f in z['f']]
         for z in J['v']:
             for w in z['k']:
-                if len(w) > 3: T += [w[0], w[2]]
+                T += [w[0], w[2]]
         for z in J['w']: T.append(z['m'])
         T += [x.split('|')[0] for x in bolum('araclar/ingilizce/havuz.txt', l)]
         ek('k' + l.lower(), l, 'k', T)
@@ -190,7 +201,7 @@ if __name__ == '__main__':
         if x['tur'] in 'kg':
             sr, n0 = {}, 0
             for p, q in zip(P, x['p']): sr[q['e']] = n0 if len(p['e']) == 1 else None; n0 += len(p['e'])
-            J = R[x['sv']]; C = [f for g in J['s'] for f in g['f']] + [w[2:4] for g in J['v'] for w in g['k'] if len(w) > 3] + [y.split('|') for y in bolum('araclar/ingilizce/havuz.txt', x['sv'])] if x['tur'] == 'k' else [] if x['id'] == 'gx' else [r[1:] if b[0] == 'k' else r for g in J['g'] for b in g['b'] if b[0] in 'ek' for r in b[1:]]
+            J = R[x['sv']]; C = [f for g in J['s'] for f in g['f']] + [w[2:4] for g in J['v'] for w in g['k'] if len(w) > 3] + [y.split('|') for y in bolum('araclar/ingilizce/havuz.txt', x['sv'])] if x['tur'] == 'k' else [] if x['id'][:2] == 'gx' else [r[1:] if b[0] == 'k' else r for g in J['g'] for b in g['b'] if b[0] in 'ek' for r in b[1:]]
             H[x['sv']] += [[a, b, x['id'], sr[a]] for a, b in C if sr.get(a) is not None and 1 < len(a.split()) < 17]
         else:
             i0 = LV.index(x['sv']); gl = {y[0].lower() for y in x.get('w', [])}
@@ -205,7 +216,7 @@ if __name__ == '__main__':
     L.sort(key=lambda x: (LV.index(x[1]), 'dhmbl'.index(x[2]), x[0]))
     PD = json.load(open('araclar/ingilizce/pdf.json', encoding='utf-8')) if os.path.exists('araclar/ingilizce/pdf.json') else {}
     yz = lambda f, o: json.dump(o, open('ingilizce/%s.json' % f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    yz('index', {'s': IX, 'y': Y, 'k': L, 'pdf': PD, 'g': R['_']}); yz('basvuru', basvuru()); yz('sozluk', FR)
+    yz('index', {'s': IX, 'y': Y, 'k': L, 'pdf': PD, 'g': R['_'], 'kp': dict(__import__('collections').Counter(x['id'].split('-')[0] for x in parcalar(R)))}); yz('basvuru', basvuru()); yz('sozluk', FR)
     for l in LV:
         g = set(); hv = [h for h in H[l] if not (h[0] in g or g.add(h[0]))]; g = {w[0].lower() for z in R[l]['v'] for w in z['k']}
         kv = [w for w in KW[l] if not (w[0].lower() in g or g.add(w[0].lower()))]; yz('havuz-' + l.lower(), {'h': hv, 'w': kv, 'm': TS[l], 'dv': sum(len(z['k']) for z in R[l]['v'])}); print(l, 'cumle', len(hv), 'kelime', len(g), 'metin sorusu', TS[l])

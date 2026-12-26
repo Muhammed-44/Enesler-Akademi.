@@ -1,5 +1,5 @@
 name: Ses kaydi
-# Ingilizce metinlerin seslerini uretir; sonuc ses-cikti dalina yazilir. Yalniz bu dalda calisir.
+# Ingilizce metinlerin seslerini uretir; sonuc ses-cikti-kg dalina yazilir. Yalniz bu dalda calisir.
 on:
   push:
     branches: [ses-uretim]
@@ -58,5 +58,5 @@ jobs:
           merge-multiple: true
           path: cik
       - run: |
-          git checkout --orphan ses-cikti && git rm -rfq --cached . && git add -f cik
-          git -c user.name=ses -c user.email=ses@users.noreply.github.com commit -qm "Ses ciktisi" && git push -qf origin ses-cikti
+          git checkout --orphan ses-cikti-kg && git rm -rfq --cached . && git add -f cik
+          git -c user.name=ses -c user.email=ses@users.noreply.github.com commit -qm "Ses ciktisi" && git push -qf origin ses-cikti-kg

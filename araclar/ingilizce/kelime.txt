@@ -1,0 +1,819 @@
+# Konulu kelime setleri. @SEVIYE Baslik, sonra: kelime|anlam|ornek cumle|cevirisi (ozgun)
+@A0 Haftanın günleri
+Monday|pazartesi|Today is Monday.|Bugün pazartesi.
+Tuesday|salı|I have English on Tuesday.|Salı günü İngilizcem var.
+Wednesday|çarşamba|Wednesday is a busy day.|Çarşamba yoğun bir gün.
+Thursday|perşembe|We play football on Thursday.|Perşembe günü futbol oynarız.
+Friday|cuma|Friday is my favourite day.|Cuma en sevdiğim gün.
+Saturday|cumartesi|I get up late on Saturday.|Cumartesi günü geç kalkarım.
+Sunday|pazar|We visit my grandmother on Sunday.|Pazar günü büyükannemi ziyaret ederiz.
+day|gün|It is a nice day.|Güzel bir gün.
+week|hafta|There are seven days in a week.|Bir haftada yedi gün vardır.
+today|bugün|It is sunny today.|Bugün hava güneşli.
+@A0 Aylar
+January|ocak|It is cold in January.|Ocakta hava soğuktur.
+February|şubat|February is a short month.|Şubat kısa bir aydır.
+March|mart|My birthday is in March.|Doğum günüm martta.
+April|nisan|It rains in April.|Nisanda yağmur yağar.
+May|mayıs|The flowers open in May.|Çiçekler mayısta açar.
+June|haziran|School ends in June.|Okul haziranda biter.
+July|temmuz|It is hot in July.|Temmuzda hava sıcaktır.
+August|ağustos|We go to the village in August.|Ağustosta köye gideriz.
+September|eylül|School starts in September.|Okul eylülde başlar.
+October|ekim|The leaves are yellow in October.|Ekimde yapraklar sarıdır.
+November|kasım|November comes after October.|Kasım, ekimden sonra gelir.
+December|aralık|December is the last month.|Aralık son aydır.
+@A0 Sayılar
+two|iki|I have two brothers.|İki erkek kardeşim var.
+three|üç|There are three books.|Üç kitap var.
+four|dört|A table has four legs.|Masanın dört ayağı vardır.
+five|beş|It is five o'clock.|Saat beş.
+six|altı|The baby is six months old.|Bebek altı aylık.
+seven|yedi|I get up at seven.|Yedide kalkarım.
+eight|sekiz|She is eight years old.|O sekiz yaşında.
+nine|dokuz|Class starts at nine.|Ders dokuzda başlar.
+eleven|on bir|There are eleven players in a team.|Bir takımda on bir oyuncu vardır.
+twelve|on iki|A year has twelve months.|Bir yılda on iki ay vardır.
+twenty|yirmi|There are twenty students here.|Burada yirmi öğrenci var.
+hundred|yüz (100)|This book has one hundred pages.|Bu kitap yüz sayfa.
+@A0 Sınıfta
+student|öğrenci|I am a student.|Ben öğrenciyim.
+classroom|sınıf|Our classroom is big.|Sınıfımız büyük.
+pencil|kurşun kalem|This is my pencil.|Bu benim kurşun kalemim.
+rubber|silgi|Can I use your rubber?|Silgini kullanabilir miyim?
+ruler|cetvel|The ruler is on the desk.|Cetvel sıranın üstünde.
+desk|sıra, çalışma masası|My desk is near the window.|Sıram pencerenin yanında.
+paper|kâğıt|I need some paper.|Biraz kâğıda ihtiyacım var.
+page|sayfa|Open page ten, please.|Onuncu sayfayı aç lütfen.
+lesson|ders|The lesson is easy.|Ders kolay.
+question|soru|I have a question.|Bir sorum var.
+answer|cevap|Your answer is right.|Cevabın doğru.
+word|kelime|This is a new word.|Bu yeni bir kelime.
+@A0 Vücudumuz
+face|yüz|Wash your face.|Yüzünü yıka.
+ear|kulak|A rabbit has long ears.|Tavşanın uzun kulakları vardır.
+mouth|ağız|Open your mouth.|Ağzını aç.
+tooth|diş|My tooth hurts.|Dişim ağrıyor.
+hair|saç|She has long hair.|Uzun saçları var.
+arm|kol|My arm is strong.|Kolum güçlü.
+leg|bacak|His leg hurts.|Bacağı ağrıyor.
+foot|ayak|My foot is cold.|Ayağım üşüdü.
+finger|parmak|I have ten fingers.|On parmağım var.
+back|sırt|My back hurts.|Sırtım ağrıyor.
+@A0 Giysiler
+shirt|gömlek|This shirt is white.|Bu gömlek beyaz.
+trousers|pantolon|My trousers are blue.|Pantolonum mavi.
+shoes|ayakkabı|These shoes are new.|Bu ayakkabılar yeni.
+socks|çorap|My socks are wet.|Çoraplarım ıslak.
+jacket|ceket|Put on your jacket.|Ceketini giy.
+coat|palto|This coat is warm.|Bu palto sıcak tutuyor.
+dress|elbise|Her dress is green.|Elbisesi yeşil.
+skirt|etek|I like this long skirt.|Bu uzun eteği beğendim.
+hat|şapka|He has a red hat.|Kırmızı bir şapkası var.
+boots|bot|Wear your boots in the snow.|Karda botlarını giy.
+@A0 Yiyecek ve içecek
+breakfast|kahvaltı|I eat breakfast at home.|Kahvaltıyı evde yaparım.
+lunch|öğle yemeği|Lunch is ready.|Öğle yemeği hazır.
+dinner|akşam yemeği|We have dinner at seven.|Akşam yemeğini yedide yeriz.
+rice|pilav, pirinç|I like rice and chicken.|Pilav ve tavuk severim.
+chicken|tavuk|The chicken is hot.|Tavuk sıcak.
+cheese|peynir|I eat cheese and bread.|Peynir ekmek yerim.
+soup|çorba|This soup is very good.|Bu çorba çok güzel.
+banana|muz|The banana is yellow.|Muz sarıdır.
+orange|portakal|I have an orange in my bag.|Çantamda bir portakal var.
+tomato|domates|Tomatoes are red.|Domatesler kırmızıdır.
+potato|patates|I like potatoes.|Patates severim.
+juice|meyve suyu|I drink orange juice.|Portakal suyu içerim.
+@A0 Her gün yaptıklarımız
+go|gitmek|I go to school by bus.|Okula otobüsle giderim.
+come|gelmek|Come here, please.|Buraya gel lütfen.
+eat|yemek|I eat an apple every day.|Her gün bir elma yerim.
+drink|içmek|Drink your milk.|Sütünü iç.
+read|okumak|I read a book at night.|Gece kitap okurum.
+write|yazmak|Write your name here.|Adını buraya yaz.
+sleep|uyumak|The baby is sleeping.|Bebek uyuyor.
+play|oynamak|The children play in the park.|Çocuklar parkta oynar.
+run|koşmak|He can run fast.|Hızlı koşabilir.
+walk|yürümek|I walk to school.|Okula yürürüm.
+sit|oturmak|Sit down, please.|Otur lütfen.
+help|yardım etmek|I help my mother.|Anneme yardım ederim.
+@A0 Evin içinde
+room|oda|My room is small.|Odam küçük.
+kitchen|mutfak|My father is in the kitchen.|Babam mutfakta.
+bathroom|banyo|The bathroom is clean.|Banyo temiz.
+bedroom|yatak odası|There is a bed in the bedroom.|Yatak odasında bir yatak var.
+bed|yatak|My bed is soft.|Yatağım yumuşak.
+wall|duvar|The clock is on the wall.|Saat duvarda.
+floor|yer, zemin|The ball is on the floor.|Top yerde.
+lamp|lamba|The lamp is on.|Lamba yanıyor.
+key|anahtar|Where is my key?|Anahtarım nerede?
+clock|saat|The clock is old.|Saat eski.
+phone|telefon|My phone is in my bag.|Telefonum çantamda.
+@A0 Nasıl?
+good|iyi|This is a good book.|Bu iyi bir kitap.
+bad|kötü|The weather is bad.|Hava kötü.
+small|küçük|This room is small.|Bu oda küçük.
+long|uzun|The road is long.|Yol uzun.
+short|kısa|This is a short film.|Bu kısa bir film.
+easy|kolay|The test is easy.|Sınav kolay.
+fast|hızlı|The train is fast.|Tren hızlı.
+slow|yavaş|The turtle is slow.|Kaplumbağa yavaştır.
+beautiful|güzel|This city is beautiful.|Bu şehir güzel.
+thirsty|susamış|I am thirsty.|Susadım.
+@A1 Hayvanlar
+animal|hayvan|What is your favourite animal?|En sevdiğin hayvan nedir?
+sheep|koyun|The sheep are in the field.|Koyunlar tarlada.
+goat|keçi|The goat is eating grass.|Keçi ot yiyor.
+cow|inek|The cow gives us milk.|İnek bize süt verir.
+chick|civciv|The chicks follow their mother.|Civcivler annelerini takip ediyor.
+duck|ördek|There are five ducks on the lake.|Gölde beş ördek var.
+rabbit|tavşan|The rabbit has soft fur.|Tavşanın tüyleri yumuşak.
+lion|aslan|Lions sleep for many hours.|Aslanlar saatlerce uyur.
+elephant|fil|An elephant never eats meat.|Fil asla et yemez.
+monkey|maymun|The monkey is climbing the tree.|Maymun ağaca tırmanıyor.
+bear|ayı|Bears sleep in winter.|Ayılar kışın uyur.
+camel|deve|A camel can live without water for days.|Deve günlerce susuz yaşayabilir.
+@A1 Şehirde yerler
+city|şehir|Ankara is a big city.|Ankara büyük bir şehirdir.
+town|kasaba|There is one cinema in our town.|Kasabamızda bir sinema var.
+museum|müze|The museum opens at ten.|Müze onda açılır.
+mosque|cami|There is an old mosque near the river.|Nehrin yanında eski bir cami var.
+bank|banka|The bank is next to the post office.|Banka postanenin yanında.
+post office|postane|I am going to the post office.|Postaneye gidiyorum.
+airport|havaalanı|The airport is far from here.|Havaalanı buradan uzak.
+station|istasyon|I am waiting at the station.|İstasyonda bekliyorum.
+restaurant|restoran|This restaurant has good soup.|Bu restoranın çorbası güzel.
+bakery|fırın|We buy bread from the bakery.|Ekmeği fırından alırız.
+supermarket|süpermarket|The supermarket is open on Sundays.|Süpermarket pazar günleri açık.
+park|park|Let's meet in the park.|Parkta buluşalım.
+@A1 Yön tarifi
+left|sol|Turn left at the bank.|Bankadan sola dön.
+right|sağ|The school is on the right.|Okul sağda.
+straight on|dümdüz|Go straight on for two minutes.|İki dakika dümdüz git.
+opposite|karşısında|The library is opposite the park.|Kütüphane parkın karşısında.
+behind|arkasında|The cat is behind the door.|Kedi kapının arkasında.
+between|arasında|The café is between two shops.|Kafe iki dükkânın arasında.
+above|üstünde, yukarısında|There is a picture above the bed.|Yatağın üstünde bir resim var.
+under|altında|Your shoes are under the table.|Ayakkabıların masanın altında.
+inside|içeride|Come inside, it is raining.|İçeri gel, yağmur yağıyor.
+outside|dışarıda|The children are playing outside.|Çocuklar dışarıda oynuyor.
+turn|dönmek|Turn right after the bridge.|Köprüden sonra sağa dön.
+cross|karşıya geçmek|Look left and right before you cross the road.|Yolu geçmeden önce sağa sola bak.
+@A1 Gün içinde
+wake up|uyanmak|I wake up at half past six.|Altı buçukta uyanırım.
+get dressed|giyinmek|He gets dressed quickly.|Çabucak giyinir.
+brush|fırçalamak|I brush my teeth twice a day.|Dişlerimi günde iki kez fırçalarım.
+have a shower|duş almak|She has a shower in the evening.|Akşamları duş alır.
+leave home|evden çıkmak|We leave home at eight.|Evden sekizde çıkarız.
+have a rest|dinlenmek|I have a rest after school.|Okuldan sonra dinlenirim.
+do homework|ödev yapmak|I do my homework before dinner.|Ödevimi akşam yemeğinden önce yaparım.
+go to bed|yatmak|My brother goes to bed at nine.|Kardeşim dokuzda yatar.
+usually|genellikle|I usually walk to school.|Okula genellikle yürürüm.
+sometimes|bazen|Sometimes we eat in the garden.|Bazen bahçede yemek yeriz.
+every day|her gün|She reads every day.|Her gün okur.
+at the weekend|hafta sonu|We see our cousins at the weekend.|Hafta sonu kuzenlerimizi görürüz.
+@A1 Hobiler
+hobby|hobi|My hobby is drawing.|Hobim çizim yapmak.
+draw|çizmek|Can you draw a horse?|At çizebilir misin?
+paint|boyamak|We are painting the fence.|Çiti boyuyoruz.
+photo|fotoğraf|I take photos of birds.|Kuşların fotoğrafını çekerim.
+chess|satranç|My uncle plays chess very well.|Amcam çok iyi satranç oynar.
+puzzle|bulmaca, yapboz|This puzzle has five hundred pieces.|Bu yapboz beş yüz parça.
+collect|toplamak, biriktirmek|He collects old coins.|Eski para biriktirir.
+team|takım|Our team won the game.|Takımımız maçı kazandı.
+match|maç|The match starts at three.|Maç üçte başlıyor.
+ride a bike|bisiklete binmek|I can ride a bike.|Bisiklete binebilirim.
+skate|paten kaymak|She is learning to skate.|Paten kaymayı öğreniyor.
+@A1 Sofrada
+plate|tabak|Put the plates on the table.|Tabakları masaya koy.
+spoon|kaşık|I need a spoon for my soup.|Çorbam için kaşığa ihtiyacım var.
+fork|çatal|The fork is on the left.|Çatal solda.
+knife|bıçak|Be careful with the knife.|Bıçağa dikkat et.
+bowl|kâse|Would you like a bowl of soup?|Bir kâse çorba ister misin?
+glass|bardak|Can I have a glass of water?|Bir bardak su alabilir miyim?
+salt|tuz|This rice needs a little salt.|Bu pilava biraz tuz lazım.
+sugar|şeker|I drink tea without sugar.|Çayı şekersiz içerim.
+meat|et|He does not eat much meat.|Fazla et yemez.
+vegetable|sebze|Vegetables are good for you.|Sebzeler sana iyi gelir.
+fruit|meyve|We eat fruit after dinner.|Akşam yemeğinden sonra meyve yeriz.
+biscuit|bisküvi|There are some biscuits in the box.|Kutuda biraz bisküvi var.
+@A1 Hava ve doğa
+sky|gökyüzü|The sky is very blue today.|Gökyüzü bugün masmavi.
+cloud|bulut|There is a big black cloud.|Büyük kara bir bulut var.
+wind|rüzgâr|The wind is very strong.|Rüzgâr çok kuvvetli.
+cloudy|bulutlu|It is cloudy but not cold.|Hava bulutlu ama soğuk değil.
+windy|rüzgârlı|It is too windy for an umbrella.|Şemsiye için hava fazla rüzgârlı.
+sea|deniz|The sea is warm in summer.|Deniz yazın ılıktır.
+river|nehir|There is a bridge over the river.|Nehrin üstünde bir köprü var.
+mountain|dağ|There is snow on the mountain.|Dağda kar var.
+grass|çimen|Don't walk on the grass.|Çimlere basmayın.
+leaf|yaprak|A yellow leaf fell on my book.|Kitabıma sarı bir yaprak düştü.
+hill|tepe|Our house is on a hill.|Evimiz bir tepenin üstünde.
+sunny|güneşli|It was a sunny morning.|Güneşli bir sabahtı.
+@A1 Duygular ve kişilik
+friendly|cana yakın|Our new neighbour is friendly.|Yeni komşumuz cana yakın.
+kind|nazik, iyi kalpli|She is kind to everyone.|Herkese karşı naziktir.
+clever|zeki|What a clever idea!|Ne zekice bir fikir!
+funny|komik|My cousin tells funny stories.|Kuzenim komik hikâyeler anlatır.
+quiet|sessiz|Please be quiet in the library.|Kütüphanede sessiz ol lütfen.
+afraid|korkmuş|He is afraid of the dark.|Karanlıktan korkar.
+bored|sıkılmış|I am bored; let's go out.|Sıkıldım, dışarı çıkalım.
+worried|endişeli|My mother was worried about me.|Annem benim için endişeliydi.
+excited|heyecanlı|We are excited about the trip.|Gezi için heyecanlıyız.
+surprised|şaşırmış|I was surprised to see him.|Onu görünce şaşırdım.
+helpful|yardımsever|The nurse was very helpful.|Hemşire çok yardımseverdi.
+@A1 Teknoloji
+computer|bilgisayar|The computer is very slow today.|Bilgisayar bugün çok yavaş.
+screen|ekran|Don't touch the screen.|Ekrana dokunma.
+keyboard|klavye|This keyboard has Turkish letters.|Bu klavyede Türkçe harfler var.
+message|mesaj|I sent you a message.|Sana mesaj gönderdim.
+send|göndermek|Can you send me the photo?|Fotoğrafı bana gönderir misin?
+call|aramak|Call me after dinner.|Akşam yemeğinden sonra beni ara.
+number|numara|What is your phone number?|Telefon numaran kaç?
+game|oyun|This is a game for two people.|Bu iki kişilik bir oyun.
+video|video|We watched a short video.|Kısa bir video izledik.
+internet|internet|There is no internet in the village.|Köyde internet yok.
+turn off|kapatmak|Turn off your phone in class.|Derste telefonunu kapat.
+turn on|açmak|Turn on the light, please.|Işığı aç lütfen.
+@A1 Yolculuk
+train|tren|The train leaves at nine.|Tren dokuzda kalkar.
+plane|uçak|Our plane is late.|Uçağımız rötar yaptı.
+ship|gemi|The ship is very big.|Gemi çok büyük.
+boat|tekne|We went to the island by boat.|Adaya tekneyle gittik.
+map|harita|Look at the map.|Haritaya bak.
+hotel|otel|The hotel is near the sea.|Otel denize yakın.
+passport|pasaport|Don't forget your passport.|Pasaportunu unutma.
+visit|ziyaret etmek|We want to visit Konya.|Konya'yı ziyaret etmek istiyoruz.
+stay|kalmak|We stayed there for a week.|Orada bir hafta kaldık.
+far|uzak|Is the beach far from here?|Plaj buradan uzak mı?
+suitcase|bavul|My suitcase is heavy.|Bavulum ağır.
+@A1 Sık kullanılan fiiller
+bring|getirmek|Bring your dictionary tomorrow.|Yarın sözlüğünü getir.
+take|almak|Take an umbrella with you.|Yanına şemsiye al.
+give|vermek|Give this book to Ali.|Bu kitabı Ali'ye ver.
+find|bulmak|I can't find my keys.|Anahtarlarımı bulamıyorum.
+lose|kaybetmek|Don't lose your ticket.|Biletini kaybetme.
+wait|beklemek|Wait for me at the door.|Beni kapıda bekle.
+learn|öğrenmek|We learn new words every day.|Her gün yeni kelimeler öğreniriz.
+teach|öğretmek|My aunt teaches maths.|Teyzem matematik öğretir.
+think|düşünmek|Think before you answer.|Cevap vermeden önce düşün.
+understand|anlamak|I don't understand this word.|Bu kelimeyi anlamıyorum.
+try|denemek|Try this soup, it is delicious.|Bu çorbayı dene, çok lezzetli.
+laugh|gülmek|The baby laughs a lot.|Bebek çok güler.
+@A1 Zaman sözcükleri
+now|şimdi|I am busy now.|Şimdi meşgulüm.
+later|daha sonra|I will call you later.|Seni daha sonra ararım.
+soon|yakında|See you soon!|Yakında görüşürüz!
+ago|önce|He left an hour ago.|Bir saat önce çıktı.
+month|ay|We moved here last month.|Buraya geçen ay taşındık.
+year|yıl|She was born in that year.|O yıl doğdu.
+hour|saat (süre)|The film is two hours long.|Film iki saat sürüyor.
+minute|dakika|Wait a minute, please.|Bir dakika bekle lütfen.
+afternoon|öğleden sonra|I study in the afternoon.|Öğleden sonra ders çalışırım.
+tonight|bu akşam|What are you doing tonight?|Bu akşam ne yapıyorsun?
+first|ilk, önce|First, wash your hands.|Önce ellerini yıka.
+last|son, geçen|I saw him last week.|Onu geçen hafta gördüm.
+@A2 Sağlık
+headache|baş ağrısı|I have had a headache since this morning.|Sabahtan beri başım ağrıyor.
+toothache|diş ağrısı|Toothache kept him awake all night.|Diş ağrısı onu bütün gece uyutmadı.
+pain|ağrı, acı|Where exactly do you feel the pain?|Ağrıyı tam olarak nerede hissediyorsunuz?
+pill|hap|Take one pill after each meal.|Her yemekten sonra bir hap al.
+bandage|sargı bezi|The nurse put a bandage on my knee.|Hemşire dizime sargı bezi sardı.
+injury|yaralanma|A knee injury ended his season.|Diz sakatlığı sezonunu bitirdi.
+recover|iyileşmek|She recovered quickly after the operation.|Ameliyattan sonra çabuk iyileşti.
+catch a cold|üşütmek|Dry your hair or you'll catch a cold.|Saçını kurut yoksa üşütürsün.
+sneeze|hapşırmak|Dust makes me sneeze.|Toz beni hapşırtıyor.
+stomach|mide|Don't swim on a full stomach.|Tok karnına yüzme.
+prescription|reçete|You need a prescription for this medicine.|Bu ilaç için reçete gerekli.
+@A2 Alışveriş
+customer|müşteri|The customer asked for a smaller size.|Müşteri daha küçük beden istedi.
+price|fiyat|The price has gone up again.|Fiyat yine arttı.
+discount|indirim|Students get a ten per cent discount.|Öğrencilere yüzde on indirim var.
+receipt|fiş|Keep the receipt in case you change your mind.|Fikrini değiştirirsen diye fişi sakla.
+cost|tutmak, mal olmak|How much did the repair cost?|Tamir ne kadar tuttu?
+bargain|kelepir|Those boots were a real bargain.|O botlar tam bir kelepirdi.
+queue|kuyruk|There was a long queue at the till.|Kasada uzun bir kuyruk vardı.
+return|iade etmek|You can return it within two weeks.|İki hafta içinde iade edebilirsin.
+wallet|cüzdan|He left his wallet at home.|Cüzdanını evde unuttu.
+spend|harcamak|I spent all my pocket money on books.|Bütün harçlığımı kitaplara harcadım.
+afford|parası yetmek|We can't afford a new car this year.|Bu yıl yeni bir arabaya paramız yetmez.
+brand|marka|I don't care about the brand.|Marka umurumda değil.
+@A2 Okul hayatı
+exam|sınav|The exam starts at nine sharp.|Sınav tam dokuzda başlıyor.
+mark|not|She got the highest mark in the class.|Sınıftaki en yüksek notu aldı.
+subject|ders, konu|Biology is my favourite subject.|Biyoloji en sevdiğim ders.
+timetable|ders programı|The new timetable is on the board.|Yeni ders programı panoda.
+revise|tekrar etmek|I need to revise for the history test.|Tarih sınavı için tekrar yapmam lazım.
+pass|geçmek, başarmak|Everyone passed the exam.|Herkes sınavı geçti.
+fail|kalmak, başaramamak|He failed the first test but didn't give up.|İlk sınavdan kaldı ama pes etmedi.
+mistake|hata|We all learn from our mistakes.|Hepimiz hatalarımızdan öğreniriz.
+break time|teneffüs|We play table tennis at break time.|Teneffüste masa tenisi oynarız.
+uniform|üniforma|We wear a uniform from Monday to Thursday.|Pazartesiden perşembeye üniforma giyeriz.
+pay attention|dikkat etmek|Pay attention to the spelling.|Yazılışa dikkat et.
+dictionary|sözlük|Look it up in a dictionary.|Sözlükten bak.
+@A2 İnsan ilişkileri
+relative|akraba|All our relatives came for the holiday.|Bayramda bütün akrabalarımız geldi.
+best friend|en iyi arkadaş|We have been best friends since primary school.|İlkokuldan beri en iyi arkadaşız.
+get on with|iyi geçinmek|I get on with my cousins.|Kuzenlerimle iyi geçinirim.
+argue|tartışmak|They argue about small things.|Küçük şeyler için tartışırlar.
+forgive|affetmek|He said sorry and I forgave him.|Özür diledi, ben de onu affettim.
+share|paylaşmak|We shared the last piece of cake.|Son dilim pastayı paylaştık.
+introduce|tanıştırmak|Let me introduce you to my father.|Sizi babamla tanıştırayım.
+secret|sır|Can you keep a secret?|Sır tutabilir misin?
+polite|kibar|It is polite to wait for your turn.|Sıranı beklemek kibarlıktır.
+rude|kaba|It is rude to interrupt people.|İnsanların sözünü kesmek kabalıktır.
+respect|saygı duymak|We respect our elders.|Büyüklerimize saygı duyarız.
+lonely|yalnız|He felt lonely in the new city.|Yeni şehirde kendini yalnız hissetti.
+@A2 Meslekler
+pilot|pilot|The pilot spoke to the passengers.|Pilot yolcularla konuştu.
+firefighter|itfaiyeci|The firefighters arrived in five minutes.|İtfaiyeciler beş dakikada geldi.
+police officer|polis memuru|A police officer helped us find the way.|Bir polis memuru yolu bulmamıza yardım etti.
+engineer|mühendis|My brother wants to be an engineer.|Ağabeyim mühendis olmak istiyor.
+dentist|diş hekimi|I see the dentist twice a year.|Yılda iki kez diş hekimine giderim.
+journalist|gazeteci|The journalist asked a difficult question.|Gazeteci zor bir soru sordu.
+lawyer|avukat|Her lawyer explained everything clearly.|Avukatı her şeyi açıkça anlattı.
+scientist|bilim insanı|Scientists found a new kind of plant.|Bilim insanları yeni bir bitki türü buldu.
+interview|görüşme, mülakat|He wore a suit for the interview.|Görüşme için takım elbise giydi.
+salary|maaş|The salary is good but the hours are long.|Maaş iyi ama mesai uzun.
+earn|kazanmak (para)|She earns enough to live on her own.|Kendi geçimini sağlayacak kadar kazanıyor.
+boss|patron, amir|My boss is strict but fair.|Patronum katı ama adil.
+@A2 Doğa ve hayvanlar
+wild|vahşi, yabani|Wild horses still live in this valley.|Bu vadide hâlâ yabani atlar yaşıyor.
+desert|çöl|Nights are very cold in the desert.|Çölde geceler çok soğuktur.
+lake|göl|The lake was completely frozen.|Göl tamamen donmuştu.
+wave|dalga|The waves were too high for swimming.|Dalgalar yüzmek için fazla yüksekti.
+storm|fırtına|The storm broke several trees.|Fırtına birkaç ağacı kırdı.
+thunder|gök gürültüsü|The dog is afraid of thunder.|Köpek gök gürültüsünden korkar.
+lightning|şimşek|We saw the lightning before we heard the thunder.|Gök gürültüsünü duymadan önce şimşeği gördük.
+earthquake|deprem|We practise what to do in an earthquake.|Depremde ne yapacağımızın tatbikatını yaparız.
+nest|yuva|There are three eggs in the nest.|Yuvada üç yumurta var.
+wolf|kurt|A wolf was watching the sheep.|Bir kurt koyunları gözlüyordu.
+tail|kuyruk|The cat's tail is longer than its body.|Kedinin kuyruğu vücudundan uzun.
+wing|kanat|The bird has hurt its wing.|Kuş kanadını incitmiş.
+@A2 Ev ve eşya
+furniture|mobilya|We bought second-hand furniture.|İkinci el mobilya aldık.
+carpet|halı|Take your shoes off; the carpet is new.|Ayakkabılarını çıkar, halı yeni.
+mirror|ayna|He looked at himself in the mirror.|Aynada kendine baktı.
+pillow|yastık|I can't sleep without a pillow.|Yastıksız uyuyamam.
+fridge|buzdolabı|There is nothing left in the fridge.|Buzdolabında hiçbir şey kalmadı.
+washing machine|çamaşır makinesi|The washing machine is making a strange noise.|Çamaşır makinesi tuhaf bir ses çıkarıyor.
+iron|ütü, ütülemek|He irons his own shirts.|Gömleklerini kendi ütüler.
+sweep|süpürmek|Could you sweep the kitchen floor?|Mutfağın yerini süpürür müsün?
+stairs|merdiven|The lift is broken, so take the stairs.|Asansör bozuk, merdiveni kullan.
+roof|çatı|There is a stork's nest on the roof.|Çatıda bir leylek yuvası var.
+neighbourhood|mahalle|Everyone knows each other in our neighbourhood.|Mahallemizde herkes birbirini tanır.
+move house|taşınmak|We moved house three times in two years.|İki yılda üç kez taşındık.
+@A2 Seyahat ve ulaşım
+passenger|yolcu|All passengers must wear a seat belt.|Bütün yolcular emniyet kemeri takmalıdır.
+arrival|varış|Please wait in the arrivals hall.|Lütfen gelen yolcu salonunda bekleyin.
+platform|peron|The train is waiting at platform two.|Tren iki numaralı peronda bekliyor.
+traffic|trafik|There is always heavy traffic at six.|Altıda trafik hep yoğundur.
+traffic jam|trafik sıkışıklığı|We were stuck in a traffic jam for an hour.|Bir saat trafikte sıkışıp kaldık.
+driving licence|sürücü belgesi|You can get a driving licence at eighteen.|On sekiz yaşında sürücü belgesi alabilirsin.
+crossroads|kavşak|Turn left at the crossroads.|Kavşaktan sola dön.
+abroad|yurt dışında|She has never been abroad.|Hiç yurt dışına çıkmadı.
+sightseeing|gezip görme|We spent the day sightseeing.|Günü gezerek geçirdik.
+souvenir|hediyelik eşya|I bought a small souvenir for my teacher.|Öğretmenim için küçük bir hatıra aldım.
+guide|rehber|Our guide knew every street.|Rehberimiz her sokağı biliyordu.
+miss|kaçırmak|Hurry up or we'll miss the train.|Acele et yoksa treni kaçıracağız.
+@A2 Teknoloji ve iletişim
+password|şifre|Never share your password with anyone.|Şifreni kimseyle paylaşma.
+download|indirmek|It takes a minute to download the file.|Dosyayı indirmek bir dakika sürer.
+charge|şarj etmek|I forgot to charge my phone.|Telefonumu şarj etmeyi unuttum.
+battery|pil, batarya|The battery is almost empty.|Pil neredeyse bitmiş.
+search|aramak, araştırmak|He searched the whole house for his glasses.|Gözlüğü için bütün evi aradı.
+delete|silmek|I deleted the photo by mistake.|Fotoğrafı yanlışlıkla sildim.
+print|yazdırmak|Could you print two copies?|İki kopya yazdırır mısın?
+website|web sitesi|The school website is easy to use.|Okulun web sitesini kullanmak kolay.
+update|güncellemek|You should update the app.|Uygulamayı güncellemelisin.
+connection|bağlantı|The connection is weak in this room.|Bu odada bağlantı zayıf.
+electricity|elektrik|The electricity went off during the storm.|Fırtına sırasında elektrik kesildi.
+invent|icat etmek|Who invented the telephone?|Telefonu kim icat etti?
+@A2 Zarflar ve bağlayıcılar
+actually|aslında|Actually, I have never tried it.|Aslında bunu hiç denemedim.
+especially|özellikle|I love fruit, especially figs.|Meyveye bayılırım, özellikle incire.
+exactly|tam olarak|What exactly did he say?|Tam olarak ne dedi?
+almost|neredeyse|I almost forgot your birthday.|Neredeyse doğum gününü unutuyordum.
+however|ancak|The room was small; however, it was clean.|Oda küçüktü ancak temizdi.
+instead|onun yerine|There was no tea, so I had water instead.|Çay yoktu, yerine su içtim.
+perhaps|belki|Perhaps he didn't hear you.|Belki seni duymadı.
+recently|son zamanlarda|Have you seen Ahmet recently?|Son zamanlarda Ahmet'i gördün mü?
+still|hâlâ|She still lives in the same house.|Hâlâ aynı evde yaşıyor.
+quickly|çabucak|He ate quickly and went out.|Çabucak yedi ve çıktı.
+finally|sonunda|We finally found the right address.|Sonunda doğru adresi bulduk.
+unfortunately|ne yazık ki|Unfortunately, the shop was closed.|Ne yazık ki dükkân kapalıydı.
+@A2 Sık kullanılan fiiller 2
+accept|kabul etmek|She accepted our invitation.|Davetimizi kabul etti.
+believe|inanmak|I can't believe how fast you've grown.|Ne kadar hızlı büyüdüğüne inanamıyorum.
+belong|ait olmak|This notebook belongs to Elif.|Bu defter Elif'e ait.
+borrow|ödünç almak|May I borrow your calculator?|Hesap makineni ödünç alabilir miyim?
+complete|tamamlamak|Complete the sentences with one word.|Cümleleri bir kelimeyle tamamla.
+enter|girmek|Knock before you enter.|Girmeden önce kapıyı çal.
+hide|saklamak|She hid the present under the bed.|Hediyeyi yatağın altına sakladı.
+hurry|acele etmek|There is no need to hurry.|Acele etmeye gerek yok.
+notice|fark etmek|Nobody noticed my new glasses.|Yeni gözlüğümü kimse fark etmedi.
+prepare|hazırlamak|We prepared everything the night before.|Her şeyi bir gece önceden hazırladık.
+reach|ulaşmak|We reached the top before noon.|Öğleden önce zirveye ulaştık.
+smile|gülümsemek|He smiled when he saw the letter.|Mektubu görünce gülümsedi.
+@B1 Çevre ve iklim
+climate|iklim|The climate is changing faster than expected.|İklim beklenenden hızlı değişiyor.
+global warming|küresel ısınma|Global warming affects every country.|Küresel ısınma her ülkeyi etkiler.
+recycle|geri dönüştürmek|We recycle glass, paper and metal.|Cam, kâğıt ve metali geri dönüştürüyoruz.
+endangered|nesli tükenmekte olan|The Mediterranean monk seal is an endangered animal.|Akdeniz foku nesli tükenmekte olan bir hayvandır.
+species|tür|Thousands of species live in this forest.|Bu ormanda binlerce tür yaşıyor.
+flood|sel|The flood damaged the crops.|Sel ekinlere zarar verdi.
+carbon footprint|karbon ayak izi|Cycling to work reduces your carbon footprint.|İşe bisikletle gitmek karbon ayak izini azaltır.
+harmful|zararlı|Some plastics are harmful to sea life.|Bazı plastikler deniz canlılarına zararlıdır.
+natural resource|doğal kaynak|Water is our most valuable natural resource.|Su en değerli doğal kaynağımızdır.
+rubbish dump|çöplük|The old rubbish dump is now a park.|Eski çöplük şimdi bir park.
+rainfall|yağış|Rainfall was very low this winter.|Bu kış yağış çok azdı.
+@B1 İş ve kariyer
+career|kariyer|She began her career as a translator.|Kariyerine çevirmen olarak başladı.
+apply for|başvurmak|He applied for three jobs last month.|Geçen ay üç işe başvurdu.
+employer|işveren|Employers look for people who can solve problems.|İşverenler sorun çözebilen insanlar arar.
+employee|çalışan|The company has two hundred employees.|Şirketin iki yüz çalışanı var.
+colleague|iş arkadaşı|My colleagues organised a small farewell party.|İş arkadaşlarım küçük bir veda töreni düzenledi.
+deadline|son teslim tarihi|The deadline for the report is Friday.|Raporun son teslim tarihi cuma.
+promotion|terfi|She got a promotion after two years.|İki yıl sonra terfi aldı.
+retire|emekli olmak|My grandfather retired at sixty-five.|Dedem altmış beşinde emekli oldu.
+unemployed|işsiz|He was unemployed for six months.|Altı ay işsiz kaldı.
+qualification|nitelik, yeterlik belgesi|What qualifications do you need for this job?|Bu iş için hangi yeterlikler gerekiyor?
+training|eğitim|New staff receive a week of training.|Yeni personel bir hafta eğitim alır.
+@B1 Kişilik
+reliable|güvenilir|He is so reliable that everyone asks him for help.|O kadar güvenilir ki herkes ondan yardım ister.
+stubborn|inatçı|My brother is too stubborn to admit he was wrong.|Kardeşim hatalı olduğunu kabul edemeyecek kadar inatçı.
+shy|utangaç|She was too shy to speak in front of the class.|Sınıfın önünde konuşamayacak kadar utangaçtı.
+sensible|aklı başında, mantıklı|Taking an umbrella was a sensible decision.|Şemsiye almak mantıklı bir karardı.
+sensitive|hassas, duyarlı|He is sensitive to criticism.|Eleştiriye karşı hassastır.
+selfish|bencil|It would be selfish to keep all of it.|Hepsini kendine saklamak bencillik olur.
+modest|alçakgönüllü|She is modest about her success.|Başarısı konusunda alçakgönüllüdür.
+ambitious|hırslı, azimli|Ambitious students set clear goals.|Azimli öğrenciler net hedefler koyar.
+cheerful|neşeli|His cheerful voice always lifts my mood.|Neşeli sesi her zaman moralimi düzeltir.
+impatient|sabırsız|Don't be so impatient; good things take time.|Bu kadar sabırsız olma, güzel şeyler zaman alır.
+honesty|dürüstlük|Honesty matters more than being right.|Dürüstlük haklı olmaktan daha önemlidir.
+@B1 Haber ve medya
+headline|manşet, başlık|The headline did not match the story.|Başlık haberle uyuşmuyordu.
+article|makale, yazı|I read an interesting article about sleep.|Uyku hakkında ilginç bir yazı okudum.
+source|kaynak|Always check the source of the news.|Haberin kaynağını her zaman kontrol et.
+rumour|söylenti|It was only a rumour, not a fact.|Bu yalnızca bir söylentiydi, gerçek değildi.
+broadcast|yayınlamak|The match was broadcast live.|Maç canlı yayınlandı.
+advertisement|reklam|The advertisement promised too much.|Reklam fazla şey vadediyordu.
+audience|izleyici|The audience clapped for five minutes.|İzleyiciler beş dakika alkışladı.
+editor|editör|The editor corrected two dates.|Editör iki tarihi düzeltti.
+publish|yayımlamak|Her first book was published last year.|İlk kitabı geçen yıl yayımlandı.
+privacy|gizlilik|Think about your privacy before you post a photo.|Fotoğraf paylaşmadan önce gizliliğini düşün.
+fake|sahte|The photo turned out to be fake.|Fotoğrafın sahte olduğu ortaya çıktı.
+@B1 Bilim ve buluşlar
+experiment|deney|The experiment failed twice before it worked.|Deney işe yaramadan önce iki kez başarısız oldu.
+discovery|keşif|The discovery changed the way we treat infections.|Bu keşif enfeksiyonları tedavi etme şeklimizi değiştirdi.
+invention|icat|The wheel is one of the oldest inventions.|Tekerlek en eski icatlardan biridir.
+laboratory|laboratuvar|Students must wear glasses in the laboratory.|Öğrenciler laboratuvarda gözlük takmalıdır.
+measure|ölçmek|We measured the temperature every hour.|Sıcaklığı her saat ölçtük.
+result|sonuç|The results surprised even the researchers.|Sonuçlar araştırmacıları bile şaşırttı.
+research|araştırma|More research is needed on this topic.|Bu konuda daha çok araştırma gerekli.
+prove|kanıtlamak|One example does not prove the rule.|Tek bir örnek kuralı kanıtlamaz.
+theory|kuram, teori|His theory explains why the sky is blue.|Teorisi gökyüzünün neden mavi olduğunu açıklıyor.
+planet|gezegen|Mars is the fourth planet from the Sun.|Mars, Güneş'e göre dördüncü gezegendir.
+gravity|yer çekimi|Gravity keeps the Moon near the Earth.|Yer çekimi Ay'ı Dünya'nın yakınında tutar.
+@B1 Sağlıklı yaşam
+balanced diet|dengeli beslenme|A balanced diet includes fruit, grains and protein.|Dengeli beslenme meyve, tahıl ve protein içerir.
+exercise|egzersiz yapmak|You should exercise at least three times a week.|Haftada en az üç kez egzersiz yapmalısın.
+fit|formda|He keeps fit by swimming.|Yüzerek formda kalıyor.
+stress|stres|A short walk can reduce stress.|Kısa bir yürüyüş stresi azaltabilir.
+allergic|alerjik|She is allergic to nuts.|Kuruyemişe alerjisi var.
+symptom|belirti|Fever is a common symptom of flu.|Ateş gribin yaygın bir belirtisidir.
+treatment|tedavi|The treatment lasts about a month.|Tedavi yaklaşık bir ay sürüyor.
+cure|çare, tedavi|There is no quick cure for the common cold.|Soğuk algınlığının hızlı bir çaresi yok.
+wound|yara|Clean the wound before you cover it.|Yarayı kapatmadan önce temizle.
+immune system|bağışıklık sistemi|Good sleep supports your immune system.|İyi uyku bağışıklık sistemini destekler.
+cut down on|azaltmak|I'm trying to cut down on sugar.|Şekeri azaltmaya çalışıyorum.
+@B1 Toplum ve kurallar
+law|yasa|The law applies to everyone.|Yasa herkes için geçerlidir.
+citizen|vatandaş|Every citizen has rights and duties.|Her vatandaşın hakları ve görevleri vardır.
+charity|hayır kurumu|They gave the money to a local charity.|Parayı yerel bir hayır kurumuna verdiler.
+donate|bağışlamak|We donated our old books to the library.|Eski kitaplarımızı kütüphaneye bağışladık.
+crime|suç|Crime has fallen in the city centre.|Şehir merkezinde suç azaldı.
+steal|çalmak|Someone tried to steal my bicycle.|Biri bisikletimi çalmaya çalıştı.
+permission|izin|You need permission to park here.|Buraya park etmek için izin gerekli.
+forbidden|yasak|Swimming is forbidden in this part of the lake.|Gölün bu bölümünde yüzmek yasaktır.
+equal|eşit|Everyone should have equal chances.|Herkesin eşit fırsatı olmalı.
+elderly|yaşlı|Young people offered their seats to elderly passengers.|Gençler yerlerini yaşlı yolculara verdi.
+society|toplum|Education improves the whole society.|Eğitim bütün toplumu geliştirir.
+@B1 Sanat ve kültür
+exhibition|sergi|The calligraphy exhibition opens tomorrow.|Hat sergisi yarın açılıyor.
+sculpture|heykel|The sculpture is made of recycled metal.|Heykel geri dönüştürülmüş metalden yapılmış.
+performance|gösteri, performans|The evening performance was sold out.|Akşam gösterisinin biletleri tükenmişti.
+novel|roman|The novel is set in a fishing village.|Roman bir balıkçı köyünde geçiyor.
+poem|şiir|He knows dozens of poems by heart.|Onlarca şiiri ezbere bilir.
+character|karakter|The main character never gives up hope.|Ana karakter umudunu hiç yitirmez.
+plot|olay örgüsü|The plot is simple but moving.|Olay örgüsü basit ama dokunaklı.
+custom|âdet, gelenek|It is a local custom to offer guests coffee.|Konuklara kahve ikram etmek yerel bir âdettir.
+ceremony|tören|The graduation ceremony lasted two hours.|Mezuniyet töreni iki saat sürdü.
+masterpiece|başyapıt|The mosque is a masterpiece of Ottoman architecture.|Cami, Osmanlı mimarisinin bir başyapıtıdır.
+craft|el sanatı|Carpet weaving is a traditional craft.|Halı dokumacılığı geleneksel bir el sanatıdır.
+@B1 Deyimsel fiiller
+give up|vazgeçmek, bırakmak|Don't give up after one bad result.|Tek bir kötü sonuçtan sonra vazgeçme.
+look after|bakmak, ilgilenmek|Who looks after your cat when you travel?|Seyahatteyken kedine kim bakıyor?
+look forward to|dört gözle beklemek|I look forward to meeting you.|Sizinle tanışmayı dört gözle bekliyorum.
+find out|öğrenmek, ortaya çıkarmak|We found out the truth years later.|Gerçeği yıllar sonra öğrendik.
+put off|ertelemek|Don't put off your homework until Sunday night.|Ödevini pazar gecesine kadar erteleme.
+run out of|tükenmek, bitirmek|We ran out of bread this morning.|Bu sabah ekmeğimiz bitti.
+set off|yola çıkmak|They set off before sunrise.|Gün doğmadan yola çıktılar.
+turn down|reddetmek, kısmak|He turned down the offer politely.|Teklifi kibarca reddetti.
+get over|atlatmak|It took her a week to get over the flu.|Gribi atlatması bir hafta sürdü.
+carry on|sürdürmek|Carry on with your work; I'll wait.|İşine devam et, ben beklerim.
+grow up|büyümek|I grew up in a small village.|Küçük bir köyde büyüdüm.
+take part in|katılmak|Twenty schools took part in the competition.|Yarışmaya yirmi okul katıldı.
+@B1 Düşünceyi bağlama
+although|-e rağmen|Although it was late, nobody felt tired.|Geç olmasına rağmen kimse yorgun değildi.
+in addition|ayrıca|In addition, the museum offers free tours.|Ayrıca müze ücretsiz turlar sunuyor.
+for instance|örneğin|Some birds, for instance swallows, fly thousands of kilometres.|Bazı kuşlar, örneğin kırlangıçlar, binlerce kilometre uçar.
+on the other hand|öte yandan|City life is exciting; on the other hand, it is noisy.|Şehir hayatı heyecanlı, öte yandan gürültülü.
+as a result|sonuç olarak|It snowed all night; as a result, schools were closed.|Bütün gece kar yağdı, sonuç olarak okullar tatil edildi.
+unless|-medikçe|You won't improve unless you practise.|Pratik yapmadıkça gelişemezsin.
+in spite of|-e rağmen|In spite of the rain, the market was full.|Yağmura rağmen pazar doluydu.
+according to|-e göre|According to the timetable, the bus is late.|Tarifeye göre otobüs gecikti.
+apparently|görünüşe göre|Apparently, the meeting has been cancelled.|Görünüşe göre toplantı iptal edilmiş.
+in general|genel olarak|In general, the students liked the project.|Genel olarak öğrenciler projeyi beğendi.
+@B2 Ekonomi ve tüketim
+inflation|enflasyon|Rising inflation has eroded people's savings.|Artan enflasyon insanların birikimlerini eritti.
+currency|para birimi|The currency lost a fifth of its value.|Para birimi değerinin beşte birini kaybetti.
+invest|yatırım yapmak|It is wise to invest in education.|Eğitime yatırım yapmak akıllıcadır.
+debt|borç|The company paid off its debts last year.|Şirket geçen yıl borçlarını ödedi.
+profit|kâr|Profits fell even though sales rose.|Satışlar artmasına rağmen kâr düştü.
+supply and demand|arz ve talep|Prices depend largely on supply and demand.|Fiyatlar büyük ölçüde arz ve talebe bağlıdır.
+consumer|tüketici|Consumers are becoming more careful about waste.|Tüketiciler israf konusunda daha dikkatli davranıyor.
+wealth|servet, zenginlik|Wealth is not shared equally in any society.|Servet hiçbir toplumda eşit paylaşılmıyor.
+expenditure|harcama|Public expenditure on health has doubled.|Kamunun sağlık harcaması iki katına çıktı.
+shortage|kıtlık, eksiklik|A shortage of teachers affects rural schools most.|Öğretmen açığı en çok kırsaldaki okulları etkiliyor.
+thrive|gelişmek, serpilmek|Small businesses thrive when the high street is busy.|Çarşı hareketliyken küçük işletmeler gelişir.
+@B2 Eğitim ve öğrenme
+curriculum|müfredat|Coding was added to the national curriculum.|Kodlama ulusal müfredata eklendi.
+compulsory|zorunlu|Attendance is compulsory for all students.|Devam bütün öğrenciler için zorunludur.
+assessment|değerlendirme|Assessment should show what students can do.|Değerlendirme öğrencilerin ne yapabildiğini göstermelidir.
+literacy|okuryazarlık|Digital literacy is as important as reading.|Dijital okuryazarlık okumak kadar önemlidir.
+acquire|edinmek|Children acquire language without formal lessons.|Çocuklar dili resmî ders almadan edinir.
+retain|akılda tutmak, korumak|We retain more when we teach others.|Başkalarına öğrettiğimizde daha çoğunu aklımızda tutarız.
+grasp|kavramak|It took me weeks to grasp the concept.|Kavramı anlamam haftalar aldı.
+diligent|çalışkan|Diligent practice matters more than talent.|Özenli çalışma yetenekten daha önemlidir.
+scholarship|burs|She won a scholarship to study medicine.|Tıp okumak için burs kazandı.
+distraction|dikkat dağıtıcı şey|Turning off notifications removes a major distraction.|Bildirimleri kapatmak önemli bir dikkat dağıtıcıyı ortadan kaldırır.
+feedback|geri bildirim|Specific feedback helps more than praise.|Somut geri bildirim övgüden daha çok yardımcı olur.
+@B2 Teknoloji ve toplum
+artificial intelligence|yapay zekâ|Artificial intelligence can support doctors, not replace them.|Yapay zekâ doktorları destekleyebilir, yerlerini alamaz.
+surveillance|gözetim|Critics argue that constant surveillance damages trust.|Eleştirenler sürekli gözetimin güvene zarar verdiğini savunuyor.
+automation|otomasyon|Automation has changed the nature of factory work.|Otomasyon fabrika işinin niteliğini değiştirdi.
+data breach|veri sızıntısı|The data breach exposed thousands of addresses.|Veri sızıntısı binlerce adresi açığa çıkardı.
+innovation|yenilik|Innovation often comes from small teams.|Yenilik çoğu zaman küçük ekiplerden çıkar.
+addictive|bağımlılık yapan|Short videos are designed to be addictive.|Kısa videolar bağımlılık yapacak şekilde tasarlanır.
+outdated|modası geçmiş, eski|The software is outdated and insecure.|Yazılım eski ve güvensiz.
+compatible|uyumlu|The charger is not compatible with this model.|Şarj aleti bu modelle uyumlu değil.
+breakthrough|çığır açan gelişme|The vaccine was a major medical breakthrough.|Aşı, tıpta çığır açan bir gelişmeydi.
+user-friendly|kullanımı kolay|The new version is far more user-friendly.|Yeni sürümün kullanımı çok daha kolay.
+encrypt|şifrelemek|Messages are encrypted before they leave your phone.|Mesajlar telefonundan çıkmadan önce şifrelenir.
+@B2 Tartışma ve görüş bildirme
+argue|savunmak, ileri sürmek|The author argues that cities need more trees.|Yazar şehirlerin daha çok ağaca ihtiyacı olduğunu savunuyor.
+claim|iddia etmek|They claim that the figures are wrong.|Rakamların yanlış olduğunu iddia ediyorlar.
+controversial|tartışmalı|The decision remains highly controversial.|Karar hâlâ son derece tartışmalı.
+valid point|haklı nokta|You have a valid point about the cost.|Maliyet konusunda haklı bir noktaya değindin.
+convincing|ikna edici|The evidence is not entirely convincing.|Kanıtlar tamamen ikna edici değil.
+assumption|varsayım|That argument rests on a false assumption.|Bu sav yanlış bir varsayıma dayanıyor.
+objection|itiraz|Residents raised several objections to the plan.|Sakinler plana birkaç itirazda bulundu.
+concern|kaygı|My main concern is safety, not speed.|Asıl kaygım hız değil, güvenlik.
+compromise|uzlaşma|Both sides had to accept a compromise.|İki taraf da bir uzlaşmayı kabul etmek zorunda kaldı.
+bias|önyargı, yanlılık|Every survey contains some degree of bias.|Her ankette bir ölçüde yanlılık bulunur.
+take into account|hesaba katmak|The report fails to take travel time into account.|Rapor yolculuk süresini hesaba katmıyor.
+@B2 Duygu ve zihin
+anxious|kaygılı|He was anxious about speaking in public.|Topluluk önünde konuşma konusunda kaygılıydı.
+overwhelmed|bunalmış|New students often feel overwhelmed at first.|Yeni öğrenciler başta çoğu zaman bunalmış hisseder.
+relieved|rahatlamış|We were relieved to hear that everyone was safe.|Herkesin güvende olduğunu duyunca rahatladık.
+envy|kıskançlık, imrenme|Envy grows when we compare ourselves with others.|Kendimizi başkalarıyla kıyasladıkça kıskançlık büyür.
+empathy|empati|Reading fiction can strengthen empathy.|Kurgu okumak empatiyi güçlendirebilir.
+self-esteem|öz saygı|Harsh criticism can damage a child's self-esteem.|Sert eleştiri çocuğun öz saygısına zarar verebilir.
+temper|öfke, mizaç|He rarely loses his temper.|Nadiren öfkelenir.
+cope with|başa çıkmak|She found her own way to cope with pressure.|Baskıyla başa çıkmanın kendine özgü bir yolunu buldu.
+determined|kararlı|They were determined to finish the race.|Yarışı bitirmeye kararlıydılar.
+indifferent|kayıtsız|He seemed indifferent to the result.|Sonuca karşı kayıtsız görünüyordu.
+look up to|örnek almak, hayranlık duymak|Many young players look up to her.|Birçok genç oyuncu onu örnek alıyor.
+@B2 Şehir ve ulaşım
+infrastructure|altyapı|The city's infrastructure is over a century old.|Şehrin altyapısı yüz yıldan eski.
+commute|işe gidip gelmek|She commutes two hours every day.|Her gün iki saat yol gidiyor.
+outskirts|dış mahalleler|They live on the outskirts of Bursa.|Bursa'nın dış mahallelerinde yaşıyorlar.
+congestion|tıkanıklık|A new tunnel eased the congestion.|Yeni tünel tıkanıklığı hafifletti.
+pedestrian|yaya|The square is now open only to pedestrians.|Meydan artık yalnızca yayalara açık.
+urban|kentsel|Urban gardens lower the summer heat.|Kentsel bahçeler yaz sıcağını düşürür.
+rural|kırsal|Rural areas are losing their young people.|Kırsal bölgeler gençlerini kaybediyor.
+renovate|yenilemek|The old station was carefully renovated.|Eski istasyon özenle yenilendi.
+densely populated|yoğun nüfuslu|It is one of the most densely populated districts.|En yoğun nüfuslu ilçelerden biri.
+accessible|erişilebilir|All stations should be accessible to wheelchair users.|Bütün istasyonlar tekerlekli sandalye kullananlar için erişilebilir olmalı.
+amenity|olanak, sosyal tesis|The area lacks basic amenities such as a clinic.|Bölgede klinik gibi temel olanaklar yok.
+@B2 Deyimler ve deyimsel fiiller
+come up with|bulmak, üretmek|Who came up with this brilliant idea?|Bu parlak fikri kim buldu?
+put up with|katlanmak|I can't put up with the noise any longer.|Bu gürültüye daha fazla katlanamam.
+fall behind|geride kalmak|He fell behind after missing two weeks of school.|İki hafta okula gelmeyince geride kaldı.
+bring about|yol açmak|The reform brought about real change.|Reform gerçek bir değişime yol açtı.
+figure out|çözmek, anlamak|It took us an hour to figure out the map.|Haritayı çözmemiz bir saat sürdü.
+rule out|olasılık dışı bırakmak|Doctors ruled out a serious illness.|Doktorlar ciddi bir hastalık olasılığını eledi.
+back up|desteklemek|You need data to back up that claim.|Bu iddiayı desteklemek için veriye ihtiyacın var.
+the last straw|bardağı taşıran son damla|The third delay was the last straw.|Üçüncü gecikme bardağı taşıran son damla oldu.
+see eye to eye|aynı fikirde olmak|They don't see eye to eye on money.|Para konusunda aynı fikirde değiller.
+once in a blue moon|kırk yılda bir|He eats out once in a blue moon.|Kırk yılda bir dışarıda yemek yer.
+@B2 Akademik fiiller
+indicate|göstermek, işaret etmek|The figures indicate a slow recovery.|Rakamlar yavaş bir toparlanmaya işaret ediyor.
+demonstrate|kanıtlamak, göstermek|The study demonstrates a clear link.|Çalışma açık bir bağlantıyı ortaya koyuyor.
+illustrate|örneklemek|Let me illustrate this with a simple case.|Bunu basit bir örnekle açıklayayım.
+assess|değerlendirmek|Experts are assessing the damage.|Uzmanlar hasarı değerlendiriyor.
+determine|belirlemek|Several factors determine the price.|Fiyatı birkaç etken belirler.
+derive|elde etmek, türemek|Many English words derive from Latin.|Birçok İngilizce kelime Latinceden türemiştir.
+interpret|yorumlamak|The same data can be interpreted differently.|Aynı veriler farklı yorumlanabilir.
+justify|haklı çıkarmak|Nothing can justify such behaviour.|Hiçbir şey böyle bir davranışı haklı çıkaramaz.
+imply|ima etmek|I didn't mean to imply that you were careless.|Dikkatsiz olduğunu ima etmek istemedim.
+allocate|ayırmak, tahsis etmek|Half of the fund was allocated to schools.|Fonun yarısı okullara ayrıldı.
+restrict|kısıtlamak|The new rules restrict the use of water.|Yeni kurallar su kullanımını kısıtlıyor.
+@B2 Doğru eşleşen sözcükler
+heavy rain|şiddetli yağmur|Heavy rain forced them to stop the match.|Şiddetli yağmur maçı durdurmalarına yol açtı.
+make an effort|çaba göstermek|He made an effort to learn everyone's name.|Herkesin adını öğrenmek için çaba gösterdi.
+reach an agreement|anlaşmaya varmak|The two sides reached an agreement at midnight.|İki taraf gece yarısı anlaşmaya vardı.
+draw attention to|dikkat çekmek|The campaign draws attention to road safety.|Kampanya yol güvenliğine dikkat çekiyor.
+strong possibility|yüksek olasılık|There is a strong possibility of snow.|Yüksek bir kar olasılığı var.
+deeply concerned|derinden kaygılı|Parents are deeply concerned about the closure.|Veliler kapanış konusunda derinden kaygılı.
+raise awareness|farkındalık yaratmak|The poster aims to raise awareness of autism.|Afiş otizm konusunda farkındalık yaratmayı amaçlıyor.
+play a role|rol oynamak|Diet plays a key role in heart health.|Beslenme kalp sağlığında önemli rol oynar.
+highly unlikely|pek olası değil|It is highly unlikely that he forgot.|Unutmuş olması pek olası değil.
+keep a promise|sözünü tutmak|She always keeps her promises.|Sözünü her zaman tutar.
+@C1 Söylem ve üslup
+compelling|çok etkileyici, ikna edici|She made a compelling case for early intervention.|Erken müdahale için çok ikna edici bir sav ortaya koydu.
+concede|teslim etmek, kabul etmek|Even his critics concede that the reform worked.|Onu eleştirenler bile reformun işe yaradığını teslim ediyor.
+contend|ileri sürmek|Historians contend that trade, not conquest, spread the script.|Tarihçiler yazıyı fethin değil ticaretin yaydığını ileri sürüyor.
+allude to|üstü kapalı değinmek|He alluded to a disagreement without naming anyone.|Kimsenin adını vermeden bir anlaşmazlığa değindi.
+succinct|kısa ve öz|A succinct summary beats a long apology.|Kısa ve öz bir özet uzun bir özürden iyidir.
+long-winded|lafı uzatan|His long-winded introduction exhausted the audience.|Uzadıkça uzayan girişi dinleyicileri yordu.
+convey|aktarmak|No translation fully conveys the tone of the original.|Hiçbir çeviri aslının tonunu tam olarak aktaramaz.
+overt|açık, gizlenmeyen|There was no overt hostility, only silence.|Açık bir düşmanlık yoktu, yalnızca sessizlik vardı.
+tentative|kesin olmayan|These conclusions are tentative at best.|Bu sonuçlar en iyi ihtimalle kesinlikten uzak.
+unequivocal|kesin, net|The court's answer was unequivocal.|Mahkemenin yanıtı son derece netti.
+@C1 Yönetim ve hukuk
+legislation|mevzuat, yasa|The legislation was drafted behind closed doors.|Yasa kapalı kapılar ardında hazırlandı.
+enforce|uygulamak, yürürlüğe koymak|A rule nobody enforces is merely a suggestion.|Kimsenin uygulamadığı bir kural öneriden ibarettir.
+comply with|uymak|Firms that fail to comply with the code face heavy fines.|Kurallara uymayan firmalar ağır para cezalarıyla karşılaşır.
+loophole|yasal boşluk|The company exploited a loophole in the tax code.|Şirket vergi yasasındaki bir boşluktan yararlandı.
+unanimity|oy birliği|Requiring unanimity gives every member a veto.|Oy birliği şartı her üyeye veto hakkı verir.
+jurisdiction|yetki alanı|The matter lies outside the court's jurisdiction.|Konu mahkemenin yetki alanı dışında.
+repeal|yürürlükten kaldırmak|Parliament voted to repeal the outdated act.|Meclis eskimiş yasayı kaldırmak için oy kullandı.
+incentive|teşvik|Without an incentive, few landlords will insulate their properties.|Teşvik olmadan pek az ev sahibi binasını yalıtır.
+transparency|şeffaflık|Transparency is worthless if nobody reads the documents.|Belgeleri kimse okumuyorsa şeffaflığın değeri yoktur.
+bureaucracy|bürokrasi|Bureaucracy turned a week's work into a year's.|Bürokrasi bir haftalık işi bir yıla yaydı.
+@C1 Zihin ve davranış
+inclination|eğilim|My first inclination was to refuse.|İlk eğilimim reddetmek oldu.
+self-discipline|öz disiplin|Self-discipline is less a gift than a habit.|Öz disiplin bir yetenekten çok bir alışkanlıktır.
+gullible|kolay kandırılan|Educated people can be surprisingly gullible.|Eğitimli insanlar şaşırtıcı derecede kolay kandırılabilir.
+apprehensive|kaygılı, tedirgin|She felt apprehensive about returning after so long.|Bunca zaman sonra dönmek konusunda tedirgindi.
+aloof|mesafeli|He appears aloof, though he is merely shy.|Mesafeli görünür, oysa yalnızca utangaçtır.
+assertive|kendinden emin, girişken|Being assertive is not the same as being aggressive.|Kendinden emin olmak saldırgan olmakla aynı şey değildir.
+conscientious|vicdanlı, özenli|A conscientious editor checks every figure twice.|Özenli bir editör her rakamı iki kez denetler.
+reproach|sitem etmek|He reproached himself for not listening.|Dinlemediği için kendine sitem etti.
+spontaneous|içten gelen, kendiliğinden|The applause was spontaneous and prolonged.|Alkış kendiliğinden ve uzun süreliydi.
+composure|soğukkanlılık|She kept her composure under hostile questioning.|Düşmanca sorular karşısında soğukkanlılığını korudu.
+@C1 Bilim ve kanıt
+hypothesis|varsayım, hipotez|The hypothesis did not survive a second trial.|Hipotez ikinci bir denemeye dayanamadı.
+empirical|deneysel, gözleme dayalı|The theory is elegant but lacks empirical support.|Kuram zarif ama gözleme dayalı destekten yoksun.
+correlation|bağıntı, korelasyon|Correlation alone tells us nothing about cause.|Bağıntı tek başına neden hakkında bir şey söylemez.
+replicate|aynısını yinelemek|Two independent teams failed to replicate the finding.|İki bağımsız ekip bulguyu yineleyemedi.
+sample size|örneklem büyüklüğü|The sample size was too small to justify such claims.|Örneklem böyle iddiaları haklı çıkaramayacak kadar küçüktü.
+outlier|aykırı değer|A single outlier distorted the average.|Tek bir aykırı değer ortalamayı bozdu.
+peer review|hakem değerlendirmesi|Peer review catches errors, though not all of them.|Hakem değerlendirmesi hataları yakalar, ama hepsini değil.
+negligible|yok denecek kadar az|The difference proved negligible in practice.|Fark uygulamada yok denecek kadar az çıktı.
+refine|geliştirmek, inceltmek|The model has been refined over two decades.|Model yirmi yıl boyunca geliştirildi.
+inconclusive|kesin sonuç vermeyen|The tests were inconclusive, so the search went on.|Testler kesin sonuç vermedi, arama da sürdü.
+@C1 Değişim ve eğilim
+surge|ani artış|A surge in demand caught suppliers off guard.|Talepteki ani artış tedarikçileri hazırlıksız yakaladı.
+dwindle|giderek azalmak|The village's population has dwindled to forty.|Köyün nüfusu giderek azalıp kırka düştü.
+stagnate|durgunlaşmak|Wages stagnated while rents soared.|Kiralar fırlarken ücretler yerinde saydı.
+fluctuate|dalgalanmak|Water levels fluctuate with the seasons.|Su seviyesi mevsimlerle birlikte dalgalanır.
+soar|hızla yükselmek|Temperatures soared above forty degrees.|Sıcaklıklar kırk derecenin üzerine fırladı.
+gradual|kademeli|The shift was so gradual that few noticed it.|Değişim o kadar kademeliydi ki pek az kişi fark etti.
+culminate in|ile sonuçlanmak, doruğa çıkmak|Years of talks culminated in a single page.|Yıllar süren görüşmeler tek bir sayfayla sonuçlandı.
+irreversible|geri döndürülemez|Some of the damage may be irreversible.|Hasarın bir bölümü geri döndürülemez olabilir.
+unprecedented|eşi görülmemiş|The drought is unprecedented in modern records.|Kuraklığın modern kayıtlarda bir eşi yok.
+transition|geçiş|The transition to clean energy will not be painless.|Temiz enerjiye geçiş sancısız olmayacak.
+@C1 Emek ve kurumlar
+workforce|iş gücü|An ageing workforce needs different tools.|Yaşlanan bir iş gücünün farklı araçlara ihtiyacı var.
+delegate|yetki devretmek|Good managers delegate decisions, not just tasks.|İyi yöneticiler yalnız işi değil kararı da devreder.
+streamline|sadeleştirip hızlandırmak|The clinic streamlined its booking system.|Klinik randevu sistemini sadeleştirdi.
+outsource|dışarıya yaptırmak|They outsourced maintenance and regretted it.|Bakımı dışarıya yaptırdılar, sonra pişman oldular.
+redundant|gereksiz, ihtiyaç fazlası|Three of the five forms were redundant.|Beş formun üçü gereksizdi.
+burnout|tükenmişlik|Burnout is a failure of systems, not of character.|Tükenmişlik karakterin değil sistemin başarısızlığıdır.
+morale|moral|Morale collapsed after the second round of cuts.|İkinci kesinti dalgasından sonra moral çöktü.
+lucrative|kazançlı|He left a lucrative post to teach in his home town.|Memleketinde öğretmenlik yapmak için kazançlı bir görevi bıraktı.
+hands-off|karışmayan|Her hands-off approach suited an experienced team.|İşe karışmayan tutumu deneyimli bir ekibe uygundu.
+turnover rate|işten ayrılma oranı|A high turnover rate hides deeper problems.|Yüksek işten ayrılma oranı daha derin sorunları gizler.
+@C1 İleri deyimler
+cut corners|işin kolayına kaçmak|The builders cut corners, and the roof leaked within a year.|Yapı ustaları işin kolayına kaçtı, çatı bir yıl içinde aktı.
+a double-edged sword|iki ucu keskin bıçak|Fame proved to be a double-edged sword.|Şöhret iki ucu keskin bıçak çıktı.
+read between the lines|satır aralarını okumak|Read between the lines and the letter is a refusal.|Satır aralarını okursan mektup bir ret.
+the tip of the iceberg|buzdağının görünen kısmı|These complaints are only the tip of the iceberg.|Bu şikâyetler buzdağının yalnızca görünen kısmı.
+turn a blind eye to|görmezden gelmek|Officials turned a blind eye to the pollution.|Yetkililer kirliliği görmezden geldi.
+play devil's advocate|bilerek karşı görüşü savunmak|Let me play devil's advocate for a moment.|Bir an için bilerek karşı görüşü savunayım.
+go back to the drawing board|en baştan başlamak|The design failed, so we went back to the drawing board.|Tasarım tutmadı, biz de en baştan başladık.
+gloss over|geçiştirmek, üstünü örtmek|The report glosses over the most awkward findings.|Rapor en can sıkıcı bulguları geçiştiriyor.
+stem from|kaynaklanmak|Most of the delays stem from poor planning.|Gecikmelerin çoğu kötü planlamadan kaynaklanıyor.
+at the expense of|pahasına|Speed was gained at the expense of accuracy.|Hız, doğruluk pahasına kazanıldı.
+@C1 Doğru eşleşen sözcükler 2
+bitterly disappointed|derin hayal kırıklığına uğramış|They were bitterly disappointed by the verdict.|Karar onları derin bir hayal kırıklığına uğrattı.
+widely regarded as|yaygın biçimde … sayılan|She is widely regarded as the finest translator of her age.|Çağının en iyi çevirmeni olduğu yaygın biçimde kabul edilir.
+pose a threat|tehdit oluşturmak|Invasive plants pose a threat to local wildlife.|İstilacı bitkiler yerel yaban hayatı için tehdit oluşturur.
+draw a distinction|ayrım yapmak|The law draws a distinction between error and fraud.|Yasa hata ile dolandırıcılık arasında ayrım yapar.
+shed light on|ışık tutmak|The letters shed light on his final years.|Mektuplar son yıllarına ışık tutuyor.
+come to terms with|kabullenmek|It took the family years to come to terms with the loss.|Ailenin bu kaybı kabullenmesi yıllar aldı.
+bear in mind|akılda tutmak|Bear in mind that the figures are estimates.|Rakamların tahmin olduğunu aklında tut.
+vested interest|kişisel çıkar|He has a vested interest in the outcome.|Sonuçta kişisel bir çıkarı var.
+foregone conclusion|baştan belli sonuç|The election was a foregone conclusion.|Seçimin sonucu baştan belliydi.
+painstaking research|titiz araştırma|The biography rests on a decade of painstaking research.|Biyografi on yıllık titiz bir araştırmaya dayanıyor.
+@C2 Eleştiri ve değerlendirme
+trenchant|keskin, isabetli|Her trenchant review spared neither author nor publisher.|Keskin eleştirisi ne yazarı ne yayıncıyı esirgedi.
+specious|görünüşte doğru, aslında yanıltıcı|The argument is specious: it persuades only those who skim it.|Sav yanıltıcı: yalnızca üstünkörü okuyanları ikna ediyor.
+tenuous|zayıf, dayanaksız|The link between the two events is tenuous at best.|İki olay arasındaki bağ en iyi ihtimalle zayıf.
+incisive|keskin zekâlı, nüfuz edici|One incisive question unravelled an hour of testimony.|Tek bir keskin soru bir saatlik ifadeyi çözdü.
+hackneyed|bayatlamış, basmakalıp|He rescued a hackneyed plot with superb dialogue.|Basmakalıp bir olay örgüsünü nefis diyaloglarla kurtardı.
+facile|yüzeysel, kolaycı|It would be facile to blame the weather alone.|Yalnızca havayı suçlamak kolaycılık olur.
+cogent|sağlam, inandırıcı|No cogent objection has yet been raised.|Henüz sağlam bir itiraz ortaya konmadı.
+lacklustre|sönük|After a lacklustre opening, the play caught fire.|Sönük bir açılıştan sonra oyun birden canlandı.
+derivative|özgün olmayan, taklit|Critics dismissed the building as derivative.|Eleştirmenler yapıyı taklit diye küçümsedi.
+magisterial|otoriter ve yetkin|Her magisterial history of the port runs to three volumes.|Limanın yetkin tarihini anlattığı eseri üç cilt tutuyor.
+@C2 Karakter ve tavır
+sanguine|iyimser|He was sanguine about prospects that alarmed everyone else.|Herkesi telaşlandıran olasılıklar karşısında iyimserdi.
+taciturn|az konuşan|The taciturn ferryman spoke only to correct my knots.|Az konuşan kayıkçı yalnızca düğümlerimi düzeltmek için ağzını açtı.
+obsequious|yaltakçı|An obsequious aide is of little use to an honest ruler.|Yaltakçı bir yardımcının dürüst bir yöneticiye faydası yoktur.
+capricious|kaprisli, ne yapacağı belli olmayan|Funding depended on a capricious donor.|Kaynak, ne yapacağı belli olmayan bir bağışçıya bağlıydı.
+pragmatic|pragmatik, uygulamaya dönük|A pragmatic answer rarely satisfies purists.|Uygulamaya dönük bir yanıt ilkecileri nadiren hoşnut eder.
+intransigent|uzlaşmaz|Neither side was as intransigent as its spokesmen.|İki taraf da sözcüleri kadar uzlaşmaz değildi.
+forthright|açık sözlü|She was forthright about her own part in the failure.|Başarısızlıktaki kendi payı konusunda açık sözlüydü.
+disingenuous|samimiyetsiz|It is disingenuous to call a cut an adjustment.|Bir kesintiye ayarlama demek samimiyetsizliktir.
+unassuming|gösterişsiz|Behind his unassuming manner lay a formidable memory.|Gösterişsiz tavrının ardında müthiş bir hafıza yatıyordu.
+vindictive|kinci|The penalty was harsh, but it was not vindictive.|Ceza ağırdı ama kinci değildi.
+@C2 İktidar ve toplum
+hegemony|egemenlik, hegemonya|Cultural hegemony outlasts military strength.|Kültürel egemenlik askerî güçten uzun ömürlüdür.
+disenfranchise|oy hakkından yoksun bırakmak|A missing document can disenfranchise a whole street.|Eksik bir belge bütün bir sokağı oy hakkından yoksun bırakabilir.
+curtail|kısmak, sınırlandırmak|The decree curtailed the powers of local councils.|Kararname yerel meclislerin yetkilerini kıstı.
+usurp|gasp etmek|The committee usurped a role that was never its own.|Kurul, hiçbir zaman kendisine ait olmayan bir rolü gasp etti.
+appease|yatıştırmak, ödün vermek|Concessions meant to appease them only sharpened their demands.|Onları yatıştırmak için verilen ödünler taleplerini daha da keskinleştirdi.
+populace|halk|The populace learned of the treaty from a foreign newspaper.|Halk antlaşmayı yabancı bir gazeteden öğrendi.
+sovereignty|egemenlik|Sovereignty means little without the means to defend a harbour.|Bir limanı savunacak araç yoksa egemenlik pek az şey ifade eder.
+clout|nüfuz|Small states gain clout by voting together.|Küçük devletler birlikte oy vererek nüfuz kazanır.
+stigmatise|damgalamak|Careless headlines stigmatise the very people they pity.|Özensiz manşetler acıdıkları insanları damgalar.
+egalitarian|eşitlikçi|An egalitarian ideal survived in a rigid hierarchy.|Katı bir hiyerarşi içinde eşitlikçi bir ideal yaşamayı sürdürdü.
+@C2 Düşünce ve felsefe
+epistemology|bilgi kuramı|Epistemology asks not what we know but how we know it.|Bilgi kuramı neyi bildiğimizi değil, nasıl bildiğimizi sorar.
+fallacy|safsata, mantık hatası|To infer cause from sequence is an ancient fallacy.|Sıralamadan neden çıkarmak çok eski bir mantık hatasıdır.
+tautology|totoloji, boş yineleme|His definition was a tautology dressed as insight.|Tanımı, derin görüş kılığına girmiş bir totolojiydi.
+dichotomy|ikilik|The dichotomy between art and craft is a recent invention.|Sanat ile zanaat arasındaki ikilik yakın zamanın icadıdır.
+teleological|erekbilimsel|A teleological reading makes history look inevitable.|Erekbilimsel bir okuma tarihi kaçınılmaz gösterir.
+postulate|varsaymak, öne sürmek|The model postulates agents who never tire.|Model hiç yorulmayan bireyler varsayar.
+corollary|doğal sonuç|The corollary is that silence, too, is a choice.|Bunun doğal sonucu, susmanın da bir seçim olduğudur.
+intrinsic|içkin, özünde olan|The manuscript has intrinsic worth beyond its price.|Yazmanın, fiyatının ötesinde özünden gelen bir değeri var.
+untenable|savunulamaz|New dating evidence has made the theory untenable.|Yeni tarihleme kanıtları kuramı savunulamaz kıldı.
+abstruse|anlaşılması güç|He could make abstruse ideas sound like common sense.|Anlaşılması güç fikirleri sağduyu gibi gösterebilirdi.
+@C2 Zaman ve bellek
+evanescent|gelip geçici|Frost drew an evanescent map across the glass.|Kırağı cama gelip geçici bir harita çizdi.
+perennial|sürekli, yinelenen|Drainage is the perennial complaint of lowland farmers.|Drenaj, ova çiftçilerinin hiç bitmeyen şikâyetidir.
+bygone|geçmişte kalmış|The timetable belongs to a bygone age of steam.|Tarife, geçmişte kalmış bir buhar çağına ait.
+inexorable|önüne geçilemez|The dunes made their inexorable way towards the well.|Kumullar kuyuya doğru önüne geçilemez biçimde ilerledi.
+protracted|uzayıp giden|A protracted dispute enriched only the lawyers.|Uzayıp giden anlaşmazlık yalnızca avukatları zengin etti.
+vestige|kalıntı, iz|Not a vestige of the old quay remains above water.|Eski rıhtımdan suyun üstünde tek bir iz kalmadı.
+harbinger|haberci, ön belirti|The first empty shop was a harbinger of worse to come.|İlk boş dükkân daha kötüsünün habercisiydi.
+reminiscent|andıran|The melody is reminiscent of a shepherd's call.|Ezgi bir çobanın seslenişini andırıyor.
+intermittent|aralıklı|Intermittent rain spoiled the harvest more than a storm would have.|Aralıklı yağmur hasadı bir fırtınanın yapacağından çok bozdu.
+posterity|gelecek kuşaklar|He wrote less for his peers than for posterity.|Çağdaşlarından çok gelecek kuşaklar için yazdı.
+@C2 Dil ve anlatım
+hyperbole|abartma sanatı|Strip away the hyperbole and a modest proposal remains.|Abartıyı ayıkla, geriye mütevazı bir öneri kalır.
+euphemism|örtmece|'Restructuring' is a euphemism for dismissal.|"Yeniden yapılanma" işten çıkarmanın örtmecesidir.
+circumlocution|dolambaçlı anlatım|Official circumlocution buried the apology in paragraph nine.|Resmî dolambaçlı dil, özrü dokuzuncu paragrafa gömdü.
+colloquial|konuşma diline özgü|The colloquial phrase jars in a legal text.|Konuşma diline özgü bu söz hukuk metninde sırıtıyor.
+cadence|ses akışı, ritim|The cadence of the sentence matters as much as its sense.|Cümlenin ritmi anlamı kadar önemlidir.
+inflection|ses tonu değişimi, çekim|A slight inflection turned praise into irony.|Hafif bir ton değişimi övgüyü ironiye çevirdi.
+verbose|sözü uzatan|A verbose contract conceals what a brief one admits.|Lafı uzatan sözleşme, kısasının itiraf ettiğini gizler.
+pithy|özlü|She closed with a pithy proverb and sat down.|Özlü bir atasözüyle bitirip oturdu.
+connotation|yan anlam|The word carries connotations no dictionary records.|Sözcük, hiçbir sözlüğün kaydetmediği yan anlamlar taşıyor.
+bombastic|tumturaklı|Beneath the bombastic prose lies a simple fear.|Tumturaklı düzyazının altında yalın bir korku yatıyor.
+@C2 Üst düzey fiiller
+exonerate|aklamak|The inquiry exonerated the crew but not the owners.|Soruşturma mürettebatı akladı, sahipleri aklamadı.
+galvanise|harekete geçirmek|The closure galvanised a town long used to losing.|Kapanış, kaybetmeye çoktan alışmış bir kasabayı harekete geçirdi.
+obviate|gereksiz kılmak|A clear diagram would obviate three pages of prose.|Açık bir şema üç sayfalık metni gereksiz kılardı.
+exemplify|örnek oluşturmak|The bridge exemplifies economy without meanness.|Köprü, cimriliğe kaçmayan tutumluluğun örneğidir.
+assuage|yatıştırmak, dindirmek|No statistic could assuage the parents' fears.|Hiçbir istatistik velilerin korkusunu dindiremedi.
+elucidate|açıklığa kavuşturmak|The notes elucidate passages that baffled earlier editors.|Notlar, önceki editörleri şaşırtan bölümleri açıklığa kavuşturuyor.
+eschew|kaçınmak, uzak durmak|He eschewed ornament in both speech and dress.|Sözde de giyimde de süsten uzak durdu.
+relegate|geri plana itmek|Footnotes relegate the best stories to the margins.|Dipnotlar en güzel hikâyeleri kenara iter.
+supplant|yerini almak|Print did not supplant the reciter overnight.|Matbaa bir gecede ezbercinin yerini almadı.
+bolster|güçlendirmek|Fresh evidence bolstered an otherwise fragile case.|Yeni kanıtlar, aslında kırılgan olan davayı güçlendirdi.
+@C2 Usta deyimler
+a Pyrrhic victory|pahalıya mal olan zafer|They won the lawsuit, but it was a Pyrrhic victory.|Davayı kazandılar ama bu, pahalıya mal olan bir zaferdi.
+the lesser of two evils|kötünün iyisi|Delay seemed the lesser of two evils.|Gecikmek kötünün iyisi gibi görünüyordu.
+steal someone's thunder|birinin parlamasına engel olmak|The leak stole the minister's thunder.|Sızıntı bakanın parlayacağı anı elinden aldı.
+beg the question|kanıtlanacak şeyi varsaymak|To say the text is great because it is a classic begs the question.|Metin klasik olduğu için büyüktür demek, kanıtlanacak şeyi baştan varsaymaktır.
+split hairs|kılı kırk yarmak|Lawyers split hairs while the roof caved in.|Çatı çökerken avukatlar kılı kırk yarıyordu.
+hold no water|çürük olmak, tutarsız kalmak|The excuse holds no water once you check the dates.|Tarihlere bakınca bahane tutarsız kalıyor.
+pay lip service to|sözde desteklemek|The charter pays lip service to equality.|Tüzük eşitliği yalnızca sözde destekliyor.
+in the throes of|(zor bir şeyin) tam ortasında|The region was in the throes of a long drought.|Bölge uzun bir kuraklığın tam ortasındaydı.
+by dint of|sayesinde (çabayla)|He mastered the script by dint of nightly practice.|Yazıyı her gece çalışa çalışa öğrendi.
+a missed opportunity|elden kaçmış fırsat|Every unread letter in the box was a missed opportunity.|Kutudaki her okunmamış mektup elden kaçmış bir fırsattı.
