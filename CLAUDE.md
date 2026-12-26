@@ -407,3 +407,13 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 ## Çeviri yalnız Google (2026-12-26)
 - Kullanıcı isteği: çeviri doğrudan Google'dan. MyMemory, kelime kelime sözlük (`offline`) ve Gemini ile değiştirme (`gemTr`) KALDIRILDI, geri koyma. Gemini anahtarı yalnız harekeleme/fotoğraf/konuşma içindir.
 - Google aynı istek türünü sık gelince 302 ile geri çevirir. `goo()` (ak.html) ve `trGo` (sohbet, index.html) aynı adresin beş türünü sırayla dener; yanıtlar bellekte saklanır. Hiçbiri olmazsa `trYine` aralıklarla ve `online` olunca yeniden dener.
+
+## Genel denetim (2026-12-26)
+- **Supabase isteği `.then`/`await` olmadan HİÇ gönderilmez** (istemci tembeldir). Puanlar, ödevin "tamamlandı" bilgisi, düello sonucu/ret/iptal ve geri bildirim işaretleri bu yüzden sunucuya hiç gitmiyordu. Her değişiklikten sonra `python3 araclar/istek_denetle.py` (boş çıktı = temiz).
+- Puan (`set_points` sunucudaki değerin ÜSTÜNE yazar): yalnız `window.EA_ESIT` olduktan sonra, yani başka cihazdaki ilerleme alındıktan sonra gönderilir; yoksa yeni cihaz puanı sıfırlar.
+- Sohbet: "sınıfın yok" kararı ancak gruplar yüklendikten sonra verilir; `EA_GRPS` tanımsız = henüz bilinmiyor (`EA_BKL`). Yalnız kodla katılan öğrencide `profiles.teacher_id` boş olabilir.
+- Öğrenci menüsünde **Ödevlerim** (`#page-sosyal`, `#socBadge`) vardır; eski iç sekmeler yok. Öğretmen ödevi panelden verir.
+- Renk: `--card`, `--text`, `--accent` TANIMSIZDIR, kullanma (`--panel`, `--ink`, `--ea-a1/--ea-a2`). Koyu temada `--ea-a1/2` boştur, yedek ver: `var(--ea-a1,#c81414)`. `--c21` ve sabit `#fff` açık temalarda okunmaz olur. `:focus-visible` kuralına `border-radius` yazma.
+- CSS değişkenine konan `url()` tam adres olmalı (değişkenin kullanıldığı dosyaya göre çözülür). Kopyalama tek yerden: `EA_KOPYA(metin)`.
+- **Ücretsiz yapay zekâ (pollinations):** ağ başına günde 100 yanıt, 00:00 UTC'de yenilenir (402); 503 = yoğun. `chain()` istekleri SIRAYLA dener, aynı anda birden çok istek atma (hakkı boşa yakıyordu). Sınırı aşmaya çalışma. Tabu yeni kartı ancak seviyenin %70'i bitince ister; harekeleme `vAI()` 402'den sonra 30 dk sormaz.
+- Fihrist bağlantılarının dokunma alanı parmakla kullanımda `::after` ile büyütülür.

@@ -1874,27 +1874,27 @@ function vmap(){if(VM)return VM;VM={};const c={};const add=w=>{if(!HT.test(w))re
  for(const k in c){let b='',n=0;for(const w in c[k])if(c[k][w]>n){n=c[k][w];b=w}VM[k]=b}return VM}
 function vOff(t){const m=vmap();let tot=0,hit=0;const x=t.replace(/[؀-ۿ]+/g,w=>{if(!/[ء-ي]/.test(w))return w;tot++;const k=w.replace(HG,'');if(m[k]){hit++;return m[k]}return HT.test(w)?(hit++,w):w});return{t:x,full:tot>0&&hit==tot}}
 const vN=s=>s.replace(HG,'').replace(/[أإآٱ]/g,'ا').replace(/[ىي]/g,'ي').replace(/[^ء-ي]/g,'');
-async function vAI(txt){
+let vTh=0,vPl=0;const vHaf={};
+async function vAI(txt){if(vHaf[txt])return vHaf[txt];
  const P1='Add full Arabic tashkeel (harakat, including tanween and shadda) to this text. Do not change, add or remove any word or letter. Output only the vocalized Arabic text, nothing else: '+txt;
  const tmo=ms=>{const c=new AbortController();setTimeout(()=>c.abort(),ms);return c.signal};
  let key='';try{key=localStorage.getItem('enesler_gemini')||''}catch(e){}
+ /* sirayla: once harekeleme servisi, sonra (varsa) kendi Gemini anahtari, en son ucretsiz yapay zekadan TEK istek (aynı ağa günde 100 cevap; Bilge ile ortak) */
  const jobs=[];
- jobs.push(async()=>{const r=await fetch('https://tahadz.com/mishkal/ajaxGet?text='+encodeURIComponent(txt)+'&action=TashkeelText&order=0&options=%7B%7D',{signal:tmo(12000)});if(!r.ok)throw 0;const j=await r.json();return j.result});
- jobs.push(async()=>{const r=await fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},signal:tmo(15000),body:JSON.stringify({model:'mistral',messages:[{role:'user',content:P1}]})});if(!r.ok)throw 0;const j=await r.json();return j.choices[0].message.content});
- if(key)jobs.push(async()=>{const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key='+encodeURIComponent(key),{method:'POST',headers:{'Content-Type':'application/json'},signal:tmo(15000),body:JSON.stringify({contents:[{role:'user',parts:[{text:P1}]}]})});const j=await r.json();return j.candidates[0].content.parts.map(p=>p.text||'').join('')});
- jobs.push(async()=>{const r=await fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},signal:tmo(15000),body:JSON.stringify({model:'openai',messages:[{role:'user',content:P1}]})});if(!r.ok)throw 0;const j=await r.json();return j.choices[0].message.content});
- jobs.push(async()=>{const r=await fetch('https://text.pollinations.ai/'+encodeURIComponent(P1)+'?model=openai',{signal:tmo(15000)});if(!r.ok)throw 0;return await r.text()});
+ if(Date.now()>vTh)jobs.push(async()=>{try{const r=await fetch('https://tahadz.com/mishkal/ajaxGet?text='+encodeURIComponent(txt)+'&action=TashkeelText&order=0&options=%7B%7D',{signal:tmo(7000)});if(!r.ok)throw 0;return(await r.json()).result}catch(e){vTh=Date.now()+6e5;throw e}});
+ if(key)jobs.push(async()=>{const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},signal:tmo(15000),body:JSON.stringify({contents:[{role:'user',parts:[{text:P1}]}]})});const j=await r.json();return j.candidates[0].content.parts.map(p=>p.text||'').join('')});
+ if(Date.now()>vPl)jobs.push(async()=>{const r=await fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},signal:tmo(15000),body:JSON.stringify({model:'openai',messages:[{role:'user',content:P1}]})});if(!r.ok){vPl=Date.now()+(r.status==402?18e5:3e4);throw 0}return(await r.json()).choices[0].message.content});
  const val=r=>{const x=String(r||'').trim().replace(/^```\w*\s*|\s*```$/g,'').replace(/^["“«`]+|["”»`]+$/g,'').trim();
   if(!HT.test(x))throw 0;
   if(vN(x)==vN(txt))return x;
   const a=txt.split(/\s+/),b=x.split(/\s+/);
   if(a.length==b.length)return a.map((w,k)=>HT.test(b[k])&&vN(b[k])==vN(w)?b[k]:w).join(' ');
   throw 0};
- try{return await Promise.any(jobs.map(f=>f().then(val)))}catch(e){return null}}
+ for(const f of jobs){try{return vHaf[txt]=val(await f())}catch(e){}}return null}
 async function vcz(t){const o=vOff(t);if(o.full)return o;let full=true;
  const out=await Promise.all(t.split('\n').map(async ln=>{if(!/[ء-ي]/.test(ln))return ln;
   const ch=[];ln.split(/\s+/).filter(Boolean).forEach(w=>{if(ch.length&&(ch[ch.length-1]+' '+w).length<240)ch[ch.length-1]+=' '+w;else ch.push(w)});
-  return(await Promise.all(ch.map(async c=>{const q=vOff(c);if(q.full)return q.t;let r=await vAI(c);if(!r)r=await vAI(c);if(r)return r;full=false;return q.t}))).join(' ')}));
+  return(await Promise.all(ch.map(async c=>{const q=vOff(c);if(q.full)return q.t;const r=await vAI(c);if(r)return r;full=false;return q.t}))).join(' ')}));
  if(!full){const ws=[...new Set(out.join(' ').split(/\s+/).filter(w=>/[ء-ي]/.test(w)&&!HT.test(w)))];if(ws.length){const r=await vAI(ws.join(' '));if(r){const b=r.split(/\s+/);if(b.length==ws.length){const mp={};ws.forEach((w,k)=>{if(HT.test(b[k])&&vN(b[k])==vN(w))mp[w]=b[k]});const t2=out.join('\n').replace(/[؀-ۿ]+/g,w=>mp[w]||w);return{t:t2,full:!/[ء-ي]+/.test(t2.split(/\s+/).filter(w=>/[ء-ي]/.test(w)&&!HT.test(w)).join(''))}}}}}
  return{t:out.join('\n'),full}}
 const tvGet=el=>el.tagName=='TEXTAREA'?el.value:el.textContent,tvSet=(el,v)=>{if(el.tagName=='TEXTAREA')el.value=v;else el.textContent=v};
@@ -1906,7 +1906,7 @@ async function trVApply(force){const b=$('#hkt');if(!b)return;const on=S.trv!==0
  if(HT.test(cur)&&vN(cur)==vN(plain)&&el.dataset.vf==plain)return;
  const id=++vSeq;b.disabled=true;$('#tst').textContent='Harekeler ekleniyor…';
  const r=await vcz(plain);b.disabled=false;if(id!=vSeq)return;if(tvGet(el).replace(HG,'')!==plain)return;
- tvSet(el,r.t);el.dataset.vf=plain;$('#tst').textContent=r.full?'':'Bazı kelimelerin harekesi bulunamadı (tam harekeleme için internet gerekir).'}
+ tvSet(el,r.t);el.dataset.vf=plain;$('#tst').textContent=r.full?'':navigator.onLine===false?'Bazı kelimeler harekesiz kaldı; tam harekeleme için internet gerekir.':'Bazı kelimeler harekesiz kaldı.'}
 {const _r=trRun;trRun=async function(){await _r.apply(this,arguments);if(trT=='ar')trVApply()}}
 addEventListener('click',e=>{const x=e.target.closest('[data-tv]');if(!x)return;S.trv=S.trv===0?1:0;sv();trVApply(true)});
 
