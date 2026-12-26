@@ -130,8 +130,8 @@ body{background:var(--c0);color:var(--c2)}
 .credit{font-size:11px;color:var(--c58);background:var(--c64);border:1px solid var(--c85);border-radius:12px;padding:6px 12px;line-height:1.4;text-align:right}
 .credit small{display:block;font-size:9px;letter-spacing:.6px;color:var(--c86);text-transform:uppercase}
 .credit b{display:block;color:var(--c87);font-weight:600;white-space:nowrap}
-.akframe{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--c0);box-shadow:0 8px 24px var(--c57)}
-#akFrame{width:100%;height:calc(100vh - 235px);min-height:520px;border:0;display:block;background:var(--c0)}
+.akframe{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:transparent;box-shadow:0 8px 24px var(--c57)}
+#akFrame{width:100%;height:calc(100vh - 235px);min-height:520px;border:0;display:block;background:transparent}
 
 
 
@@ -342,7 +342,7 @@ html body .tb-m.bot{background:linear-gradient(135deg,color-mix(in srgb,var(--b2
 #fxSplash .fx-st .lg{-webkit-mask:radial-gradient(circle closest-side at 50% 50%,#000 80%,transparent 100%)!important;mask:radial-gradient(circle closest-side at 50% 50%,#000 80%,transparent 100%)!important}
 html body #fxSplash .fx-bg:before{filter:none!important;background:conic-gradient(from 180deg at 50% 0,transparent 150deg,#e8c97906 166deg,#e8c9790f 174deg,#e8c97914 180deg,#e8c9790f 186deg,#e8c97906 194deg,transparent 210deg)!important}
 </style>
-<style id="eaArFont">@font-face{font-family:'EA Naskh';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Noto Naskh Arabic';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Amiri';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Amiri Quran';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Scheherazade New';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Traditional Arabic';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Geeza Pro';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Arabic Typesetting';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}[lang=ar],:lang(ar),.ar,[dir=rtl] .ar{font-family:"EA Naskh","Noto Naskh Arabic",serif!important}</style><style id="eaIlk">#sidebar .ea-kesif,#sidebar .nav a[data-page="dashboard"],#sidebar .nav a[data-akgo="hm"],#sidebar .nav a[data-page="portfolio"],#sidebar .nav a[data-page="uygulama"],#sidebar .nav a[data-page="sosyal"]{display:none!important}</style>
+<style id="eaArFont">@font-face{font-family:'EA Naskh';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Noto Naskh Arabic';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Amiri';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Amiri Quran';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Scheherazade New';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Traditional Arabic';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Geeza Pro';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}@font-face{font-family:'Arabic Typesetting';src:url(fonts/naskh-ar.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC}[lang=ar],:lang(ar),.ar,[dir=rtl] .ar{font-family:"EA Naskh","Noto Naskh Arabic",serif!important}</style><style id="eaIlk">#sidebar .ea-kesif,#sidebar .nav a[data-page="dashboard"],#sidebar .nav a[data-page="portfolio"],#sidebar .nav a[data-page="uygulama"],#sidebar .nav a[data-page="sosyal"]{display:none!important}</style>
 </head>
 <body>
 <script>(function(){var d=Object.getOwnPropertyDescriptor(Element.prototype,'innerHTML'),ids={ptDash:1,ptChip:1,frCard:1};Object.defineProperty(Element.prototype,'innerHTML',{get:d.get,set:function(v){if(this.id&&ids[this.id]&&this.__lh===v&&this.firstChild)return;this.__lh=v;d.set.call(this,v)},configurable:true})})();</script>
@@ -521,7 +521,7 @@ html:has(#fxSplash),html:has(#fxSplash) body{overflow:hidden!important}
 #kvkkBox .k-note{font-size:11.5px;color:#7a4b00;background:#fff6e0;border-radius:6px;padding:6px 8px;margin-top:8px}
 </style>
 <style id="fixAvatar">.fr.fr-stu{margin:calc(var(--d)*0.1499) calc(var(--d)*0.2824) calc(var(--d)*0.2346) calc(var(--d)*0.4256)!important}.fr.fr-stu::after{width:170.80%!important;height:138.44%!important;left:-42.56%!important;top:-14.99%!important}.fr.fr-ates{margin:calc(var(--d)*0.3053) calc(var(--d)*0.3050) calc(var(--d)*0.3771) calc(var(--d)*0.2810)!important}.fr.fr-ates::after{width:158.60%!important;height:168.23%!important;left:-28.10%!important;top:-30.53%!important}</style>
-<style id="navMove">.nav a[data-page="sosyal"],.nav a[data-akgo="hm"]{display:none!important}
+<style id="navMove">.nav a[data-page="sosyal"]{display:none!important}
 .mvRow{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px}
 .mvRow .btn{display:inline-flex;align-items:center;gap:8px}
 .mvRow em{font-style:normal;background:var(--sv);color:#3a0b04;border-radius:99px;padding:1px 8px;font-size:11px;font-weight:700}
@@ -1030,11 +1030,6 @@ html[data-tema=beyaz] .fri.lk small,.tema-acik .fri.lk small{background:#e9efec;
 .ns-flash{animation:nsFlash 1.6s ease}
 @keyframes nsFlash{0%,100%{box-shadow:none}25%,60%{box-shadow:0 0 0 3px color-mix(in srgb,var(--sv) 67%,transparent)}}
 @media (prefers-reduced-motion:reduce){.ns-list,.ns-flash{animation:none}}
-</style>
-<style id="eaQuranModeCss">
-.ak-qhead{display:none}
-#page-akademi.ak-quran .ak-qhead{display:flex}
-#page-akademi.ak-quran>.page-head:not(.ak-qhead){display:none!important}
 </style>
 <style id="eaLbList">
 #lbBox .lb-v{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;margin-bottom:8px;border:1px solid var(--line,#ffffff1f);background:color-mix(in srgb,var(--panel,#111) 70%,transparent);min-width:0;cursor:pointer}
@@ -4667,7 +4662,6 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
  <div class="brand" aria-label="Enesler Dil Akademisi"><i class="lgc"><img class="logo" alt="Enesler Dil Akademisi" src="logo_cam.webp?v=79d9316c"></i><span><b>ENESLER DİL AKADEMİSİ</b><small>FEN VE TEKNOLOJİ PROJE AİHL</small></span></div>
  <div class="navlabel">GENEL</div><nav class="nav">
   <a href="#dashboard" data-page="dashboard" class="active"><span><svg class=ic><use href=#i-home></use></svg></span>Genel Bakış</a>
-  <a href="#akademi" data-page="akademi" data-akgo="hm"><span><svg class=ic><use href=#i-layers></use></svg></span>Akademi Ana Sayfa</a>
   <a href="#portfolio" data-page="portfolio"><span><svg class=ic><use href=#i-brief></use></svg></span>Kişisel Portfolyo</a>
   
   <a href="#uygulama" data-page="uygulama"><span><svg class=ic><use href=#i-download></use></svg></span>Mobil Uygulama (APK)<em>Yeni</em></a>
@@ -4879,17 +4873,17 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
 <script>
 (function(){
  
- let loaded=false,pending='hm',pa;
+ let loaded=false,pending='lib',pa;
  const fr=()=>document.getElementById('akFrame');
- const names={tr:'Çeviri',hm:'Ana Sayfa',lib:'Okuma Kütüphanesi',wb:'Kelime Bankası',qz:'Kelime Testi',dl:'Dinleme Alıştırması',kr:'Kur\'an Okuma',pg:'İlerleme',pf:'Portfolyo',ks:'Sure okuma'};
+ const names={tr:'Çeviri',lib:'Okuma Kütüphanesi',wb:'Kelime Bankası',qz:'Kelime Testi',dl:'Dinleme Alıştırması',};
  function send(v,a){try{fr().contentWindow.postMessage({akgo:v,a:a,akth:window.__akth,tema:document.documentElement.dataset.tema},location.origin)}catch(e){}}
  function load(){
   if(loaded)return;loaded=true;
-  const f=fr();f.onload=()=>send(pending,pa);
-  fetch('ak.html?v=9f72d4c2').then(r=>r.text()).then(t=>{f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME}))});
+  const f=fr();let iv,ia;f.onload=()=>{f.style.opacity='';pending===iv&&pa===ia?send():send(pending,pa)};
+  fetch('ak.html?v=7c79f3f2').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
  }
  window.akGo=function(v,a){
-  pending=v||'hm';pa=a;
+  pending=v||'lib';pa=a;
   showPage('akademi');
   document.getElementById('crumb').textContent='Enesler Dil Akademisi / '+(names[pending]||'');
   document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page==='akademi'&&a.dataset.akgo===pending));
@@ -6088,7 +6082,7 @@ function upd(){var t=tot(dkey()),g=D.goal*60;
  var tk=$('mzTasks');if(tk&&!tk.__lock){var h=tasksHTML(tasks());if(tk.__h!==h){tk.innerHTML=h;tk.__h=h}}
  var sub=$('mzSub');if(sub)sub.textContent=msg();var gt=$('mzGreet');if(gt)gt.textContent=greet()+', '+nm()+'.'}
 /* ---- olaylar ---- */
-function go(id){if(id=='akademi'&&window.akGo){try{showPage('akademi');akGo('hm');return}catch(e){}}showPage(id)}
+function go(id){if(id=='akademi'&&window.akGo){try{showPage('akademi');akGo('lib');return}catch(e){}}showPage(id)}
 document.addEventListener('click',function(e){
  var go_=e.target.closest('[data-go]');if(go_&&go_.closest('#mzRoot')){go(go_.dataset.go);return}
  var f=e.target.closest('[data-focus]');if(f){showPage('masa');mzTab('odak');T.mode='f';T.dur=T.fdur=25;T.left=1500;T.run=false;render();startT();return}
@@ -8169,31 +8163,6 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 setInterval(mark,2000);setTimeout(mark,800);
 })();
 </script>
-
-<script id="eaQuranMode">
-(function(){
-var Q={kr:1,ks:1},on=false;
-function pg(){return document.getElementById('page-akademi')}
-function head(){var p=pg();if(!p||document.getElementById('akQHead'))return;var h=document.createElement('div');h.className='page-head ak-qhead';h.id='akQHead';
- h.innerHTML='<div><div class="eyebrow">KUR\'AN AKADEMİSİ</div><h1>Kur\'an Okuma Alanı</h1><p class="sub">Sureyi seç; ayetleri oku, dinle ve kelimelere dokunarak anlamlarına bak.</p></div>';
- var ph=p.querySelector(':scope>.page-head');ph?ph.before(h):p.prepend(h)}
-function label(){var b=pg()&&pg().querySelector('.bkBtn');if(!b)return;var i=b.querySelector('i');var t=on?'Kur\'an Okuma Alanına dön':'Genel Bakışa dön';var lt=b.lastChild;if(lt&&lt.nodeType==3&&lt.nodeValue===t)return;[].slice.call(b.childNodes).forEach(function(n){if(n.nodeType==3)n.remove()});b.appendChild(document.createTextNode(t))}
-function set(v){on=!!Q[v];head();var p=pg();if(p)p.classList.toggle('ak-quran',on);label();
- try{var c=document.getElementById('crumb');if(on&&c)c.textContent='Kur\'an Okuma Alanı / '+(window.ROLE=='teacher'?'Öğretmen paneli':'Öğrenci paneli')}catch(e){}
- document.querySelectorAll('.nav a').forEach(function(a){if(on&&a.dataset.page==='mushaf')a.classList.add('active')})}
-function hook(){if(typeof window.akGo!=='function'||window.akGo.__q)return;var o=window.akGo;window.akGo=function(v,a){var r=o.apply(this,arguments);set(v||'hm');return r};window.akGo.__q=1}
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#page-akademi .bkBtn');if(!b||!on)return;e.preventDefault();e.stopImmediatePropagation();window.showPage('mushaf');try{window.scrollTo({top:0,behavior:'smooth'})}catch(x){}},true);
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-akgo],.nav a[data-page=akademi]');if(a&&!Q[a.dataset.akgo]){set('hm')}},true);
-var sp=null;function hookShow(){if(sp||typeof window.showPage!='function')return;sp=window.showPage;window.showPage=function(id){var r=sp.apply(this,arguments);if(id!=='akademi'&&on){on=false;var p=pg();p&&p.classList.remove('ak-quran');label()}return r}}
-var n=0,t=setInterval(function(){hook();hookShow();label();if(++n>40)clearInterval(t)},500);hook();hookShow();
-})();
-</script>
-
-
-<script id="eaNavOrder">
-(function(){function fix(){var d=document.querySelector('.nav a[data-page="dashboard"]'),a=document.querySelector('.nav a[data-page="akademi"][data-akgo="hm"]');if(!d||!a)return;var nx=d.nextElementSibling;if(nx&&nx.classList.contains('ns-list'))nx=nx.nextElementSibling;if(nx!==a)(d.nextElementSibling&&d.nextElementSibling.classList.contains('ns-list')?d.nextElementSibling:d).after(a)}
-fix();document.addEventListener('DOMContentLoaded',fix);var n=0,t=setInterval(function(){fix();if(++n>20)clearInterval(t)},700)})();
-</script>
 <script id="eaFresh">window.EA_VER="q3";window.EA_FRESH=function(force){var S=window.EA_SB;if(!S||!S.auth)return Promise.resolve(null);return Promise.resolve(S.auth.getSession()).then(function(r){var ss=r&&r.data&&r.data.session;if(!ss)return null;if(!force&&ss.expires_at&&ss.expires_at*1000-Date.now()>120000)return ss.access_token;return Promise.resolve(S.auth.refreshSession()).then(function(x){var n=x&&x.data&&x.data.session;return n?n.access_token:null},function(){return null})}).catch(function(){return null})};(function(){function k(){if(document.visibilityState=='visible')window.EA_FRESH()}document.addEventListener('visibilitychange',k);window.addEventListener('focus',k);window.addEventListener('online',k);setInterval(k,600000)})();</script>
 <script id="eaSuper">
 (function(){
@@ -9126,7 +9095,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261226100004';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261226101905';(function(){
 var busy=false,lastChk=0,pend='',DOK=0;['pointerdown','keydown','wheel'].forEach(function(k){addEventListener(k,function(e){if(e.target&&e.target.closest&&e.target.closest('#fxSplash'))return;DOK=1},{capture:true,passive:true})});
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
