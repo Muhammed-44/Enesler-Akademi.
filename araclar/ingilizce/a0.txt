@@ -123,53 +123,6 @@ q: ___ go to the park. It's sunny.|Let's|Don't|Lets to|Birlikte yapma önerisi: 
 q: ___ quiet, please. The baby is sleeping.|Be|Is|Are|Be fiilinin yalın hâli: Be.
 q: Don't ___ your umbrella. It's raining.|forget|forgets|to forget|Don't + yalın fiil.
 q: Hangisi kibar bir ricadır?|Help me, please.|Help me now!|You help.|Please ricayı kibarlaştırır.
-@r My Family | Kısa tanıtım
-p: Hello! My name is Zeynep. I am twelve years old. I am from Konya.
-p: This is my family. My father is Ahmet. He is a driver. My mother is Fatma. She is a teacher.
-p: I have one brother. His name is Ömer. He is six years old. We have a cat. The cat is white and small.
-p: Our house is not big, but it is warm and happy.
-w: driver=şoför; teacher=öğretmen; brother=erkek kardeş; warm=sıcak; happy=mutlu; but=ama
-q: How old is Zeynep?|twelve|six|ten|“I am twelve years old.”
-q: What is her father's job?|a driver|a teacher|a doctor|“He is a driver.”
-q: Who is Ömer?|her brother|her father|her friend|“I have one brother. His name is Ömer.”
-q: What colour is the cat?|white|black|red|“The cat is white and small.”
-q: Is the house big?|No, it isn't.|Yes, it is.|Yes, they are.|“Our house is not big.”
-@r My School Bag | Eşya tanıtımı
-p: This is my school bag. It is blue. It is on the chair.
-p: There are three books in the bag. The English book is green. The other books are red.
-p: There is a small box, too. My pens are in the box. I have five pens and one pencil.
-p: Is there an apple in the bag? Yes! It is for my friend Hasan.
-w: chair=sandalye; other=diğer; pencil=kurşun kalem; too=de, da; for=için; friend=arkadaş
-q: Where is the bag?|on the chair|under the table|in the box|“It is on the chair.”
-q: How many books are there?|three|five|one|“There are three books in the bag.”
-q: What colour is the English book?|green|blue|red|“The English book is green.”
-q: Where are the pens?|in the box|on the chair|in the book|“My pens are in the box.”
-q: Who is the apple for?|Hasan|the teacher|Zeynep|“It is for my friend Hasan.”
-@l At the Door | İlk tanışma
-Ali: Hello! I am Ali. What is your name?
-Sara: Hi, Ali. My name is Sara.
-Ali: Are you a new student?
-Sara: Yes, I am. I am in class nine.
-Ali: Me too! Where are you from?
-Sara: I am from Bursa. And you?
-Ali: I am from Ankara. Welcome to our school, Sara!
-Sara: Thank you, Ali.
-q: Is Sara a new student?|Yes, she is.|No, she isn't.|No, he isn't.
-q: Where is Sara from?|Bursa|Ankara|Konya
-q: Which class is Ali in?|class nine|class ten|class eight
-q: What does Ali say at the end?|Welcome to our school|Good night|Happy birthday
-@l In the Classroom | Sınıfta
-Teacher: Good morning, class!
-Yusuf: Good morning, teacher!
-Teacher: Open your books, please. Yusuf, where is your book?
-Yusuf: Sorry, teacher. It is at home.
-Teacher: That is OK. Sit with Emre, please.
-Emre: Here you are, Yusuf. This is my book.
-Yusuf: Thank you, Emre. You are a good friend.
-q: What time of day is it?|morning|evening|night
-q: Where is Yusuf's book?|at home|in his bag|on the table
-q: Who helps Yusuf?|Emre|his mother|the driver
-q: What does Yusuf say to Emre?|You are a good friend.|You are my teacher.|It is my book.
 @s Tanışma ve selamlaşma | Kendini tanıt
 f: Hello! My name is Yusuf. | Merhaba! Benim adım Yusuf.
 f: Nice to meet you. | Tanıştığımıza memnun oldum.

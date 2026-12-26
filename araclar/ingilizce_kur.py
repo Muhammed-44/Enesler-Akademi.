@@ -1,5 +1,5 @@
 # Ingilizce Dil Akademisi: araclar/ingilizce/*.txt + VERSE kelime ve soru bankasi -> ingilizce/<seviye>.json, index.json; index.html surum damgasi
-# Kutuphane: araclar/ingilizce/oku.json (oykuler, masallar, diyaloglar) + txt'lerdeki @r ve @l -> ingilizce/oku.json, ingilizce/oku/<id>.json. Ses ve sureler: araclar/ingilizce_ses.py
+# Kutuphane: araclar/ingilizce/kitap.json (350 unite) -> ingilizce/oku/<id>.json, kapak <id>-1.webp. Ses ve sureler: araclar/ingilizce_ses.py. havuz-<seviye>.json: h cumle ciftleri, w kelimeler, b bosluk
 # Grammar bolumu: araclar/ingilizce/grammar.txt (basliklar + konular, seviye dosyalarindaki @g konularina eklenir) ve basvuru.txt (duzensiz fiiller, phrasal verbs, listeler) -> basvuru.json
 # Metin bicimi: @g dil bilgisi, @r okuma, @l dinleme, @s konusma, @w yazma. q: soru|DOGRU|yanlis|yanlis|aciklama (dogru hep ilk yazilir)
 import json, re, os, glob, hashlib
@@ -17,27 +17,11 @@ def soru(x, yer):
     assert len(p) in (4, 5) and len(set(p[1:4])) == 3 and all(p[1:4]), (yer, x)
     return [p[0], p[1:4]] + ([p[4]] if len(p) == 5 else [])
 def cumle(t):
-    t = re.sub(r'\b(Mr|Mrs|Ms|Dr|St)\. ', r'\1.§', t)
+    t = re.sub(r'\b(Mr|Mrs|Ms|Dr|St|Prof|No|vs)\. ', r'\1.§', t)
     return [x.replace('§', ' ').strip() for x in re.findall(r'.+?(?:[.!?…]+["”’\')]*(?=\s+["“‘\'(]?[A-ZÇĞİÖŞÜ0-9])|$)', t) if x.strip()]
 def metinler():
-    o = json.load(open('araclar/ingilizce/oku.json', encoding='utf-8'))
-    for i, z in enumerate(open('araclar/ingilizce/diyalog.txt', encoding='utf-8').read().split('\n@')):
-        L = z.lstrip('@').strip().split('\n'); l, ad, tr = L[0].split('|')
-        o.append({'id': 'd%d' % (232 + i), 'sv': l, 'tur': 'd', 'ad': ad, 'tr': tr, 'kr': {'y': 'Enesler Dil Akademisi', 'c': '', 't': ''}, 'p': [(lambda k, e, t: {'e': e.strip(), 't': t.strip(), 'r': 0, 'k': k})(*re.match(r'(.+?): (.+?) \| (.+)$', y).groups()) for y in L[1:]]})
-    for l in LV:
-        n, c = {'r': 0, 'l': 0}, None
-        for x in open('araclar/ingilizce/%s.txt' % l.lower(), encoding='utf-8'):
-            x = x.strip(); m = re.match(r'@(\w) (.+?) \| (.+)$', x)
-            if m:
-                c = None
-                if m[1] in 'rl': n[m[1]] += 1; c = {'id': m[1] + l.lower() + str(n[m[1]]), 'sv': l, 'tur': m[1], 'ad': m[2], 'tr': m[3], 'kr': {'y': 'Enesler Dil Akademisi', 'c': '', 't': ''}, 'p': [], 'q': []}; o.append(c)
-            elif c and x:
-                k, v = x.split(': ', 1)
-                if k == 'q': c['q'].append(soru(v, x))
-                elif c['tur'] == 'r' and k == 'p': c['p'].append({'e': v, 't': '', 'r': 0})
-                elif c['tur'] == 'r': c['w'] = [y.strip().split('=') for y in v.split(';')]
-                else: c['p'].append({'e': v, 't': '', 'r': 0, 'k': k})
-    return o
+    # kitap.json: 350 unite (d diyalog, h hikaye, m masal, b bilgi metni, l dinleme); p: e ingilizce, t turkce, k konusan, c kadin mi; q: dy dogru/yanlis, sec, bos, es, sira, yaz (dogru hep ilk)
+    return [dict(z, kr={'y': 'Enesler Dil Akademisi', 'c': '', 't': ''}) for z in json.load(open('araclar/ingilizce/kitap.json', encoding='utf-8'))]
 SIRA = 'cptkzneh'
 def gramer(R):
     # grammar.txt: konuyu bul ya da ac, satirlari ekle; donen: basliklar [[anahtar, en, tr, simge, [[seviye, sira]...]]...]
@@ -61,6 +45,12 @@ def gramer(R):
             if not y or y[-1][0] != k: y.append([k])
             if k == 't' and len(y[-1]) > 1: assert len(r) == len(y[-1][1]), (b['ad'], x)
             y[-1].append(r)
+    z = None
+    for x in open('araclar/ingilizce/sorular.txt', encoding='utf-8'):
+        x = x.strip()
+        if not x or x[0] == '#': continue
+        if x[0] == '@': z = [g for g in R[x[1:3]]['g'] if g['ad'] == x[4:]]; assert len(z) == 1, x; continue
+        z[0]['q'].append(soru(x[3:], x))
     for l in LV:
         for g in R[l]['g']:
             y = g.pop('_', None); assert y is not None, ('basligi yok', l, g['ad'])
@@ -79,7 +69,7 @@ def basvuru():
         if x[0] == '#': b = B[x[1:]] = []; continue
         if x[0] == '*': b.append([x[1:].split('|'), []]); continue
         r = x.split('|'); (b[-1][1] if b and isinstance(b[-1][0], list) else b).append(r)
-    N = {'fiil': 5, 'phrasal': 5, 'kalip': 5, 'kalip2': 5, 'sifat': 5, 'cogul': 3}
+    N = {'fiil': 5, 'phrasal': 5, 'kalip': 5, 'kalip2': 5, 'sifat': 5, 'cogul': 3, 'duzenli': 4, 'deyim': 4, 'hata': 2}
     for k, n in N.items(): assert all(len(r) == n for r in B[k]) and len({r[1] if k in ('fiil', 'phrasal', 'kalip') else r[0] for r in B[k]}) == len(B[k]), k
     for r in B['edat'] + B['kalip']: assert '___' in r[4 if r in B['edat'] else 3], r
     for ad, L in B['tablo']: assert len({len(r) for r in L}) == 1, ad
@@ -88,11 +78,11 @@ def uclu(f): return ', '.join([f[1], 'was, were' if f[1] == 'be' else f[2].split
 def dersler():
     R = {}
     for l in LV:
-        f = 'araclar/ingilizce/%s.txt' % l.lower(); J = {k: [] for k in 'grlsw'}; c = None
+        f = 'araclar/ingilizce/%s.txt' % l.lower(); J = {k: [] for k in 'gsw'}; c = None
         for x in open(f, encoding='utf-8'):
             x = x.rstrip('\n').strip()
             if not x: continue
-            m = re.match(r'@([grlsw]) (.+?) \| (.+)$', x)
+            m = re.match(r'@([gsw]) (.+?) \| (.+)$', x)
             if m:
                 c = {'ad': m[2], 'alt': m[3]}; J[m[1]].append(c); tur = m[1]; continue
             k, v = x.split(': ', 1)
@@ -104,18 +94,11 @@ def dersler():
                     if not b or b[-1][0] != k: b.append([k])
                     if len(b[-1]) > 1: assert len(r) == len(b[-1][1]), (l, x)
                     b[-1].append(r)
-            elif k == 'q' and tur in 'grl': c.setdefault('q', []).append(soru(v, l + c['ad']))
-            elif tur == 'r' and k == 'p': c.setdefault('p', []).append(v)
-            elif tur == 'r' and k == 'w': c['w'] = [y.strip().split('=') for y in v.split(';')]; assert all(len(z) == 2 for z in c['w'])
+            elif k == 'q' and tur == 'g': c.setdefault('q', []).append(soru(v, l + c['ad']))
             elif tur == 's' and k == 'f': c.setdefault('f', []).append([y.strip() for y in v.split('|')]); assert len(c['f'][-1]) == 2
             elif tur == 'w' and k in 'gm': c[k] = v
             elif tur == 'w' and k == 'c': c.setdefault('c', []).append(v)
-            elif tur == 'l': c.setdefault('p', []).append([k, v])
             else: raise SystemExit('SATIR? %s %s' % (l, x))
-        for z in J['r']:
-            for w, _ in z['w']:
-                t = ' '.join(z['p']).lower(); kok = re.sub(r' ?\(.*', '', w).lower().split(' ')[0]
-                if kok[:4] not in t and not re.search(r'\((\w+)\)', w) and kok not in ('be', 'get', 'miss'): print('metinde yok?', l, w)
         W, g = [], set()
         if l == 'C2': H = [y.split('|') for y in open('araclar/ingilizce/kelime_c2.txt', encoding='utf-8').read().split('\n') if y]
         else: H = [r[1:5] for r in json.load(open('oyun/ingilizce.json')) if r[0] == l] + [y.split('|') for y in bolum('araclar/verse_kelime_ingilizce.txt', l)]
@@ -169,25 +152,30 @@ def sozluk(R):
 if __name__ == '__main__':
     R = dersler(); IX = []; DZ = sozluk(R)
     for l in LV:
-        J = {k: v for k, v in R[l].items() if k not in 'rl'}
+        J = R[l]
         json.dump(J, open('ingilizce/%s.json' % l.lower(), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         IX.append({'k': l, 'n': [[k, [[z['ad'], z['alt']] for z in J[k]]] for k in 'gswv'], 't': len(J['t'])}); print(l, {k: len(v) for k, v in J.items()})
     Y = [[l, [soru(x, 'yer') for x in bolum('araclar/ingilizce/yerles.txt', l)]] for l in LV]; assert all(len(y[1]) == 3 for y in Y)
     os.makedirs('ingilizce/oku', exist_ok=True); L = []
-    H = {l: [] for l in LV}; FR = {}
+    H = {l: [] for l in LV}; FR = {}; KW = {l: [] for l in LV}; TS = {l: 0 for l in LV}
+    trc = lambda t: [y for y in re.split(r'(?<=[.!?…])["”’]? +(?=["“A-ZÇĞİÖŞÜ])', re.sub(r'\b(Dr|Prof|No|St|vb|Bay|Bn)\. ', r'\1.~', t))]
     for x in metinler() + parcalar(R):
         z = {}
         if os.path.exists('araclar/ingilizce/zaman/%s.json' % x['id']): z = json.load(open('araclar/ingilizce/zaman/%s.json' % x['id']))
-        P = [dict([('e', cumle(p['e']))] + [(k, p[k]) for k in ('t', 'r', 'r2', 'k') if p.get(k)]) for p in x['p']]; n = sum(len(p['e'].split()) for p in x['p'])
+        P = [dict([('e', cumle(p['e']))] + [(k, p[k]) for k in ('t', 'k', 'c') if p.get(k)]) for p in x['p']]; n = sum(len(p['e'].split()) for p in x['p'])
         if z and len(z['z']) != sum(len(p['e']) for p in P): print('SES ESKI', x['id']); z = {}
-        kp = 1 if x['tur'] == 'h' else 0
+        kp = int(os.path.exists('ingilizce/oku/%s-1.webp' % x['id']))
         L.append([x['id'], x['sv'], x['tur'], x['ad'], x['tr'], n, round(z.get('s', 0) / 100), kp])
         d = {'p': P}
         if x['tur'] in 'kg': L.pop()
         else: d['kr'] = x['kr']
         c, kw = 0, {}
         for p, q in zip(P, x['p']):
-            if len(p['e']) == 1 and q.get('t') and 1 < len(q['e'].split()) < 17: H[x['sv']].append([q['e'], q['t'], x['id'], c])
+            # cumle havuzu: Ingilizce ve Turkce cumle sayisi esitse teker teker, uzunluklari uyumsuz ciftler atlanir
+            T = [y.replace('~', ' ').strip() for y in trc(q.get('t', ''))]
+            if x['tur'] not in 'kg' and len(T) == len(p['e']):
+                for i, (a, b) in enumerate(zip(p['e'], T)):
+                    if 1 < len(a.split()) < 19 and .45 < len(b) / len(a) < 1.9 and a.count('"') % 2 == b.count('"') % 2 == 0 and a.count('“') == a.count('”') and b.count('“') == b.count('”') and (a[-1] == '?') == (b[-1] == '?'): H[x['sv']].append([a, b, x['id'], c + i])
             for w in re.findall(r"[a-z]+(?:'[a-z]+)?", q['e'].replace('’', "'").lower()):
                 k = next((y for y in kokler(w) if y in DZ), None)
                 if k: FR[w] = [DZ[k][0]] + ([k] if k != w else []); kw.setdefault(k, len(kw))
@@ -201,15 +189,19 @@ if __name__ == '__main__':
             i0 = LV.index(x['sv']); gl = {y[0].lower() for y in x.get('w', [])}
             K = sorted((k for k in kw if k not in gl and LV.index(DZ[k][1]) >= max(0, i0 - 1) and len(k) > 2 and k not in TEMEL and "'" not in k), key=lambda k: -LV.index(DZ[k][1]))[:max(0, 16 - len(gl))]
             if K: d['kw'] = [[k, DZ[k][0]] for k in sorted(K, key=lambda k: kw[k])]
-        for k in 'qw':
+        for k in ('q', 'w', 'scn', 'alt'):
             if x.get(k): d[k] = x[k]
+        for w in x.get('w', []): KW[x['sv']].append(w[:3])
+        TS[x['sv']] += sum(len(v) for k, v in x.get('q', {}).items() if k in ('dy', 'sec', 'bos', 'yaz')) + sum(1 for k in ('es', 'sira') if x.get('q', {}).get(k))
         if z: d['z'] = z['z']; d['s'] = z['s']; d['h'] = z['h']
         json.dump(d, open('ingilizce/oku/%s.json' % x['id'], 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    L.sort(key=lambda x: (LV.index(x[1]), 'dhrlm'.index(x[2]), x[5]))
+    L.sort(key=lambda x: (LV.index(x[1]), 'dhmbl'.index(x[2]), x[0]))
     PD = json.load(open('araclar/ingilizce/pdf.json', encoding='utf-8')) if os.path.exists('araclar/ingilizce/pdf.json') else {}
     yz = lambda f, o: json.dump(o, open('ingilizce/%s.json' % f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     yz('index', {'s': IX, 'y': Y, 'k': L, 'pdf': PD, 'g': R['_']}); yz('basvuru', basvuru()); yz('sozluk', FR)
-    for l in LV: g = set(); yz('havuz-' + l.lower(), [h for h in H[l] if not (h[0] in g or g.add(h[0]))]); print(l, 'havuz', len(g), end=' ')
+    for l in LV:
+        g = set(); hv = [h for h in H[l] if not (h[0] in g or g.add(h[0]))]; g = {w[0].lower() for z in R[l]['v'] for w in z['k']}
+        kv = [w for w in KW[l] if not (w[0].lower() in g or g.add(w[0].lower()))]; yz('havuz-' + l.lower(), {'h': hv, 'w': kv, 'm': TS[l], 'dv': sum(len(z['k']) for z in R[l]['v'])}); print(l, 'cumle', len(hv), 'kelime', len(g), 'metin sorusu', TS[l])
     print(len(FR), 'sozcuk;', len(L), 'metin,', sum(1 for x in L if not x[6]), 'sessiz')
     h = hashlib.md5()
     for f in sorted(glob.glob('ingilizce/*.json') + glob.glob('ingilizce/oku/*.json')) + ['js/ingilizce.js', 'js/ingilizce-gramer.js', 'js/ingilizce.css']: h.update(open(f, 'rb').read())

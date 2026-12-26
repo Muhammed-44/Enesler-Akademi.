@@ -104,51 +104,6 @@ q: He made mistakes. ___, his work changed the field.|Be that as it may|Albeit|M
 q: Difficult ___ it was, they finished the climb.|as|so|albeit|Sıfat + as + özne + fiil.
 q: Try ___ he might, he could not open the door.|as|so|how|Kalıp: try as he might.
 q: Albeit sözcüğünün üslubu nedir?|resmî, yazılı|argo|çocuk dili|Resmî yazıda geçer.
-@r The Translator's Dilemma | Deneme
-p: A translator, the old quip has it, is a traitor. The accusation is unjust, but it endures because it touches a nerve: something is always lost, and the translator is the only witness to the loss. The reader of the finished page sees no scar. Only the person who made the cut knows what lay on the other side of it.
-p: Consider a single line of verse in which sound, sense and allusion are so tightly braided that to pull one strand is to loosen the rest. Keep the sense, and the music falls silent. Keep the music, and the sense must be bent to fit. Attach a footnote, and you have explained the joke, which is to say, killed it. Whichever path is taken, the others close behind. That is not incompetence; it is arithmetic.
-p: And yet the vocabulary of loss tells only half the story. A poem carried into another language acquires neighbours it never had. Words that had grown pale with use in the original may arrive as strangers, vivid and slightly dangerous. There are languages whose prose was remade, whose very sense of a sentence was altered, by what their translators smuggled in. To speak only of what is left behind is to describe a journey by listing the furniture that would not fit in the cart.
-p: What, then, do we owe the original? Not obedience, for obedience produces the lifeless version that offends no one and moves no one. Not licence either, for the translator who improves at will has merely written a different book and signed another's name to it. Perhaps the word is attention: a willingness to stay with the sentence until its necessity becomes clear, and only then to ask what one's own language, pressed hard enough, might be persuaded to do.
-w: quip=nükteli söz; traitor=hain; endure=sürmek; allusion=gönderme, telmih; braid=örmek; strand=tel, iplik; incompetence=yetersizlik; smuggled in=gizlice soktu; obedience=itaat; licence=başına buyrukluk; at will=dilediğince
-q: Why does the accusation “traitor” survive?|It contains a partial truth about loss.|Translators are usually dishonest.|Readers notice every mistake.|“It touches a nerve: something is always lost.”
-q: “That is not incompetence; it is arithmetic” implies that the loss is ___.|unavoidable|accidental|exaggerated|Bir şeyi seçmek ötekini dışarıda bırakır.
-q: What does the furniture image criticise?|focusing only on what is lost|travelling with too much|translating old books|Yalnız geride kalanı saymak eksik bir bakıştır.
-q: What does the writer reject in the final paragraph?|both strict obedience and total freedom|only freedom|only obedience|“Not obedience … Not licence either.”
-q: What quality does the writer finally recommend?|patient attention|bold creativity|strict accuracy|“Perhaps the word is attention.”
-@r On Being Wrong | Düşünce yazısı
-p: Being wrong, as has often been observed, feels exactly like being right. There is no inner alarm, no change of temperature; the error sits among our convictions wearing the same clothes as the rest. It is only on discovering a mistake that we feel anything at all, and by then, strictly speaking, we are no longer making it.
-p: This simple asymmetry has large consequences. Were we able to sense our errors as we sense a stone in a shoe, the elaborate machinery of peer review, second opinions and courts of appeal would be superfluous. These institutions exist because sincerity is no guarantee of accuracy. They are, so to speak, prosthetic doubts, fitted by a society wise enough to distrust its own confidence.
-p: It is tempting to conclude that we should believe nothing firmly. The temptation ought to be resisted. A surgeon paralysed by the possibility of error serves her patient no better than one who never considers it. What distinguishes sound judgement is not the absence of conviction but its proportion: beliefs held as tightly as the evidence warrants, and no tighter.
-p: The hardest part, admittedly, is social rather than intellectual. To say “I was mistaken” is to spend a coin we suspect we shall not get back. Experience suggests otherwise. The colleague who corrects herself without fuss is seldom trusted less for it; if anything, her remaining claims gain in weight. We might teach this to children, had we first the courage to demonstrate it.
-w: conviction=kanaat; asymmetry=bakışımsızlık; elaborate=ayrıntılı; superfluous=gereksiz; sincerity=içtenlik; prosthetic=protez, takma; paralysed=felç olmuş; warrant=haklı çıkarmak; admittedly=doğrusu; without fuss=sorun etmeden
-q: What is the “asymmetry” in the text?|We feel errors only after discovering them.|Some people are wrong more often.|Right answers are easier to explain.|Yanılırken bunu hissetmeyiz, ancak fark edince hissederiz.
-q: “Prosthetic doubts” refers to ___.|institutions that check our judgement|medical devices|the fears of surgeons|Hakem denetimi, ikinci görüş ve üst mahkemeler.
-q: Why is the surgeon mentioned?|to show that extreme doubt is also harmful|to praise medicine|to prove doctors make errors|“Serves her patient no better.”
-q: What does sound judgement require?|belief in proportion to evidence|no strong beliefs|complete certainty|“Beliefs held as tightly as the evidence warrants.”
-q: What does the last sentence suggest?|Adults rarely set this example.|Children never admit mistakes.|Courage cannot be taught.|“Had we first the courage to demonstrate it.”
-@l A Conversation with a Conservator | Söyleşi
-Interviewer: You restore manuscripts that are centuries old. What does a good day look like?
-Conservator: Frankly, a good day is one on which nothing happens. The most serious damage I see was done by people determined to improve things.
-Interviewer: So restraint matters more than skill?
-Conservator: I'd say restraint is the skill. Every material I introduce must be reversible, because those who come after me will know more than I do.
-Interviewer: Doesn't that take a certain humility?
-Conservator: Or simply a long memory. In the nineteenth century, respected experts covered fading ink with chemicals that made it legible for a week and destroyed it for ever.
-Interviewer: And if a page is beyond saving?
-Conservator: Then we photograph it, describe it, and resist the urge to pretend. It is better that a gap be seen than that it be filled with a guess.
-q: Who caused the worst damage, according to the conservator?|people trying to improve things|careless readers|thieves
-q: Why must materials be reversible?|Future experts will know more.|They are cheaper.|Museums demand it.
-q: What happened in the nineteenth century?|Chemicals ruined the ink permanently.|Manuscripts were sold abroad.|Photography was banned.
-q: What does the conservator say about gaps?|They should remain visible.|They should be filled skilfully.|They should be hidden from visitors.
-@l Closing Remarks at a Conference | Kapanış konuşması
-Speaker: Colleagues, it falls to me to draw these three days to a close, and I shall try not to undo the good work by speaking at length.
-Speaker: We came here divided, broadly speaking, into two camps: those who feared that machines would replace teachers, and those who feared that they would not. If I have heard you correctly, neither camp is leaving quite as it arrived.
-Speaker: What has emerged is a more modest and, I would argue, a more useful question. Not whether these tools belong in the classroom, but which parts of our work we would be unwilling to hand over.
-Speaker: Several of you gave the same answer in different words: the moment when a pupil realises that somebody expects something of them.
-Speaker: I doubt that can be automated. I am quite certain that it can be neglected. Thank you, and safe journeys home.
-q: What does the speaker promise at the start?|to be brief|to announce a decision|to repeat every talk
-q: What happened to the two camps?|Both changed their views somewhat.|One of them won.|They refused to talk.
-q: What is the “more useful question”?|which tasks teachers should keep|whether machines are expensive|how to replace teachers
-q: What does the speaker fear most?|neglect of personal expectation|automation of exams|long journeys
 @s Ustaca ifade | Diplomatik dil
 f: I would hesitate to draw that conclusion. | O sonuca varmakta tereddüt ederim.
 f: With all due respect, that rather misses the point. | Saygısızlık etmek istemem ama bu, asıl noktayı kaçırıyor.

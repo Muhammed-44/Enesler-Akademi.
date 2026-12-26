@@ -8544,7 +8544,7 @@ document.addEventListener('click',function(e){var g=document.getElementById('v3G
 
 
 <script id="eaGuideJs">(function(){
-var N=19,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
+var N=20,VV='',BASE='kilavuz/',PDF=BASE+'Enesler_Akademi_Kullanim_Kilavuzu.pdf';try{fetch(BASE+'sayfalar.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.n>0){N=j.n;VV='?v='+j.v}},function(){})}catch(e){}
 function $(i){return document.getElementById(i)}
 function open(first){if($('eaGuide'))return;var o=document.createElement('div');o.id='eaGuide';o.setAttribute('role','dialog');o.setAttribute('aria-label','Kullanım kılavuzu');
 var imgs='';for(var i=1;i<=N;i++)imgs+='<img loading="lazy" decoding="async" alt="Kılavuz sayfa '+i+'" src="'+BASE+'s'+(i<10?'0':'')+i+'.webp'+VV+'">';
@@ -9126,7 +9126,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261225210924';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261226095743';(function(){
 var busy=false,lastChk=0,pend='',DOK=0;['pointerdown','keydown','wheel'].forEach(function(k){addEventListener(k,function(e){if(e.target&&e.target.closest&&e.target.closest('#fxSplash'))return;DOK=1},{capture:true,passive:true})});
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9839,7 +9839,7 @@ var n=0,iv=setInterval(function(){if(!window.EA_ME){if(++n>240)clearInterval(iv)
 })();</script>
 
 <script id="eaIngilizceKur">/* Ingilizce Dil Akademisi: TASLAK. Yalniz ogretmen ve yoneticiler gorur; herkese acmak icin HERKES=1 yap. js/ingilizce.js ve ingilizce/*.json gerektiginde iner */
-(function(){var HERKES=0,INV='6362541c',D=0,n=0,K='ingilizce';
+(function(){var HERKES=0,INV='5702d1f5',D=0,n=0,K='ingilizce';
 function kur(){var m=document.querySelector('#sidebar .nav a[data-page="mushaf"]'),tp=document.getElementById('page-tecvid');if(!m||!tp||document.getElementById('page-'+K))return;
 var nv=document.createElement('nav'),lb=document.createElement('div'),s=document.createElement('section'),a=document.createElement('a');
 lb.className='navlabel';lb.textContent='İNGİLİZCE DİL AKADEMİSİ';nv.className='nav';m.closest('nav').after(lb,nv);

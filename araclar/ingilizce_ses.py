@@ -9,17 +9,17 @@ from kokoro_onnx import Kokoro
 o = rt.SessionOptions(); o.intra_op_num_threads = 1; o.inter_op_num_threads = 1
 k = Kokoro.from_session(rt.InferenceSession(MD + '/kokoro-v1.0.onnx', o, providers=['CPUExecutionProvider']), MD + '/voices-v1.0.bin')
 HIZ = {'A0': .78, 'A1': .84, 'A2': .9, 'B1': .95, 'B2': 1, 'C1': 1, 'C2': 1}
-KADIN = set('Ayşe Zeynep Emine Sara Leyla Aygül Meryem Fatma Elif Saliha Aişe Hatice Sümeyye Yasemin Aylin Deniz Nil Interviewer Host Teacher Derya Student Conservator Dr Ms Maryam Zehra'.split())
-F, M, AN = ['bf_emma', 'bf_isabella', 'bf_alice'], ['bm_george', 'bm_lewis', 'bm_fable'], ['bf_emma', 'bm_george', 'bf_isabella', 'bm_fable', 'bf_alice', 'bm_lewis']
+F, M, AN = ['bf_emma', 'bf_isabella', 'bf_alice', 'bf_lily'], ['bm_george', 'bm_lewis', 'bm_fable', 'bm_daniel'], ['bf_emma', 'bm_george', 'bf_isabella', 'bm_fable', 'bf_alice', 'bm_lewis']
 def sade(t):
+    t = __import__('re').sub(r' ?[—–] ?(?=\D)', ', ', t).replace('…', '...').replace('–', ' to ')
     for a, b in (('ş', 'sh'), ('Ş', 'Sh'), ('ç', 'ch'), ('Ç', 'Ch'), ('ğ', ''), ('ı', 'i'), ('İ', 'I'), ('“', '"'), ('”', '"'), ('’', "'"), ('‘', "'")): t = t.replace(a, b)
     return unicodedata.normalize('NFD', t).encode('ascii', 'ignore').decode()
 os.makedirs('araclar/ingilizce/zaman', exist_ok=True); os.makedirs('ingilizce/oku', exist_ok=True)
-L = K.metinler() + K.parcalar(K.dersler())
+L = K.metinler() + K.parcalar(K.dersler()); L.sort(key=lambda x: (x['tur'] in 'kg', K.LV.index(x['sv']), x['id'][-1:]))
 if len(sys.argv) > 4: L = [x for x in L if x['tur'] in sys.argv[4]]
 for n, x in enumerate(L):
     if n % N != I: continue
-    kim, S = [], []
+    kim, S = [], []; kd = {p['k']: p['c'] for p in x['p'] if p.get('k')}
     for p in x['p']:
         a = p.get('k')
         if a and a not in kim: kim.append(a)
@@ -27,12 +27,12 @@ for n, x in enumerate(L):
         S[-1] = (S[-1][0], a, True)
     zf = 'araclar/ingilizce/zaman/%s.json' % x['id']; mp = 'ingilizce/oku/%s.mp3' % x['id']
     def sec(q):
-        ses, nf, nm = {}, q % 3, q % 3
+        ses, nf, nm = {}, q % 4, q % 4
         for a in kim:
-            if a.split(' ')[0] in KADIN: ses[a] = F[nf % 3]; nf += 1
-            else: ses[a] = M[nm % 3]; nm += 1
+            if kd[a]: ses[a] = F[nf % 4]; nf += 1
+            else: ses[a] = M[nm % 4]; nm += 1
         return ses, hashlib.md5(json.dumps([S, ses, HIZ[x['sv']]], ensure_ascii=False).encode()).hexdigest()[:10]
-    if os.path.exists(zf) and os.path.exists(mp) and json.load(open(zf))['h'] in [sec(q)[1] for q in range(3)]: continue
+    if os.path.exists(zf) and os.path.exists(mp) and json.load(open(zf))['h'] in [sec(q)[1] for q in range(4)]: continue
     n = sum(map(ord, x['id'])); ses, h = sec(n)
     A, z, t = [], [], 0
     for c, a, son in S:

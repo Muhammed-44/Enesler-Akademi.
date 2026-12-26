@@ -189,6 +189,73 @@ C|withdraw|withdrew|withdrawn|geri çekmek, çekilmek
 C|withhold|withheld|withheld|vermemek, saklamak
 C|withstand|withstood|withstood|dayanmak
 C|wring|wrung|wrung|(çamaşır) sıkmak
+C|abide|abode / abided|abode / abided|uymak, katlanmak
+C|befall|befell|befallen|başına gelmek
+C|beget|begot|begotten|meydana getirmek
+C|beset|beset|beset|kuşatmak, sarmak
+C|bet|bet|bet|bahse girmek
+C|browbeat|browbeat|browbeaten|gözdağı vermek
+C|bust|busted / bust|busted / bust|kırmak, bozmak
+C|cleave|cleft / clove|cleft / cloven|yarmak, ayırmak
+C|clothe|clad / clothed|clad / clothed|giydirmek
+C|crossbreed|crossbred|crossbred|melezlemek
+B|daydream|daydreamt / daydreamed|daydreamt / daydreamed|hayal kurmak
+C|disprove|disproved|disproven / disproved|çürütmek
+B|dive|dived / dove|dived|dalmak
+B|fit|fit / fitted|fit / fitted|uymak
+C|forbear|forbore|forborne|sakınmak, katlanmak
+C|foreknow|foreknew|foreknown|önceden bilmek
+C|foretell|foretold|foretold|önceden haber vermek
+C|forswear|forswore|forsworn|yeminle reddetmek
+C|handwrite|handwrote|handwritten|el yazısıyla yazmak
+C|heave|heaved / hove|heaved / hove|zorla kaldırmak
+C|hew|hewed|hewn / hewed|yontmak
+C|inlay|inlaid|inlaid|kakma yapmak
+B|input|input / inputted|input / inputted|veri girmek
+C|interweave|interwove|interwoven|birbirine örmek
+C|miscast|miscast|miscast|yanlış rol vermek
+C|misdeal|misdealt|misdealt|yanlış dağıtmak
+B|mishear|misheard|misheard|yanlış duymak
+B|misread|misread|misread|yanlış okumak
+B|misspell|misspelt / misspelled|misspelt / misspelled|yanlış yazmak
+C|misspend|misspent|misspent|boşa harcamak
+C|offset|offset|offset|dengelemek
+C|outbid|outbid|outbid|daha yüksek teklif vermek
+B|outdo|outdid|outdone|geride bırakmak
+C|output|output|output|çıktı üretmek
+C|outrun|outran|outrun|daha hızlı koşmak
+C|outsell|outsold|outsold|daha çok satmak
+C|outshine|outshone|outshone|gölgede bırakmak
+C|overdraw|overdrew|overdrawn|hesaptan fazla çekmek
+B|overeat|overate|overeaten|aşırı yemek
+C|overlay|overlaid|overlaid|kaplamak
+C|overrun|overran|overrun|aşmak, istila etmek
+B|plead|pleaded / pled|pleaded / pled|yalvarmak, savunmak
+B|prepay|prepaid|prepaid|peşin ödemek
+B|proofread|proofread|proofread|düzelti okumak
+C|rebind|rebound|rebound|yeniden ciltlemek
+C|recast|recast|recast|yeniden şekillendirmek
+B|remake|remade|remade|yeniden üretmek
+B|repay|repaid|repaid|geri ödemek
+C|rerun|reran|rerun|yeniden çalıştırmak, yeniden yayımlamak
+C|resell|resold|resold|tekrar satmak
+B|reset|reset|reset|sıfırlamak
+B|resit|resat|resat|sınava tekrar girmek
+B|retake|retook|retaken|yeniden almak
+B|retell|retold|retold|yeniden anlatmak
+B|rethink|rethought|rethought|yeniden düşünmek
+B|rewind|rewound|rewound|geri sarmak
+C|rid|rid|rid|kurtarmak, arındırmak
+C|slink|slunk|slunk|sinsice sıvışmak
+C|smite|smote|smitten|vurmak, çarpmak
+B|sneak|sneaked / snuck|sneaked / snuck|sessizce sızmak
+B|sweat|sweat / sweated|sweat / sweated|terlemek
+C|thrive|thrived|thrived|gelişip serpilmek
+C|unbend|unbent|unbent|doğrultmak
+B|unwind|unwound|unwound|gevşemek, çözmek
+C|wed|wed / wedded|wed / wedded|evlenmek
+B|wet|wet / wetted|wet / wetted|ıslatmak
+
 #phrasal
 A|get up|yataktan kalkmak|I get up at seven.|Yedide kalkarım.
 A|wake up|uyanmak|She woke up early.|Erken uyandı.
@@ -275,6 +342,59 @@ C|stand for|simgelemek; hoş görmek|What does this symbol stand for?|Bu simge n
 C|take on|üstlenmek; işe almak|She has taken on too much work.|Fazla iş üstlendi.
 C|tone down|yumuşatmak|He toned down his criticism.|Eleştirisini yumuşattı.
 C|weigh up|tartmak, değerlendirmek|Weigh up the pros and cons.|Artıları ve eksileri tart.
+B|add up|mantıklı gelmek; toplamak|His story doesn't add up.|Anlattıkları mantıklı gelmiyor.
+B|back up|yedeklemek; desteklemek|Back up your files weekly.|Dosyalarını her hafta yedekle.
+B|blow up|patlamak; şişirmek|We blew up fifty balloons.|Elli balon şişirdik.
+B|break in|zorla girmek|Thieves broke in at night.|Gece hırsızlar zorla girdi.
+B|break out|birden başlamak (yangın, fırtına)|A fire broke out in the forest.|Ormanda yangın çıktı.
+C|burn out|tükenmek|He burned out after months of extra work.|Aylarca fazla çalışınca tükendi.
+A|call back|geri aramak|I'll call you back at six.|Seni altıda geri arayacağım.
+A|calm down|sakinleşmek|Calm down and breathe slowly.|Sakin ol ve yavaş yavaş nefes al.
+B|carry out|yürütmek, uygulamak|Scientists carried out new tests.|Bilim insanları yeni deneyler yaptı.
+B|catch up with|yetişmek|I need to catch up with my classmates.|Sınıf arkadaşlarıma yetişmem gerekiyor.
+B|check out|çıkış yapmak; göz atmak|We checked out of the hotel at ten.|Otelden onda ayrıldık.
+A|cheer up|neşelenmek|Cheer up! Tomorrow will be better.|Neşelen! Yarın daha iyi olacak.
+A|clean up|temizlemek, toplamak|Let's clean up the kitchen.|Hadi mutfağı temizleyelim.
+B|come along|birlikte gelmek|Come along with us!|Bizimle gel!
+B|come down with|hastalığa yakalanmak|She came down with the flu.|Gribe yakalandı.
+A|come over|uğramak, ziyarete gelmek|Come over for tea this evening.|Bu akşam çaya gel.
+B|count on|güvenmek|You can always count on me.|Bana her zaman güvenebilirsin.
+B|cut off|kesmek|The storm cut off the electricity.|Fırtına elektriği kesti.
+C|do without|onsuz idare etmek|We can't do without clean water.|Temiz su olmadan yapamayız.
+B|drop by|uğramak|Drop by any time you like.|İstediğin zaman uğra.
+B|drop off|bırakmak (araçla)|I'll drop you off at school.|Seni okula bırakırım.
+B|drop out of|yarıda bırakmak, ayrılmak|He dropped out of the race.|Yarıştan çekildi.
+B|end up|sonunda … olmak|We ended up taking a taxi.|Sonunda taksiye bindik.
+B|fall apart|dağılmak, parçalanmak|The old chair fell apart.|Eski sandalye dağıldı.
+B|figure out|çözmek, anlamak|I figured out the riddle.|Bilmeceyi çözdüm.
+B|get away|uzaklaşmak, kaçmak|The cat got away from the dog.|Kedi köpekten kaçtı.
+B|give away|bedava vermek; açık etmek|Don't give away the ending!|Sonunu söyleme!
+B|go ahead|buyurmak, devam etmek|Go ahead and ask your question.|Buyur, sorunu sor.
+B|go over|gözden geçirmek|Let's go over the answers together.|Yanıtları birlikte gözden geçirelim.
+B|go through|zorluk yaşamak|She went through a difficult year.|Zor bir yıl geçirdi.
+B|hand out|dağıtmak|The teacher handed out the worksheets.|Öğretmen çalışma kâğıtlarını dağıttı.
+A|hold on|beklemek|Hold on a minute, please.|Bir dakika bekleyin lütfen.
+B|hang out|vakit geçirmek|We often hang out at the library.|Sık sık kütüphanede vakit geçiririz.
+B|hang up|telefonu kapatmak|Don't hang up yet!|Telefonu henüz kapatma!
+B|keep on|sürdürmek|Keep on trying.|Denemeyi sürdür.
+B|let down|hayal kırıklığına uğratmak|I won't let you down.|Seni hayal kırıklığına uğratmam.
+B|look up to|saygı duymak, örnek almak|Children look up to their teachers.|Çocuklar öğretmenlerini örnek alır.
+C|make up for|telafi etmek|She worked late to make up for the lost day.|Kaybedilen günü telafi etmek için geç saate kadar çalıştı.
+B|pass away|vefat etmek|Her grandfather passed away last year.|Dedesi geçen yıl vefat etti.
+B|pass out|bayılmak|He nearly passed out in the heat.|Sıcakta az kalsın bayılıyordu.
+B|pay back|borcunu ödemek|I'll pay you back tomorrow.|Borcumu yarın öderim.
+B|pull over|arabayı kenara çekmek|The driver pulled over to help us.|Sürücü bize yardım etmek için kenara çekti.
+B|put out|söndürmek|They put out the fire in an hour.|Yangını bir saatte söndürdüler.
+B|run into|rastlamak|I ran into an old friend today.|Bugün eski bir arkadaşa rastladım.
+B|show off|gösteriş yapmak|Stop showing off!|Gösteriş yapmayı bırak!
+B|show up|ortaya çıkmak, gelmek|He showed up an hour late.|Bir saat geç geldi.
+B|shut down|kapatmak|Shut down the computer before you leave.|Çıkmadan bilgisayarı kapat.
+B|sort out|düzene koymak, çözmek|Let's sort out this problem.|Hadi bu sorunu çözelim.
+B|stand out|göze çarpmak|Her voice stands out in the group.|Sesi grupta hemen fark ediliyor.
+B|take over|devralmak|He took over his father's shop.|Babasının dükkânını devraldı.
+B|turn into|dönüşmek|The rain turned into snow.|Yağmur kara dönüştü.
+B|wrap up|bitirmek, toparlamak|Let's wrap up the meeting now.|Artık toplantıyı bitirelim.
+
 #kalip
 to|agree|kabul etmek|He agreed ___ us.|help
 to|arrange|ayarlamak|We arranged ___ at six.|meet
@@ -390,6 +510,74 @@ a|need|for|gereksinim|There is no need ___ a new car.|of
 a|reason|for|neden|What was the reason ___ the delay?|of,to
 a|respect|for|saygı|She has great respect ___ her teachers.|to,of,from
 a|solution|to|çözüm|We found a solution ___ the problem.|for,of
+v|accuse …|of|suçlamak|They accused him ___ lying.|for
+v|approve|of|onaylamak|Dad approved ___ my plan.
+v|adapt|to|uyum sağlamak|She adapted ___ her new school.
+v|contribute|to|katkıda bulunmak|Trees contribute ___ clean air.
+v|object|to|karşı çıkmak|They objected ___ the new rule.
+v|refer|to|sözünü etmek, başvurmak|He referred ___ an old map.
+v|respond|to|yanıt vermek|She responded ___ my letter.
+v|participate|in|katılmak|Everyone participated ___ the project.
+v|result|in|ile sonuçlanmak|The rain resulted ___ a flood.|from
+v|specialise|in|uzmanlaşmak|She specialises ___ children's illnesses.
+v|focus|on|odaklanmak|Focus ___ your work.
+v|spend …|on|harcamak|He spends his money ___ books.|for,in
+v|ask|for|istemek|She asked ___ help.
+v|care|for|bakmak, ilgilenmek|He cares ___ his old parents.|about
+v|prepare|for|hazırlanmak|We are preparing ___ the exam.
+v|search|for|aramak|They searched ___ the lost cat.
+v|argue|with|tartışmak|Don't argue ___ your brother.|about
+v|cope|with|başa çıkmak|She copes well ___ stress.
+v|deal|with|ilgilenmek|He dealt ___ the problem.
+v|share …|with|paylaşmak|I shared my lunch ___ Emre.
+v|provide …|with|sağlamak|They provided us ___ water.
+v|differ|from|farklı olmak|This plan differs ___ the first one.
+v|recover|from|iyileşmek|He recovered ___ his illness.
+v|protect …|from|korumak|A hat protects you ___ the sun.
+v|smile|at|gülümsemek|The baby smiled ___ me.
+v|stare|at|gözünü dikip bakmak|Don't stare ___ people.
+v|worry|about|kaygılanmak|Don't worry ___ the exam.
+s|fond|of|düşkün|She is fond ___ animals.
+s|guilty|of|suçlu|He was guilty ___ the crime.
+s|allergic|to|alerjisi olan|I am allergic ___ nuts.
+s|accustomed|to|alışkın|We are accustomed ___ the cold.
+s|identical|to|tıpatıp aynı|This key is identical ___ mine.|with
+s|kind|to|iyi davranan|Be kind ___ animals.
+s|polite|to|kibar|He is polite ___ everyone.|with
+s|opposed|to|karşı|They are opposed ___ the plan.
+s|disappointed|with|hayal kırıklığına uğramış|I was disappointed ___ the result.|in,by,at,about
+s|experienced|in|deneyimli|She is experienced ___ teaching.|at,with
+s|involved|in|içinde yer alan|He is involved ___ many projects.|with
+s|rich|in|bakımından zengin|Oranges are rich ___ vitamin C.|with
+s|based|on|dayalı|The film is based ___ a true story.
+s|dependent|on|bağımlı|The town is dependent ___ tourism.
+s|grateful|for|minnettar|We are grateful ___ your help.
+s|late|for|geç kalmış|Don't be late ___ school.
+s|suitable|for|uygun|This book is suitable ___ children.
+s|familiar|with|aşina|I am familiar ___ this town.
+s|satisfied|with|memnun|The teacher was satisfied ___ our work.
+s|crowded|with|kalabalık|The square was crowded ___ people.
+s|absent|from|yok, gelmemiş|She was absent ___ school yesterday.
+s|surprised|at|şaşırmış|We were surprised ___ the news.|by
+s|sorry|about|üzgün|I'm sorry ___ the noise.|for
+s|curious|about|meraklı|Children are curious ___ everything.
+a|access|to|erişim|We have access ___ the library.
+a|attitude|to|tutum|I like her attitude ___ work.|about
+a|key|to|anahtar|Hard work is the key ___ success.|of,for
+a|reaction|to|tepki|His reaction ___ the news was calm.
+a|belief|in|inanç|Her belief ___ honesty is strong.
+a|decline|in|azalma|There was a decline ___ sales.|of
+a|interest|in|ilgi|He has an interest ___ history.
+a|impact|on|etki|Plastic has a bad impact ___ the sea.
+a|influence|on|etki|Teachers have a great influence ___ students.
+a|excuse|for|bahane|There is no excuse ___ being late.
+a|connection|with|bağlantı|The town has a connection ___ the sea.|to
+a|relationship|with|ilişki|He has a good relationship ___ his neighbours.|to
+a|problem|with|sorun|There is a problem ___ the lift.|in
+a|doubt|about|kuşku|I have no doubt ___ it.|of
+a|fear|of|korku|She has a fear ___ heights.
+a|photograph|of|fotoğraf|This is a photograph ___ my family.|by,for,with,from
+
 #esdizim
 do|homework|ödev yapmak
 do|the dishes|bulaşık yıkamak
@@ -580,3 +768,249 @@ V1 + -s|he, she, it ile Present Simple|She goes.
 V2|Past Simple, olumlu|He went.
 V3|Perfect zamanlar ve edilgen|She has gone. It is made.
 V-ing|Continuous zamanlar, edattan sonra|We are going.
+#duzenli
+accept|accepted|ɪd|kabul etmek
+achieve|achieved|d|başarmak
+act|acted|ɪd|davranmak
+adapt|adapted|ɪd|uyum sağlamak
+add|added|ɪd|eklemek
+adjust|adjusted|ɪd|ayarlamak
+admire|admired|d|hayran olmak
+admit|admitted|ɪd|itiraf etmek
+adopt|adopted|ɪd|benimsemek
+advise|advised|d|tavsiye vermek
+afford|afforded|ɪd|gücü yetmek
+agree|agreed|d|katılmak
+allow|allowed|d|izin vermek
+analyze|analyzed|d|analiz etmek
+announce|announced|t|duyurmak
+answer|answered|d|cevaplamak
+apologize|apologized|d|özür dilemek
+appear|appeared|d|görünmek
+apply|applied|d|başvurmak
+appreciate|appreciated|ɪd|takdir etmek
+approach|approached|t|yaklaşmak
+approve|approved|d|onaylamak
+argue|argued|d|tartışmak
+arrange|arranged|d|düzenlemek
+arrive|arrived|d|varmak
+ask|asked|t|sormak
+assist|assisted|ɪd|yardım etmek
+assume|assumed|d|varsaymak
+attach|attached|t|eklemek
+attend|attended|ɪd|katılmak
+attract|attracted|ɪd|çekmek
+avoid|avoided|ɪd|kaçınmak
+balance|balanced|t|dengelemek
+believe|believed|d|inanmak
+belong|belonged|d|ait olmak
+borrow|borrowed|d|ödünç almak
+breathe|breathed|d|nefes almak
+calculate|calculated|ɪd|hesaplamak
+call|called|d|aramak
+cancel|canceled|d|iptal etmek
+carry|carried|d|taşımak
+cause|caused|d|neden olmak
+celebrate|celebrated|ɪd|kutlamak
+challenge|challenged|d|meydan okumak
+change|changed|d|değiştirmek
+check|checked|t|kontrol etmek
+claim|claimed|d|iddia etmek
+clarify|clarified|d|netleştirmek
+clean|cleaned|d|temizlemek
+climb|climbed|d|tırmanmak
+close|closed|d|kapatmak
+collect|collected|ɪd|toplamak
+combine|combined|d|birleştirmek
+compare|compared|d|karşılaştırmak
+compete|competed|ɪd|rekabet etmek
+complain|complained|d|şikâyet etmek
+complete|completed|ɪd|tamamlamak
+confirm|confirmed|d|onaylamak
+connect|connected|ɪd|bağlamak
+consider|considered|d|düşünmek
+contain|contained|d|içermek
+continue|continued|d|devam etmek
+contribute|contributed|ɪd|katkı sağlamak
+control|controlled|d|kontrol etmek
+convince|convinced|t|ikna etmek
+cook|cooked|t|pişirmek
+copy|copied|d|kopyalamak
+count|counted|ɪd|saymak
+cover|covered|d|örtmek
+create|created|ɪd|oluşturmak
+criticize|criticized|d|eleştirmek
+decide|decided|ɪd|karar vermek
+declare|declared|d|ilan etmek
+decline|declined|d|reddetmek
+defend|defended|ɪd|savunmak
+delay|delayed|d|ertelemek
+deliver|delivered|d|teslim etmek
+demand|demanded|ɪd|talep etmek
+depend|depended|ɪd|bağlı olmak
+describe|described|d|betimlemek
+design|designed|d|tasarlamak
+destroy|destroyed|d|yok etmek
+develop|developed|t|geliştirmek
+discover|discovered|d|keşfetmek
+discuss|discussed|t|tartışmak
+divide|divided|ɪd|bölmek
+earn|earned|d|kazanmak
+educate|educated|ɪd|eğitmek
+emphasize|emphasized|d|vurgulamak
+enable|enabled|d|olanak tanımak
+encourage|encouraged|d|cesaretlendirmek
+enjoy|enjoyed|d|keyif almak
+ensure|ensured|d|sağlamak
+establish|established|t|kurmak
+evaluate|evaluated|ɪd|değerlendirmek
+examine|examined|d|incelemek
+expand|expanded|ɪd|genişletmek
+expect|expected|ɪd|beklemek
+explain|explained|d|açıklamak
+explore|explored|d|keşfetmek
+express|expressed|t|ifade etmek
+fail|failed|d|başarısız olmak
+finish|finished|t|bitirmek
+fix|fixed|t|tamir etmek
+follow|followed|d|takip etmek
+force|forced|t|zorlamak
+gain|gained|d|elde etmek
+gather|gathered|d|toplamak
+guess|guessed|t|tahmin etmek
+handle|handled|d|ele almak
+happen|happened|d|olmak
+help|helped|t|yardım etmek
+hesitate|hesitated|ɪd|tereddüt etmek
+hope|hoped|t|ummak
+identify|identified|d|tanımlamak
+ignore|ignored|d|görmezden gelmek
+imagine|imagined|d|hayal etmek
+improve|improved|d|geliştirmek
+include|included|ɪd|içermek
+increase|increased|t|artırmak
+inform|informed|d|bilgilendirmek
+insist|insisted|ɪd|ısrar etmek
+inspect|inspected|ɪd|denetlemek
+intend|intended|ɪd|niyetlenmek
+introduce|introduced|t|tanıtmak
+invent|invented|ɪd|icat etmek
+invest|invested|ɪd|yatırım yapmak
+invite|invited|ɪd|davet etmek
+involve|involved|d|içermek
+join|joined|d|katılmak
+laugh|laughed|t|gülmek
+listen|listened|d|dinlemek
+manage|managed|d|yönetmek
+measure|measured|d|ölçmek
+mention|mentioned|d|bahsetmek
+need|needed|ɪd|ihtiyaç duymak
+notice|noticed|t|fark etmek
+observe|observed|d|gözlemlemek
+offer|offered|d|teklif etmek
+open|opened|d|açmak
+organize|organized|d|düzenlemek
+participate|participated|ɪd|katılmak
+perform|performed|d|icra etmek
+permit|permitted|ɪd|izin vermek
+plan|planned|d|planlamak
+practise|practised|t|pratik yapmak
+prefer|preferred|d|tercih etmek
+prepare|prepared|d|hazırlamak
+prevent|prevented|ɪd|önlemek
+produce|produced|t|üretmek
+promise|promised|t|söz vermek
+protect|protected|ɪd|korumak
+provide|provided|ɪd|sağlamak
+publish|published|t|yayınlamak
+react|reacted|ɪd|tepki vermek
+realize|realized|d|farkına varmak
+receive|received|d|almak
+recognize|recognized|d|tanımak
+recommend|recommended|ɪd|tavsiye etmek
+recover|recovered|d|iyileşmek
+#deyim
+break the ice|ortamı yumuşatmak|A short game helped to ___.|Kısa bir oyun ortamı yumuşattı.
+a piece of cake|çok kolay, çocuk oyuncağı|The quiz was ___; I finished in five minutes.|Sınav çocuk oyuncağıydı; beş dakikada bitirdim.
+under the weather|biraz halsiz|I'm staying in bed; I feel ___.|Yatakta kalıyorum; biraz halsizim.
+hit the nail on the head|tam isabet ettirmek|That's exactly the reason. You ___!|Nedeni tam da bu. Tam isabet ettin!
+once in a blue moon|kırk yılda bir|We live far away, so we meet only ___.|Uzakta oturuyoruz, kırk yılda bir görüşüyoruz.
+cost an arm and a leg|çok pahalıya mal olmak|The phone was very expensive. It ___.|Telefon çok pahalıydı. Dünyanın parasına mal oldu.
+call it a day|bugünlük bitirmek|We've worked for ten hours. Let's ___.|On saattir çalışıyoruz. Bugünlük bitirelim.
+better late than never|geç olsun da güç olmasın|He answered after a month. Well, ___.|Bir ay sonra yanıt verdi. Neyse, geç olsun da güç olmasın.
+speak of the devil|iyi insan lafının üstüne gelir|We were just talking about Emre. ___, here he is!|Tam da Emre'den söz ediyorduk. İyi insan lafının üstüne gelir!
+a blessing in disguise|kötü görünüp hayırlı çıkan iş|Missing that bus was ___; it broke down later.|O otobüsü kaçırmak hayırlı oldu; sonra bozulmuş.
+burn the midnight oil|gece geç saate dek çalışmak|She had to ___ to finish her project.|Projesini bitirmek için gece geç saate dek çalıştı.
+hit the books|sıkı ders çalışmak|Exams start on Monday, so it's time to ___.|Sınavlar pazartesi başlıyor, sıkı çalışma zamanı.
+let the cat out of the bag|sırrı ağzından kaçırmak|It was a secret, but my brother ___.|Sırdı ama kardeşim ağzından kaçırdı.
+miss the boat|fırsatı kaçırmak|Apply today or you'll ___.|Bugün başvur, yoksa fırsatı kaçırırsın.
+no pain, no gain|emeksiz yemek olmaz|Training is hard, but ___.|Antrenman zor ama emeksiz yemek olmaz.
+through thick and thin|iyi günde kötü günde|They have been friends ___.|İyi günde kötü günde dost kaldılar.
+bite the bullet|zor bir işi göze almak|I hate the dentist, but I must ___ and go.|Dişçiyi sevmem ama göze alıp gitmeliyim.
+up in the air|henüz belirsiz|We haven't chosen a date; our plans are ___.|Tarih seçmedik; planlarımız belirsiz.
+do me a favour|bana bir iyilik yapmak|Could you ___ and close the door?|Bana bir iyilik yapıp kapıyı kapatır mısın?
+keep in mind|aklında tutmak|Please ___ that the shop closes at six.|Dükkânın altıda kapandığını aklında tut.
+on the other hand|öte yandan|The house is small. ___, it is very cheap.|Ev küçük. Öte yandan çok ucuz.
+in the long run|uzun vadede|Good shoes are cheaper ___.|İyi ayakkabı uzun vadede daha ucuza gelir.
+make up your mind|kararını vermek|Tea or coffee? Please ___.|Çay mı, kahve mi? Lütfen kararını ver.
+lose track of time|zamanın nasıl geçtiğini anlamamak|When I read, I often ___.|Okurken çoğu kez zamanın nasıl geçtiğini anlamam.
+caught my eye|dikkatimi çekti|A red bicycle in the window ___.|Vitrindeki kırmızı bir bisiklet dikkatimi çekti.
+take for granted|değerini bilmemek|Clean water is something we often ___.|Temiz suyun değerini çoğu kez bilmeyiz.
+cut corners|işten kaçmak, kaliteden kısmak|Never ___ on safety to save money.|Para biriktirmek için güvenlikten asla kısma.
+get out of hand|kontrolden çıkmak|The noise in the room began to ___.|Odadaki gürültü kontrolden çıkmaya başladı.
+on the same page|aynı düşüncede|Let's talk first, so that we are all ___.|Önce konuşalım ki hepimiz aynı düşüncede olalım.
+pulling your leg|sana takılmak, şaka yapmak|It isn't true; he's only ___.|Doğru değil; yalnızca sana takılıyor.
+see eye to eye|aynı görüşte olmak|My brother and I don't always ___.|Kardeşimle her zaman aynı görüşte olmayız.
+the last straw|bardağı taşıran son damla|He was late again. That was ___.|Yine geç kaldı. Bu, bardağı taşıran son damlaydı.
+back to square one|en başa dönmek|The plan failed, so we are ___.|Plan tutmadı, en başa döndük.
+pay attention to|dikkat etmek|Please ___ the traffic signs.|Lütfen trafik işaretlerine dikkat et.
+#hata
+I am agree with you.|I agree with you.
+I'm living here since 2020.|I have lived here since 2020.
+I went to home.|I went home.
+He didn't went.|He didn't go.
+I gave him an advice.|I gave him some advice.
+We have many informations.|We have a lot of information.
+I am boring in class.|I am bored in class.
+She married with him.|She married him.
+I forgot my keys at home.|I left my keys at home.
+Open the light.|Turn on the light.
+Close the light.|Turn off the light.
+It's depend on you.|It depends on you.
+Despite of the rain, we went out.|Despite the rain, we went out.
+Although the rain, we went out.|Although it rained, we went out.
+This book is more better.|This book is better.
+I will call you when I will arrive.|I will call you when I arrive.
+If I would have money, I would buy it.|If I had money, I would buy it.
+He can speaks English.|He can speak English.
+I must to go.|I must go.
+I'm going to shopping.|I'm going shopping.
+Let's go to picnic.|Let's go on a picnic.
+I drink my medicine.|I take my medicine.
+She has a long hair.|She has long hair.
+He speaks English very good.|He speaks English very well.
+According to me, it is easy.|In my opinion, it is easy.
+She is good in maths.|She is good at maths.
+I am afraid from dogs.|I am afraid of dogs.
+Wait me, please!|Wait for me, please!
+I listen music.|I listen to music.
+Explain me this rule.|Explain this rule to me.
+We discussed about the plan.|We discussed the plan.
+He entered to the room.|He entered the room.
+I made a photo.|I took a photo.
+I did a mistake.|I made a mistake.
+I made my homework.|I did my homework.
+I have 14 years old.|I am 14 years old.
+He said me that he was ill.|He told me that he was ill.
+Me and Ali went.|Ali and I went.
+He is one of my friend.|He is one of my friends.
+Every students has a book.|Every student has a book.
+I look forward to see you.|I look forward to seeing you.
+I suggest you to rest.|I suggest that you rest.
+He works very hardly.|He works very hard.
+I arrived to Istanbul.|I arrived in Istanbul.
+I'm used to wake up early.|I'm used to waking up early.
+The police is here.|The police are here.
+There are much people.|There are many people.
+I am not agree.|I don't agree.
+She made me to wait.|She made me wait.

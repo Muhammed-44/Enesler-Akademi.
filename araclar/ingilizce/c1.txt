@@ -134,53 +134,6 @@ q: ___ I known about the traffic, I would have taken the train.|Had|Should|Were|
 q: He can use my bike ___ he brings it back clean.|provided that|unless|otherwise|Yeter ki: provided that.
 q: Take a coat; ___ you'll be cold.|otherwise|unless|provided|Yoksa: otherwise.
 q: ___ the weather to change, the match would be cancelled.|Were|Had|Should|Were + özne + to.
-@r The Language of Silence | Deneme
-p: In most language classrooms, silence is treated as a failure. Teachers rush to fill it, students blush, and the lesson moves on. Yet anyone who has sat with an old friend on a long journey knows that silence can carry as much meaning as speech.
-p: What makes silence so difficult to interpret is that its meaning is negotiated by a community. In some settings a pause before answering signals respect: the listener is weighing the question. In others the very same pause suggests hesitation, or even disagreement. Researchers who have measured conversations report that the average gap between speakers is astonishingly short, often about a fifth of a second. Not only do we listen, it seems, but we also prepare our reply while the other person is still talking.
-p: Such speed comes at a price. Having already composed our answer, we may fail to notice what was actually said. It is precisely in the longer pause that a thought can be revised, a harsh word swallowed, an apology begun. Doctors trained to wait a few seconds longer before interrupting their patients have been found to learn more about the illness, at almost no cost in time.
-p: None of this amounts to a recommendation that we stop talking. Silence can also conceal injustice, and there are moments when keeping quiet is the least honourable choice available. The skill, perhaps, lies in telling the two apart: the silence that makes room for another person, and the silence that abandons them.
-w: blush=yüzü kızarmak; interpret=yorumlamak; negotiate=karşılıklı belirlemek; hesitation=tereddüt; astonishingly=şaşırtıcı biçimde; compose=oluşturmak; revise=gözden geçirmek; harsh=sert; conceal=gizlemek; honourable=onurlu; abandon=terk etmek
-q: What is the writer's view of silence?|Its value depends on how it is used.|It is always a sign of failure.|It is always better than speech.|Son paragraf iki tür sessizliği ayırıyor.
-q: Why is silence hard to interpret?|Its meaning varies between communities.|It is too short to measure.|People dislike it.|“Its meaning is negotiated by a community.”
-q: What does the short gap between speakers suggest?|We plan replies while listening.|We listen very carefully.|We speak too softly.|“We also prepare our reply while the other person is still talking.”
-q: Why are doctors mentioned?|to show that waiting brings information|to criticise hospitals|to prove patients talk too much|Biraz daha beklemek daha çok bilgi sağlıyor.
-q: “Telling the two apart” means ___.|distinguishing them|mixing them|describing them separately to others|tell apart: ayırt etmek.
-@r Maps That Lie | Bilimsel yazı
-p: Every flat map of the world is, in a sense, a lie. The surface of a sphere cannot be spread on paper without being stretched, torn or squeezed, and so the mapmaker must decide which truth to sacrifice. Should the shapes be right, or the sizes, or the distances? No single map can preserve them all.
-p: The projection published by Gerardus Mercator in 1569 was designed for sailors. Its great virtue was that a line of constant compass direction appeared straight, making it possible to plot a course with a ruler. The cost was size: the further a region lies from the equator, the larger it is drawn. Greenland looks comparable to Africa, although Africa is roughly fourteen times bigger.
-p: Mercator can hardly be blamed for the use to which his map was later put. Hung on classroom walls for generations, a navigational tool became, almost by accident, a picture of the world. Critics have argued that such images quietly shape our sense of which places matter. Defenders reply that no one takes a map so literally. Both may be underestimating how rarely we question what we see every day.
-p: Digital maps have not freed us from the problem; they have merely hidden it. The route on a screen reflects decisions about what to show, what to leave out and whose names to use. A good reader of maps, like a good reader of texts, asks not only what is there but who put it there, and why.
-w: sphere=küre; stretch=germek; sacrifice=feda etmek; preserve=korumak; virtue=üstünlük, erdem; plot a course=rota çizmek; equator=ekvator; comparable=benzer büyüklükte; underestimate=hafife almak; leave out=dışarıda bırakmak
-q: Why does the writer call maps “a lie”?|Flat maps always distort something.|Mapmakers are dishonest.|Old maps contain errors.|Küre yüzeyi bozulmadan düzleme açılamaz.
-q: Why was Mercator's map useful to sailors?|Constant directions appeared as straight lines.|It showed true sizes.|It was small enough to carry.|“A line of constant compass direction appeared straight.”
-q: What happens to regions far from the equator?|They look larger than they are.|They look smaller than they are.|They disappear.|“The further … the larger it is drawn.”
-q: What is the writer's attitude to Mercator?|He is not really responsible.|He was careless.|He misled people on purpose.|“Mercator can hardly be blamed.”
-q: What is the main message of the last paragraph?|Read maps critically.|Digital maps are perfect.|Stop using screens.|“Asks not only what is there but who put it there, and why.”
-@l A Lecture on Memory | Kısa ders
-Lecturer: Good afternoon. I'd like to begin with a question. When you remember your first day at school, what are you actually remembering?
-Lecturer: Most of us imagine memory as a kind of recording. What the research suggests is something rather different. Each time we recall an event, we rebuild it, and in rebuilding it we may alter it slightly.
-Student: So the more often I tell a story, the less accurate it might become?
-Lecturer: Precisely. The confidence grows, but the accuracy does not necessarily grow with it.
-Student: Should we stop trusting witnesses, then?
-Lecturer: Not at all. We should, however, record what they say as early as possible, and avoid questions that suggest an answer.
-Lecturer: For your own studies there is good news. Testing yourself, rather than rereading, strengthens memory considerably. Had I known that as a student, I would have saved a great many evenings.
-q: What common idea does the lecturer reject?|Memory works like a recording.|Memory can be improved.|Witnesses are useful.
-q: What may happen each time we recall an event?|It may change slightly.|It disappears.|It becomes more accurate.
-q: What does the lecturer advise about witnesses?|Record their words early.|Never believe them.|Ask leading questions.
-q: What is the best way to study?|testing yourself|rereading|studying in the evening
-@l Negotiating a Deadline | İş toplantısı
-Derya: I'm afraid we have a problem. The designs won't be ready by the fifteenth.
-Client: That's disappointing. You must have known about this earlier.
-Derya: You're right, and I should have told you last week. I'd hoped we could make up the time.
-Client: What exactly is holding you up?
-Derya: Two members of the team have been ill. What I can offer is this: the main pages on the fifteenth, and the rest a week later.
-Client: And if the second part slips as well?
-Derya: Should that happen, we would reduce the final payment by ten per cent.
-Client: Put that in writing and I think we have an agreement.
-q: What does Derya admit?|She should have spoken earlier.|The designs are poor.|She forgot the date.
-q: Why is the work late?|Some team members were ill.|The client changed his mind.|The computers failed.
-q: What will be delivered on the fifteenth?|the main pages|everything|nothing
-q: What does the client ask for?|a written promise|a new team|full payment now
 @s Akıcı ve incelikli anlatım | Sunum dili
 f: What I'd like to emphasise is the long-term effect. | Vurgulamak istediğim, uzun vadeli etkidir.
 f: That's a fair question, and I'm not sure there is a simple answer. | Bu yerinde bir soru, basit bir yanıtı olduğundan emin değilim.

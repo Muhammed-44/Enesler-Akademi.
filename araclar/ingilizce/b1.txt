@@ -176,54 +176,6 @@ q: Don't give ___! You can do it.|up|off|out|Vazgeçmek: give up.
 q: We've run ___ of milk.|out|off|up|Bitmek: run out of.
 q: The teacher put ___ the exam until Monday.|off|on|out|Ertelemek: put off.
 q: I'm looking forward to ___ you.|seeing|see|saw|Look forward to + -ing.
-@r Mimar Sinan: Master of Stone | Yaşam öyküsü
-p: Mimar Sinan was one of the greatest architects in history. He was born around 1490 in Ağırnas, a village near Kayseri. As a young man he joined the army, where he built bridges and roads. This work taught him how to solve practical problems quickly.
-p: He became the chief architect of the Ottoman Empire when he was nearly fifty, and he kept the position for about half a century. Hundreds of buildings, including mosques, schools, bridges and baths, were designed by him.
-p: Sinan never stopped learning. He described the Şehzade Mosque as the work of his apprenticeship and the Süleymaniye as the work of a skilled craftsman. The Selimiye Mosque in Edirne, which he completed when he was over eighty, was his masterpiece.
-p: Many of his buildings have survived powerful earthquakes. Engineers who study them today still find new details. If Sinan could see our modern cities, he would probably ask us one question: will your buildings stand for five hundred years?
-w: architect=mimar; practical=pratik, uygulamaya dönük; chief=baş; position=görev, makam; apprenticeship=çıraklık; craftsman=kalfa, zanaatkâr; masterpiece=şaheser, ustalık eseri; survive=ayakta kalmak
-q: What did Sinan learn in the army?|to solve practical problems|to write poetry|to ride horses|“This work taught him how to solve practical problems quickly.”
-q: How long was he chief architect?|about fifty years|about ten years|about eighty years|“About half a century.”
-q: Which building was his masterpiece?|Selimiye|Şehzade|Süleymaniye|“The Selimiye Mosque in Edirne … was his masterpiece.”
-q: Why do engineers study his buildings?|to find new details|to make them taller|to move them|“Engineers who study them today still find new details.”
-q: What does the last sentence suggest?|Modern buildings should last longer.|Old buildings are dangerous.|Sinan disliked cities.|Soru, bugünkü binaların dayanıklılığını düşündürür.
-@r A Week Without a Phone | Günlük yazısı
-p: On Monday our teacher suggested an experiment: seven days without a smartphone. Twelve of us agreed. I thought it would be easy. I was wrong.
-p: On the first day I touched my empty pocket every five minutes. While I was waiting for the bus, I didn't know what to do with my hands. By Wednesday, however, something had changed. I started a conversation with a boy who takes the same bus every morning. His name is Tuna, and he plays the ney.
-p: There were problems, too. I missed a message about basketball practice, and I got lost because I couldn't use a map. If I did it again, I would write important phone numbers on paper.
-p: On Sunday I turned my phone on again. There were 214 messages, and only three of them were important. I haven't stopped using my phone, but now it stays in another room while I am studying.
-w: experiment=deney; agree=kabul etmek; pocket=cep; conversation=sohbet; missed a message=bir mesajı kaçırdım; practice=antrenman; got lost=kayboldum; stay=kalmak
-q: Whose idea was the experiment?|the teacher's|Tuna's|the writer's|“Our teacher suggested an experiment.”
-q: How did the writer feel on the first day?|uncomfortable|relaxed|proud|Sürekli boş cebine dokunuyor.
-q: How did the writer meet Tuna?|by talking on the way to school|by sending a message|at basketball practice|“A boy who takes the same bus every morning.”
-q: What would the writer do differently?|write numbers on paper|take a taxi|start on Sunday|“I would write important phone numbers on paper.”
-q: What has changed after the week?|The phone is in another room during study.|The writer has no phone.|The writer reads every message.|“Now it stays in another room while I am studying.”
-@l Planning a Science Project | Proje konuşması
-Nil: Have you chosen a topic for the science fair yet?
-Arda: Not yet. I was thinking about solar energy.
-Nil: That's interesting, but three groups are already doing it.
-Arda: Really? Then what about water? In our village water was carried from the river when my grandfather was young.
-Nil: We could show how dirty water is cleaned with sand and stones.
-Arda: I like that. If we start today, we'll finish before the holiday.
-Nil: I'll bring the bottles. Can you find some sand?
-Arda: Sure. My neighbour is a builder. I'll ask him this evening.
-q: Why don't they choose solar energy?|Other groups are doing it.|It is too expensive.|It is boring.
-q: What will their project show?|how water is cleaned|how rivers are made|how houses are built
-q: When does Arda want to finish?|before the holiday|this evening|after the fair
-q: Who can help with the sand?|Arda's neighbour|Arda's grandfather|Nil's teacher
-@l An Interview with a Volunteer | Söyleşi
-Interviewer: Today we are talking to Leyla, who works as a volunteer. Leyla, what do you do?
-Leyla: I read books to children who are in hospital. I go there every Saturday.
-Interviewer: How did you start?
-Leyla: Two years ago my little brother was ill. While he was staying in hospital, a volunteer read to him every day. He stopped being afraid.
-Interviewer: Is it difficult?
-Leyla: Sometimes I feel sad. But when a child laughs, I forget everything.
-Interviewer: What would you say to our listeners?
-Leyla: If you have only one free hour a week, you can still help somebody.
-q: When does Leyla go to the hospital?|every Saturday|every day|twice a year
-q: Why did she start?|Someone had helped her brother.|She wanted a job.|Her teacher asked her.
-q: What makes her forget her sadness?|a child's laugh|a good book|a free hour
-q: What is her message?|Even a little time is useful.|Hospitals need money.|Children should read alone.
 @s Fikir bildirme | Tartışma
 f: In my opinion, homework is useful. | Bence ödev faydalıdır.
 f: I agree with you, but there is one problem. | Sana katılıyorum ama bir sorun var.

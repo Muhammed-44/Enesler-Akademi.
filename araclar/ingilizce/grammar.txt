@@ -2246,3 +2246,143 @@ q: He spoke in a whisper, ___ anyone should overhear.|lest|unless|albeit|lest �
 q: “I know not what he wants” in modern English is “I ___ what he wants”.|don't know|didn't know|must know|Eski olumsuz yapı.
 q: I ___ certify that the above is a true copy.|hereby|therein|whereas|Resmî beyan: hereby.
 q: “Whither goest thou?” asks ___.|where you are going|who you are|why you are leaving|whither = where to, thou = you.
+%temel|Sentence basics|Cümle bilgisi|file
+@A2 Silent letters: know, write, listen | Yazılıp okunmayan harfler
+d: İngilizcede bazı harfler yazılır ama okunmaz. Bu sözcükleri duyarak ve yazarak birlikte öğrenmek en kolay yoldur.
+t: Harf|Örnekler
+t: k|know, knife, knee, knock, knit
+t: w|write, wrong, answer, sword, wrap
+t: h|hour, honest, honour, ghost, rhythm
+t: b|lamb, comb, climb, thumb, doubt, debt
+t: l|walk, talk, half, calm, should, could
+t: g|sign, design, foreign, reign, align
+t: t|listen, castle, whistle, fasten
+t: p|psychology, receipt, pneumonia, cupboard
+t: n|autumn, column, hymn
+t: gh|light, night, thought, though, daughter
+n: hour ve honest okunurken h düştüğü için önlerine an gelir: an hour, an honest man.
+e: Listen! Someone is knocking. | Dinle! Biri kapıyı çalıyor.
+e: The answer is wrong. | Yanıt yanlış.
+e: We climbed up to the castle. | Kaleye tırmandık.
+h: I waited a hour. | I waited an hour. | hour ünlü sesle başlar.
+q: Which letter is silent in “knife”?|k|n|f|knife “nayf” diye okunur.
+q: Which letter is silent in “castle”?|t|s|c|castle: t okunmaz.
+q: Which letter is silent in “write”?|w|r|t|write “rayt” diye okunur.
+q: Which letter is silent in “climb”?|b|l|m|climb: b okunmaz.
+q: Which word has a silent “h”?|honest|house|happy|honest: h okunmaz.
+q: Which word has a silent “l”?|walk|milk|cold|walk: l okunmaz.
+q: Which word has a silent “g”?|foreign|finger|garden|foreign: g okunmaz.
+q: Which word has a silent “p”?|receipt|paper|help|receipt: p okunmaz.
+q: Which word has a silent “n”?|autumn|open|green|autumn: sondaki n okunmaz.
+q: Which word has a silent “t”?|listen|winter|water|listen: t okunmaz.
+%zaman|Tenses|Zamanlar|clock
+@A2 The -ed ending: worked, played, wanted | -ed üç türlü okunur
+d: Düzenli fiillerin -ed eki, fiilin son sesine göre üç türlü okunur. Harfe değil sese bakılır.
+t: Son ses|Okunuş|Örnekler
+t: t ya da d|/ɪd/|wanted, needed, decided, visited
+t: sert ses: p, k, f, s, ş, ç|/t/|helped, worked, laughed, missed, washed, watched
+t: ünlü ve öteki sesler|/d/|played, opened, called, lived, cleaned
+n: /ɪd/ yalnız t ve d’den sonra ayrı bir hece ekler: want – want·ed. worked ise tek hecedir.
+e: She wanted to help us. | Bize yardım etmek istedi.
+e: They worked until six. | Altıya kadar çalıştılar.
+e: We played in the garden. | Bahçede oynadık.
+h: I work-ed yesterday. (iki hece) | I worked yesterday. (tek hece) | k’den sonra -ed /t/ okunur, hece eklemez.
+q: How do you say -ed in “wanted”?|/ɪd/|/t/|/d/|t’den sonra /ɪd/.
+q: How do you say -ed in “worked”?|/t/|/d/|/ɪd/|k’den sonra /t/.
+q: How do you say -ed in “played”?|/d/|/t/|/ɪd/|Ünlüden sonra /d/.
+q: How do you say -ed in “decided”?|/ɪd/|/d/|/t/|d’den sonra /ɪd/.
+q: How do you say -ed in “laughed”?|/t/|/d/|/ɪd/|Son ses f: /t/.
+q: Which verb ends with /ɪd/?|started|stopped|cleaned|t’den sonra /ɪd/.
+q: Which verb ends with /t/?|watched|opened|needed|ç sesinden sonra /t/.
+q: Which verb ends with /d/?|called|helped|visited|l’den sonra /d/.
+@A2 been to or gone to? | Gidip döndü mü, hâlâ orada mı?
+d: have been to: gitti ve döndü, yani orayı gördü. have gone to: gitti ve şu an orada ya da yolda.
+t: Yapı|Anlamı|Örnek
+t: have / has been to|gitti, döndü|She has been to Rome twice.
+t: have / has gone to|gitti, henüz dönmedi|She has gone to Rome. She’ll be back on Friday.
+n: Kaç kez gittiğini söylerken her zaman been kullanılır.
+e: Have you ever been to Konya? | Hiç Konya’ya gittin mi?
+e: Dad isn’t here. He has gone to work. | Babam burada değil. İşe gitti.
+e: We have just been to the market. | Az önce pazara gidip geldik.
+h: I have gone to Bursa three times. | I have been to Bursa three times. | Gidip dönülmüş: been.
+h: Have you ever gone to Van? | Have you ever been to Van? | Deneyim sorulurken been.
+q: Where is Emre? He has ___ to the shop.|gone|been|went|Hâlâ orada: gone.
+q: I have ___ to Edirne four times.|been|gone|went|Kaç kez: been.
+q: Have you ever ___ to an island?|been|gone|go|Deneyim: been.
+q: The house is empty. They have ___ on holiday.|gone|been|go|Henüz dönmediler: gone.
+q: We have ___ to the library; here are our books.|been|gone|go|Gidip döndük: been.
+q: She has ___ to Ankara and will return tomorrow.|gone|been|went|Henüz dönmedi: gone.
+%zamir|Pronouns|Zamirler|pal
+@A2 each other, one another | Birbirini, birbirine
+d: İki ya da daha çok kişinin aynı işi karşılıklı yaptığını anlatır. Kimi kurallar each other’ı iki kişi, one another’ı daha çok kişi için ayırır; bugün ikisi birbirinin yerine kullanılır.
+t: Söz|Örnek
+t: each other|Ali and Emre help each other.
+t: one another|The students respect one another.
+t: each other’s|They know each other’s families.
+n: themselves “kendilerini”, each other “birbirini” demektir.
+e: They looked at each other and smiled. | Birbirlerine bakıp gülümsediler.
+e: We write to each other every week. | Her hafta birbirimize yazarız.
+e: Good friends listen to one another. | İyi arkadaşlar birbirini dinler.
+h: Ali and I help ourselves with homework. (birbirimize) | Ali and I help each other with homework. | Karşılıklı yardım: each other.
+h: They know each others’ names. | They know each other’s names. | Kesme işareti s’den önce gelir.
+q: Ayşe and Zeynep call ___ every evening.|each other|themselves|herself|Karşılıklı: each other.
+q: The two brothers look like ___.|each other|themselves|himself|Birbirine benzemek.
+q: Neighbours should help ___.|one another|oneself|theirselves|Karşılıklı: one another.
+q: They borrowed ___ books.|each other’s|each others|themselves|İyelik: each other’s.
+q: He hurt ___ while playing.|himself|each other|one another|Kendisi: himself.
+q: We have known ___ since 2020.|each other|ourselves|us|Birbirimizi tanımak.
+%baglac|Linking words|Bağlaçlar|plus
+@B2 Noun clauses: that, whether, what | Ad görevindeki yan cümleler
+d: Bir cümle, başka bir cümlenin içinde ad gibi özne ya da nesne olabilir. İçerideki cümle her zaman düz sırayla kurulur: özne + fiil.
+t: Başlangıç|Ne anlatır?|Örnek
+t: that|bir bilgi, bir gerçek|I know that he is honest.
+t: whether / if|-ip -mediği|I don’t know whether she is coming.
+t: what, where, how …|-diği şey, yer, biçim|What you need is a good rest.
+n: Cümle başında, edattan sonra ve or not hemen arkadan geliyorsa yalnız whether kullanılır.
+e: That he passed surprised nobody. | Geçmesi kimseyi şaşırtmadı.
+e: It depends on whether it rains. | Yağmur yağıp yağmamasına bağlı.
+e: I don’t know where she lives. | Nerede oturduğunu bilmiyorum.
+h: I don’t know where does she live. | I don’t know where she lives. | Yan cümlede soru sırası olmaz.
+h: It depends on if it rains. | It depends on whether it rains. | Edattan sonra whether.
+q: It depends on ___ they accept our plan.|whether|if|that|Edattan sonra whether.
+q: ___ she said surprised everyone.|What|That|Which|said fiilinin nesnesi eksik: What.
+q: ___ the climate is changing is well known.|That|What|Which|Cümle tam: That.
+q: ___ we go by car or by train, it takes four hours.|Whether|If|That|or varsa cümle başında whether.
+q: The fact ___ he didn’t apologise made things worse.|that|which|what|the fact that.
+q: I’m curious about how ___ the problem.|they solved|did they solve|they did solved|Düz cümle sırası.
+q: I don’t know ___ or not he will come.|whether|if|that|or not hemen arkadan: whether.
+q: ___ you need is more practice.|What|That|Whether|need fiilinin nesnesi: What.
+%vurgu|Emphasis and style|Vurgu ve üslup|flame
+@C2 Fourteen patterns of inversion | Devrik cümlenin 14 kalıbı
+d: Olumsuz ya da sınırlayıcı bir söz cümlenin başına alınınca yardımcı fiil öznenin önüne geçer. Yazı dilinde ve resmî konuşmada vurgu sağlar.
+t: Kalıp|Örnek
+t: Never / Rarely / Seldom|Never have I seen such clear water.
+t: Hardly / Scarcely … when|Hardly had I sat down when the phone rang.
+t: No sooner … than|No sooner had she left than it began to snow.
+t: Not only … but also|Not only did he pass, but he also came first.
+t: Little|Little did they know what awaited them.
+t: Not until …|Not until I read the letter did I understand the truth.
+t: Only after / when / by|Only after sunset did the heat drop.
+t: At no time / Under no circumstances|Under no circumstances should you share your password.
+t: On no account / In no way|On no account must this door be left open.
+t: Nowhere|Nowhere else can you find better apricots.
+t: So + sıfat … that|So tired was she that she slept for ten hours.
+t: Such + be … that|Such was the storm that all flights stopped.
+t: Should / Were / Had|Had I known, I would have helped.
+t: Here / There|Here comes the bus!
+n: Not until ve Only after kalıplarında devrilen, yan cümle değil ana cümledir. Here ve There’den sonra özne zamirse sıra değişmez: Here it comes!
+e: Seldom do they visit the village in winter. | Kışın köye pek seyrek giderler.
+e: Such was his joy that he could not speak. | Sevinci öyle büyüktü ki konuşamadı.
+e: Nowhere had we seen such kindness. | Böyle bir iyiliği hiçbir yerde görmemiştik.
+h: Only after I called he answered. | Only after I called did he answer. | Ana cümle devrilir.
+h: Here comes it! | Here it comes! | Zamirde sıra değişmez.
+q: Seldom ___ the village in winter.|do they visit|they visit|they do visit|Seldom + yardımcı fiil + özne.
+q: Such ___ that all flights stopped.|was the storm|the storm was|did the storm|Such + be + özne.
+q: On no account ___ this door be left open.|must|you must|must to|Yardımcı fiil hemen gelir.
+q: Nowhere else ___ better apricots.|can you find|you can find|you find|Nowhere + yardımcı fiil.
+q: Only after years of work ___.|did the city recover|the city recovered|the city did recover|Ana cümle devrilir.
+q: Here ___!|it comes|comes it|does it come|Zamirde sıra değişmez.
+q: Scarcely had we left ___ it began to rain.|when|than|that|Scarcely … when.
+q: At no time ___ in danger.|were we|we were|did we be|At no time + yardımcı fiil.
+q: In no way ___ responsible for this.|is she|she is|does she|In no way + be + özne.
+q: Not until midnight ___.|did the rain stop|the rain stopped|the rain did stop|Not until + ana cümle devrik.

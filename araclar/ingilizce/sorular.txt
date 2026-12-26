@@ -1,0 +1,454 @@
+# Dil bilgisi kitabından ek sorular. @SEVİYE Konu (var olan konu); q: soru|doğru|yanlış|yanlış|açıklama
+@A1 Articles: a, the or no article
+q: He studies at ___ European university.|a|an|the|European “yu” sesiyle başlar: a.
+q: She dreams of becoming ___ astronaut.|an|a|the|Meslek; ünlü sesle başlar: an.
+q: ___ patience is important for a teacher.|(boş)|The|A|Genel anlamda sayılamayan ad article almaz.
+q: She plays ___ piano every evening.|the|a|(boş)|Müzik aletlerinden önce the gelir.
+q: We have ___ lunch at noon.|(boş)|a|the|Öğün adları article almaz.
+q: Wait half ___ hour.|an|a|the|hour sözcüğünde h okunmaz: an hour.
+q: He goes to ___ bed early.|(boş)|the|a|go to bed kalıbında article yoktur.
+q: I read ___ interesting article yesterday.|an|a|(boş)|İlk kez anılan tekil ad; ünlü ses.
+q: She plays ___ tennis every Saturday.|(boş)|the|a|Spor adları article almaz.
+q: He is ___ honest man.|an|a|(boş)|honest sözcüğünde h okunmaz.
+@B1 the with places and names
+q: We crossed ___ Bosphorus by ferry.|the|a|(boş)|Boğaz adları the alır.
+q: ___ Himalayas are in Asia.|The|(boş)|A|Sıradağlar the alır.
+q: ___ Mount Ararat is the highest mountain in Türkiye.|(boş)|The|A|Tek dağ adı the almaz.
+q: They have a house near ___ Lake Van.|(boş)|the|a|Göl adı the almaz.
+q: They drove to ___ Netherlands.|the|(boş)|a|Çoğul ülke adı the alır.
+q: He sailed across ___ Pacific.|the|(boş)|a|Okyanus adları the alır.
+q: She has never been to ___ Africa.|(boş)|the|an|Kıta adları the almaz.
+@A1 Prepositions of time: at, in, on
+q: The shop opens ___ noon.|at|on|in|noon, night, midnight ile at.
+q: We’ll be ready ___ fifteen minutes.|in|on|at|Ne kadar süre sonra: in.
+q: The meeting is ___ Monday morning.|on|in|at|Gün adı varsa on.
+q: She was born ___ May 3rd.|on|in|at|Tarih: on.
+q: It gets cold ___ winter.|in|on|at|Mevsim: in.
+@B1 during, while, by, until
+q: Please finish the draft ___ Friday; that is the last day.|by|until|during|En geç o zamana kadar: by.
+q: They stayed awake ___ sunrise.|until|by|while|O ana kadar kesintisiz: until.
+q: Nobody spoke ___ the documentary.|during|while|until|during + ad.
+q: Don’t leave it ___ the last minute.|until|by|while|leave it until: son ana bırakmak.
+q: I read a book ___ I was waiting.|while|during|by|while + cümle.
+@A2 Prepositions of movement: to, into, across
+q: She walked ___ the pine forest and came out on the other side.|through|onto|on|İçinden geçerek: through.
+q: He swam ___ the river to the other bank.|across|among|onto|Bir kıyıdan öbürüne: across.
+q: He jumped ___ the swimming pool.|into|out|at|İçine doğru: into.
+q: He climbed ___ the pool and took a towel.|out of|into|onto|Dışına: out of.
+@A2 at, in, on for places
+q: Turn right ___ the traffic lights.|at|in|into|Bir nokta: at.
+q: My cousin lives ___ the fourth floor.|on|in|at|Kat: on.
+q: We sat quietly ___ the train.|on|at|into|Toplu taşıtta on.
+q: They came home ___ a taxi.|in|on|at|Araba ve taksi: in.
+q: The answer is ___ page 5.|on|in|at|Sayfa: on.
+@A1 Irregular plurals: men, children, feet
+q: One thief, two ___.|thieves|thiefs|thiefes|-f → -ves.
+q: One goose, three ___.|geese|gooses|geeses|İçteki ünlü değişir.
+q: One knife, six ___.|knives|knifes|knifs|-fe → -ves.
+q: One leaf, many ___.|leaves|leafs|leafes|-f → -ves.
+q: Look at those ___ shoes!|children’s|childrens’|childs’|children zaten çoğuldur: children’s.
+@A1 Countable and uncountable: some, any
+q: She gave us two useful ___.|pieces of information|informations|information|information sayılmaz.
+q: There is a lot of ___ at the hotel entrance.|luggage|luggages|a luggage|luggage sayılmaz, tekil fiil alır.
+q: We bought a ___ bread.|loaf of|piece|few|a loaf of bread: bir somun ekmek.
+q: The studio needs new ___.|equipment|equipments|an equipment|equipment sayılmaz.
+q: He gave me some ___.|advice|advices|an advice|advice sayılmaz.
+@B2 Subject–verb agreement
+q: Physics ___ my hardest subject at school.|was|were|are|-ics ile biten ders adları tekildir.
+q: The scissors ___ on the counter.|are|is|was|scissors her zaman çoğuldur.
+q: The number of electric cars ___ doubled.|has|have|are|The number of … tekildir.
+q: A number of students ___ absent today.|are|is|was|A number of … çoğuldur.
+q: Neither the manager nor the employees ___ to wait.|want|wants|is wanting|Fiil en yakın özneye uyar: employees.
+q: The teacher, along with her assistants, ___ preparing the lab.|is|are|were|along with araya girer; özne teacher.
+q: Three hours ___ not enough for this trip.|is|are|were|Süre tek birim sayılır.
+q: Everyone in the office ___ a badge.|has|have|are having|everyone tekil fiil alır.
+q: Fifty percent of the water ___ already gone.|is|are|were|water sayılamaz: tekil.
+q: One of my friends ___ in İzmir.|lives|live|are living|One of … tekildir.
+q: One of the books that ___ on the desk is mine.|are|is|was|that, books sözcüğünü gösterir: çoğul.
+q: The police ___ investigating the accident.|are|is|was|police çoğuldur.
+q: Reading novels ___ your vocabulary.|improves|improve|are improving|-ing öznesi tekildir.
+q: Neither the coach nor the players ___ nervous.|were|was|is|En yakın özne players.
+@B1 Order of adjectives
+q: She wore a ___ scarf.|gorgeous long blue French silk|silk French blue long gorgeous|blue gorgeous silk long French|Görüş, boyut, renk, köken, malzeme.
+q: I found a ___ mirror.|tiny antique oval Italian silver|silver Italian oval antique tiny|oval silver tiny Italian antique|Boyut, yaş, biçim, köken, malzeme.
+q: They live in a ___ house.|lovely old stone|stone old lovely|old stone lovely|Görüş, yaş, malzeme.
+q: He bought a ___ table.|large round wooden|wooden round large|round wooden large|Boyut, biçim, malzeme.
+@A2 -ed and -ing adjectives: bored, boring
+q: I was ___ during the long speech.|bored|boring|bore|Duyguyu yaşayan: -ed.
+q: The three-hour journey was ___.|exhausting|exhausted|exhaust|Duyguya yol açan: -ing.
+q: The film was so ___ that we left.|disappointing|disappointed|disappoint|Duyguya yol açan: -ing.
+q: Everyone felt ___ after the match.|disappointed|disappointing|disappoint|Duyguyu yaşayan: -ed.
+@A2 Adverbs of manner: quickly, well
+q: He speaks English very ___.|well|good|goodly|Fiili anlatan biçim: well.
+q: She writes ___.|fluently|fluent|fluency|Fiili zarf anlatır.
+q: He speaks French ___ and clearly.|fluently|fluent|more fluent|İki zarf bağlanır.
+@A1 Adverbs of frequency: always, usually, never
+q: My sister ___ early for appointments.|is always|always is|be always|Sıklık zarfı be fiilinden sonra gelir.
+q: She ___ late.|often arrives|arrives often always|is often arrive|Sıklık zarfı ana fiilden önce gelir.
+@A2 Comparatives and superlatives
+q: This room is ___ than the old one.|much bigger|more bigger|much more big|bigger zaten karşılaştırma; more eklenmez.
+q: This laptop is ___ than mine.|lighter|more light|lightest|Kısa sıfat: -er.
+q: She is by far ___ player in the team.|the best|the better|best of|by far + en üstünlük.
+q: This book is ___ than the first.|much easier|much more easier|more easy|easier zaten karşılaştırmadır.
+@B2 Modifying comparatives: much better, the more … the more
+q: The earlier we start, ___ we finish.|the sooner|sooner|the soonest|the … the … kalıbı.
+q: ___ you practise, the more fluently you speak.|The more|More|The most|the … the … kalıbı.
+@B2 hard or hardly, late or lately
+q: I could ___ hear the announcement.|hardly|hard|hardly not|hardly zaten olumsuzdur.
+q: He works very ___.|hard|hardly|hardy|Çok çalışmak: work hard.
+q: ___ anyone noticed the change.|Hardly|Hard|Harder|Neredeyse hiç kimse: hardly anyone.
+@A1 Object pronouns: me, him, her, us, them
+q: Between you and ___, the deadline is too close.|me|I|my|Edattan sonra nesne zamiri.
+q: ___ went to the match together.|Ali and I|Me and Ali|Ali and me|Özne: Ali and I.
+@A1 Possessive 's
+q: The dog hurt ___ paw.|its|it’s|it|it’s = it is; iyelik its.
+q: This is the ___ room; three boys sleep here.|boys’|boy’s|boys|Çoğul -s ile bitince yalnız kesme işareti.
+@B2 the rich, the elderly, the unknown
+q: The rich ___ in that part of the city.|live|lives|is living|the + sıfat çoğul fiil alır.
+q: ___ often need seats near the entrance.|The elderly|Elderly|The elderlies|the elderly: yaşlılar.
+@B2 Punctuation: comma, semicolon, colon, dash
+q: He arrived ___ missed the opening.|late; he|late, he|late he|İki tam cümle yalnız virgülle bağlanmaz.
+q: Bring three ___ a pen, a map and water.|things:|things;|things,|Liste iki nokta ile başlar.
+q: Ankara___ is the capital, is cold in winter.|, which|, that|which|Ek bilgi virgülle ayrılır, that alınmaz.
+@A1 Present Simple
+q: The flight ___ at 07:45 every morning.|departs|depart|is departing|Tarife: Present Simple.
+q: He normally ___ glasses.|wears|wear|is wearing|Alışkanlık.
+@A2 Present Simple or Continuous?
+q: Right now the engineers ___ the generator.|are testing|test|tests|right now: şu an.
+q: He usually wears glasses, but today he ___ lenses.|is using|uses|use|today: geçici durum.
+q: Look at those children! They ___ a wonderful time.|are having|have|has|have a good time -ing alır.
+@B1 Stative verbs
+q: ___ this paragraph?|Do you understand|Are you understanding|Do you understanding|understand durum fiilidir.
+q: He ___ the manager very well.|knows|is knowing|know|know -ing almaz.
+q: This bag ___ to Leyla.|belongs|is belonging|belong|belong durum fiilidir.
+q: We ___ our neighbours for fifteen years.|have known|have been knowing|are knowing|know süreklilik biçimi almaz.
+@A1 Past Simple
+q: She ___ me at the airport.|didn’t see|didn’t saw|doesn’t saw|didn’t + yalın fiil.
+q: I ___ my keys yesterday.|lost|lose|have lost|yesterday: Past Simple.
+q: He ___ to the meeting.|didn’t go|didn’t went|not went|didn’t + yalın fiil.
+@B1 Past Simple or Past Continuous?
+q: I spilled tea while I ___ for the phone.|was reaching|reached|am reaching|Uzun eylem: Past Continuous.
+q: While she was cooking, the bell ___ twice.|rang|was ringing|rings|Kısa eylem: Past Simple.
+q: While we ___, it started to hail.|were walking|walked|are walking|Süren eylem.
+q: While the chef was chopping onions, the assistant ___ the pasta.|was boiling|boils|has boiled|Eş zamanlı iki uzun eylem.
+@A2 Past Continuous
+q: What ___ at 10:30 last night?|were you doing|you were doing|are you doing|Geçmişte belli bir an.
+q: At nine o’clock yesterday I ___.|was studying|am studying|have studied|Geçmişte belli bir an.
+@B1 used to
+q: Did you ___ live near the harbour?|use to|used to|using to|did’den sonra use to.
+q: I ___ a blue bicycle in primary school.|used to own|use to own|was used to own|Eski durum: used to.
+@B2 Past habits: used to, would
+q: I ___ long hair when I was a teenager.|used to have|would have|am used to have|Durum anlatırken would kullanılmaz.
+q: Every Sunday my grandmother ___ fresh bread.|would bake|is used to bake|would baking|Yinelenen eylem: would.
+q: Every summer we ___ swim at dawn.|would|are used to|were|Yinelenen eylem.
+@B2 be used to, get used to
+q: He isn’t used to ___ so late at night.|eating|eat|ate|be used to + -ing.
+q: Soon you’ll get used to ___ up early.|waking|wake|woke|get used to + -ing.
+q: He is ___ in front of crowds.|used to speaking|used to speak|use to speaking|Alışkın olmak: be used to + -ing.
+@A2 Present Perfect
+q: He ___ to Paris twice.|has been|has gone|went been|Gidip dönmüş: has been.
+q: How many novels ___ this year?|have you read|did you read ever|do you read already|Dönem bitmedi: Present Perfect.
+q: This is the third time he ___ the bus this week.|has missed|misses|is missing|This is the third time + Present Perfect.
+@A2 just, already, yet, still
+q: She hasn’t finished the report ___.|yet|already|just|Olumsuz cümlenin sonunda yet.
+q: She hasn’t replied to my message ___.|yet|already|ever|Olumsuz: yet.
+@A2 for and since
+q: We have been living here ___ six years.|for|since|from|Süre: for.
+q: She has lived here ___ October.|since|for|in|Başlangıç noktası: since.
+@B1 Present Perfect or Past Simple?
+q: She ___ the exam two hours ago.|finished|has finished|has been finishing|ago ile Past Simple.
+q: I ___ in this bank since 2018.|have worked|am working|worked|since: Present Perfect.
+q: She ___ here since October.|has lived|lived|lives|since: Present Perfect.
+@B1 Present Perfect Continuous
+q: The streets are wet; it ___ all afternoon.|has been raining|is raining since|rains|Sürmüş eylemin izi.
+q: You ___ for two hours. Take a break.|have been studying|are studying|study|Süre vurgusu.
+@B2 Present Perfect Simple or Continuous?
+q: I ___ three books today.|have bought|have been buying|am buying|Sayı varsa Simple.
+q: She ___ two walls so far.|has painted|has been painting|is painting|Sonuç ve sayı: Simple.
+q: She ___ the living room all morning.|has been painting|has painted|paints|Süre: Continuous.
+@B2 Past Perfect
+q: He ___ home before the rain began.|had gone|had went|has gone|had + V3.
+q: After the audience ___, the cleaners swept the hall.|had left|has left|leaves|Önce olan: Past Perfect.
+q: When we arrived at the station, the train ___.|had already left|already leaves|has already left|Önce olan: Past Perfect.
+q: The bell had already ___ when I arrived.|rung|rang|ring|had + V3: rung.
+@B2 Past Perfect Continuous
+q: He was tired because he ___ since dawn.|had been driving|has been driving|drives|Geçmişte bir ana dek süren iş.
+q: How long ___ before the doors opened?|had they been waiting|they had been waiting|have they waited|Geçmişteki bir andan önceki süre.
+@A2 be going to or will?
+q: My phone is at 2%. It ___ any second!|is going to die|dies|will to die|Görünen kanıt: going to.
+q: You forgot your umbrella? Wait, I ___ you mine.|’ll lend|’m lending always|lend|O anda verilen karar: will.
+q: Look at those black clouds! It ___.|is going to rain|will raining|rains|Görünen kanıt: going to.
+@B1 Time clauses: when, until, as soon as
+q: When I ___ him, I’ll give him your note.|see|will see|saw|when’den sonra will gelmez.
+q: I’ll call you as soon as I ___.|land|will land|landed|as soon as’ten sonra will gelmez.
+@B2 Future Continuous
+q: This time next year I ___ at university.|will be studying|will study already|study|Gelecekte bir anda sürüyor olacak.
+q: This time next July we ___ across the mountains.|will be hiking|hike|have hiked|Gelecekte bir anda sürüyor olacak.
+@B2 Future Perfect
+q: By tomorrow evening I ___ the paper.|will have finished|will finish already|finish|By …: Future Perfect.
+q: By Friday I ___ all five chapters.|will have read|read|have read|By …: Future Perfect.
+q: By June, they ___ the metro line.|will have built|build|have built|By …: Future Perfect.
+@C1 Future Perfect Continuous
+q: By next September he ___ here for twelve years.|will have been teaching|will be teaching|is teaching|Gelecekte bir ana dek dolacak süre.
+q: By the end of the month Sara ___ here for ten years.|will have been working|will be working|works|Gelecekte dolacak süre.
+@A1 can / can't
+q: She ___ the violin beautifully.|can play|can plays|cans play|can + yalın fiil, -s almaz.
+q: ___ carry these boxes?|Can you help me|Do you can help me|Can you to help me|Soruda can başa geçer.
+@A2 could and was able to
+q: The current was strong, but he ___ reach the shore.|managed to|could|can|Tek bir olayda başarmak: managed to.
+q: He won’t ___ come tomorrow.|be able to|can|could|will + be able to.
+@A2 should, must, have to
+q: You ___ call your grandmother more often.|ought to|ought|should to|ought to + yalın fiil.
+q: He ___ come if he is ill.|doesn’t have to|doesn’t must|hasn’t to|Gerek yok: doesn’t have to.
+@B1 mustn't or don't have to?
+q: You ___ whisper; the baby is awake.|don’t have to|mustn’t|can’t|Gerek yok.
+q: You ___ cross when the light is red.|mustn’t|don’t have to|needn’t|Yasak.
+q: You ___ print the ticket; a phone is enough.|don’t have to|mustn’t|shouldn’t have|Gerek yok.
+@B1 had better, ought to, be supposed to
+q: You ___ ignore that warning light.|had better not|hadn’t better|had not better|Olumsuzu: had better not.
+q: We ___ leave early.|had better|had better to|have better|had better + yalın fiil.
+@B1 Modals of deduction: must be, might be, can't be
+q: Where’s Ali? I’m not sure. He ___ be downstairs.|might|must|can’t|Emin değiliz: might.
+q: She has studied all day. She ___ be tired.|must|can’t|mustn’t|Güçlü tahmin: must.
+@C1 Past modals: must have, should have
+q: There is frost on the car. It ___ overnight.|must have frozen|can’t have frozen|must froze|Güçlü tahmin: must have + V3.
+q: She ___ that email; her computer was off all day.|can’t have sent|must have sent|can’t sent|Olanaksız: can’t have + V3.
+q: You ___ the tyres before the trip.|should have checked|should checked|should have check|Yapılmalıydı, yapılmadı.
+q: I’m sure she forgot. She ___ our meeting.|must have forgotten|must forgot|can’t have forgotten|Güçlü tahmin.
+q: She ___ yesterday, but she didn’t.|should have apologised|should has apologised|should apologised|should have + V3.
+q: They ___ the painting; they were abroad!|can’t have stolen|can’t stole|mustn’t have stolen|Olanaksız.
+q: Perhaps they missed the train. They ___ the train.|might have missed|might missed|must have missed|Olasılık: might have + V3.
+@B2 needn't have or didn't need to?
+q: She ___ so much; nobody was hungry.|needn’t have cooked|didn’t need cook|mustn’t have cooked|Yaptı ama gereksizdi.
+q: I ___ wear a coat, so I left it at home.|didn’t need to|needn’t have|needn’t to|Gerekmedi, yapmadı.
+q: We ___; the flight was three hours late anyway.|needn’t have rushed|didn’t need rush|needn’t rushed|Yaptık ama boşunaydı.
+@B1 Zero conditional
+q: If you ___ water, it expands.|freeze|will freeze|froze|Genel gerçek: iki yan da Present Simple.
+q: If plants don’t get water, they ___.|die|would die|died|Genel gerçek.
+@B1 First and second conditional
+q: If it ___ tomorrow, we’ll stay indoors.|rains|will rain|rained|if’ten sonra will gelmez.
+q: If I ___ wings, I’d fly over the mountains.|had|have|would have|Gerçek dışı: Past Simple.
+q: If I ___ you, I’d rest today.|were|would be|am|If I were you.
+@B2 Third conditional
+q: If I ___, I would have helped you.|had known|would have known|knew|if tarafında would have olmaz.
+q: If they ___ the brakes, the accident wouldn’t have happened.|had checked|checked|would check|Geçmiş varsayımı: had + V3.
+q: The team ___ if she hadn’t hurt her ankle.|could have won|can win|could won|could have + V3.
+@B2 Mixed conditionals
+q: If she had taken the scholarship, she ___ in Oxford now.|would be studying|would have studied|will study|Geçmiş koşul, şimdiki sonuç.
+q: If I ___ well last night, I wouldn’t be tired now.|had slept|slept|would sleep|Geçmiş koşul: had + V3.
+q: If he weren’t so impatient, he ___ yesterday.|would have waited|would wait|waited|Genel durum, geçmiş sonuç.
+q: If I hadn’t overslept, I ___ on the train now.|would be|would have been|am|Şimdiki sonuç.
+@B2 I wish, if only
+q: I wish I ___ longer.|could stay|can stay|will stay|wish + geçmiş biçim.
+q: I wish you ___ so far away.|didn’t live|don’t live|haven’t lived|Şimdiki dilek: Past Simple.
+q: If only we ___ that house five years ago!|hadn’t sold|didn’t sell|haven’t sold|Geçmişe dilek: had + V3.
+q: I wish I ___ to swim as a child.|had learned|learned|have learned|Geçmişe dilek.
+q: I wish my neighbours ___ down their music.|would turn|will turn|turn|Başkasından yakınma: would.
+@C1 Unreal past: it's time, I'd rather
+q: It’s high time you ___ to bed.|went|go|will go|It’s high time + geçmiş biçim.
+q: I’d rather you ___ the surprise yet.|didn’t mention|don’t mention|won’t mention|I’d rather you + geçmiş biçim.
+q: I’d rather ___ than wait in the rain.|walk|to walk|walking|Aynı kişi: yalın fiil.
+q: He acts as though he ___ the building!|owned|will own|own|Gerçek dışı benzetme.
+q: She looked pale, as if she ___ bad news.|had heard|hears|has heard|Daha önce olmuş gibi: had + V3.
+@C1 Advanced conditionals: provided that, unless, should you
+q: ___ you have questions, email us.|Should|Had|Were|Should + özne + yalın fiil = if.
+q: ___ I in charge, I’d simplify the process.|Were|Should|Had|Were I … = If I were …
+q: ___ we checked the figures, we’d have seen it.|Had|Were|Should|Had we … = If we had …
+q: ___ your help, I would have failed.|But for|Unless|Provided|But for + ad: olmasaydı.
+q: Were they ___ the price, we would buy two.|to lower|lower|lowered|Were + özne + to + fiil.
+@B1 unless, in case, as long as
+q: ___ you hurry, we’ll be late.|Unless|Unless don’t|If|unless zaten olumsuzdur.
+q: Take my number ___ your taxi is late.|in case|unless|as long as|Önlem: in case.
+q: You can stay ___ you are quiet.|as long as|unless|in case|Koşuluyla: as long as.
+@B1 Passive: present, past and future
+q: The soup ___ fresh every morning.|is prepared|prepares|is prepare|am/is/are + V3.
+q: The bridge ___ by local engineers.|was built|was build|built|was + V3.
+q: The winners ___ next Friday.|will be announced|will announce|will be announce|will be + V3.
+q: The book ___ in 1890.|was written|wrote|has wrote|was + V3.
+@B2 Passive in all tenses
+q: The conference room ___.|has already been booked|has already booked|already has been book|has been + V3.
+q: Our truck ___ when it rained.|was being repaired|was repairing|is being repaired|was being + V3.
+q: The hall ___ before the guests arrived.|had been cleaned|had cleaned|has been cleaned|had been + V3.
+q: The new solar panel ___ right now.|is being tested|is testing|has tested|is being + V3.
+@B2 Passive with modals
+q: The form ___ before midnight.|must be sent|must sent|must be send|modal + be + V3.
+q: The bridge ___ years ago.|should have been repaired|should have repaired|should be repair|modal + have been + V3.
+@C1 Advanced passive: two objects, being, get
+q: My sister ___ a scholarship in Berlin.|was offered|offered to|was offering|İki nesneli fiil: kişi özne olur.
+q: I don’t like ___ what to do.|being told|telling|to telling|being + V3.
+q: The missing files are being ___.|looked into|looked|look into|Edat edilgende de kalır.
+q: The accident ___ at noon.|happened|was happened|is happened|happen edilgen yapılmaz.
+@B2 Passive reporting: it is said that
+q: He ___ seven languages.|is said to speak|is said speaking|says to speak|be said to + yalın fiil.
+q: The city is known ___ by an earthquake.|to have been destroyed|to destroy|to be destroying|Daha önceki olay: to have been + V3.
+q: ___ that walking reduces stress.|It is believed|It believes|Is believed|It is + V3 + that.
+@B2 Causative: have something done
+q: We had our roof ___ yesterday.|fixed|fix|fixing|have + nesne + V3.
+q: I need to have my teeth ___ this week.|checked|check|to check|have + nesne + V3.
+q: She got her brother ___ her move.|to help|help|helping|get + kişi + to + fiil.
+q: I had the mechanic ___ the brakes.|check|to check|checked|have + kişi + yalın fiil.
+@B1 make, let, allow
+q: She made me ___ an hour.|wait|to wait|waiting|make + kişi + yalın fiil.
+q: The coach made the players ___ five laps.|run|to run|running|make + kişi + yalın fiil.
+q: My father never let me ___ out late.|stay|to stay|staying|let + kişi + yalın fiil.
+q: Students were made ___ off their phones.|to turn|turn|turning|Edilgende to gelir: be made to.
+@B2 Reported speech: statements
+q: “I am leaving.” → He said he ___.|was leaving|is leaving|has left|Continuous → Past Continuous.
+q: “We visited Konya.” → They said they ___ Konya.|had visited|have visited|visit|Past Simple → Past Perfect.
+q: “I must go.” → She said she ___ go.|had to|must to|has|must → had to.
+q: “I’ll call tomorrow.” → He said he would call ___.|the next day|tomorrow|the day before|tomorrow → the next day.
+q: He ___ that he was busy.|told me|said me|told|tell + kişi; say kişi almadan.
+@B2 Reported speech: questions
+q: He asked me if I ___ music.|liked|did like|do I like|Aktarılan soru düz cümle sırasındadır.
+q: “Where did you buy it?” → She asked me where I ___ it.|had bought|did buy|have bought|Past Simple → Past Perfect.
+q: The manager asked ___ the report.|if he had finished|had he finished|that he finished|Evet-hayır sorusu: if.
+@B2 Reported speech: commands and requests
+q: The painter told the children ___ the wet paint.|not to touch|don’t touch|to not touching|not to + yalın fiil.
+q: She asked him ___ off the lights.|to turn|turn|turning|ask + kişi + to.
+@C1 Reporting verbs
+q: The clerk denied ___ the money.|taking|to take|take|deny + -ing.
+q: They accused him ___ the projector.|of breaking|for breaking|to break|accuse sb of + -ing.
+q: Her friends congratulated her ___ the exam.|on passing|for pass|to pass|congratulate sb on + -ing.
+q: She reminded me ___ the invoice.|to send|sending|send|remind sb to.
+q: He refused ___ the contract.|to sign|signing|sign|refuse to.
+q: Selin suggested ___ a short break.|taking|to take|us to take|suggest + -ing.
+q: She apologised ___ late.|for arriving|of arriving|to arrive|apologise for + -ing.
+@A2 Verb + to or -ing: want to do, enjoy doing
+q: I can’t afford ___ a new laptop.|to buy|buying|buy|afford to.
+q: Would you mind ___ the window?|closing|to close|close|mind + -ing.
+q: She avoids ___ at night.|driving|to drive|drive|avoid + -ing.
+q: He managed ___ the problem alone.|to solve|solving|solve|manage to.
+q: He pretended ___ asleep.|to be|being|be|pretend to.
+@B2 Gerund or infinitive?
+q: She stopped ___ coffee three years ago; she never drinks it now.|drinking|to drink|drink|Bırakmak: stop + -ing.
+q: We stopped ___ some water and then drove on.|to buy|buying|buy|Yapmak için durmak: stop to.
+q: Please remember ___ the cat before you leave.|to feed|feeding|feed|Yapılacak iş: remember to.
+q: I’ll never forget ___ my favourite author.|meeting|to meet|meet|Yaşanmış anı: forget + -ing.
+q: My phone keeps freezing. Have you tried ___ it?|restarting|to restarting|restart|Yöntem denemek: try + -ing.
+q: We regret ___ you that the flight is cancelled.|to inform|informing|inform|Kötü haber verirken: regret to.
+q: The roof needs ___.|repairing|to repair|repair|Edilgen anlam: need + -ing.
+q: He went on ___ a company director.|to become|becoming|become|Sonra başka aşamaya geçmek: go on to.
+@B1 Preposition + -ing
+q: I’m looking forward to ___ you.|seeing|see|saw|look forward to + -ing.
+q: They insisted on ___ the bill.|paying|pay|to pay|Edattan sonra -ing.
+@C1 Participle clauses
+q: ___ enough money, he opened a small bakery.|Having saved|Saving|Saved|Önce biten iş: Having + V3.
+q: ___ in the 14th century, the castle attracts many tourists.|Built|Building|Having built|Edilgen anlam: V3.
+q: ___ the address, he called his friend.|Not knowing|Not known|Doesn’t know|Olumsuzu: not + -ing.
+q: ___ by the climb, we rested.|Exhausted|Exhausting|Exhaust|Duyguyu yaşayan: V3.
+q: ___ in the fridge, the cheese stays fresh for weeks.|Kept|Keeping|Having kept|Edilgen anlam: V3.
+q: Walking to work, ___.|I was splashed by a car|a car splashed me|the rain started|İki yanın öznesi aynı olmalı.
+@B1 Relative clauses: who, which, that, where
+q: The engineer ___ designed this bridge won an award.|who|which|whose|İnsan: who.
+q: The man ___ called yesterday left no name.|who|which|whom|İnsan ve özne: who.
+q: That’s the hotel ___ we stayed.|where|which|when|Yer: where.
+q: I met a writer ___ latest novel is very popular.|whose|who|which|İyelik: whose.
+q: The tablet ___ I ordered arrived damaged.|which|who|where|Nesne: which ya da that.
+@B2 Non-defining relative clauses
+q: My cousin, ___ is a pilot, is flying to Tokyo.|who|that|which|Virgüllü cümlede that olmaz.
+q: He forgot my email, ___ made us miss the deadline.|which|that|what|Bütün cümleyi niteler: , which.
+@B2 Reduced relative clauses
+q: The passengers ___ at Gate 4 were tired.|waiting|waited|wait|Etken: -ing.
+q: Students ___ in robotics should join us.|interested|interesting|interest|V3 biçimi.
+q: She was the only student ___ all the questions.|to answer|answered|answers|the only … to.
+q: The email ___ yesterday was important.|sent|sending|sends|Edilgen: V3.
+@C1 Relative clauses with prepositions and quantifiers
+q: The woman to ___ I gave the folder is the director.|whom|who|that|Edattan sonra whom.
+q: The candidate to ___ we spoke was impressive.|whom|who|which|Edattan sonra whom.
+@C2 The subjunctive
+q: The board insisted that she ___ the hearing.|attend|attending|to attend|insist that + yalın fiil.
+q: It is essential that every file ___ backed up.|be|being|to be|essential that + be.
+q: They demanded that the road ___ at once.|be repaired|to be repaired|being repaired|be + V3.
+q: The doctor recommended that he ___ the pills daily.|take|taking|to take|Yalın fiil.
+@B1 although, despite, however
+q: ___ the heavy rain, the concert went ahead.|Despite|Although|Despite of|despite + ad.
+q: ___ it snowed, the buses ran on time.|Although|Despite|In spite of|although + cümle.
+q: In spite ___ the traffic, we arrived early.|of|that|from|in spite of.
+q: She stayed calm ___ everyone was shouting.|although|despite|in spite of|although + cümle.
+@B2 because of, due to, as a result
+q: He missed the final ___ his knee injury.|because of|because|as a result|because of + ad.
+q: There were no buses; ___, we walked home.|therefore|however|because|Sonuç: therefore.
+@B1 so and such
+q: It was ___ a good film that we watched it twice.|such|so|very|such a + sıfat + ad.
+q: The queue was ___ long that we left.|so|such|too|so + sıfat.
+@B1 so that, in order to
+q: He spoke softly ___ he wouldn’t wake the baby.|so that|in order to|because of|so that + cümle.
+q: We worked late ___ finish on time.|in order to|so that|for|in order to + yalın fiil.
+@B1 few or a few? little or a little?
+q: We have very ___ time left, so hurry!|little|few|a little|Yok denecek kadar az; sayılamaz.
+q: Luckily, I have ___ close friends here.|a few|few|a little|Birkaç; sayılabilir.
+@B1 both, either, neither
+q: ___ of the two answers is correct.|Neither|None|Both|İki şeyin hiçbiri: neither.
+q: ___ jackets fit me well.|Both|Either|Neither|İkisi de: both + çoğul.
+q: You can take ___ bus 12 or bus 15.|either|both|neither|either … or.
+@B1 no, none, not any
+q: ___ of the applicants met all the rules.|None|No|Nobody|of’tan önce none.
+q: There is ___ milk left.|no|none|any|no + ad.
+@A2 too and enough
+q: The sofa wasn’t comfortable ___.|enough|too|enough for|Sıfat + enough.
+q: There is ___ sugar in this tea.|too much|too many|too|Sayılamaz: too much.
+@A1 Quantifiers: much, many, a few, a little
+q: There are ___ people here.|many|much|a little|people sayılır.
+q: We have ___ milk in the fridge.|plenty of|many|a few|milk sayılmaz.
+@B1 Indirect questions
+q: Can you tell me where ___?|the bank is|is the bank|does the bank|Dolaylı soruda düz cümle sırası.
+q: Could you tell me what time ___?|the train leaves|does the train leave|leaves the train|Düz cümle sırası.
+q: I can’t remember where ___ my glasses.|I put|did I put|put I|Düz cümle sırası.
+@B1 Question tags: isn't it? don't you?
+q: He doesn’t drive, ___?|does he|doesn’t he|is he|Olumsuz cümle, olumlu kuyruk.
+q: Let’s start, ___?|shall we|don’t we|will we|Let’s … shall we?
+@C1 Inversion
+q: Never ___ such a peaceful island.|have I visited|I have visited|I visited|Yardımcı fiil öne geçer.
+q: Rarely ___ such honesty.|do we see|we see|we do see|Yardımcı fiil öne geçer.
+q: No sooner ___ than the phone rang.|had I arrived|I had arrived|did I arrived|No sooner had … than.
+q: Hardly had we sat down ___ the lights went out.|when|than|that|Hardly … when.
+q: Little ___ what awaited her.|did she know|she knew|she did know|Little + yardımcı fiil.
+q: Only when she left ___ the truth.|did I realise|I realised|I did realise|Ana cümle devrilir.
+q: Not only ___ the script, but he also directed the film.|did he write|he wrote|he did write|Not only + yardımcı fiil.
+q: Under no circumstances ___ this code.|must you share|you must share|share you must|Yardımcı fiil öne geçer.
+q: So difficult ___ that only two students passed.|was the exam|the exam was|did the exam|So + sıfat + be + özne.
+q: Not until she opened the file ___ the problem.|did she see|she saw|she did see|Ana cümle devrilir.
+@C1 Cleft sentences
+q: It was Tom ___ solved the puzzle.|who|which|what|İnsan: who ya da that.
+q: ___ I want is some peace and quiet.|What|That|Which|What … is …
+q: It was in 1923 ___ the Republic was proclaimed.|that|which|what|It was … that.
+q: What amazed everyone ___ her calm voice.|was|were|have been|What … öznesi tekil fiil alır.
+@A2 So do I, neither do I
+q: “I haven’t been to Mardin.” “___.”|Neither have I|So have I|Neither do I|Olumsuza katılma: aynı yardımcı fiil.
+q: “Sarah enjoys reading.” “___ her father.”|So does|So is|Neither does|Olumluya katılma: so does.
+@C2 Ellipsis and substitution
+q: He told me to check the figures, and I ___.|did so|did it so|so did|Fiil öbeği yerine did so.
+q: “Will it rain?” “I hope ___. I want to go out.”|not|no|don’t|Olumsuz: I hope not.
+@A2 one and ones
+q: This suitcase is too small. I need a larger ___.|one|ones|it|Tekil ad yerine one.
+@B1 Prefixes: un-, re-, dis-, mis-
+q: It is ___ to finish it in one minute.|impossible|unpossible|dispossible|possible → impossible.
+q: Please don’t ___ me; I like your idea.|misunderstand|disunderstand|ununderstand|Yanlış anlamak: mis-.
+@B1 Suffixes: -ness, -ful, -less, -er
+q: Driving in fog is very ___.|dangerous|dangerful|dangery|danger → dangerous.
+q: Their ___ began at primary school.|friendship|friendness|friendment|friend → friendship.
+q: The sun is a ___ source of energy.|renewable|renewful|renewous|renew → renewable.
+@B2 Word families: decide, decision, decisive
+q: Her ___ to move surprised us.|decision|decide|decidement|decide → decision.
+q: Exercise will ___ your heart.|strengthen|strong|strength|strong → strengthen.
+q: The ___ will be made on Monday.|announcement|announcing of|announcion|announce → announcement.
+q: We must ___ the instructions.|simplify|simple|simplicity|simple → simplify.
+@B1 Adjective + preposition
+q: She is very good ___ surgery.|at|in|on|good at.
+q: Are you familiar ___ this program?|with|to|of|familiar with.
+q: He is always afraid ___ failing.|of|from|at|afraid of.
+q: My brother is married ___ a pianist.|to|with|by|married to.
+q: I’m slightly allergic ___ peanuts.|to|from|of|allergic to.
+@B1 Verb + preposition
+q: Success depends ___ how well we work together.|on|to|of|depend on.
+q: She succeeded ___ convincing them.|in|on|at|succeed in.
+q: Please don’t stare ___ strangers.|at|to|on|stare at.
+q: I arrived ___ İstanbul at noon.|in|to|at|Şehir: arrive in.
+q: We ___ the issue for an hour.|discussed|discussed about|discussed on|discuss edat almaz.
+@B2 Noun + preposition
+q: We need a solution ___ this problem.|to|of|about|solution to.
+q: The law had an effect ___ prices.|on|to|at|effect on.
+q: There was an increase ___ demand.|in|at|to|increase in.
+@A2 do or make?
+q: She helps me to ___ fewer mistakes.|make|do|take|make a mistake.
+q: I ___ my homework after dinner.|do|make|take|do homework.

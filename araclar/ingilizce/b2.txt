@@ -160,55 +160,6 @@ q: The thief is thought to ___ through the window yesterday.|have escaped|escape
 q: ___ is expected that prices will fall.|It|There|This one|Kişisiz özne: it.
 q: The new road is ___ to open in May.|expected|expecting|expects|Edilgen: is expected to.
 q: Hangisi haber diline en uygundur?|The minister is reported to have resigned.|People told me the minister left.|I heard he quit.|Kişisiz ve resmî.
-@r The Village That Saved Its Water | Haber özelliği
-p: Ten years ago the wells of a small village on a dry plain were almost empty. Farmers had been pumping more water every summer, and nobody had asked what would happen when it ran out. Several families had already moved to the city.
-p: The change began with a retired teacher called Hatice Demir. She invited everyone to the village hall and showed them a simple graph of the water level. “If we had looked at these numbers earlier,” she told them, “we would have acted earlier.” At first, some farmers refused to listen. Others were afraid of losing their income.
-p: Instead of arguing, she suggested testing two fields side by side. In one, water flowed freely; in the other, thin pipes delivered it drop by drop to the roots. After one season the second field had used less than half the water and had produced slightly more. No speech could have been more persuasive.
-p: Today almost every farmer in the village uses the new method, and the wells are slowly recovering. The villagers admit that the problem has not disappeared completely, since rainfall is still unpredictable. Nevertheless, three of the families that had left have returned, and the school, which was about to close, has fourteen pupils again.
-w: well=kuyu; pump=pompalamak; ran out=tükendi; retired=emekli; graph=grafik; income=gelir; persuasive=ikna edici; recover=toparlanmak; unpredictable=öngörülemez; pupil=öğrenci
-q: Why were the wells almost empty?|Too much water had been pumped.|The pipes were broken.|The city used the water.|“Farmers had been pumping more water every summer.”
-q: How did Hatice Demir convince the farmers?|with a practical comparison|with a long speech|with money|İki tarlayı yan yana denemeyi önerdi.
-q: What was the result in the second field?|less water and slightly more crop|less water and less crop|the same water and more crop|“Less than half the water … slightly more.”
-q: What does “about to close” mean here?|It was going to close soon.|It had closed long ago.|It would never close.|be about to: yapmak üzere olmak.
-q: What is the tone of the last paragraph?|hopeful but realistic|completely negative|humorous|Hem ilerlemeyi hem süren sorunu söylüyor.
-@r Is Boredom Good for Us? | Tartışma yazısı
-p: Few people enjoy being bored. We reach for our phones in lifts, in queues and even at red lights, as if an empty minute were something dangerous. Yet a number of psychologists have begun to argue that boredom may be more useful than we think.
-p: In one well-known type of experiment, volunteers are given an extremely dull task, such as copying numbers from a telephone book, before they are asked to think of creative uses for an ordinary object. The bored group often produces more ideas than the group that went straight to the creative task. When the mind has nothing to do, it seems, it starts to wander, and wandering minds make unexpected connections.
-p: This does not mean that all boredom is healthy. People who feel bored most of the time are more likely to be unhappy, and some look for excitement in risky behaviour. The difference may lie in what we do with the feeling. If we fill every gap immediately, we never find out where our thoughts would have taken us.
-p: Perhaps, then, parents should not worry so much when a child complains that there is nothing to do. The best answer may be a smile and a short sentence: “I wonder what you will come up with.”
-w: queue=kuyruk, sıra; dull=sıkıcı; volunteer=gönüllü; wander=dalıp gitmek; connection=bağlantı; risky=riskli; gap=boşluk; complain=yakınmak; come up with=bulmak, üretmek
-q: What is the main idea?|Boredom can have benefits.|Phones cause accidents.|Children need more toys.|Yazı sıkılmanın yararlı olabileceğini tartışıyor.
-q: Why are volunteers given a dull task?|to make them bored|to teach them numbers|to test their memory|Yaratıcı görevden önce sıkılmaları isteniyor.
-q: According to the text, what do wandering minds do?|make unexpected connections|forget their tasks|feel afraid|“Wandering minds make unexpected connections.”
-q: What does the writer say about constant boredom?|It is linked to unhappiness.|It is always creative.|It is impossible.|“People who feel bored most of the time are more likely to be unhappy.”
-q: What does the writer advise parents to do?|not to worry too much|to buy a phone|to plan every minute|“Parents should not worry so much.”
-@l A Job Interview | İş görüşmesi
-Manager: Thank you for coming, Miss Aydın. Why did you apply for this position?
-Aydın: I have always enjoyed working with people, and I'd heard that your museum was planning new activities for schools.
-Manager: That's right. Have you had any experience with groups of children?
-Aydın: Yes. While I was studying, I guided visitors at a science centre. Once the projector broke down in front of forty pupils.
-Manager: What did you do?
-Aydın: I asked them to act out the solar system instead. If the projector hadn't broken, I would never have discovered how well that works.
-Manager: Impressive. How would you feel about working at weekends?
-Aydın: I don't mind working on Saturdays, but I'd prefer to keep Sundays free for my family.
-Manager: That sounds reasonable. We'll let you know by Thursday.
-q: Where does Miss Aydın want to work?|at a museum|at a school|at a cinema
-q: What went wrong at the science centre?|The projector broke down.|The children didn't come.|She lost her notes.
-q: How did she solve the problem?|The pupils acted out the solar system.|She cancelled the visit.|She called a technician.
-q: Which day does she want to keep free?|Sunday|Saturday|Thursday
-@l Radio Debate: Homework | Radyo tartışması
-Host: Tonight's question is simple: should homework be banned? Dr Kaya, you believe it should.
-Kaya: Not banned completely, but reduced. Many pupils spend three hours a night on tasks they have already mastered in class.
-Host: Mrs Öz, you have been teaching for twenty years. Do you agree?
-Öz: Partly. I admit that some homework is a waste of time. However, without practice, most pupils forget what they learned within a week.
-Kaya: I'm not against practice. I'm suggesting that twenty minutes of the right practice is better than two hours of copying.
-Öz: On that point we agree. The problem is quality, not only quantity.
-Host: So neither of you wants to get rid of it entirely.
-Kaya: Exactly. We want homework that makes pupils think.
-q: What does Dr Kaya want?|less homework|no homework at all|more copying
-q: What is Mrs Öz worried about?|Pupils forget without practice.|Teachers work too much.|Lessons are too long.
-q: On what do they agree?|Quality matters.|Homework should last two hours.|Copying is useful.
-q: What is the host's conclusion?|Neither wants to remove homework completely.|Both want to ban homework.|They disagree on everything.
 @s Tartışma ve ikna | Görüşünü savun
 f: I see your point, but I'm not entirely convinced. | Ne demek istediğini anlıyorum ama tam ikna olmadım.
 f: There is some truth in that. However, we should also consider the cost. | Bunda haklılık payı var. Ancak maliyeti de düşünmeliyiz.
