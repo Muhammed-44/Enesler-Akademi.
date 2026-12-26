@@ -1,0 +1,186 @@
+/* Adacayi temasi, kullanicinin gorseline gore: DUZ, KOSELI, MAT. Zemin ve paneller adacayi grisi #969588, ikinci renk sicak bej
+   #E5C4A9, vurgu bordo #530506. Sayfanin en ustunden baslayan egik bordo bant, dev ve cok dar basliklar, ince cizgili harfler.
+   Parlama, golge, yuvarlak kart EKLEME. @@ = html oneki, ## = body oneki (uretec acar: araclar/tema_adacayi.py) */
+@font-face{font-family:'EA Dev';src:url(../fonts/baslik-dev.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'EA Baslik';src:url(../fonts/baslik.woff2) format('woff2');font-weight:400 900;font-display:swap}
+@@{--bf:'EA Baslik',Impact,'Arial Narrow',sans-serif;--dv:'EA Dev','EA Baslik',Impact,'Arial Narrow',sans-serif;--z1:#a8a79b;--z2:#b4b3a8;--sb:#e5c4a9;--sa:#f0dccb;--bo:#530506;--bp:#730f12;--ku:#2a0a09;
+--lk:70%;--lg:#969588;--l1:#969588;--l2:#969588;--lt0:#530506;--lp:#969588;--lw:#a8a79b;--ls:#2a0a09;--g1:#e5c4a9;--g2:#530506;--g3:#530506;--g4:#350203;--pz:#969588;--hb:#530506;--ta:#a8a79b;--tb:#a8a79b;--sv:#6a0b0d;--ea-a1:#730f12;--ea-a2:#530506;--line:#7d7b6e;--panel:#a8a79b;--pale:#b4b3a8;--gold:#6a0b0d;--altin:#6a3a1c;--inbg:#f0dccb;--inink:#2a0a09;--ink:#2a0a09;--muted:#43211d;--gk:#2a0405;--gy:#3f0a0b;--gu:#5a1517;
+--bd1:#530506;--by:#f0dccb;--bg1:none;--bk:#a8a79b;--kg:none;--b1:#3a0304;--b2:#530506;--b3:#8a1316;--ba:#e5c4a9;--bd:#1c0102;--bs:#530506}
+/* zemin ve bant: bant body'nin kendi katmaninda, ust cubuk ayni bandi kaldigi yerden surdurur (--cx yan panel, --cw kalan genislik) */
+@@,@@ body{background:#969588!important}
+@@::before{display:none!important}
+@@ body{--vw:100vw;--cx:0px;--cw:var(--vw);--a:112deg;--d1:calc(.489*var(--cw));--d2:calc(.737*var(--cw));--bx:calc(.927*var(--cx))}
+@media(min-width:1051px){@@ body:not(.sbhide){--cx:258px;--cw:calc(var(--vw) - 258px)}}
+@media(max-width:700px){@@ body{--a:104deg;--d1:calc(.747*var(--cw));--d2:calc(1.115*var(--cw))}}
+@supports(zoom:1.3){@@.ea-board body{--vw:calc(100vw / 1.3)}}
+@@ body{--hf:calc(var(--cw)*.145);--hu:84px}
+@media(min-width:1600px){@@ body{--hf:215px}}
+@media(max-width:700px){@@ body{--hf:calc(var(--cw)*.224);--hu:76px}}
+/* bant yalniz baslik bolumunde: ilk kartin ustunde biter (--hh), altindaki icerik duz zeminde kalir */
+@@ body{--h1:clamp(56px,calc(var(--cw)*.068),88px);--hh:calc(115px + var(--h1))}
+@media(max-width:700px){@@ body{--hh:calc(106px + var(--h1))}}
+@@ body:is([data-sf=ingilizce],[data-sf=akademi],[data-sf=asistan],[data-sf=sohbet],[data-sf=verse]){--hh:62px}
+@@ body[data-sf=dashboard]{--hh:calc(121px + var(--hu) + 2.1*var(--hf))}
+@media(max-width:700px){@@ body[data-sf=dashboard]{--hh:calc(108px + var(--hu) + 3.1*var(--hf))}}
+@@ body::before{content:"";position:absolute;inset:0 0 auto;height:var(--hh);z-index:-1;pointer-events:none;background:linear-gradient(var(--a),#0000 calc(var(--bx) + var(--d1) - .6px),#5f080a calc(var(--bx) + var(--d1) + .6px),#530506 calc(var(--bx) + (var(--d1) + var(--d2))/2),#440304 calc(var(--bx) + var(--d2) - .6px),#0000 calc(var(--bx) + var(--d2) + .6px))}
+@@ ## .main .topbar.topbar.topbar.topbar{background:linear-gradient(var(--a),#0000 calc(var(--d1) - .6px),#5f080a calc(var(--d1) + .6px),#530506 calc((var(--d1) + var(--d2))/2),#440304 calc(var(--d2) - .6px),#0000 calc(var(--d2) + .6px)),#969588!important;border:0!important;box-shadow:none!important}
+@@ ## .main .topbar .tbrand{margin:0 auto 0 8px!important;text-align:left!important}
+@@ ## .main .topbar .tbrand b{font:400 24px/1 var(--bf)!important;letter-spacing:.05em!important;color:#530506!important;-webkit-text-fill-color:#530506;background:none!important}
+@@ ## .main .topbar .crumb{font:700 11.5px/1 system-ui,sans-serif!important;letter-spacing:.2em!important;text-transform:uppercase!important;color:#2a0a09!important;opacity:1!important}
+@media(min-width:1051px){@@ ##:not(.sbhide) .main .topbar .tbrand{visibility:hidden}@@ ##.sbhide .main .topbar .crumb{display:none!important}}
+@@ ## .main .topbar :is(#eaQrTop,#thBtn#thBtn,.menu-toggle){background:#969588!important;border:0!important;box-shadow:none!important;color:#2a0a09!important}
+@media(max-width:700px){@@ ## .main .topbar .tbrand b{font-size:21px!important;letter-spacing:.03em!important}}
+/* sayfa basliklari: dev ve cok dar; genis ekranda bandin ustunden ince cizgili ad gecer */
+@@ ## .main .page>.page-head{position:relative;margin-bottom:22px!important}
+@@ ## .main .page>.page-head h1{font:400 var(--h1)/1 var(--dv)!important;font-synthesis:none;text-transform:uppercase!important;letter-spacing:0!important;color:#6a0b0d!important;max-width:calc(var(--cw)*.43);text-wrap:balance}
+@media(max-width:700px){@@ ## .main .page>.page-head h1{max-width:calc(var(--cw)*.6)}}
+@media(min-width:1000px){@@ ## .main .page:not(#page-portfolio):not(#page-dashboard)>.page-head::after{display:block!important;content:"ENESLER";position:absolute;inset:auto calc(var(--cw)*.17) auto auto!important;bottom:0!important;width:auto!important;height:auto!important;font:400 var(--h1)/1 var(--bf);color:transparent;-webkit-text-stroke:1.1px #e5c4a9b3;background:none!important;transform:none!important;animation:none!important;opacity:1!important;pointer-events:none;z-index:0}}
+@@ ## .main .page>.page-head>*{position:relative;z-index:1}
+@@ ## .main .page :is(h2,h3,h4,.mz-h){color:#530506!important}
+@@ ## .main .page:not(#page-sohbet):not(#page-asistan) :is(.card h2,.card h3,h2,.mz-h,.oy-h,.en-bas h3,.en-h):not(.qr-no):not(.v3-fr *){font-family:var(--bf)!important;font-weight:400!important;font-size:25px!important;line-height:1.12!important;letter-spacing:.025em!important;text-transform:uppercase!important}
+@@ ## .main .page .mz-h>*{font:600 14px/1.3 system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:#43211d!important}
+/* karsilama: gorseldeki gibi tarih, iki renkli dev yazi, bandin ustunden gecen cizgili ad */
+@@ ## .main #page-dashboard>.page-head{display:block!important;padding:var(--hu) 0 30px!important;margin:0!important}
+@@ ## .main #page-dashboard>.page-head h1{position:static!important;font-size:var(--hf)!important;line-height:1.05!important;max-width:none!important;white-space:nowrap;color:#8a1316!important}
+@@ ## .main #page-dashboard>.page-head #welcomeName[hidden]{display:block!important;color:#e5c4a9!important}
+@@ ## .main #page-dashboard>.page-head>div{position:static!important}
+@@ ## .main #page-dashboard>.page-head::before,@@ ## .main #page-dashboard>.page-head h1::after{position:absolute;display:block!important;width:auto!important;height:auto!important;white-space:pre;font:700 11.5px/1.6 system-ui,sans-serif!important;letter-spacing:.2em!important;text-transform:uppercase;color:#2a0a09!important;-webkit-text-stroke:0;margin:0!important;padding:0 0 10px!important;background:linear-gradient(#2a0a09,#2a0a09) 0 100%/28px 1.5px no-repeat!important;animation:none!important;opacity:1!important;transform:none!important}
+@@ ## .main #page-dashboard>.page-head::before{content:attr(data-gun);left:4px;top:6px}
+@@ ## .main #page-dashboard>.page-head h1::after{content:"FEN VE\A TEKNOLOJİ\A PROJE\A AİHL";inset:calc(var(--hu) + 10px) 0 auto auto!important}
+@@ ## .main #page-dashboard>.page-head::after{display:block!important;content:"ENESLER";position:absolute;inset:var(--hu) calc(var(--cw)*.105) auto auto!important;width:auto!important;height:auto!important;font:400 var(--hf)/1.05 var(--bf);color:transparent;-webkit-text-stroke:1.4px #e5c4a9cc;background:none!important;transform:none!important;animation:none!important;opacity:1!important;pointer-events:none;z-index:0}
+@@ ## .main #page-dashboard>.page-head>.btn{position:absolute!important;right:0;bottom:42px}
+@media(max-width:700px){@@ ## .main #page-dashboard>.page-head{padding-bottom:calc(var(--hf) + 26px)!important}
+@@ ## .main #page-dashboard>.page-head::after{inset:auto 0 18px auto!important}
+@@ ## .main #page-dashboard>.page-head h1::after{display:none!important}
+@@ ## .main #page-dashboard>.page-head>.btn{right:0;top:10px;bottom:auto;background:#e5c4a9!important;border-color:#e5c4a9!important}}
+/* kartlar: duz, koseli, tek renk; adacayinin acigi. Genel Bakis'ta uc kart gorseldeki uc renk: adacayi, bej, bordo */
+@@ ## .main .page:not(#page-sohbet) :is(.card,.mz-card,.oy-k,.ds-it,.v3-fr,.qr-card,.qr-kart,.ebx-side,.ebx-pn,.ebx-rc,#psHero,#v3AdSt>div):not(.hero):not(#eaVs){background:var(--z1)!important;border:1px solid #8a897d!important;border-radius:3px!important;box-shadow:none!important}
+@@ ## .main .page :is(.qf-list,.qf-abc,.akframe){background:var(--z1)!important;border:1px solid #8a897d!important;border-radius:3px!important;box-shadow:none!important}
+@@ ## .main .page .qf-abc{padding:8px!important}
+@@ ## .main .page .qf-list{padding:2px 14px!important}
+@@ ## .main .page .dt-ar{background:var(--sa)!important;border:0!important;border-radius:2px!important;box-shadow:none!important;color:#530506!important}
+@@ ## .main #page-dashboard#page-dashboard #dtCard#dtCard{--line:#b98f74;--panel:#e5c4a9;--pale:#f0dccb;background:#e5c4a9!important;border-color:#e5c4a9!important}
+@@ ## .main #page-dashboard#page-dashboard #dvCard#dvCard{--ink:#f0dccb;--muted:#e5c4a9;--line:#8a4a45;--panel:#530506;--pale:#6a0b0d;background:#530506!important;border-color:#530506!important}
+@@ ## .main #page-dashboard#page-dashboard #dvCard#dvCard :is(h3,h4,b,p,span,small,i,div):not(.btn *):not(button *){color:var(--sa)!important}
+@@ ## .main #page-dashboard#page-dashboard #dvCard#dvCard :is(.btn,button){background:#e5c4a9!important;color:#530506!important;border-color:#e5c4a9!important}
+@@ #akFrame{color-scheme:light}
+/* dugmeler: duz bordo ya da ince cizgili */
+@@ ## .main .page :is(.btn:not(.light):not(.ghost):not(.danger):not(.gx-go),.mz-btn:not(.ghost),.mz-tab.on,.mz-chip.on,.v3-ftabs button.on,.ebx-pplay,.ea-pk-go,#admTabs .on,#page-dualar .on){background:#530506!important;color:#f0dccb!important;border-color:#530506!important;box-shadow:none!important}
+@@ ## .main .page:not(#page-sohbet) :is(.btn.light,.mz-btn.ghost,.ebx-btn:not(.pri),.ebx-nb,.ebx-sm,.dt-nav button,.kd-nav button,.eo-pg button,#page-dualar [data-dstab]:not(.on)){background:#a8a79b!important;border:1.5px solid #530506!important;box-shadow:none!important;color:#530506!important}
+@@ ## .main .page:not(#page-sohbet) :is(.btn,.mz-btn,.mz-chip,.mz-tab,.ebx-btn,.ebx-nb,.ebx-sm,.dt-cnt,.oy-lv button,.oy-ds button,.v3-ftabs button,.ea-pk-go,.ebx-li,.ebx-sw,.ebx-sw button,.ebx-tabs button,.qr-seg button,.oy-lv,.oy-ds,.mz-d,.v3-ftabs,.en-lv button,.ebx-ov,.ebx-gl,[data-dstab]){border-radius:3px!important}
+@@ ## .main .page .en-bas p{background:none!important;padding:0!important;color:#2a0a09!important}
+@@ ## .main .page:not(#page-sohbet) .ebx-c:not(.sel){background:#b4b3a8!important;border:1px solid #8a897d!important;border-radius:3px!important;box-shadow:none!important;color:#530506!important}
+@@ ## .main .page:not(#page-sohbet) :is(input,select,textarea):not([type=checkbox]):not([type=radio]):not([type=range]){background-color:#f0dccb!important;border:1px solid #7d5a4c!important;border-radius:3px!important;box-shadow:none!important;color:#2a0a09!important}
+@@ ## .main .page:not(#page-sohbet) .ebx-c.sel{background:#e5c4a9!important;border:2px solid #530506!important;border-radius:3px!important;box-shadow:none!important;color:#530506!important}
+@@ ## .main .page:not(#page-sohbet) :is(.qr-srch,.en-ara,.ai-bar):not(._a):not(._b):not(._c):not(._d) :is(input,textarea){background:none!important;border:0!important}
+@@ ## .main .page:not(#page-sohbet) :is(.qr-srch,.en-ara,.ai-bar):not(._a):not(._b):not(._c):not(._d){background:#f0dccb!important;border:1px solid #6b2a26!important}
+/* yan panel: zeminle ayni; duz satirlar, secili satir bordo paralelkenar */
+@@ body #sidebar#sidebar#sidebar#sidebar.sidebar{background:#969588!important;border-right:1px solid #7d7b6e!important;box-shadow:none!important}
+@@ body #sidebar#sidebar#sidebar#sidebar .nav>a[data-ton]:not(.active){background:none!important;color:#2a0a09!important;box-shadow:none!important;border-radius:0!important}
+@@ body #sidebar#sidebar#sidebar#sidebar .nav>a[data-ton="1"]:not(.active){background:#8e8d80!important}
+@@ body #sidebar#sidebar#sidebar .nav>a[data-ton]{font-size:12.5px!important;font-weight:650!important;letter-spacing:.09em!important;text-transform:uppercase}
+@@ body #sidebar#sidebar#sidebar .nav>a[data-ton]:not(.active)>span:first-child{background:none!important;color:#530506!important}
+@@ body #sidebar#sidebar#sidebar#sidebar .nav>a[data-ton].active{background:#530506!important;color:#f0dccb!important;box-shadow:none!important;border-radius:0!important;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+@@ body #sidebar#sidebar#sidebar .nav>a[data-ton].active>span{background:none!important;color:#f0dccb!important}
+@@ body #sidebar#sidebar .navlabel.navlabel{font:400 20px/1.1 var(--bf)!important;letter-spacing:.04em!important;text-transform:uppercase;color:#530506!important}
+@@ body #sidebar#sidebar .brand{background:none!important;border-bottom:1px solid #7d7b6e!important}
+@@ body #sidebar#sidebar .brand>.lgc{background:#530506!important;border:0!important;border-radius:3px!important;box-shadow:none!important}
+@@ body #sidebar#sidebar .brand>.lgc:after{display:none!important}
+@@ body #sidebar#sidebar .brand b{font:400 21px/1.02 var(--bf)!important;letter-spacing:.04em!important;color:#530506!important}
+@@ body #sidebar#sidebar .brand :is(small,span,p,i){color:#2a0a09!important}
+@@ body #sidebar#sidebar#sidebar#sidebar :is(#streak,.btn.light){background:#e5c4a9!important;border:0!important;border-radius:3px!important;box-shadow:none!important;color:#530506!important}
+/* secili parcalar: hepsi bordo */
+@@ ## .main .page :is(.oy-lv button[aria-pressed=true],.oy-ds button[aria-pressed=true],#page-mushaf .qr-seg .on,.ebx-sw .on,.ebx-tabs .on,.ebx-li.on){background:#530506!important;color:#f0dccb!important;border-color:#530506!important;box-shadow:none!important}
+@@ ## .main .page :is(.oy-lv button[aria-pressed=true],.oy-ds button[aria-pressed=true],.ebx-sw .on,.ebx-tabs .on,.ebx-li.on) *{color:inherit!important}
+@@ ## .main .page .oy-lv button:not([aria-pressed=true]){background:var(--z1)!important;border-color:#8a897d!important;color:#2a0a09!important}
+/* serit ve sekmeler */
+@@ ## .main .page:not(#page-sohbet) :is(#admTabs,.tabs2,.v3-ftabs,.mz-tabs,.oy-ds,.ebx-tabs,.qr-seg,.qr-srch,#psTabs){background:var(--z1)!important;border:1px solid #8a897d!important;border-radius:3px!important;box-shadow:none!important}
+@@ ## .main #page-fihrist .qr-seg,@@ ## .main #psTabs{padding:0 14px!important}
+@@ ## .main #psTabs{padding:0 4px!important}
+@@ ## .main .page :is(#page-fihrist .qr-seg button.on,#psTabs button.on){color:#530506!important;border-bottom-color:#530506!important}
+@@ ## .main .page :is(.oy-ds button:not([aria-pressed=true]),.qr-seg button:not(.on),.ebx-tabs button:not(.on),.mz-tabs button:not(.on),#psTabs button:not(.on)){color:#2a0a09!important;opacity:1!important}
+/* sayilar, halka ve haftalik grafik */
+@@ ## .main .page :is(#psHero .ps-n,.mz-c b,.mz-ring b,.mz-stat b,.ps-pt b,.v3-fsr b,.ps-av,#psHero .ps-st b){font-family:var(--bf)!important;font-weight:400!important;letter-spacing:.02em!important}
+@@ ## .main .page .mz-ring b{font-size:44px!important}
+@@ ## .main .page .mz-stat b{font-size:27px!important}
+@@ ## .main #page-profil #psHero .ps-n{font-size:36px!important;line-height:1.05!important;text-transform:uppercase}
+@@ ## .main .page :is(.ps-pt b,.v3-fsr b,#psHero .ps-st b){font-size:26px!important}
+@@ ## .main .page .mz-ring circle:first-of-type{stroke:#530506;stroke-opacity:.2}
+@@ ## .main .page .mz-ring stop{stop-color:#530506}
+@@ ## .main .page .mz-week #mzb stop{stop-color:#e5c4a9}
+@@ ## .main .page .mz-week #mzt stop{stop-color:#530506}
+@@ ## .main .page .mz-week line{stroke:#6b4035}
+@@ ## .main .page .mz-week text[text-anchor=end]{fill:#43211d}
+@@ ## .main .page .mz-stat{border:0!important;border-radius:2px!important;background:#e5c4a9!important}
+
+/* koseler: gorseldeki gibi hep duz */
+@@ ## .main .page:not(#page-sohbet):not(#page-verse) :is(button:not([role=switch]):not(.eo-av):not([class*=av]),summary,figure,.qr-no,#eaVs,#tCode,.empty,.kudus-hero,.kd-co,.kd-glt,.kd-glc,.kd-cor,.kd-ic,.kd-mtb,.hz-f,.n,.v3-badge,.en-hf,.en-sk,.en-say,.en-rz,.en-kd,.en-rk,.en-cb,.en-cb>*,.en-br b,.en-hr b,.mz-bar,.mz-bar>*,.mz-stack,.ai-box,.ai-card,.ai-bar,.msg,.vl-tg){border-radius:3px!important;box-shadow:none!important}
+@@ ## .main .page .en small{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;text-transform:none!important;letter-spacing:0!important;font-size:13.5px!important;color:#43211d!important}
+@@ ## .main .page :is(.en-sv,.en-fl,.en-sk,.en-ts) button.on,@@ ## .main .page .en button[aria-selected=true]:not(.card),@@ ## .main .page .en button[aria-pressed=true]:not(.card){background:#530506!important;color:#f0dccb!important;border-color:#530506!important}
+@@ ## .main .page .en-rz{background:#530506!important;color:#f0dccb!important}
+@@ ## .main .page .en-hr{background:var(--z1)!important}
+/* acilir pencereler: duz bej kagit */
+@@ ## :is(#thPop,.ea-pk-c,.eo-mc,.modal>div,.v3-rdb,.v3-mn,#qrSet,#eaJoinC>div){border-radius:3px!important;box-shadow:0 10px 30px -18px #2a0a09!important}
+@@ ## #thPop{background:#f0dccb!important;border:1px solid #6b2a26!important}
+@@ ## #thPop :is(.thdot,.thdot i,button){border-radius:3px!important}
+@@ ## #thPop .thdot.on{background:#e5c4a9!important;border-color:#530506!important}
+/* sohbet: duz adacayi zemin */
+@@ ## .main #page-sohbet.page{background:#969588!important}
+@@ ## #page-sohbet#page-sohbet :is(.v3-ls,.v3-chp,.v3-chp i,.v3-ntc,.v3-ntc button,.v3-lr,.v3-li,.v3-ub,.v3-day>span,span.v3-day,.v3-msg,.v3-cin,.v3-tool,.v3-newg,.v3-rp,.v3-prev,.v3-st,#v3Cs,.v3-nocls,.v3-nocls>*,.v3-nocls button,.v3-mn){border-radius:3px!important;box-shadow:none!important}
+@@ ## #page-sohbet#page-sohbet :is(.v3-ntc,.v3-lr,.v3-nocls>div){background:#a8a79b!important;border:1px solid #8a897d!important}
+@@ ## #page-sohbet#page-sohbet .v3-lr>.v3-li{background:none!important;border:0!important}
+@@ ## #page-sohbet#page-sohbet :is(.v3-ls,.v3-cin){background:#f0dccb!important;border:1px solid #6b2a26!important}
+@@ ## #page-sohbet#page-sohbet #v3Top{background:#969588!important;border-bottom:1px solid #7d7b6e!important;box-shadow:none!important}
+@@ ## #page-sohbet#page-sohbet .v3-lh h1{font:400 clamp(44px,6vw,72px)/1 var(--dv)!important;text-transform:uppercase;color:#6a0b0d!important}
+@@ ## #page-sohbet#page-sohbet :is(.v3-ub,.v3-chp i){background:#530506!important;color:#f0dccb!important}
+@@ ## #page-sohbet#page-sohbet .v3-li time{color:#43211d!important}
+@@ ## #page-sohbet#page-sohbet .v3-r .v3-msg{background:#f0dccb!important;border:0!important}
+@@ ## #page-sohbet#page-sohbet .v3-r.me .v3-msg{background:#e5c4a9!important;border:0!important}
+@@ ## #v3G#v3G,@@ ## #v3G#v3G .v3-gph{background:#969588!important;box-shadow:none!important}
+@@ ## #v3G#v3G .gx-c{background:#a8a79b!important;border:1px solid #8a897d!important;border-radius:3px!important;box-shadow:none!important}
+@@ ## #v3G#v3G :is(.v3-lg,.v3-lav),@@ ## #page-sohbet#page-sohbet :is(.v3-lg,.v3-lav){background:#530506!important;color:#f0dccb!important;border-color:#e5c4a9!important;box-shadow:none!important}
+/* kucuk yazilar tam koyu: soluk yazi adacayi zeminde okunmuyor */
+@@ ## .main .page :is(.dt-tr,.dt-p,.mz-h>*,.mz-stat small,.mz-c span,.mz-tt small,.mz-note,.qf-abc>*,.v3-fsr span,.hz-say small,.ds-tabs b,.ds-tabs small){opacity:1!important}
+@@ ## .main .page .qf-abc>span{color:#5f5d52!important}
+@@ ## #sidebar .brand small{color:#1f0706!important;opacity:1!important;font-size:10px!important}
+@@ ## #sidebar .nav a .v3-nb,@@ ## #sidebar .nav a em{background:#530506!important;color:#f0dccb!important;border-radius:3px!important;box-shadow:none!important}
+@@ ## #sidebar .nav a.active .v3-nb,@@ ## #sidebar .nav a.active em{background:#e5c4a9!important;color:#530506!important}
+@@ ## .main .page .hz-say button[aria-pressed=true],@@ ## .main .page .hz-say button[aria-pressed=true] *{background-color:#530506!important;color:#f0dccb!important}
+@media(min-width:701px) and (max-width:1050px){@@ ## .main .topbar #topName{display:none!important}@@ ## .main #page-dashboard>.page-head h1::after{display:none!important}}
+/* Bilge: duz zemin, koseli dugmeler */
+@@ ## .main .topbar :is(#eaQrTop,#thBtn#thBtn,.menu-toggle),@@ ## #quizCounter,@@ ## #bgMenu,@@ ## #bgExit{border-radius:3px!important}
+@@ ## #bgMenu,@@ ## #bgExit{background:#a8a79b!important;color:#2a0a09!important;box-shadow:none!important}
+@@ ## #bgDrw .bd-p{background:#969588!important;color:#2a0a09!important;border-right:1px solid #7d7b6e!important;box-shadow:none!important}
+@@ ## #bgDrw .bd-i{border-radius:3px!important}
+@@ ## #bgDrw .bd-i:hover{background:#a8a79b!important}
+@@ ## #bgDrw .bd-i small{opacity:1!important}
+@@ ## .main .page .kudus-hero{background-color:#530506!important}
+@@ ## .main #page-asistan .ai-card.card{background:none!important;border:0!important}
+@@ ## #page-asistan .ai-box>.msg.me{background:#e5c4a9!important;color:#2a0a09!important;border:0!important;box-shadow:none!important}
+@@ ## #page-asistan.gem-tools .ai-bar>.ai-tools{background:#a8a79b!important;border:1px solid #7d7b6e!important;border-radius:3px!important;box-shadow:none!important}
+@@ ## #page-asistan .chrow{border-radius:0!important;box-shadow:none!important}
+@@ ## #eaTs .ea-t{border-radius:3px!important;box-shadow:none!important}
+@@ ## #bgSet#bgSet,@@ ## #bgSet#bgSet .bgs,@@ ## #bgSet#bgSet .bgs-h{background:#969588!important;color:#2a0a09!important;box-shadow:none!important}
+@@ ## #bgSet#bgSet .bgs{border-radius:0!important}
+@@ ## #bgSet#bgSet :is(.bgs-s,.vc,.vt,.lesson,.btn,.seg,.seg button,input,.usebox,.bgs-x){border-radius:3px!important;box-shadow:none!important}
+@@ ## #bgSet#bgSet .bgs-s{background:#a8a79b!important;border:1px solid #8a897d!important}
+@@ ## #bgSet#bgSet .seg button.on{background:#530506!important;color:#f0dccb!important}
+@@ ## #bgSet#bgSet :is(h4,small,p,.muted,span){opacity:1!important}
+@@ ## #page-asistan #bgSet#bgSet .bgs-s .card{background:none!important;border:0!important}
+/* bant genis ekranda sag ustteki dugmelerin altina girmesin */
+@media(min-width:1051px){@@ body{--d2:min(calc(.737*var(--cw)),calc(.927*(var(--cw) - 300px)))}}
+/* Kur'an Okuma: ayet kartlari ve sure listesi duz */
+@@ ## .main #qrRoot :is(.qr-ay,.qr-side,.qr-mar,.qr-mtr,.qr-bar,.qr-fs,.qr-key):not(._a){border-radius:3px!important}
+@@ ## .main #qrRoot :is(.qr-side,.qr-mar,.qr-mtr,.qr-ay:not(.play):not(.hl)){background:#a8a79b!important;border:1px solid #8a897d!important}
+@@ ## .main #qrRoot .qr-ay:is(.play,.hl){background:#e5c4a9!important;border:1px solid #6a0b0d!important}
+@@ ## .main #qrRoot .qr-kart.dar .qr-bar{background:#a8a79b!important;border:1px solid #8a897d!important}
+@@ ## .main #qrRoot .qr-side button{border-radius:0!important}
+@@ ## .main #qrRoot .qr-side button.on,@@ ## .main #qrRoot .qr-side button.on *{background:#530506!important;color:#f0dccb!important}
+/* pencereler ve yonetim listesi */
+@@ ## .eo-m :is(.card,.eo-mc,.btn,input,select,textarea,button),@@ ## :is(.qr-sc,.qr-vw),@@ ## .main .page #v3U{border-radius:3px!important}
+@@ ## .main .page #v3U .au-c{border-radius:3px!important;background:#e5c4a9!important;color:#530506!important;opacity:1!important}
+@@ ## .main .page .ea-pk-sw{border-radius:3px!important}
+/* sure listesinin arama alani liste ile ayni zemin; dar masaustunde okul adi basliga degmesin */
+@@ ## .main #qrRoot .qr-side .qr-sst,@@ ## .main #qrRoot .qr-side>:first-child{background:#a8a79b!important}
+@media(min-width:1051px) and (max-width:1300px){@@ ##:not(.sbhide) .main #page-dashboard>.page-head h1::after{display:none!important}}
+@@ ## .main .page :is(#mzCal .dw,.mz-card svg text,.dv-wm small,.dv-wm.hid small){color:#1c0504!important;fill:#1c0504!important;opacity:1!important}

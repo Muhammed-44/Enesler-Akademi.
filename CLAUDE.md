@@ -417,3 +417,14 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - CSS değişkenine konan `url()` tam adres olmalı (değişkenin kullanıldığı dosyaya göre çözülür). Kopyalama tek yerden: `EA_KOPYA(metin)`.
 - **Ücretsiz yapay zekâ (pollinations):** ağ başına günde 100 yanıt, 00:00 UTC'de yenilenir (402); 503 = yoğun. `chain()` istekleri SIRAYLA dener, aynı anda birden çok istek atma (hakkı boşa yakıyordu). Sınırı aşmaya çalışma. Tabu yeni kartı ancak seviyenin %70'i bitince ister; harekeleme `vAI()` 402'den sonra 30 dk sormaz.
 - Fihrist bağlantılarının dokunma alanı parmakla kullanımda `::after` ile büyütülür.
+
+## "Adaçayı" teması (anahtar `adacayi`, 2026-12-26, kullanıcının görseline göre)
+- `data-tema=beyaz` + `tema-acik` + `tema-adc`: Açık Tema'nın kurallarını kullanır, renkleri ayrı dosya `js/tema-adacayi.css` ezer (yalnız bu tema seçilince iner; diğer temalara yük değil). Dosya ÜRETİLİR: `araclar/tema_adacayi.css` ya da Açık Tema kuralları değişince `python3 araclar/tema_adacayi.py` (özeti index.html'e kendisi yazar). `@@` = tema ön eki, `##` = 12 `:not(#_x)` ile güçlü `body`. Sıralama denetimi: `--ayni <dosya>` ile renkleri değişmeyen sürüm yazılır, Açık Tema ile birebir aynı görünmelidir.
+- Palet: adaçayı #969588 (zemin), kart #a8a79b, sıcak bej #E5C4A9 / #f0dccb, bordo #530506. Kural: görseldeki gibi DÜZ, MAT, KÖŞELİ (3px); gölge, parlama, cam, hap düğme yok. Cam/bej kart sürümü denendi, kullanıcı "hiç attığım gibi durmuyor" dedi.
+- Bordo bant yalnız başlık bölümünde (`body::before`, yükseklik `--hh`, eğim `--a`, kenarlar `--d1/--d2`); içeriğin arkasına uzatma. Genel Bakış'ta dev başlık + ad + tarih (`.page-head[data-gun]`), ince çizgili "ENESLER" `::after`. Yeni sayfada başlık `.page-head` içinde olmalı.
+- Yazı tipleri: `fonts/baslik.woff2` (EA Baslik) ve `fonts/baslik-dev.woff2` (EA Dev), Big Shoulders'tan daraltıldı (SIL OFL, `fonts/baslik-LICENSE.txt`; silme).
+- Okuma Kütüphanesi çerçevesi `__akth['--bf']` varsa `data-ad` alır (ak.html `#adAk`).
+
+## Sade görünüm kuralı (2026-12-26, "yapay zekâ gibi durmasın")
+- Bütün temalarda YAPMA: başlık üstü küçük etiket (eyebrow), slogan, "Yeni" rozeti, süs noktası, hap biçimli etiketler, simge karoları, degrade yazı, mavi-mor degrade, parıltı simgesi, satır içi uzun açıklama. Başlıklar normal yazım (menü ana başlıkları renkli ve belirgin kalır). Yeni ekran da böyle yazılır.
+- Bilge: tek Gemini kutusu `#eaKeyCard` (ayarlarda), tek sesli sohbet düğmesi `#bvOpen`; sesli kip durumu `window.__vm`. `bilgeSay()` aç/kapa çalışır. `#chHist` telefonda `flex:none` kalmalı, yoksa eski sohbetler görünmez. Ayarlar açıkken `html.ea-bgs` ≡ ve × düğmelerini gizler.

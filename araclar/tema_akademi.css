@@ -10,12 +10,10 @@ html.tema-akd[data-tema] body #sidebar#sidebar .nav>a[data-ton]{background:#f8f2
 html.tema-akd[data-tema] body #sidebar#sidebar .nav>a[data-ton]:hover{background:#fffaf0!important}
 html.tema-akd[data-tema] body #sidebar#sidebar .nav>a[data-ton].active{background:#21407a!important;border-color:#21407a!important;color:#fffcf5!important}
 html.tema-akd[data-tema] body #sidebar#sidebar .nav>a[data-ton].active>span{color:#fffcf5!important}
-html.tema-akd[data-tema] body #sidebar#sidebar .nav>a[data-ton].active>span:first-child{background:#ffffff24!important}
 html.tema-akd[data-tema] body #sidebar#sidebar .nav>a[data-ton].active>em{background:#fffcf5!important}
 html.tema-akd[data-tema] body .main .topbar.topbar.topbar{border-bottom-color:#e5dcc9!important}
 html.tema-akd body #page-dashboard>.welcome{background:#fffcf5!important}
 html.tema-akd body #page-dashboard .dt-ar{background:#f8f2e4!important}
-html.tema-akd[data-tema] body #sidebar#sidebar .nav>a[data-ton]:not(.active)>span:first-child{background:#e3e7ef!important}
 html.tema-akd[data-tema] body #sidebar#sidebar #streak{background:#f8efdb!important;border-color:#dcc48f!important;color:#22355c!important}
 html.tema-akd[data-tema] body #sidebar#sidebar #streak #stPress:not(:disabled){background:#b38b43!important;border-color:#b38b43!important;color:#1b2540!important}
 html.tema-akd[data-tema] body #sidebar#sidebar #streak button:not(#stPress){background:transparent!important;border-color:#dcc48f!important;color:#22355c!important}
