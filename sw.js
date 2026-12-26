@@ -15,9 +15,10 @@ function sayfaAl(enAz) {
 }
 // Acildiktan sonra arka planda yeni surum var mi bakilir; varsa bir sonraki acilisa hazirlanir
 function tazele(c) {
-  return Promise.all([fetch(KOK + 'surum.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }), c.match(KOK + '__surum').then(function (r) { return r ? r.text() : ''; })]).then(function (x) {
+  // acilisla yarismasin diye 5 sn beklenir
+  return new Promise(function (r) { setTimeout(r, 5000); }).then(function () { return Promise.all([fetch(KOK + 'surum.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }), c.match(KOK + '__surum').then(function (r) { return r ? r.text() : ''; })]).then(function (x) {
     var y = x[0].trim(); if (/^\d{14}$/.test(y) && y > x[1]) return sayfaAl(y);
-  }).catch(function () {});
+  }); }).catch(function () {});
 }
 function sakla(c, q, r, yol) {
   if (!r.ok || r.status !== 200 || r.type !== 'basic') return;

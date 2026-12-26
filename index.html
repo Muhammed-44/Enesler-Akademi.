@@ -1543,7 +1543,7 @@ html body #v3List .v3-ls input#v3Lq,html body #v3List .v3-ls input#v3Lq:focus{-w
 .v3-back:hover,.v3-back:active{background:#ffffff1a}
 html.ea-chat-conv .v3-back{display:inline-flex}
 html.ea-chat-conv body{overflow:hidden!important}
-html.ea-chat-conv #page-sohbet.active{position:fixed!important;inset:0!important;z-index:10050!important;margin:0!important;padding:0!important;max-width:none!important;width:auto!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;background-attachment:fixed}
+html.ea-chat-conv #page-sohbet.active{position:fixed!important;inset:0!important;z-index:10050!important;margin:0!important;padding:0!important;max-width:none!important;width:auto!important;display:flex!important;flex-direction:column!important;overflow:hidden!important}
 html.ea-chat-conv #page-sohbet>.page-head,html.ea-chat-conv #v3List,html.ea-chat-conv #v3Cadm{display:none!important}
 html.ea-chat-conv body #page-sohbet .v3-chat{flex:1 1 auto!important;height:auto!important;max-height:none!important;min-height:0!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;display:flex!important;flex-direction:column!important}
 html.ea-chat-conv body #page-sohbet #v3Top{position:relative!important;top:auto!important;margin:0!important;border-radius:0!important;padding:calc(10px + env(safe-area-inset-top)) 12px 10px 6px!important;background:color-mix(in srgb,var(--gk) 80%,transparent)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:0!important;border-bottom:1px solid #ffffff14!important;box-shadow:0 4px 18px #0004!important}
@@ -1654,7 +1654,7 @@ html.tema-acik.ea-bilge-full body #page-asistan .ai-head{background:linear-gradi
 html.tema-acik.ea-bilge-full body #page-asistan .ai-head,html.tema-acik.ea-chat-conv body #page-sohbet #v3Top,html.tema-acik body #bgSet .bgs-h,html.tema-acik .v3-gph{box-shadow:0 10px 24px -16px #0f172a40!important}
 </style>
 <style id="eaProPolish3">
-html body #v3G:not([hidden]),html body #bgSet,html body #bgSet .bgs{background:radial-gradient(120% 50% at 50% -10%,#3b4fd826 0%,transparent 60%),linear-gradient(180deg,var(--gk) 0%,var(--gk) 100%)!important;background-attachment:fixed!important}
+html body #v3G:not([hidden]),html body #bgSet,html body #bgSet .bgs{background:radial-gradient(120% 50% at 50% -10%,#3b4fd826 0%,transparent 60%),linear-gradient(180deg,var(--gk) 0%,var(--gk) 100%)!important}
 .v3-gph,html body #bgSet .bgs-h{background:color-mix(in srgb,var(--gk) 85%,transparent)!important}
 
 
@@ -4262,11 +4262,13 @@ html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]) body .page:not(#_a):not(#_b):not(#_c) .dt-ar{background:color-mix(in srgb,var(--c0) 52%,transparent)!important;border-color:#ffffff47!important}
 /* en parlak kademe: zeminde acik renkli isik cekirdekleri, dugme ve kenarda isilti */
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]){--cz:color-mix(in srgb,var(--c0) 40%,transparent);--ck:color-mix(in srgb,var(--cb4) 72%,transparent);--pz:color-mix(in srgb,var(--c0) 78%,var(--cb1))}
-html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]){background:radial-gradient(circle at 97% 4%,var(--cb4),var(--cb1) 16%,transparent 48%) fixed,radial-gradient(circle at 46% 62%,var(--cb1),transparent 38%) fixed,radial-gradient(circle at 74% 84%,var(--cb1),transparent 44%) fixed,radial-gradient(circle at 18% 108%,var(--cb4),var(--cb1) 14%,transparent 44%) fixed,color-mix(in srgb,var(--c0) 72%,var(--cb1))!important}
+html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker])::before{content:'';position:fixed;top:0;left:0;width:100%;height:100vh;z-index:-1;pointer-events:none;will-change:transform;background:radial-gradient(circle at 97% 4%,var(--cb4),var(--cb1) 16%,transparent 48%),radial-gradient(circle at 46% 62%,var(--cb1),transparent 38%),radial-gradient(circle at 74% 84%,var(--cb1),transparent 44%),radial-gradient(circle at 18% 108%,var(--cb4),var(--cb1) 14%,transparent 44%)}
+html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]){background:color-mix(in srgb,var(--c0) 72%,var(--cb1))!important}
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]) body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f){background:transparent!important}
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]) body .main .page .page-head :is(h1,h2,.eyebrow){text-shadow:0 1px 8px color-mix(in srgb,var(--c0) 90%,#000)!important}
 html[data-tema=varsayilan]{--cb1:#ff2020;--cb4:#ff8a7a;--cam:linear-gradient(118deg,#ffffff42 0,#ffffff1c 20%,#ffffff12 34%,#ffffff03 34.4%,#fff0 60%),radial-gradient(80% 100% at 100% 0,#ff1c1c94,transparent 74%);--cz:#05050680;--ck:#ff7a7a9e}
-html[data-tema=varsayilan]{background:radial-gradient(circle at 100% 0,#ff5a45,#ff1a1ad9 9%,transparent 31%) fixed,radial-gradient(circle at 18% 108%,#ff4a3a,#ff1a1ab3 11%,transparent 30%) fixed,#000!important}
+html[data-tema=varsayilan]::before{content:'';position:fixed;top:0;left:0;width:100%;height:100vh;z-index:-1;pointer-events:none;will-change:transform;background:radial-gradient(circle at 100% 0,#ff5a45,#ff1a1ad9 9%,transparent 31%),radial-gradient(circle at 18% 108%,#ff4a3a,#ff1a1ab3 11%,transparent 30%)}
+html[data-tema=varsayilan]{background:#000!important}
 html[data-tema=varsayilan] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f){background:transparent!important}
 html[data-tema=varsayilan] body:not(#_a):not(#_b):not(#_c):not(#_d) .page :is(.btn:not(.light):not(.ghost):not(.danger):not(.gx-go),.mz-btn:not(.ghost),.mz-tab.on,.mz-chip.on,.v3-ftabs button.on,.ebx-pplay,#v3JoinBtn,.ea-pk-go,#admTabs .on){background:linear-gradient(180deg,#ff3636,#c80606)!important;border-color:#ff9a90!important}
 html[data-tema=varsayilan] body .ebx-root.ebx-root.ebx-root .ebx-c:not(.on):not(.play):not(:hover){background:linear-gradient(118deg,#ffffff4d 0,#ffffff1f 40%,#ffffff05 40.6%,#fff0),#0a0a0b80!important;border-color:#ff7a7a70!important}
@@ -4283,7 +4285,8 @@ html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]) body .page:not(#_a):not(#_b):not(#_c):not(#_d) :is(.dt-cnt,.dt-tag,.qr-no,.qr-ar,.dv-src,.dt-tr,.dt-p){color:#fff!important}
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]) body .main .page :is(.page-head h1,.page-head h2,.page-head .eyebrow,.ebx-gh,.oy-h){color:#fff!important;text-shadow:0 1px 2px var(--c0),0 0 6px var(--c0),0 0 14px var(--c0)!important}
 html:not([data-tema=beyaz]) body .page:not(#_a):not(#_b):not(#_c):not(#_d) :is(#eaPkCardD :is(p,span,small,label,b),.dt-cnt *,.kd-cnt *,.qr-seg button,.qr-no){color:#fff!important;opacity:1!important}
-html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]){background:radial-gradient(circle at 100% 0,var(--cb4),var(--cb1) 11%,transparent 42%) fixed,radial-gradient(circle at 62% 58%,color-mix(in srgb,var(--cb1) 80%,transparent),transparent 34%) fixed,radial-gradient(circle at 18% 108%,var(--cb4),var(--cb1) 13%,transparent 42%) fixed,var(--cd0)!important;--cz:color-mix(in srgb,var(--cd0) 42%,transparent);--ck:color-mix(in srgb,var(--cb4) 85%,transparent);--pz:var(--cd0);--cam:linear-gradient(118deg,color-mix(in srgb,var(--cb4) 40%,transparent) 0,color-mix(in srgb,var(--cb4) 17%,transparent) 20%,color-mix(in srgb,var(--cb4) 10%,transparent) 34%,color-mix(in srgb,var(--cb4) 2%,transparent) 34.4%,#fff0 60%),radial-gradient(80% 100% at 100% 0,color-mix(in srgb,var(--cb1) 34%,transparent),transparent 74%)}
+html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker])::before{content:'';position:fixed;top:0;left:0;width:100%;height:100vh;z-index:-1;pointer-events:none;will-change:transform;background:radial-gradient(circle at 100% 0,var(--cb4),var(--cb1) 11%,transparent 42%),radial-gradient(circle at 62% 58%,color-mix(in srgb,var(--cb1) 80%,transparent),transparent 34%),radial-gradient(circle at 18% 108%,var(--cb4),var(--cb1) 13%,transparent 42%)}
+html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]){background:var(--cd0)!important;--cz:color-mix(in srgb,var(--cd0) 42%,transparent);--ck:color-mix(in srgb,var(--cb4) 85%,transparent);--pz:var(--cd0);--cam:linear-gradient(118deg,color-mix(in srgb,var(--cb4) 40%,transparent) 0,color-mix(in srgb,var(--cb4) 17%,transparent) 20%,color-mix(in srgb,var(--cb4) 10%,transparent) 34%,color-mix(in srgb,var(--cb4) 2%,transparent) 34.4%,#fff0 60%),radial-gradient(80% 100% at 100% 0,color-mix(in srgb,var(--cb1) 34%,transparent),transparent 74%)}
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]) body .ebx-root.ebx-root.ebx-root.ebx-root.ebx-root .ebx-c:not(.on):not(.play):not(:hover){background:linear-gradient(118deg,color-mix(in srgb,var(--cb4) 38%,transparent) 0,color-mix(in srgb,var(--cb4) 15%,transparent) 40%,#fff0 40.6%),color-mix(in srgb,var(--cd0) 46%,transparent)!important;border-color:color-mix(in srgb,var(--cb4) 70%,transparent)!important}
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]) body .page:not(#_a):not(#_b):not(#_c):not(#_d) .dt-ar{background:color-mix(in srgb,var(--cd0) 46%,transparent)!important;border-color:color-mix(in srgb,var(--cb4) 55%,transparent)!important}
 html:is([data-tema=zumrut],[data-tema=turkuaz],[data-tema=gunbatimi],[data-tema=seker]){--gk:var(--cd0);--gy:color-mix(in srgb,var(--cb1) 30%,var(--cd0));--gu:color-mix(in srgb,var(--cb1) 42%,var(--cd0))}
@@ -4321,7 +4324,8 @@ html:not([data-tema=beyaz]) body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) .m
 html[data-tema=beyaz] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) .main .page:not(#page-sohbet) :is(.btn.light,.mz-btn.ghost,.ebx-btn:not(.pri),.ebx-nb,.ebx-sm,.dt-nav button,.eo-pg button,.ebx-c:not(.sel),.dt-ar,#page-dualar [data-dstab]:not(.on)){background:linear-gradient(180deg,color-mix(in srgb,var(--lw) 98%,transparent) 0,color-mix(in srgb,var(--lw) 52%,transparent) 48%,color-mix(in srgb,var(--lw) 26%,transparent) 49%,color-mix(in srgb,var(--lw) 60%,transparent) 100%)!important;border:1px solid color-mix(in srgb,var(--lt0) 30%,#fff)!important;box-shadow:inset 0 0 0 1px #ffffffd9,0 5px 12px -8px color-mix(in srgb,var(--lt0) 70%,transparent)!important}
 html[data-tema=beyaz] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e) .main .page :is(.btn:not(.light):not(.ghost):not(.danger):not(.gx-go),.mz-btn:not(.ghost),.mz-tab.on,.mz-chip.on,.v3-ftabs button.on,.ebx-pplay,.ea-pk-go,#admTabs .on,#page-dualar .on){background:linear-gradient(180deg,color-mix(in srgb,var(--lt0) 62%,#fff) 0,color-mix(in srgb,var(--lt0) 90%,#fff) 48%,var(--lt0) 49%,color-mix(in srgb,var(--lt0) 84%,#fff) 100%)!important;color:#fff!important;border-color:var(--lt0)!important;box-shadow:inset 0 1px 0 #ffffffcc,inset 0 0 0 1px #ffffff40,0 8px 16px -8px var(--lt0)!important;filter:none!important}
 /* Acik/Sade: siyahin beyazi. Saf beyaz zemin, renk yalniz koselerde, parlaklik beyaz yansimadan */
-html[data-tema=beyaz]{background:radial-gradient(circle at 100% 0,color-mix(in srgb,var(--l1) var(--lk),transparent),color-mix(in srgb,var(--l1) 30%,transparent) 14%,transparent 34%) fixed,radial-gradient(circle at 14% 108%,color-mix(in srgb,var(--l2) 64%,transparent),color-mix(in srgb,var(--l2) 28%,transparent) 15%,transparent 34%) fixed,var(--lg)!important}
+html[data-tema=beyaz]::before{content:'';position:fixed;top:0;left:0;width:100%;height:100vh;z-index:-1;pointer-events:none;will-change:transform;background:radial-gradient(circle at 100% 0,color-mix(in srgb,var(--l1) var(--lk),transparent),color-mix(in srgb,var(--l1) 30%,transparent) 14%,transparent 34%),radial-gradient(circle at 14% 108%,color-mix(in srgb,var(--l2) 64%,transparent),color-mix(in srgb,var(--l2) 28%,transparent) 15%,transparent 34%)}
+html[data-tema=beyaz]{background:var(--lg)!important}
 html[data-tema=beyaz] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) .main .page:not(#page-sohbet) :is(.card,.welcome,.mz-card,.oy-k,.ds-it,.v3-fr,.qr-card,.qr-kart,.ebx-side,.ebx-pn,.ebx-rc,#psHero,#v3AdSt>div):not(.hero):not(#eaVs){background:linear-gradient(118deg,#ffffffd9 0,#ffffff80 33%,color-mix(in srgb,var(--ls) 4%,transparent) 33.4%,color-mix(in srgb,var(--ls) 1%,transparent) 58%,#ffffffb3 58.4%,#ffffff8c 74%,color-mix(in srgb,var(--ls) 3%,transparent) 74.4%,#ffffff26 100%)!important;border:1px solid color-mix(in srgb,var(--ls) 20%,transparent)!important;box-shadow:inset 0 0 0 2px #fff,inset 0 20px 16px -14px #fff,0 1px 2px color-mix(in srgb,var(--ls) 18%,transparent),0 16px 30px -14px color-mix(in srgb,var(--ls) 42%,transparent)!important}
 html[data-tema=beyaz] body #sidebar#sidebar#sidebar#sidebar.sidebar{background:radial-gradient(120% 26% at 100% 0,color-mix(in srgb,var(--l1) 44%,transparent),transparent 74%),radial-gradient(120% 26% at 0 100%,color-mix(in srgb,var(--l2) 44%,transparent),transparent 74%),var(--lp)!important}
 html[data-tema=beyaz] body .main .topbar.topbar.topbar.topbar{background:linear-gradient(180deg,#fff,#ffffffd9)!important}
@@ -4879,7 +4883,7 @@ return {TH:TH,apply:apply,tr:tr,cur:function(){return cur}}})();
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();let iv,ia;f.onload=()=>{f.style.opacity='';pending===iv&&pa===ia?send():send(pending,pa)};
-  fetch('ak.html?v=6f07b218').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
+  fetch('ak.html?v=432037b7').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
  }
  window.akGo=function(v,a){
   pending=v||'lib';pa=a;
@@ -5779,7 +5783,7 @@ look();
  function hws(){return DB.get('hw',[])}
  function mine(k){var u=reg()[k]||{},lv=lvOf(u);return hws().filter(function(h){var t=h.target||'all';return t=='all'?u.teacher===h.by:t.indexOf('class:')==0?t.slice(6)===u.cid:t.indexOf('lv:')==0?t.slice(3)===lv&&u.teacher===h.by:t.indexOf('st:')==0?t.slice(3)===k:false})}
  function prog(h,k){var a=acad(k),p=0;
-  if(h.type=='dinleme'){var c=Math.max(((a.lc||{}).y||{})[h.n]||0,((a.lc||{}).e||{})[h.n]||0);return {p:Math.min(100,Math.round(c/(h.cnt||Y)*100)),txt:c+'/'+(h.cnt||Y)+' dinleme'}}
+  if(h.type=='dinleme'){var c=Math.max(((a.lc||{}).y||{})[h.n]||0,((a.lc||{}).e||{})[h.n]||0,k===ME&&window.eaDin?eaDin.say(h.n):0);return {p:Math.min(100,Math.round(c/(h.cnt||Y)*100)),txt:c+'/'+(h.cnt||Y)+' dinleme'}}
   if(h.type=='tecvid'){var d=!!tvd(k)[h.ref];return {p:d?100:0,txt:d?'Ders tamamlandı':'Ders bekleniyor'}}
   var m=(DB.get('hwdone',{})[h.id]||{})[k];return {p:m?100:0,txt:m?'Tamamlandı · '+fmt(m.t):'Tamamlanmadı'}}
  function pending(k){return mine(k).filter(function(h){return prog(h,k).p<100}).length}
@@ -5819,9 +5823,9 @@ look();
    return '<div class="card" style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><div><b>'+E(h.t)+'</b><br><small class="muted">'+E(h.d||'')+(h.due?' · Son tarih '+new Date(h.due).toLocaleDateString('tr-TR'):'')+'</small></div><div><b>'+dn+' / '+ks.length+'</b> <small class="muted">tamamladı</small> <button class="btn light small" type="button" data-hdel="'+h.id+'">Sil</button></div></div>'+
    '<details style="margin-top:8px"><summary class="muted" style="cursor:pointer;font-size:13px">Öğrenci durumları</summary>'+(ks.map(function(k){var p=prog(h,k),a=acad(k),ac=((JSON.parse(localStorage.getItem('enesler_bilim_irfan_v3_u_'+k)||'{}').activities)||[]).slice(0,3);
     return '<div style="border-top:1px solid var(--line);padding:8px 0;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><div><b>'+E(R[k].n)+'</b> <small class="muted">'+p.txt+' · %'+p.p+'</small>'+(ac.length?'<br><small class="muted">Son çalışmaları: '+ac.map(function(x){return E(x.title||x.type||x.text||'çalışma')}).join(', ')+'</small>':'')+'</div>'+(p.p<100?'<button class="btn small light" type="button" data-nd="'+E(k)+'">Hatırlat</button>':'<span class="tbadge" style="background:#d9f3e3;color:#157347">Tamam</span>')+'</div>'}).join('')||'<small class="muted">Bu ödev henüz hiçbir öğrenciye ulaşmıyor (sınıf/öğrenci seçimini kontrol et).</small>')+'</details></div>'}).join('')}
- function render(){bar();$('socBody').innerHTML=TAB=='odev'?vOdev():TAB=='arkadas'?vArk():TAB=='ver'?vVer():vListe()}
+ function render(){if(window.EA_ME)return;/* hesapla girildiyse odevleri sunucu surumu cizer */bar();$('socBody').innerHTML=TAB=='odev'?vOdev():TAB=='arkadas'?vArk():TAB=='ver'?vVer():vListe()}
  pg.addEventListener('click',function(e){var t=e.target,x;
-  if(x=t.closest('[data-st]')){TAB=x.dataset.st;return render()}
+  if(x=t.closest('#socBar [data-st]')){TAB=x.dataset.st;return render()}
   if(x=t.closest('[data-hgo]')){return showPage(x.dataset.hgo=='kr'?'mushaf':x.dataset.hgo)}
   if(x=t.closest('[data-hdone]')){var d=DB.get('hwdone',{});d[x.dataset.hdone]=d[x.dataset.hdone]||{};d[x.dataset.hdone][ME]={t:Date.now()};DB.set('hwdone',d);try{logActivity('Ödev','Ödev tamamlandı','Serbest ödev')}catch(er){}return render()}
   if(x=t.closest('[data-hdel]')){if(!confirm('Ödev silinsin mi?'))return;DB.set('hw',hws().filter(function(h){return h.id!==x.dataset.hdel}));return render()}
@@ -6787,6 +6791,7 @@ if(!RM){wake();setInterval(bak,1500)}
   '.eo-hw.done{opacity:.72}.eo-hw h4{margin:0 0 4px;font-size:15px}.eo-hw p{margin:4px 0;font-size:13.5px;line-height:1.45;white-space:pre-wrap}'+
   '.eo-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:11.5px;margin:6px 0}.eo-tag{padding:2px 8px;border-radius:999px;border:1px solid var(--line,#ffffff26);opacity:.9}'+
   '.eo-tag.ok{background:#16a34a26;border-color:#16a34a88;color:#86efac}.eo-tag.late{background:#dc262626;border-color:#dc262688;color:#fca5a5}'+
+  '.eo-dn{display:flex;align-items:center;gap:10px;margin:8px 0 2px;font-size:12.5px;font-weight:600}.eo-dn i{flex:1;max-width:320px;height:7px;border-radius:9px;background:#8883;overflow:hidden}.eo-dn b{display:block;height:100%;border-radius:9px;background:currentColor}.eo-dn span{white-space:nowrap}.eo-dg{display:grid;grid-template-columns:1fr 92px;gap:10px}.eo-dg>div{display:flex;flex-direction:column;gap:inherit;min-width:0}.eo-dg label{display:block;margin-bottom:6px}.eo-dg select,.eo-dg input{width:100%}'+
   '.eo-bt{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.eo-st{display:flex;align-items:center;gap:12px;padding:11px 12px;border:1px solid var(--line,#ffffff1f);border-radius:12px;cursor:pointer;background:var(--panel,#ffffff08);width:100%;text-align:left;color:inherit;font:inherit}'+
   '.eo-st:hover{border-color:var(--green2,#86b9a8)}.eo-av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--green,#4d8574);color:#fff;flex:none}'+
   '.eo-st b{display:block}.eo-st small{opacity:.7}.eo-st .eo-n{margin-left:auto;font-size:12px;opacity:.85;text-align:right}'+
@@ -6806,6 +6811,9 @@ if(!RM){wake();setInterval(bak,1500)}
   m+='<span class="eo-tag">Verildi: '+E(fd(h.created_at))+'</span>';return '<div class="eo-meta">'+m+'</div>'}
  function refTxt(h){if(h.kind=='okuma'&&h.ref){var t=txt(h.ref);return t?t[1]+' · '+t[2]:'Metin '+h.ref}if(h.kind=='dinleme'&&h.ref)return h.ref;return ''}
 
+ function din(h){return h.kind=='dinleme'&&window.eaDin?eaDin.oku(h.ref):null}
+ function dBar(h,x,n){n=Math.min(h.done_at?Math.max(n,0):n,x.c);return '<div class="eo-dn"><i><b style="width:'+Math.round(n/x.c*100)+'%"></b></i><span>'+n+' / '+x.c+' dinleme</span></div>'}
+
  waitMe(function(ME,sb){css();
   if(ME.role=='teacher')teacher(ME,sb);else student(ME,sb)});
 
@@ -6813,11 +6821,14 @@ if(!RM){wake();setInterval(bak,1500)}
  function student(ME,sb){var HW=[],loaded=false;
   function badge(){var b=$('socBadge');if(!b)return;var n=HW.filter(function(h){return !h.done_at}).length;b.hidden=!n;b.textContent=n}
   function load(){return sb.from('homework').select('*').eq('student_id',ME.id).order('created_at',{ascending:false}).limit(200).then(function(r){if(!r.error){HW=r.data||[];loaded=true;autoDone();badge();render()}})}
-  function autoDone(){var d=acadDone();HW.forEach(function(h){if(!h.done_at&&h.kind=='okuma'&&h.ref&&d.indexOf(+h.ref)>=0){h.done_at=new Date().toISOString();sb.rpc('homework_done',{hid:h.id,done:true})}})}
-  function card(h){var r=refTxt(h);
-   return '<div class="eo-hw'+(h.done_at?' done':'')+'"><h4>'+E(h.title)+'</h4>'+hwMeta(h,false)+(r?'<p><b>'+E(r)+'</b></p>':'')+(h.body?'<p>'+E(h.body)+'</p>':'')+
-    '<div class="eo-bt">'+(h.kind=='okuma'&&h.ref?'<button class="btn small" data-eo-open="'+E(h.ref)+'">Metni aç</button>':'')+
-    (h.done_at?'<button class="btn light small" data-eo-undo="'+h.id+'">Geri al</button>':'<button class="btn '+(h.kind=='okuma'?'light ':'')+'small" data-eo-done="'+h.id+'">Tamamladım</button>')+'</div></div>'}
+  function autoDone(){var d=acadDone();HW.forEach(function(h){if(!h.done_at&&h.kind=='okuma'&&h.ref&&d.indexOf(+h.ref)>=0){h.done_at=new Date().toISOString();sb.rpc('homework_done',{hid:h.id,done:true})}var x=!h.done_at&&din(h);if(x&&eaDin.say(x.s,h.created_at)>=x.c)bitir(h)})}
+  function bitir(h){h.done_at=new Date().toISOString();sb.rpc('homework_done',{hid:h.id,done:true}).then(function(r){if(r&&r.error)h.done_at=null},function(){h.done_at=null})}
+  addEventListener('ea-dinleme',function(e){var s=e.detail.s,m='';HW.forEach(function(h){var x=!h.done_at&&din(h);if(!x||x.s!==s)return;var n=eaDin.say(s,h.created_at);if(n>=x.c){bitir(h);m='Dinleme ödevin tamamlandı: '+eaDin.ad(s)+' Suresi'}else if(!m)m=eaDin.ad(s)+' Suresi: '+n+' / '+x.c+' dinleme'});if(m)T(m);badge();render()});
+  addEventListener('online',function(){if(loaded){autoDone();badge();render()}});
+  function card(h){var r=refTxt(h),x=din(h);
+   return '<div class="eo-hw'+(h.done_at?' done':'')+'"><h4>'+E(h.title)+'</h4>'+hwMeta(h,false)+(r?'<p><b>'+E(r)+'</b></p>':'')+(h.body?'<p>'+E(h.body)+'</p>':'')+(x&&!h.done_at?dBar(h,x,eaDin.say(x.s,h.created_at)):'')+
+    '<div class="eo-bt">'+(x&&!h.done_at?'<button class="btn small" data-eo-din="'+x.s+'">Sureyi aç ve dinle</button>':'')+(h.kind=='okuma'&&h.ref?'<button class="btn small" data-eo-open="'+E(h.ref)+'">Metni aç</button>':'')+
+    (h.done_at?'<button class="btn light small" data-eo-undo="'+h.id+'">Geri al</button>':'<button class="btn '+(h.kind=='okuma'||x?'light ':'')+'small" data-eo-done="'+h.id+'">Tamamladım</button>')+'</div></div>'}
   function inG(){return (window.EA_GRPS||[]).some(function(g){return !g.mine})}
   function render(){var bar=$('socBar'),body=$('socBody');if(!bar||!body)return;var pg=$('page-sosyal');if(!pg||!pg.classList.contains('active'))return;
    bar.innerHTML='';var h='';
@@ -6834,11 +6845,12 @@ if(!RM){wake();setInterval(bak,1500)}
    body.querySelectorAll('[data-eo-done],[data-eo-undo]').forEach(function(b){b.onclick=function(){var id=+(b.dataset.eoDone||b.dataset.eoUndo),on=!!b.dataset.eoDone;
     b.disabled=true;sb.rpc('homework_done',{hid:id,done:on}).then(function(r){if(r.error){b.disabled=false;T('Kaydedilemedi, internetini kontrol et');return}
      HW.forEach(function(x){if(x.id===id)x.done_at=on?new Date().toISOString():null});if(on)T('Ödev tamamlandı olarak işaretlendi');badge();render()})}});
+   body.querySelectorAll('[data-eo-din]').forEach(function(b){b.onclick=function(){showPage('mushaf');eaQuran.open(+b.dataset.eoDin,0)}});
    body.querySelectorAll('[data-eo-open]').forEach(function(b){b.onclick=function(){try{akGo('rd',+b.dataset.eoOpen)}catch(e){}}})}
   function chime(){try{var C=window.AudioContext||window.webkitAudioContext;if(!C)return;var c=chime.c||(chime.c=new C());if(c.state=='suspended')c.resume();var t=c.currentTime;
    [[659,0],[880,.15],[1175,.3]].forEach(function(n){var o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=n[0];g.gain.setValueAtTime(0,t+n[1]);g.gain.linearRampToValueAtTime(.2,t+n[1]+.02);g.gain.exponentialRampToValueAtTime(.001,t+n[1]+.6);o.connect(g).connect(c.destination);o.start(t+n[1]);o.stop(t+n[1]+.65)})}catch(e){}
    try{navigator.vibrate&&navigator.vibrate([120,60,120])}catch(e){}}
-  var sp=window.showPage;if(typeof sp=='function')window.showPage=function(id){var x=sp.apply(this,arguments);if(id=='sosyal'){var d=acadDone().length;if(d!==render.d){render.d=d;autoDone()}render()}return x};
+  var sp=window.showPage;if(typeof sp=='function')window.showPage=function(id){var x=sp.apply(this,arguments);if(id=='sosyal'){autoDone();render()}return x};
   sb.channel('hw-'+ME.id).on('postgres_changes',{event:'INSERT',schema:'public',table:'homework',filter:'student_id=eq.'+ME.id},function(ev){HW.unshift(ev.new);badge();render();chime();T('Yeni ödev: '+ev.new.title)})
    .on('postgres_changes',{event:'DELETE',schema:'public',table:'homework'},function(ev){var id=ev.old&&ev.old.id;if(!id)return;HW=HW.filter(function(h){return h.id!==id});badge();render()}).subscribe();
   load()}
@@ -6904,45 +6916,46 @@ if(!RM){wake();setInterval(bak,1500)}
    ]).then(function(r){var d=r[2]&&!r[2].error&&r[2].data;if(d&&d.students){if('max' in d)CMAX=d.max;ST=d.students;CL=d.classes||[]}else if(CL===null)ST=r[0].data||[];drawCl();HW=r[1].data||[];var c=$('tCode');if(c&&ME.class_code)c.textContent=ME.class_code;drawSt();renderSoc()})}
   function modal(html){var m=document.createElement('div');m.className='eo-m';m.innerHTML='<div class="eo-mc"><button class="eo-x" type="button" aria-label="Kapat">×</button>'+html+'</div>';
    m.onclick=function(e){if(e.target===m||e.target.classList.contains('eo-x'))m.remove()};document.body.appendChild(m);return m}
-  function hwT(h){var r=refTxt(h);return '<div class="eo-hw'+(h.done_at?' done':'')+'"><h4>'+E(h.title)+'</h4>'+hwMeta(h,true)+(r?'<p><b>'+E(r)+'</b></p>':'')+(h.body?'<p>'+E(h.body)+'</p>':'')+'<div class="eo-bt"><button class="btn light small" data-eo-del="'+h.id+'">Sil</button></div></div>'}
+  function hwT(h,D){var r=refTxt(h),x=!h.done_at&&D&&din(h);return '<div class="eo-hw'+(h.done_at?' done':'')+'"><h4>'+E(h.title)+'</h4>'+hwMeta(h,true)+(r?'<p><b>'+E(r)+'</b></p>':'')+(h.body?'<p>'+E(h.body)+'</p>':'')+(x?dBar(h,x,eaDin.say(x.s,h.created_at,D)):'')+'<div class="eo-bt"><button class="btn light small" data-eo-del="'+h.id+'">Sil</button></div></div>'}
   function bindDel(root,after){root.querySelectorAll('[data-eo-del]').forEach(function(b){b.onclick=function(){if(!confirm('Bu ödev silinsin mi?'))return;var id=+b.dataset.eoDel;
    sb.from('homework').delete().eq('id',id).then(function(r){if(r.error){T('Silinemedi');return}HW=HW.filter(function(h){return h.id!==id});drawSt();renderSoc();after&&after()})}})}
   function openSt(sid){var s=ST.filter(function(x){return x.id===sid})[0];if(!s)return;
    var m=modal('<h3 style="margin:0 0 2px">'+E(s.name)+'</h3><div class="muted" style="font-size:13px">@'+E(s.username)+(s.cls?' · '+E(s.cls):'')+'</div><div class="eo-sum" id="eoSum"><span>İlerleme yükleniyor…</span></div><button class="btn" type="button" id="eoGive" style="width:100%">Bu öğrenciye ödev ver</button><h4 style="margin:18px 0 8px">Ödevleri</h4><div class="eo-l" id="eoSHw"></div>');
-   function list(){var a=HW.filter(function(h){return h.student_id===sid});var w=m.querySelector('#eoSHw');w.innerHTML=a.length?a.map(hwT).join(''):'<p class="muted">Bu öğrenciye henüz ödev verilmedi.</p>';bindDel(w,list)}
+   var DN=null;function list(){var a=HW.filter(function(h){return h.student_id===sid});var w=m.querySelector('#eoSHw');w.innerHTML=a.length?a.map(function(h){return hwT(h,DN)}).join(''):'<p class="muted">Bu öğrenciye henüz ödev verilmedi.</p>';bindDel(w,list)}
    list();m.querySelector('#eoGive').onclick=function(){assign([sid],s.name,function(){list()})};
    sb.rpc('teacher_student_data',{sid:sid}).then(function(r){var w=m.querySelector('#eoSum');if(!w)return;var d=r.data||{},a={};
-    Object.keys(d).forEach(function(k){if(k.indexOf('ea_u_')==0){try{a=JSON.parse(d[k])||{}}catch(e){}}});
+    Object.keys(d).forEach(function(k){if(k.indexOf('ea_u_')==0){try{a=JSON.parse(d[k])||{}}catch(e){}}if(k.indexOf('ea_din_')==0){try{DN=JSON.parse(d[k])}catch(e){}}});if(!r.error){DN=DN||{};list()}
     var k=cnt(sid),done=(a.done||[]).length,qz=a.qz?Object.keys(a.qz).length:0;
     w.innerHTML='<span>Okunan metin: <b>'+done+'/92</b></span><span>Çözülen alıştırma: <b>'+qz+'</b></span><span>Ödev: <b>'+k[0]+'/'+k[1]+'</b></span>'+(r.error||!Object.keys(d).length?'<span class="muted">İlerleme verisi henüz yok</span>':'')})}
   function assign(ids,who,after){var opts=TX.map(function(t){return '<option value="'+t[0]+'">'+E(t[1]+' · '+t[2])+'</option>'}).join('');
    var m=modal('<h3 style="margin:0 0 4px">Ödev ver</h3><div class="muted" style="font-size:13px;margin-bottom:12px">'+E(who)+'</div><div class="eo-f">'+
     '<label>Ödev türü</label><select id="eoK"><option value="okuma">Okuma metni (metni oku ve alıştırmalarını çöz)</option><option value="serbest">Serbest ödev</option><option value="dinleme">Dinleme / sure dinleme</option></select>'+
     '<div id="eoRefW"><label>Metin</label><select id="eoR">'+opts+'</select></div>'+
-    '<div id="eoRefD" hidden><label>Ne dinlenecek?</label><input id="eoRD" maxlength="80" placeholder="Örn. Mülk Suresi, 3 kez"></div>'+
+    '<div id="eoRefD" hidden><div class="eo-dg"><div><label for="eoSu">Sure</label><select id="eoSu">'+(window.eaDin?eaDin.liste().map(function(n,i){return '<option value="'+(i+1)+'">'+(i+1)+'. '+E(n)+'</option>'}).join(''):'')+'<option value="0">Başka bir şey (elle yaz)</option></select></div><div><label for="eoCn">Kaç kez</label><input id="eoCn" type="number" inputmode="numeric" min="1" max="50" value="3"></div></div><p class="muted" id="eoDi" style="font-size:12.5px;margin:8px 0 0">Öğrenci sureyi Kur\'an Okuma\'da baştan sona dinledikçe sayaç kendiliğinden artar, sayı dolunca ödev tamamlanır.</p><input id="eoRD" maxlength="80" placeholder="Örn. Felak ve Nâs, 3 kez" aria-label="Ne dinlenecek?" style="margin-top:8px" hidden></div>'+
     '<label>Başlık</label><input id="eoT" maxlength="120">'+
     '<label>Açıklama (isteğe bağlı)</label><textarea id="eoB" maxlength="2000" placeholder="Öğrenciye not"></textarea>'+
     '<label>Son gün (isteğe bağlı)</label><input id="eoD" type="date">'+
     '<button class="btn" type="button" id="eoSend">Ödevi gönder</button></div>');
    var K=m.querySelector('#eoK'),R=m.querySelector('#eoR'),Ti=m.querySelector('#eoT'),auto=true;
-   function sync(){var k=K.value;m.querySelector('#eoRefW').hidden=k!='okuma';m.querySelector('#eoRefD').hidden=k!='dinleme';
-    if(auto){if(k=='okuma'){var t=txt(R.value);Ti.value=t?'Oku: '+t[2]:''}else if(k=='dinleme')Ti.value='Dinleme ödevi';else Ti.value=''}}
-   Ti.oninput=function(){auto=false};K.onchange=sync;R.onchange=sync;sync();
+   var Su=m.querySelector('#eoSu'),Cn=m.querySelector('#eoCn');function dRef(){return +Su.value?eaDin.ad(+Su.value)+' Suresi, '+Math.min(50,Math.max(1,Math.round(+Cn.value)||1))+' kez':m.querySelector('#eoRD').value.trim()}
+   function sync(){var k=K.value,el=!+Su.value;m.querySelector('#eoRD').hidden=!el;m.querySelector('#eoDi').hidden=el;Cn.parentNode.style.display=el?'none':'';m.querySelector('#eoRefW').hidden=k!='okuma';m.querySelector('#eoRefD').hidden=k!='dinleme';
+    if(auto){if(k=='okuma'){var t=txt(R.value);Ti.value=t?'Oku: '+t[2]:''}else if(k=='dinleme')Ti.value=el?'Dinleme ödevi':'Dinle: '+dRef();else Ti.value=''}}
+   Ti.oninput=function(){auto=false};K.onchange=sync;R.onchange=sync;Su.onchange=sync;Cn.oninput=sync;sync();
    m.querySelector('#eoSend').onclick=function(){var b=this,k=K.value,t=Ti.value.trim();if(!t){T('Başlık yaz');return}
-    var ref=k=='okuma'?R.value:k=='dinleme'?m.querySelector('#eoRD').value.trim():'';
+    var ref=k=='okuma'?R.value:k=='dinleme'?dRef():'';if(k=='dinleme'&&!ref){T('Ne dinleneceğini yaz.');return}
     b.disabled=true;b.textContent='Gönderiliyor…';
     sb.rpc('assign_homework',{student_ids:ids,p_title:t,p_body:m.querySelector('#eoB').value.trim(),p_kind:k,p_ref:ref,p_due:m.querySelector('#eoD').value||null}).then(function(r){
      if(r.error){b.disabled=false;b.textContent='Ödevi gönder';T('Gönderilemedi: '+(r.error.message||''));return}
      T(r.data+' öğrenciye ödev gönderildi');m.remove();load().then(function(){after&&after()})})}}
-  function renderSoc(){var pgS=$('page-sosyal'),bar=$('socBar'),body=$('socBody');if(!pgS||!bar||!body||!pgS.classList.contains('active'))return;
-   bar.innerHTML='<button class="btn small" type="button" id="eoGoT">Öğrencilerim ve ödev ver</button>';
+  function renderSoc(){var bar=$('socBar'),body=$('socBody'),pgS=body&&body.closest('.page');if(!pgS||!bar||!pgS.classList.contains('active'))return;var ogr=pgS.id=='page-ogretmen';
+   bar.innerHTML=ogr?'':'<button class="btn small" type="button" id="eoGoT">Öğrencilerim ve ödev ver</button>';
    var byS={};ST.forEach(function(s){byS[s.id]=s});
    var g={};HW.forEach(function(h){var k=h.title+'|'+h.created_at.slice(0,16);(g[k]=g[k]||{h:h,a:[]}).a.push(h)});
    var items=Object.keys(g).map(function(k){return g[k]});
    body.innerHTML='<div class="card"><h3>Verdiğim ödevler</h3>'+(items.length?'<div class="eo-l">'+items.map(function(x){var d=x.a.filter(function(h){return h.done_at}).length,r=refTxt(x.h);
     return '<div class="eo-hw"><h4>'+E(x.h.title)+'</h4><div class="eo-meta"><span class="eo-tag">'+E(KIND[x.h.kind]||'')+'</span><span class="eo-tag'+(d==x.a.length?' ok':'')+'">'+d+'/'+x.a.length+' tamamladı</span>'+(x.h.due?'<span class="eo-tag">Son gün: '+E(fd(x.h.due))+'</span>':'')+'<span class="eo-tag">'+E(fd(x.h.created_at))+'</span></div>'+(r?'<p><b>'+E(r)+'</b></p>':'')+
      '<p class="muted" style="font-size:12.5px">'+x.a.map(function(h){var s=byS[h.student_id];return (h.done_at?'✓ ':'• ')+E(s?s.name:'?')}).join('  ')+'</p></div>'}).join('')+'</div>':'<p class="muted">Henüz ödev vermedin. Öğretmen Paneli\'nde bir öğrenciye dokunarak ödev verebilirsin.</p>')+'</div>';
-   $('eoGoT').onclick=function(){showPage('ogretmen')}}
+   if(!ogr)$('eoGoT').onclick=function(){showPage('ogretmen')}}
   setupPanel();
   var sp=window.showPage;if(typeof sp=='function')window.showPage=function(id){var x=sp.apply(this,arguments);if(id=='ogretmen'){setupPanel();var c=$('tCode');if(c&&ME.class_code)c.textContent=ME.class_code;load()}if(id=='sosyal')renderSoc();return x};
   sb.channel('hwt-'+ME.id).on('postgres_changes',{event:'UPDATE',schema:'public',table:'homework',filter:'teacher_id=eq.'+ME.id},function(ev){HW.forEach(function(h,i){if(h.id===ev.new.id)HW[i]=ev.new});drawSt();renderSoc()}).subscribe();
@@ -9094,7 +9107,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261226102933';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261226104327';(function(){
 var busy=false,lastChk=0,pend='',DOK=0;['pointerdown','keydown','wheel'].forEach(function(k){addEventListener(k,function(e){if(e.target&&e.target.closest&&e.target.closest('#fxSplash'))return;DOK=1},{capture:true,passive:true})});
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
@@ -9480,11 +9493,22 @@ var KL={};
 function kletter(f){if(KL[f])return Promise.resolve(KL[f]);return getJ('kuran/kok/'+('0'+f).slice(-2)+'.json').then(function(d){KL[f]=d;return d})}
 function spaced(a){return String(a||'').split('').join(' ')}
 /* ---------- ses ---------- */
+/* Dinleme sayaci: bir surenin butun ayetleri sonuna kadar dinlenince 1 dinleme. ea_din_<kullanici> = {n:{sure:[zaman sn]},p:{sure:[dinlenen ayetler]}}; user_data ile eslesir */
+function dKey(){return 'ea_din_'+(LS('enesler_current_user')||'')}
+function dGet(){try{var d=JSON.parse(LS(dKey())||'{}')||{};d.n=d.n||{};d.p=d.p||{};return d}catch(e){return {n:{},p:{}}}}
+function dinle(s,a){if(!s||!a||!SR[s-1]||!LS('enesler_current_user'))return;var d=dGet(),p=d.p[s]||[];if(p.indexOf(a)<0)p.push(a);
+ if(p.length>=SR[s-1][3]){delete d.p[s];(d.n[s]=d.n[s]||[]).push(Math.floor(Date.now()/1000));d.n[s]=d.n[s].slice(-200);LS(dKey(),JSON.stringify(d));try{dispatchEvent(new CustomEvent('ea-dinleme',{detail:{s:s}}))}catch(e){}}
+ else{d.p[s]=p;LS(dKey(),JSON.stringify(d))}}
+window.eaDin={ad:name,ayet:function(s){return SR[s-1][3]},liste:function(){return SR.map(function(x){return x[1]})},
+ /* since: ISO tarih; cihaz saati biraz geri olabilir diye 10 dk pay */
+ say:function(s,since,data){var t=since?Date.parse(since)/1000-600:0;return (((data||dGet()).n||{})[s]||[]).filter(function(x){return x>=t}).length},
+ /* "Mülk Suresi, 3 kez" -> {s:67,c:3}; belirsizse (birden cok sure, tek ayet) null: odev elle tamamlanir */
+ oku:function(r){var m=/^(.+?)(?:\s+s[uû]res[iı])?\s*,?\s*(?:(\d{1,3})\s*(?:kez|kere|defa)(?:\s+dinle)?)?\s*$/i.exec(String(r||'').trim());if(!m)return null;var k=trl(m[1]),i;for(i=0;i<SR.length;i++)if(trl(SR[i][1])===k)return {s:i+1,c:Math.max(1,+(m[2]||1))};return null}};
 var AU=new Audio();AU.preload='none';var PL={s:0,a:0,all:0};
 function stop(){try{AU.pause()}catch(e){}PL.all=0;PL.a=0;mark(0);var b=$('qrPlayAll');if(b)b.innerHTML=ico('play')+'<span>Dinle</span>'}
 function mark(a){document.querySelectorAll('#qrRoot .qr-ay.play,#qrRoot .qr-ma.play,#qrRoot .qr-mtr li.play').forEach(function(e){e.classList.remove('play')});if(!a)return;var e=document.getElementById('qa-'+PL.s+'-'+a);if(e){e.classList.add('play');if(e.closest('.qr-mar')){var li=document.querySelector('#qrRoot .qr-mtr li[data-a="'+a+'"]');if(li)li.classList.add('play');paneTo(e);return}var r=e.getBoundingClientRect();if(r.top<ustB()-12||r.bottom>innerHeight-40)window.scrollTo({top:scrollY+r.top-ustB(),behavior:'smooth'})}}
 function play(s,a,all){PL.s=s;PL.a=a;PL.all=all?1:0;AU.src='https://everyayah.com/data/'+(ST.rc||RCT[0][0])+'/'+pad(s)+pad(a)+'.mp3';AU.playbackRate=ST.rate||1;AU.play().catch(function(){toast('Ses çalınamadı. İnternet bağlantını kontrol et.');stop()});mark(a);var b=$('qrPlayAll');if(b&&all)b.innerHTML=ico('pause')+'<span>Durdur</span>'}
-AU.addEventListener('ended',function(){if(PL.all&&PL.a<SR[PL.s-1][3])play(PL.s,PL.a+1,1);else{if(PL.all){READ[PL.s]=1;LS('ea_qr_read',JSON.stringify(READ));updDone()}stop()}});
+AU.addEventListener('ended',function(){dinle(PL.s,PL.a);if(PL.all&&PL.a<SR[PL.s-1][3])play(PL.s,PL.a+1,1);else{if(PL.all){READ[PL.s]=1;LS('ea_qr_read',JSON.stringify(READ));updDone()}stop()}});
 function toast(t){if(window.toast)try{window.toast(t);return}catch(e){}}
 /* ---------- simgeler ---------- */
 var IC={play:'M8 5v14l11-7z',pause:'M7 5h4v14H7zM13 5h4v14h-4z',back:'M15 18l-6-6 6-6',next:'M9 18l6-6-6-6',copy:'M9 9h11v11H9zM5 15H4V4h11v1',mark:'M6 3h12v18l-6-4-6 4z',words:'M4 6h16M4 12h10M4 18h7',search:'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5',check:'M5 12l5 5 9-11',minus:'M5 12h14',plus:'M12 5v14M5 12h14',x:'M6 6l12 12M18 6L6 18',info:'M12 8h.01M11 12h1v5h1M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z',book:'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM19 19v2H6',layers:'M12 3l9 5-9 5-9-5zM3 13l9 5 9-5',set:'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19 12h2M3 12h2M12 3v2M12 19v2'};
