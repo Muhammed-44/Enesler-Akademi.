@@ -447,6 +447,13 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Kare çerçeveler `cerceve/kare/*.webp` (kullanıcının attığı resimden, şekli DEĞİŞTİRİLMEDEN), `#eaYon` stili. Öğrenciler eski yuvarlak çerçeveleri görür.
 - Kullanıcı "Tema" deyince: Adaçayı dışındaki ESKİ temaları kaldır, bu temaları ve çerçeveleri HERKESE aç (`yon` kısıtlarını kaldır, eski `cerceve/*.webp` yerine kareler), kılavuzu güncelle. Yazmadan başlama. Kaynaklar `araclar/tema_bekleyen/`.
 
+## Yeni açılış, giriş ve hesap ekranı (2026-12-27, YALNIZ Admin'in cihazında)
+- Kullanıcı isteği: "Açılış, tema sadece ve sadece Admin hesabında yayınlansın, profil herkeste olabilir". Başkaları eski açılışı ve giriş ekranını birebir görür, yeni dosyaları indirmez.
+- Kapı: index.html head'deki `<script id="eaYac">`: `ea_sup` dolu ve (oturum yok ya da aynı hesap) ise `html.yac` + `data-ac=<tema>`; başka hesap girmişse `ea_sup` silinir. Çıkış yapınca `ea_sup` kalır, giriş ekranı o cihazda yeni görünür. İlk girişten sonraki açılışta başlar (sunucu "Admin" demeden bilinmez).
+- `#fxSplash` hemen ardından `document.write` ile `js/acilis.css` + `js/acilis.js`. Başlık iki kat (`.y-kat`, üstteki `.y-ters` bandın biçiminde kesik), böylece yazı bandın üstünde açık renge döner. Tema seçilince `EA_ACR(tema)`: `data-ac` + `theme-color`.
+- Kaynak `araclar/giris.css` (`@@`=html.yac, `%%`=giriş kartı) ve renk tablosu `araclar/giris.py`; değiştirince `python3 araclar/giris.py` (karşıtlığı da denetler, zemin tablosunu `/*AC*/` ve damgaları yazar). `js/acilis.css` elle değişmez. Hesap formunda aydınlatma metni kutusu işaretlenmeden ilerlenmez.
+- "Tema" denince herkese açılırken: `eaYac` kapısı kaldırılır, eski `#fxSplash`/`.login-art` stilleri silinir, kılavuza yazılır.
+
 ## Profil çerçeveleri (2026-12-27)
 - **Çerçeve hiç kıpırdamaz, profil resmi içeride 3D döner** (kullanıcı isteği). Öge = sabit koyu oyuk; `::before` = fotoğraf (`background-image:inherit`) ya da harf (`data-h`), `::after` = çerçeve resmi. Stil `<style id="eaCerceve">` tek yerden ÜRETİLİR: `python3 araclar/cerceve.py` (yuvarlaklar `Y`, Admin'in kareleri `K`; resim yüzü kapatmasın diye her çerçevenin fotoğraf yeri/boyu ayrı). Resim dosyası değişince de bunu çalıştır, `?v=` damgasını o yazar.
 - Hareket betiği ("PROFİL RESMİ: çerçeve sabit durur"): fare/telefon eğimi `--bx/--by` yazar, 2,5 sn sonra ortaya döner; kendiliğinden salınım (`frsal`) 4 tur sonra durur. "Hareketi azalt" ayarında hareket yok. Fotoğraf seçicide bir kez `#eaRsm` stilinde durur (her karta ayrı yazma, yavaşlatıyor).
