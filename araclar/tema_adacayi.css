@@ -9,9 +9,9 @@
 /* zemin ve bant: bant body'nin kendi katmaninda, ust cubuk ayni bandi kaldigi yerden surdurur (--cx yan panel, --cw kalan genislik) */
 @@,@@ body{background:#969588!important}
 @@::before{display:none!important}
-@@ body{--vw:100vw;--cx:0px;--cw:var(--vw);--a:112deg;--d1:calc(.489*var(--cw));--d2:calc(.737*var(--cw));--bx:calc(.927*var(--cx))}
+@@ body{--vw:100vw;--cx:0px;--cw:var(--vw);--a:112deg;--d1:calc(.489*var(--cw));--d2:min(calc(.737*var(--cw)),calc(.927*var(--cw) - 160px));--bx:calc(.927*var(--cx))}
 @media(min-width:1051px){@@ body:not(.sbhide){--cx:258px;--cw:calc(var(--vw) - 258px)}}
-@media(max-width:700px){@@ body{--a:104deg;--d1:calc(.747*var(--cw));--d2:calc(1.115*var(--cw))}}
+@media(max-width:700px){@@ body{--a:104deg;--d1:calc(.97*var(--cw) - 56px);--d2:calc(1.115*var(--cw))}}
 @supports(zoom:1.3){@@.ea-board body{--vw:calc(100vw / 1.3)}}
 @@ body{--hf:calc(var(--cw)*.145);--hu:84px}
 @media(min-width:1600px){@@ body{--hf:215px}}
@@ -108,6 +108,9 @@
 @@ ## .main .page .mz-ring b{font-size:44px!important}
 @@ ## .main .page .mz-stat b{font-size:27px!important}
 @@ ## .main #page-profil #psHero .ps-n{font-size:36px!important;line-height:1.05!important;padding-top:7px!important;margin-top:-7px!important;text-transform:uppercase}
+@media(max-width:700px){@@ ## .main #page-profil #psHero .ps-n{font-size:30px!important;white-space:normal!important}}
+@@ ## .main #page-profil #psHero .ps-av{border-radius:3px!important;box-shadow:none!important}
+@@ ## .main #page-profil #psHero .ps-av:not([style*=url]){background:#530506!important;border:0!important;color:#f0dccb!important;text-shadow:none!important}
 @@ ## .main .page :is(.ps-pt b,.v3-fsr b,#psHero .ps-st b){font-size:26px!important}
 @@ ## .main .page .mz-ring circle:first-of-type{stroke:#530506;stroke-opacity:.2}
 @@ ## .main .page .mz-ring stop{stop-color:#530506}
@@ -171,7 +174,7 @@
 @@ ## #bgSet#bgSet :is(h4,small,p,.muted,span){opacity:1!important}
 @@ ## #page-asistan #bgSet#bgSet .bgs-s .card{background:none!important;border:0!important}
 /* bant genis ekranda sag ustteki dugmelerin altina girmesin */
-@media(min-width:1051px){@@ body{--d2:min(calc(.737*var(--cw)),calc(.927*(var(--cw) - 300px)))}}
+@media(min-width:1051px){@@ body{--d2:min(calc(.737*var(--cw)),calc(.927*(var(--cw) - 330px)))}}
 /* Kur'an Okuma: ayet kartlari ve sure listesi duz */
 @@ ## .main #qrRoot :is(.qr-ay,.qr-side,.qr-mar,.qr-mtr,.qr-bar,.qr-fs,.qr-key):not(._a){border-radius:3px!important}
 @@ ## .main #qrRoot :is(.qr-side,.qr-mar,.qr-mtr,.qr-ay:not(.play):not(.hl)){background:#a8a79b!important;border:1px solid #8a897d!important}
@@ -264,3 +267,8 @@
 /* profil menusu: obur pencereler gibi koseli ve duz */
 @@ ## #pmenu{border-radius:3px!important;box-shadow:none!important;border:1px solid rgba(83,5,6,.45)!important}
 @@ ## #pmenu #pmPts{border-radius:3px!important;box-shadow:none!important}
+/* sekme icindeki alt sayfa basliklari (Liderlik, Sinav, Ezber, Notlar) oteki basliklarla ayni yazida */
+@@ ## .main .page>div .page-head h1{font:400 34px/1.08 var(--bf)!important;letter-spacing:.02em!important;text-transform:uppercase!important;color:#530506!important}
+/* Tabu: baslik altindaki renkli cizgi yok, secili dugmeler bordo */
+@@ ## .main #page-tabu .page-head h1::after{display:none!important}
+@@ ## .main #page-tabu #tbRoot .tbsel .ai-chip.on.on{background:#530506!important;color:#f0dccb!important;border-color:#530506!important}

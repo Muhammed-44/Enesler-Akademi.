@@ -30,7 +30,7 @@ function sakla(c, q, r, yol) {
 self.addEventListener('install', function (e) {
   self.skipWaiting();
   e.waitUntil(sayfaAl().then(function (r) { return r.text(); }).then(function (t) {
-    var l = []; t.replace(/<link rel="preload"[^>]*href="([^"]+)"/g, function (_, u) { l.push(u); }); l.push('fonts/naskh-ar.woff2');
+    var l = []; t.replace(/<link rel="preload"[^>]*href="([^"]+)"/g, function (_, u) { l.push(u); }); l.push('fonts/naskh-ar.woff2?v=1860cb62');
     var m = /fetch\('(ak\.html\?v=\w+)'\)/.exec(t); if (m) l.push(m[1]);
     return caches.open(DEPO).then(function (c) { return Promise.all(l.map(function (u) { return c.add(u).catch(function () {}); })); });
   }).catch(function () {}));

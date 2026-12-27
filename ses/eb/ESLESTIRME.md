@@ -136,41 +136,41 @@ Kaynaklar: **N** = noorani-master (sounds/chapterNN), **A** = Arabic-Alphabet-ma
 | Cezm | ط | cz_16.m4a | Gerçek kayıt: alnawrania n10.mp3 (ط harfinin "a i u" tekrarı) |
 | Cezm | ظ | cz_17.m4a | Gerçek kayıt: alnawrania n10.mp3 (ظ harfinin "a i u" tekrarı) |
 | Cezm | ع | cz_18.m4a | Gerçek kayıt: noorani-master sounds/chapter10/Page20-21.m4a (sondaki "a‘ i‘ u‘" tekrarı) |
-| Cezm | غ | cz_19.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ف | cz_20.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ق | cz_21.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ك | cz_22.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ل | cz_23.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | م | cz_24.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ن | cz_25.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | و | cz_26.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ه | cz_27.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Cezm | ي | cz_29.m4a | Benzetilmiş: elif hecesi + harfin sessizi |
-| Şedde | ا | sd_01.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Cezm | غ | cz_19.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | ف | cz_20.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | ق | cz_21.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | ك | cz_22.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | ل | cz_23.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | م | cz_24.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | ن | cz_25.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | و | cz_26.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | ه | cz_27.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Cezm | ي | cz_29.m4a | Benzetilmiş: aynı hocanın N ch11-15 kelimelerindeki doğal “ünlü+harf” kapanışları (araclar/elifba_ses/cezm.py) |
+| Şedde | ا | sd_01.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
 | Şedde | ب | sd_02.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page25-1, 25-5, 25-9 (her birinin son kelimesi) |
 | Şedde | ت | sd_03.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page25-19, 25-23, 25-27 (son kelime) |
-| Şedde | ث | sd_04.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ث | sd_04.m4a | “işşi” ve “uşşu” gerçek kayıt (N ch12 Page26-11, 26-15); “eşşe” Page26-8 ile 26-10 aynı harfin ortasından birleştirildi |
 | Şedde | ج | sd_05.m4a | Gerçek kayıt: noorani-master sounds/chapter12/Page26-25, 26-29, 26-33 (son kelime) |
-| Şedde | ح | sd_06.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | خ | sd_07.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | د | sd_08.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ذ | sd_09.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ر | sd_10.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ز | sd_11.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | س | sd_12.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ش | sd_13.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ص | sd_14.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ض | sd_15.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ط | sd_16.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ظ | sd_17.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ع | sd_18.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | غ | sd_19.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ف | sd_20.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ق | sd_21.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ك | sd_22.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ل | sd_23.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | م | sd_24.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ن | sd_25.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | و | sd_26.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ه | sd_27.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
-| Şedde | ي | sd_29.m4a | Benzetilmiş (tek ses): alnawrania n10 cezm hecesi "aX" + n4 harekeli hece "Xa" (Se..Zı); diğerleri n4 hemze ünlüsü + n4 hece |
+| Şedde | ح | sd_06.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | خ | sd_07.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | د | sd_08.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ذ | sd_09.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ر | sd_10.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ز | sd_11.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | س | sd_12.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ش | sd_13.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ص | sd_14.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ض | sd_15.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ط | sd_16.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ظ | sd_17.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ع | sd_18.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | غ | sd_19.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ف | sd_20.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ق | sd_21.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ك | sd_22.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ل | sd_23.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | م | sd_24.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ن | sd_25.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | و | sd_26.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ه | sd_27.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
+| Şedde | ي | sd_29.m4a | Benzetilmiş: aynı hocanın N ch10-15 kayıtlarından; ünlü+harf ile harf+ünlü, harfin ortasında birleştirildi (araclar/elifba_ses/tarif.py) |
