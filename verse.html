@@ -89,7 +89,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 7px;b
 .ges{flex:1;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;grid-auto-rows:minmax(74px,1fr);min-height:0}.ges>div{display:flex;align-items:stretch;gap:12px;border-radius:20px;background:var(--cd);color:var(--tx);padding:10px}.ges i{font-size:19px;align-self:center}.ges>div>span{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .ges button{border:0;border-radius:16px;display:grid;place-items:center;padding:0;touch-action:manipulation;transition:opacity .15s}.ges button svg{width:34px;height:34px;fill:#fff}.ges button.sol{opacity:.28}.ges button.on{opacity:1;box-shadow:0 0 0 3px var(--cd),0 0 0 6px var(--tx)}
 .gm{display:grid;gap:18px}.gms{display:grid;gap:10px;align-content:start}.gms>button{width:100%;min-height:62px;border-radius:16px;text-align:left;font-size:clamp(16px,1.6vw,20px);line-height:1.3;touch-action:manipulation}
-.gr{display:flex;align-items:center;gap:12px;padding:10px 12px;border:2px solid transparent;background:var(--cd);color:var(--tx)}.gr.ak{border-color:currentColor}.gr i{font-style:normal;flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--tx);color:var(--cd);font-size:15px;font-weight:800}.gr b{flex:1;text-align:left;min-width:0;overflow-wrap:anywhere}.gr span{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center}.gr span svg{width:20px;height:20px;fill:#fff}.gr .bo{border:2px dashed currentColor;opacity:.35}
+.gr{display:flex;align-items:center;gap:12px;padding:10px 12px;border:2px solid transparent;background:var(--cd);color:var(--tx)}.gr.gsec{border-color:currentColor}.gr i{font-style:normal;flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--tx);color:var(--cd);font-size:15px;font-weight:800}.gr b{flex:1;text-align:left;min-width:0;overflow-wrap:anywhere}.gr span{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center}.gr span svg{width:20px;height:20px;fill:#fff}.gr .bo{border:2px dashed currentColor;opacity:.35}
 .gms .op{padding:10px 12px;gap:12px}.gms .op svg{flex:0 0 22px;width:22px;height:22px}.gms .op em{margin-left:auto;flex:0 0 30px;height:30px;border-radius:50%;background:#fff;color:#1b1633;display:grid;place-items:center;font-style:normal;font-size:15px;font-weight:800;padding:0}
 em.bo{background:none!important;border:2px dashed #ffffffb0;box-sizing:border-box}
 .gi.so{padding:0}.so .kac{min-height:0;padding:14px;align-content:center;background:none;border:2px solid #22a06b;font-size:24px}.so .kac small{font-size:14px}.gac input{box-shadow:none}.gi .op{animation:none}.hs .kac,.hs .kes{flex:1;align-content:center}.hs .kes{min-height:0;grid-template-rows:repeat(3,minmax(0,1fr));align-content:stretch;max-height:min(56vh,560px);margin-top:auto}.so .kes .op,.so .kes .kl{min-height:54px;font-size:16px}
@@ -220,6 +220,7 @@ html[data-tm=adacayi] body:is(.menu,.dz) .pt .nm{padding:5px 0}html[data-tm=adac
 html[data-tm=adacayi] body:is(.menu,.dz) .av.a3>.az{box-shadow:0 0 0 2px #f0dccb,0 0 0 4px #530506,0 0 0 6.5px #cdcebd!important}
 html[data-tm=adacayi] body:is(.menu,.dz) h1{font-size:clamp(32px,6vw,54px);line-height:1;color:var(--ac)}
 html[data-tm=adacayi] body:is(.menu,.dz) h2{font-size:25px;color:var(--ac)}
+html[data-tm=adacayi] body:is(.menu,.dz) :is(.ges button,.gr span,.gms .op,.gsi .op){background-image:none}
 html[data-tm=adacayi] body:is(.menu,.dz) .k0{background-color:#7a1216}
 html[data-tm=adacayi] body:is(.menu,.dz) .k1{background-color:#2c4a66}
 html[data-tm=adacayi] body:is(.menu,.dz) .k2{background-color:#7d4f0f}
@@ -231,11 +232,12 @@ html[data-tm=adacayi] body:is(.menu,.dz) .lb>div:nth-child(-n+3)>.mu:first-child
 html[data-tm=adacayi] body:is(.menu,.dz) .pd .bl{background-color:#530506!important;color:#f0dccb}
 html[data-tm=adacayi] body:is(.menu,.dz) .pa0:before{display:none}
 body.dz .op.yes{background-image:none!important}html[data-tm=adacayi] body:is(.menu,.dz) .op.yes{box-shadow:0 0 0 4px #f0dccb,0 0 0 8px #1f4d24!important}html[data-tm=adacayi] body:is(.menu,.dz) .pc[style]{background:#3a5527!important}html[data-tm=adacayi] body:is(.menu,.dz) .pc[style*=b91f40]{background:#7a1216!important}
+.kl .ar{font-size:1.4em;line-height:1.5}@media(max-width:480px){.onk .o4 .op,.onk .kes .op{font-size:14px;padding-left:8px;padding-right:8px;gap:8px}}
 </style></head><body>
 <div id="top"></div><main id="m"><p class="mu">Yükleniyor…</p></main>
 <script src="js/supabase.js?v=e9332a55"></script>
 <script src="js/qrcode.js?v=1d948d60"></script>
 <script src="js/verse-avatar.js?v=c09caccc"></script>
 <script src="js/verse-tema.js?v=779046dc"></script>
-<script src="js/verse.js?v=df01afd1"></script>
+<script src="js/verse.js?v=13c14f9e"></script>
 </body></html>
