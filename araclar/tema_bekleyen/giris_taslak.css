@@ -1,0 +1,66 @@
+/* TASLAK: acilis + giris + hesap olusturma, Adacayi tarzi. Uygulamaya baglanmadi; kullanici "uygula" derse index.html'e alinir.
+   Renkler --z zemin, --k kart, --v/--v1/--v2 bant, --t baslik, --b bant ustu yazi, --g giris kutusu, --y yazi, --c cizgi */
+html{--z:#969588;--k:#a8a79b;--v:#530506;--v1:#5f080a;--v2:#440304;--t:#6a0b0d;--b:#f0dccb;--g:#f0dccb;--y:#2a0a09;--c:#7d7b6e;--bd:#e5c4a9}
+#ac,#ac *{box-sizing:border-box}
+#ac{position:fixed;inset:0;z-index:2147483600;background:var(--z);overflow:hidden;--w:100vw;--kn:18px;--bt:calc(.93*var(--w));--bg:calc(.28*var(--w))}
+#ac .kat{position:absolute;inset:0;color:var(--t)}
+/* bandin gectigi yerde yazi acik renge doner: ayni icerik, bandin seklinde kesilmis ikinci kat */
+#ac .ters{color:var(--b);background:linear-gradient(112deg,var(--v1),var(--v) 50%,var(--v2));clip-path:polygon(var(--bt) 0,calc(var(--bt) + var(--bg)) 0,calc(var(--bt) + var(--bg) - .404*100vh) 100%,calc(var(--bt) - .404*100vh) 100%)}
+#ac .lg{position:absolute;left:var(--kn);top:max(26px,5.2vh);width:84px;height:84px;background:var(--v);border-radius:3px;display:grid;place-items:center}
+#ac .lg img{width:74px;height:74px;object-fit:contain;display:block}
+#ac .ok{position:absolute;left:calc(var(--kn) + 98px);top:max(26px,5.2vh);height:84px;display:flex;align-items:center;font:700 10.5px/1.65 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--y)}
+#ac .ad{position:absolute;left:var(--kn);top:50%;transform:translateY(-58%);font-family:'EA Dev','EA Baslik',Impact,sans-serif;text-transform:uppercase;font-weight:400;white-space:nowrap}
+#ac .ad b{display:block;font-weight:400;font-size:calc(var(--w)*.485);line-height:.92}
+#ac .ad b+b{font-size:calc(var(--w)*.2825);line-height:.98}
+#ac .bs{position:absolute;right:var(--kn);bottom:calc(max(26px,4vh) + 56px);font:400 22.5px/1.7 'EA Naskh','Noto Naskh Arabic',serif;direction:rtl}
+#ac .yk{position:absolute;left:var(--kn);right:var(--kn);bottom:max(26px,4vh);font:700 10.5px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--y);display:flex;justify-content:space-between;gap:12px;padding-top:16px;border-top:2px solid color-mix(in srgb,currentColor 26%,transparent)}
+#ac .yk::before{content:"";position:absolute;left:0;top:-2px;height:2px;width:38%;background:var(--t)}
+#ac .ters :is(.ok,.yk){color:var(--b)}#ac .ters .yk::before{background:var(--b)}#ac .ters .lg{background:none}
+@media(min-width:800px){#ac{--kn:64px;--bt:calc(.7*var(--w));--bg:calc(.165*var(--w))}#ac .ad{top:calc(max(26px,5.2vh) + 96px + 3.6vh);transform:none}#ac .ad b{font-size:min(calc(var(--w)*.225),41vh)}#ac .ad b+b{font-size:min(calc(var(--w)*.1276),23.25vh)}#ac .bs{font-size:clamp(26px,3vw,58px);bottom:calc(max(26px,4vh) + 58px)}#ac .lg{width:96px;height:96px}#ac .lg img{width:86px;height:86px}#ac .ok{left:calc(var(--kn) + 114px);height:96px;font-size:12px}#ac .yk{font-size:12px}}
+
+/* ---- giris ve hesap olusturma ---- */
+html body .login.login.login{background:var(--z)!important;color:var(--y)}
+html body .login.login::before,html body .login.login::after,.login .login-art::before,.login .login-art::after,.login .login-box::before,.login .login-box::after{display:none!important}
+html body .login.login .login-art{background:none!important;border:0!important;box-shadow:none!important;animation:none!important;text-align:left!important;overflow:hidden!important;position:relative;--w:100vw}
+html body .login.login .login-art>*{display:none!important}
+html body .login.login .login-art>.gt{display:block!important;position:absolute;inset:0;color:var(--t)}
+.gt.ters{color:var(--b)!important;background:linear-gradient(112deg,var(--v1),var(--v) 50%,var(--v2));clip-path:polygon(var(--bt) 0,calc(var(--bt) + var(--bg)) 0,calc(var(--bt) + var(--bg) - .404*var(--bh)) 100%,calc(var(--bt) - .404*var(--bh)) 100%)}
+.gt .lg{position:absolute;background:var(--v);border-radius:3px;display:grid;place-items:center}
+.gt.ters .lg{background:none}
+.gt .ad{position:absolute;font-family:'EA Dev','EA Baslik',Impact,sans-serif;text-transform:uppercase;white-space:nowrap}
+.gt .ad b{display:block;font-weight:400;line-height:.92}.gt .ad b+b{line-height:.98}
+.gt .ok{position:absolute;font:700 10.5px/1.65 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--y)}.gt.ters .ok{color:var(--b)}
+.gt .bs{position:absolute;font:400 24px/1.7 'EA Naskh','Noto Naskh Arabic',serif;direction:rtl}
+html body .login.login .login-art .gt .li{position:absolute;margin:0;padding:0;list-style:none;font:600 13px/1.45 system-ui,sans-serif;color:var(--y)}
+html body .login.login .login-art .gt .li b{display:block;font:400 21px/1.15 'EA Baslik',Impact,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--t)}html body .login.login .login-art .gt .li li{padding:9px 0;border-top:1px solid var(--c)}
+html body .login.login .login-art .gt.ters .li,html body .login.login .login-art .gt.ters .li b{color:var(--b)}
+html body .login.login .login-box{background:none!important;border:0!important;box-shadow:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth{background:var(--k)!important;border:1px solid var(--c)!important;border-radius:3px!important;box-shadow:none!important;backdrop-filter:none!important;color:var(--y)!important;animation:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth::before,html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth::after{display:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth h2{font:400 34px/1.05 'EA Dev','EA Baslik',Impact,sans-serif!important;text-transform:uppercase;letter-spacing:.01em!important;color:var(--t)!important;background:none!important;-webkit-text-fill-color:currentColor!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(p,small,label,span,div,i,em){color:var(--y)!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important;opacity:1!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth p b{color:var(--t)!important;-webkit-text-fill-color:currentColor!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(#eaIn,#eaUp)>h2{display:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(#eaIn,#eaUp)>.sub{margin-top:14px!important;font-size:13.5px!important;line-height:1.5!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth label{font:700 12px/1.3 system-ui,sans-serif!important;letter-spacing:.02em!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(.lgtabs,.ea-mode){background:none!important;border:0!important;border-bottom:2px solid var(--c)!important;border-radius:0!important;box-shadow:none!important;padding:0!important;gap:0!important;display:flex!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(.lgtabs,.ea-mode) button{flex:1;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:var(--y)!important;margin:0 0 -2px!important;border-bottom:4px solid transparent!important;opacity:1!important;text-shadow:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(.lgtabs,.ea-mode) button::before,html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(.lgtabs,.ea-mode) button::after{display:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth .lgtabs button{font:400 22px/1 'EA Baslik',Impact,sans-serif!important;letter-spacing:.04em!important;text-transform:uppercase;padding:12px 4px 13px!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth .lgtabs button.on{background:var(--v)!important;color:var(--b)!important;border-bottom-color:var(--v)!important;border-radius:3px 3px 0 0!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth .ea-mode button{font:700 14px/1 system-ui,sans-serif!important;padding:12px 4px!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth .ea-mode button.on{color:var(--t)!important;border-bottom-color:var(--v)!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(input:not([type=checkbox]),select){background:var(--g)!important;border:1px solid var(--c)!important;border-radius:3px!important;box-shadow:none!important;color:var(--y)!important;-webkit-text-fill-color:var(--y);outline-offset:1px}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth input::placeholder{color:color-mix(in srgb,var(--y) 62%,var(--g))!important;-webkit-text-fill-color:color-mix(in srgb,var(--y) 62%,var(--g));opacity:1!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth input:focus{border-color:var(--v)!important;outline:2px solid var(--v)!important;outline-offset:-1px!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(#eaInGo,#eaUpGo){background:var(--v)!important;color:var(--b)!important;-webkit-text-fill-color:var(--b);border:0!important;border-radius:3px!important;box-shadow:none!important;font:400 22px/1 'EA Baslik',Impact,sans-serif!important;letter-spacing:.05em!important;text-transform:uppercase;min-height:52px;text-shadow:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(#eaInGo,#eaUpGo)::before,html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth :is(#eaInGo,#eaUpGo)::after{display:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth #qrOpen{background:none!important;border:1px solid var(--v)!important;border-radius:3px!important;color:var(--t)!important;box-shadow:none!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth #qrOpen svg{color:var(--t)!important}
+html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth .onay{display:flex;gap:10px;align-items:flex-start;font:500 13px/1.45 system-ui,sans-serif!important;margin:4px 0 14px}html body .login.login #eaAuth .onay input{appearance:none!important;-webkit-appearance:none!important;width:20px!important;height:20px!important;min-height:0!important;padding:0!important;flex:none;margin:0!important;background:var(--g)!important;border:2px solid var(--v)!important;border-radius:3px!important}html body .login.login #eaAuth .onay input:checked{background:var(--v)!important}.onay u{font-weight:700;color:var(--t);text-underline-offset:3px}
+@media(max-width:799px){html body .login.login .login-art{height:270px!important;min-height:270px!important;padding:0!important;--bt:calc(.86*var(--w));--bg:calc(.32*var(--w));--bh:270px}.gt .lg{left:18px;top:22px;width:62px;height:62px}.gt .lg img{width:54px;height:54px}.gt .ok{left:92px;top:22px;height:62px;display:flex;align-items:center;max-width:170px}.gt .ad{left:18px;top:98px}.gt .ad b{font-size:113px}.gt .ad b+b{font-size:63.5px}.gt .bs,html body .login.login .login-art .gt .li{display:none}html body .login.login .login-box{padding:0 14px 26px!important}}
+@media(min-width:800px){html body .login.login .login-art{position:sticky!important;top:0;height:100vh!important;min-height:0!important;padding:0!important;overflow:visible!important;--bt:56vw;--bg:14vw;--bh:100vh;width:auto}html body .login.login .login-art>.gt{width:100vw;right:auto;pointer-events:none}html body .login.login .login-box{position:relative;z-index:2}.gt .lg{left:56px;top:5.6vh;width:88px;height:88px}.gt .lg img{width:78px;height:78px}.gt .ok{left:160px;top:5.6vh;height:88px;display:flex;align-items:center;font-size:12px;max-width:230px}.gt .ad{left:56px;top:calc(5.6vh + 116px)}.gt .ad b{font-size:min(17.4vw,38vh)}.gt .ad b+b{font-size:min(9.83vw,21.5vh)}.gt .bs{display:none}html body .login.login .login-art .gt .li{left:56px;bottom:5.6vh;width:min(23.5vw,360px)}}
+/* bilgisayarda hesap formu iki sutun: kaydirmadan sigar (.ik = kayit sekmesi acik) */
+@media(min-width:1000px){html body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth.ik{width:min(600px,96%)!important;max-width:none!important}
+.ik #eaUp:not([hidden]){display:grid!important;grid-template-columns:1fr 1fr;column-gap:16px}.ik #eaUp>*{grid-column:1/-1}.ik #eaUp>#eaSt:not([hidden]){display:contents!important}
+.ik #eaUp>.field:not(:nth-of-type(3)),.ik #eaSt>.field{grid-column:auto!important}.ik #eaUp .field{margin-bottom:10px!important;align-self:start!important;align-content:start!important}.ik #eaUp>.sub{margin-bottom:10px!important}}

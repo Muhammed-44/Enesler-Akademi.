@@ -3,7 +3,8 @@ import re,glob
 p='index.html';s=open(p,encoding='utf-8').read();n0=len(s)
 hay=re.sub(r'<style[^>]*>.*?</style>','',s,flags=re.S)+''.join(open(f,encoding='utf-8',errors='ignore').read() for f in glob.glob('js/*.js')+['ak.html','verse.html'])
 W=set(re.findall(r'[A-Za-z_][\w-]*',hay));pre=set(re.findall(r"([A-Za-z_][\w-]*-?)['\"`]\s*\+",hay))|set(re.findall(r'([A-Za-z_][\w-]*-)\$\{',hay))
-def var(t):return t in W or any(t.startswith(q) and len(q)>1 and (q.endswith('-') or len(t)-len(q)<=3) for q in pre)
+KALKTI={'credit'}
+def var(t):return t not in KALKTI and (t in W or any(t.startswith(q) and len(q)>1 and (q.endswith('-') or len(t)-len(q)<=3) for q in pre))
 def bol(x):
     o=[];d=0;b=''
     for c in x:

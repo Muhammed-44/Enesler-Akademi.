@@ -103,7 +103,7 @@
 @@ ## .main .page :is(#psHero .ps-n,.mz-c b,.mz-ring b,.mz-stat b,.ps-pt b,.v3-fsr b,.ps-av,#psHero .ps-st b){font-family:var(--bf)!important;font-weight:400!important;letter-spacing:.02em!important}
 @@ ## .main .page .mz-ring b{font-size:44px!important}
 @@ ## .main .page .mz-stat b{font-size:27px!important}
-@@ ## .main #page-profil #psHero .ps-n{font-size:36px!important;line-height:1.05!important;text-transform:uppercase}
+@@ ## .main #page-profil #psHero .ps-n{font-size:36px!important;line-height:1.05!important;padding-top:7px!important;margin-top:-7px!important;text-transform:uppercase}
 @@ ## .main .page :is(.ps-pt b,.v3-fsr b,#psHero .ps-st b){font-size:26px!important}
 @@ ## .main .page .mz-ring circle:first-of-type{stroke:#530506;stroke-opacity:.2}
 @@ ## .main .page .mz-ring stop{stop-color:#530506}
@@ -233,7 +233,7 @@
 /* ENESLER VERSE karti: bordo zemin, tek renk bej logo */
 /* bant, sayfa basindaki bandin (body::before) kart icinde kesintisiz devami: ayni aci, ayni genislik; --k kartin sol ust kosesine gore kaydirma */
 @@ ## #page-oyunlar #eaVs{--ks:.927;--kc:.3746;--kp:max(35px,calc((var(--cw) - 1400px)/2));--k:calc(var(--ks)*var(--kp) + var(--kc)*var(--hh));--e1:calc(var(--d1) - var(--k));--e2:calc(var(--d2) - var(--k));background:linear-gradient(var(--a),#0000 calc(var(--e1) - .6px),#5f080a calc(var(--e1) + .6px),#530506 calc((var(--e1) + var(--e2))/2),#440304 calc(var(--e2) - .6px),#0000 calc(var(--e2) + .6px)) border-box,#f0dccb!important;border:1px solid #8a897d!important;color:#1c0504!important;gap:26px;padding:18px 26px 18px 22px}
-@@ ## #page-oyunlar #eaVs img{content:url(../verse/logo-bordo.svg);filter:none!important;width:175px}
+@@ ## #page-oyunlar #eaVs img{content:url(../verse/logo-adacayi.svg);filter:none!important;width:175px}
 @@ ## #page-oyunlar #eaVs .oy-vt b{font-family:var(--bf);font-size:32px;font-weight:700;line-height:1;text-transform:uppercase;color:#6a0b0d!important;max-width:min-content;min-width:150px}
 @@ ## #page-oyunlar #eaVs .oy-vt p{color:#3d1613!important;opacity:1;max-width:185px;line-height:1.4}
 @@ ## #page-oyunlar #eaVs .oy-vb button{background:#f0dccb!important;border:1px solid #530506!important;color:#530506!important}
@@ -244,7 +244,7 @@
 @media(max-width:700px){@@ ## #page-oyunlar #eaVs{--kp:14px;--ks:.9703;--kc:.2419}}
 @media(max-width:380px){@@ ## #page-oyunlar #eaVs .oy-vt p{font-size:13px}}
 /* yalniz Taş Yıldız cercevesi temaya uyar (kullanici istegi); obur cerceveler kendi renginde */
-@@ ## .fr.fr-buz::after{animation:none!important;filter:grayscale(1) contrast(1.15) sepia(1) hue-rotate(-38deg) saturate(2.1) brightness(.78)!important}
+@@ ## .fr.fr-yildiz::after{filter:grayscale(1) contrast(1.15) sepia(1) hue-rotate(-38deg) saturate(2.1) brightness(.78)!important}
 /* koseli Bilge robotu yalniz bu temada */
 @@ .nb rect.n2{rx:5px;ry:5px}
 @@ .nb rect.n3{rx:2px;ry:2px}
@@ -257,3 +257,6 @@
 @@ ## .gx-sw::after,@@ ## .ph-sw span::before,@@ ## .ph-sw span::after{background:#f0dccb!important;box-shadow:none!important}
 @@ ## #page-arkadas #v3Fr .v3-ftabs button.hot::after{background:#530506!important}
 @@ ## #page-arkadas #v3Fr .v3-ftabs button.hot.on::after{background:#f0dccb!important}
+/* profil menusu: obur pencereler gibi koseli ve duz */
+@@ ## #pmenu{border-radius:3px!important;box-shadow:none!important;border:1px solid rgba(83,5,6,.45)!important}
+@@ ## #pmenu #pmPts{border-radius:3px!important;box-shadow:none!important}

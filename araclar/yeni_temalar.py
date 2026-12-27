@@ -1,11 +1,11 @@
-# Yonetici temalari: Adacayi'nin renklerini 8 palete cevirir. tema_adacayi.py ya da verse.html degisince calistir.
+# Yonetici temalari: Adacayi'nin renklerini 7 palete cevirir. tema_adacayi.py ya da verse.html degisince calistir.
 # Uretir: js/tema-<id>.css, js/verse-pal.css, verse/logo-<id>.svg ve index.html/js/verse.js icindeki PAL satiri + surum damgalari.
 import re, json, hashlib, colorsys
 PAL = {  # id: (ad, koyu vurgu, zemin, bej, acik)
  'lacivert': ('Lacivert', '#182C45', '#82909A', '#E5D4B8', '#F5F1E9'), 'koyuyesil': ('Koyu Yeşil', '#244638', '#829487', '#DCCFB6', '#F4F1E8'),
- 'zeytin': ('Zeytin', '#46513A', '#A6A58F', '#E5DCC5', '#F5F0E5'), 'murdum': ('Mürdüm', '#563746', '#A68B91', '#E5CFCB', '#F5EEEA'),
+ 'haki': ('Haki', '#46513A', '#A6A58F', '#E5DCC5', '#F5F0E5'), 'gulkurusu': ('Gül Kurusu', '#563746', '#A68B91', '#E5CFCB', '#F5EEEA'),
  'kahverengi': ('Kahverengi', '#593D2B', '#A58A70', '#E4CFB3', '#F4EBDD'), 'kiremit': ('Kiremit', '#913F2D', '#B99A83', '#E8D1B9', '#F6F0E7'),
- 'antrasit': ('Antrasit', '#343638', '#858585', '#D6D1C9', '#F1EFEB'), 'bordo': ('Bordo', '#500B0D', '#A0A091', '#E9C6A9', '#F2EDE3')}
+ 'antrasit': ('Antrasit', '#343638', '#858585', '#D6D1C9', '#F1EFEB')}
 KAL = {'#9c1c1c', '#b42318', '#b91c1c', '#991b1b', '#be123c', '#7f1d1d', '#9a2a1f', '#e0242b'}
 rgb = lambda h: [int(h[i:i+2], 16) / 255 for i in (1, 3, 5)]
 hx = lambda a: '#' + ''.join('%02x' % round(min(1, max(0, x)) * 255) for x in a)
@@ -43,12 +43,12 @@ def boya(t, p):
 oku = lambda f: open(f, encoding='utf-8').read()
 def yaz(f, t):
     open(f, 'w', encoding='utf-8').write(t); return hashlib.md5(t.encode()).hexdigest()[:8]
-tc, lg, v = oku('js/tema-adacayi.css'), oku('verse/logo-bordo.svg'), oku('verse.html')
+tc, lg, v = oku('js/tema-adacayi.css'), oku('verse/logo-adacayi.svg'), oku('verse.html')
 kur = re.findall(r'(?:^|(?<=[}>;\n]))((?:[^{}<>\n]*data-tm=adacayi[^{}]*)\{[^{}]*\})', v)
 S, O = {}, ['/* araclar/yeni_temalar.py uretir, elle degistirme */']
 for k, p in PAL.items():
     yaz('verse/logo-%s.svg' % k, boya(lg, p))
-    h, l, s = hls(rgb(p[1])); t = boya(tc, p).replace('logo-bordo.svg', 'logo-%s.svg' % k)
+    h, l, s = hls(rgb(p[1])); t = boya(tc, p).replace('logo-adacayi.svg', 'logo-%s.svg' % k)
     t = t.replace('hue-rotate(-38deg) saturate(2.1)', 'hue-rotate(%ddeg) saturate(%.1f)' % (h - 40, .3 + s * 2))
     S[k] = yaz('js/tema-%s.css' % k, t)
     for r in kur: O.append(boya(r, p).replace('data-tm=adacayi]', 'data-tm=adacayi][data-pal=%s]' % k).strip())

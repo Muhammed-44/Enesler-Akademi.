@@ -45,8 +45,8 @@ function soyle(t,src){susm();var id=sid;return new Promise(function(ok,no){
 if(W.speechSynthesis)W.speechSynthesis.getVoices();
 /* tema, ust cubuk */
 /* renkler uygulamanin secili temasindan gelir */
-var PLT='lacivert,koyuyesil,zeytin,murdum,kahverengi,kiremit,antrasit,bordo'.split(','),TMA={varsayilan:'d',beyaz:'l',akademi:'l',adacayi:'l',zumrut:'d',turkuaz:'d',gunbatimi:'d',seker:'d'};
-function tema(){var t=ls('enesler_theme'),h=D.documentElement.dataset;var pl=PLT.indexOf(t)>-1;if(pl){h.pal=t;t='adacayi';if(!D.getElementById('vPal')){var l=D.createElement('link');l.id='vPal';l.rel='stylesheet';l.href='js/verse-pal.css?v=073574b8';D.head.appendChild(l)}}else delete h.pal;if(!TMA[t])t='varsayilan';h.tm=t;h.t=TMA[t]}
+var PLT='lacivert,koyuyesil,haki,gulkurusu,kahverengi,kiremit,antrasit'.split(','),TMA={varsayilan:'d',beyaz:'l',akademi:'l',adacayi:'l',zumrut:'d',turkuaz:'d',gunbatimi:'d',seker:'d'};
+function tema(){var t=ls('enesler_theme'),h=D.documentElement.dataset;var pl=PLT.indexOf(t)>-1;if(pl){h.pal=t;t='adacayi';if(!D.getElementById('vPal')){var l=D.createElement('link');l.id='vPal';l.rel='stylesheet';l.href='js/verse-pal.css?v=02e72513';D.head.appendChild(l)}}else delete h.pal;if(!TMA[t])t='varsayilan';h.tm=t;h.t=TMA[t]}
 tema();if(W.parent!==W)D.documentElement.classList.add('ic');
 W.addEventListener('storage',function(e){if(e.key==='enesler_theme')tema()});
 function sIk(){return '<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/>'+(SON?'<path d="M16.500 9q2 3 0 6M19 6.500q4 5.500 0 11"/>':'<path d="M17 9l5 6M22 9l-5 6"/>')+'</svg>'}
