@@ -438,7 +438,9 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - VERSE Arapça: `verse/d/arapca.json`de seviye başına yalnız 3–6 farklı türde satır var, görülünce oyun tamamen çoktan seçmeli kalıyordu; `arP` (js/verse.js) seçilen diyalogların kelimelerinden her seferinde yeni `dy`/`es` kurar (15 soruda 2–3).
 - Canlı oyunu denerken: `text=doğru` şıktaki "Doğru"yu da bulur, sonuç ekranını `.st .up` / `.ozt` ile bekle; hedefli güçlerde (`#hu`) onay düğmesine basılmazsa pencere açık kalır.
 
-## BEKLEYEN İŞ: kullanıcı "Tema" deyince (2026-12-27)
-- Kullanıcı "Tema" yazmadan BAŞLAMA. Yazınca: (1) Adaçayı DIŞINDAKİ eski temaları kaldır, (2) yeni temaları işle (Adaçayı tasarımının birebir aynısı, renkler `araclar/tema_bekleyen/paletler.js`), (3) yeni avatar çerçevelerini işle.
-- Çerçevelerde baz, kullanıcının attığı resmin KENDİSİ (`araclar/tema_bekleyen/cerceveler_kaynak.jpg`). Kareleştirme/germe YAPMA ("Sana attığım hali daha iyi"); benim sıfırdan çizdiklerimi de kullanma. Zemini silinmiş, şekli değişmemiş hâlleri `araclar/tema_bekleyen/cerceve/*.webp` (adlar `cerceve/` ile aynı). Taş Yıldız (`buz`) aynen kalır.
-- 8 paletin hangilerinin ekleneceğini kullanıcı henüz seçmedi. Lacivert dışındakilerde başlık/zemin karşıtlığını artır. Kaldırılan temayı kullanan cihazlar Adaçayı'na geçmeli; Verse, kütüphane ve kılavuz da güncellenmeli.
+## Yönetici temaları ve kare çerçeveler (2026-12-27, YALNIZ yönetici görür)
+- `html.yon` sınıfı = yönetici (`__ALLFR||__PRODUCER`; `ENT.yon()` sunucu yanıtından sonra günceller). Yönetici değilse bu temalar menüde gizli, `ENT.apply` onları Adaçayı'na çevirir.
+- 8 tema (lacivert, koyuyesil, zeytin, murdum, kahverengi, kiremit, antrasit, bordo) Adaçayı'nın birebir aynısı, yalnız renk farklı. `js/tema-<id>.css`, `js/verse-pal.css`, `verse/logo-<id>.svg` ve index.html'deki `PAL` ÜRETİLİR: `tema_adacayi.css` ya da verse.html Adaçayı kuralları değişince `python3 araclar/tema_adacayi.py`, sonra `python3 araclar/yeni_temalar.py`, sonra `python3 araclar/verse_surum.py`. Çalışma anındaki renk çevirici `palC` ile betikteki `cev` aynı olmalı.
+- Kütüphanede (`ak.html` `#adAk`) renkler `var(--x<hex>,#<hex>)`; yeni sabit renk eklenirse index.html'deki `--x` listesine de ekle.
+- Kare çerçeveler `cerceve/kare/*.webp` (kullanıcının attığı resimden, şekli DEĞİŞTİRİLMEDEN), `#eaYon` stili. Öğrenciler eski yuvarlak çerçeveleri görür.
+- Kullanıcı "Tema" deyince: Adaçayı dışındaki ESKİ temaları kaldır, bu temaları ve çerçeveleri HERKESE aç (`yon` kısıtlarını kaldır, eski `cerceve/*.webp` yerine kareler), kılavuzu güncelle. Yazmadan başlama. Kaynaklar `araclar/tema_bekleyen/`.
