@@ -51,6 +51,8 @@ var EA_ACZ='#000';try{(function(L,h){var u=L.getItem('enesler_current_user'),a=L
 <meta property="og:title" content="Enesler Dil Akademisi"><meta property="og:description" content="Arapça, Kur'an ve bilim öğrenme platformu."><meta property="og:type" content="website"><meta property="og:locale" content="tr_TR">
 <link rel="preload" as="image" href="logo.jpg?v=d45e7bf9"><link rel="preload" as="script" href="js/supabase.js?v=e9332a55">
 <link rel="icon" type="image/png" href="icon-192.png">
+<!-- Adres cubugu olmadan acilsin diye yuklenebilir (iPhone: Ana Ekrana Ekle, bilgisayar ve tahta: Yukle). Tarayicinin kendiliginden cikan "yukle" kutusu gosterilmez -->
+<link rel="manifest" href="uygulama.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-status-bar-style" content="black"><script>addEventListener('beforeinstallprompt',function(e){e.preventDefault()})</script>
 <meta name="description" content="ENESLER Fen ve Teknoloji Proje AİHL — Arapça, Kur'an, bilim ve irfan için öğrenme platformu.">
 <style>
 :root{--bg:var(--c0);--panel:var(--c1);--ink:var(--c2);--muted:var(--c3);--green:var(--c4);--green2:var(--c5);--pale:var(--c6);--line:var(--c7);--dark:var(--c8);--soft:var(--c9);--gold:var(--c10);--shadow:0 10px 30px var(--c11)}
@@ -6502,7 +6504,7 @@ setup();
   return 'Bir sorun oluştu: '+m}
 
  /* ================= GOOGLE GİRİŞİ ================= */
- function gInit(c){var gs=c.querySelectorAll('.ea-g');if(!gs.length)return;
+ function gInit(c){var gs=c.querySelectorAll('.ea-g');if(!gs.length||navigator.standalone)return;
   function draw(){try{google.accounts.id.initialize({client_id:'574441513025-halh6is7rvktjifgnd4b69iic5gebdd0.apps.googleusercontent.com',callback:gCred,ux_mode:'popup',auto_select:false,cancel_on_tap_outside:true});
    gs.forEach(function(g){var w=g.querySelector('.ea-gw');w.innerHTML='';g.hidden=false;google.accounts.id.renderButton(w,{theme:'outline',size:'large',text:'continue_with',shape:window.EA_GIRIS?'rectangular':'pill',locale:'tr',width:Math.min(320,Math.max(220,(g.clientWidth||300)))})})}catch(e){}}
   if(window.google&&google.accounts&&google.accounts.id)return draw();
@@ -9073,7 +9075,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261227153922';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261227161558';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}

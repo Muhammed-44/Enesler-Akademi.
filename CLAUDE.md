@@ -447,6 +447,10 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Kare çerçeveler `cerceve/kare/*.webp` (kullanıcının attığı resimden, şekli DEĞİŞTİRİLMEDEN), `#eaYon` stili. Öğrenciler eski yuvarlak çerçeveleri görür.
 - Kullanıcı "Tema" deyince: Adaçayı dışındaki ESKİ temaları kaldır, bu temaları ve çerçeveleri HERKESE aç (`yon` kısıtlarını kaldır, eski `cerceve/*.webp` yerine kareler), kılavuzu güncelle. Yazmadan başlama. Kaynaklar `araclar/tema_bekleyen/`.
 
+## Üstteki github.io adresi (2026-12-27)
+- APK'da adres çubuğu yalnız imza `Muhammed-44.github.io` deposundaki `.well-known/assetlinks.json` ile tutmazsa çıkar. v1.0.4 ve sonrası tutuyor (Google denetleyicisi `linked: true`); v1.0.2 ve v1.0.3 geçici anahtarla imzalıydı, onlarda adres hep görünür ve üstüne yeni sürüm kurulamaz: eskisi kaldırılıp yenisi kurulur. O deponun README'si dosyanın değiştirilmemesini ister; dokunma.
+- Tarayıcıda adres kaldırılamaz; `uygulama.webmanifest` (display standalone) sayesinde iPhone'da "Ana Ekrana Ekle", bilgisayar ve tahtada Chrome "Yükle" ile adressiz açılır. iPhone'da ana ekrandan açılınca (`navigator.standalone`) Google düğmesi gösterilmez, açılır penceresi geri dönemeyebilir.
+
 ## Yeni açılış, giriş ve hesap ekranı (2026-12-27, YALNIZ Admin'in cihazında)
 - Kullanıcı isteği: "Açılış, tema sadece ve sadece Admin hesabında yayınlansın, profil herkeste olabilir". Başkaları eski açılışı ve giriş ekranını birebir görür, yeni dosyaları indirmez.
 - Kapı: index.html head'deki `<script id="eaYac">`: `ea_sup` dolu ve (oturum yok ya da aynı hesap) ise `html.yac` + `data-ac=<tema>`; başka hesap girmişse `ea_sup` silinir. Çıkış yapınca `ea_sup` kalır, giriş ekranı o cihazda yeni görünür. İlk girişten sonraki açılışta başlar (sunucu "Admin" demeden bilinmez).
