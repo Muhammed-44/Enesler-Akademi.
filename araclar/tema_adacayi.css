@@ -222,13 +222,14 @@
 @@ ## #eaSeriK .sr-g{margin:52px 0 14px}
 @@ ## #eaSeriK .pu{width:100%;box-sizing:border-box;padding:11px;border-radius:3px;font-size:15px}
 @media(max-height:500px){@@ ## #eaSeriK .kt{padding:12px 20px 14px}@@ ## #eaSeriK .kt::before{height:188px;clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}@@ ## #eaSeriK .kt>b{margin-top:4px;font-size:60px}@@ ## #eaSeriK strong{font-size:22px;margin-top:3px}@@ ## #eaSeriK .sr-g{margin:28px 0 9px}@@ ## #eaSeriK .pu{padding:6px}}
-/* sesli ekran: duz bordo zemin, robot bej tonlu, koseli cubuk */
-@@ #bvO{background:#530506!important}
-@@ ## #bvO .bv-face{filter:grayscale(1) sepia(.6)!important}
+/* sesli ekran: duz bordo zemin, robot bordo pelerin + bej isik (--vt), koseli cubuk */
+@@ #bvO{background:#530506!important;--vt:#160202,#7c1214,#e5c4a9,#fff3e8;--vl:#ffeadb;--vc:#2a0a09}
+@@ ## #bvO.vt .bv-face{filter:none!important}
 @@ ## #bvO :is(.bv-ask,.bv-b){border-radius:3px!important}
 @@ ## #bvO .bv-ask{background:#6d2422!important;color:#f0dccb!important}
 @@ ## #bvO .bv-b{background:#6d2422;color:#f0dccb}
-@@ ## #bvO .bv-b.x{background:#e5c4a9;color:#530506}
+@@ ## #bvO :is(.bv-ask,.bv-b:not(.x)){box-shadow:inset 0 0 0 1px #e5c4a959}
+@@ ## #bvO :is(.bv-b.x,.bv-b.mute){background:#e5c4a9;color:#530506}
 /* ENESLER VERSE karti: bordo zemin, tek renk bej logo */
 /* bant, sayfa basindaki bandin (body::before) kart icinde kesintisiz devami: ayni aci, ayni genislik; --k kartin sol ust kosesine gore kaydirma */
 @@ ## #page-oyunlar #eaVs{--ks:.927;--kc:.3746;--kp:max(35px,calc((var(--cw) - 1400px)/2));--k:calc(var(--ks)*var(--kp) + var(--kc)*var(--hh));--e1:calc(var(--d1) - var(--k));--e2:calc(var(--d2) - var(--k));background:linear-gradient(var(--a),#0000 calc(var(--e1) - .6px),#5f080a calc(var(--e1) + .6px),#530506 calc((var(--e1) + var(--e2))/2),#440304 calc(var(--e2) - .6px),#0000 calc(var(--e2) + .6px)) border-box,#f0dccb!important;border:1px solid #8a897d!important;color:#1c0504!important;gap:26px;padding:18px 26px 18px 22px}
