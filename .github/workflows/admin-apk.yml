@@ -1,0 +1,60 @@
+name: Admin APK
+
+# Yeni logolu uygulama: yalnız Admin kurar. Bu dal dışında çalışmaz, herkese açık
+# son sürüme (releases/latest) dokunmaz; ayrı bir ön sürüm olarak yayınlar.
+on:
+  push:
+    branches: [admin-apk]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      # Kalıcı anahtar şart: başka anahtarla imzalanan APK eskisinin üstüne kurulamaz.
+      - name: İmzalama anahtarını hazırla
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          test -n "$KS_B64" && test -n "$KS_PASS"
+          KS="$RUNNER_TEMP/release.keystore"
+          echo "$KS_B64" | base64 -d > "$KS"
+          ALIAS=$(keytool -list -keystore "$KS" -storepass "$KS_PASS" | grep -m1 PrivateKeyEntry | cut -d, -f1)
+          {
+            echo "KEYSTORE_FILE=$KS"
+            echo "KEYSTORE_PASSWORD=$KS_PASS"
+            echo "KEY_PASSWORD=$KS_PASS"
+            echo "KEY_ALIAS=$ALIAS"
+          } >> "$GITHUB_ENV"
+
+      # Sıradaki herkese açık sürümün numarası; o sürüm bunun da üstüne kurulabilir.
+      - name: APK'yı derle
+        working-directory: android
+        env:
+          VERSION_CODE: 7
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Ön sürüm olarak yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk EneslerAkademi-yeni.apk
+          gh release delete admin-yeni-logo --yes --cleanup-tag || true
+          gh release create admin-yeni-logo EneslerAkademi-yeni.apk --prerelease --target "$GITHUB_SHA" \
+            --title "Yeni logo denemesi" \
+            --notes "Yeni logolu deneme sürümü. Herkes için olan uygulama: https://github.com/${{ github.repository }}/releases/latest"
