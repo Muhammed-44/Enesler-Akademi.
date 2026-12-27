@@ -399,6 +399,9 @@ html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .navlabel.navlab
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand{background:none!important;border-bottom:1px solid #777777!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand>.lgc{background:#292a2c!important;border:0!important;border-radius:3px!important;box-shadow:none!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand>.lgc:after{display:none!important}
+html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc{background:url(../logo/antrasit.svg?v=61f856a8) center/100% 100% no-repeat!important}
+html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc>img.logo{visibility:hidden!important}
+@media(max-resolution:1.49dppx){html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc{background-image:url(../logo/antrasit-k.svg?v=fde2b64e)!important}}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand b{font:400 21px/1.02 var(--bf)!important;letter-spacing:.04em!important;color:#292a2c!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand :is(small,span,p,i){color:#19191a!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar#sidebar#sidebar :is(#streak,.btn.light){background:#d6d1c9!important;border:0!important;border-radius:3px!important;box-shadow:none!important;color:#292a2c!important}

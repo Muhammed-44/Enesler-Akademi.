@@ -1,5 +1,5 @@
 # Yonetici temalari: Adacayi'nin renklerini 7 palete cevirir. tema_adacayi.py ya da verse.html degisince calistir.
-# Uretir: js/tema-<id>.css, js/verse-pal.css, verse/logo-<id>.svg ve index.html/js/verse.js icindeki PAL satiri + surum damgalari.
+# Uretir: js/tema-<id>.css, js/verse-pal.css, verse/logo-<id>.svg, logo/<id>.svg ve index.html/js/verse.js icindeki PAL satiri + surum damgalari.
 import re, json, hashlib, colorsys
 PAL = {  # id: (ad, koyu vurgu, zemin, bej, acik)
  'lacivert': ('Lacivert', '#182C45', '#82909A', '#E5D4B8', '#F5F1E9'), 'koyuyesil': ('Koyu Yeşil', '#244638', '#829487', '#DCCFB6', '#F4F1E8'),
@@ -43,12 +43,18 @@ def boya(t, p):
 oku = lambda f: open(f, encoding='utf-8').read()
 def yaz(f, t):
     open(f, 'w', encoding='utf-8').write(t); return hashlib.md5(t.encode()).hexdigest()[:8]
+def logo(t, p):  # logo/adacayi*.svg -> temanin tonlari (soluk ve golge tonlari temanin zemininden ve bejinden)
+    h, l, s = hls(rgb(p[2])); A = dict(zip('530506 e5c4a9 f0dccb cdcebd a8a79b c9a189 b98f78'.split(),
+        (p[1], p[3], p[4], un(h, .775, min(.26, s + .08) if s > .03 else s), un(h, .635, s), mix(p[3], p[1], .19), mix(p[3], p[1], .31))))
+    return re.sub('#([0-9a-f]{6})', lambda m: A[m[1]], t)
+damga = lambda t: re.sub(r'\.\./(logo/[\w-]+\.svg)(\?v=\w+)?', lambda m: '../%s?v=%s' % (m[1], hashlib.md5(open(m[1], 'rb').read()).hexdigest()[:8]), t)
 tc, lg, v = oku('js/tema-adacayi.css'), oku('verse/logo-adacayi.svg'), oku('verse.html')
 kur = re.findall(r'(?:^|(?<=[}>;\n]))((?:[^{}<>\n]*data-tm=adacayi[^{}]*)\{[^{}]*\})', v)
 S, O = {}, ['/* araclar/yeni_temalar.py uretir, elle degistirme */']
 for k, p in PAL.items():
     yaz('verse/logo-%s.svg' % k, boya(lg, p))
-    h, l, s = hls(rgb(p[1])); t = boya(tc, p).replace('logo-adacayi.svg', 'logo-%s.svg' % k)
+    for x in ('', '-k'): yaz('logo/%s%s.svg' % (k, x), logo(oku('logo/adacayi%s.svg' % x), p))
+    h, l, s = hls(rgb(p[1])); t = damga(boya(tc, p).replace('logo-adacayi.svg', 'logo-%s.svg' % k).replace('logo/adacayi', 'logo/' + k))
     t = t.replace('hue-rotate(-38deg) saturate(2.1)', 'hue-rotate(%ddeg) saturate(%.1f)' % (h - 40, .3 + s * 2))
     S[k] = yaz('js/tema-%s.css' % k, t)
     for r in kur: O.append(boya(r, p).replace('data-tm=adacayi]', 'data-tm=adacayi][data-pal=%s]' % k).strip())

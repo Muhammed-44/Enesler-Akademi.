@@ -1,6 +1,6 @@
-# Yeni uygulama logosu (TASARIM, onay bekliyor, sitede kullanilmiyor). Eski logonun sekli (sekiz koseli yildiz, kucuk yildiz, rahlede kitap)
-# duz ve mat cizilir, renkler temadan gelir. Calistir: pip install shapely; python3 araclar/tema_bekleyen/logo_ciz.py [cikti klasoru]
-# Uretir: tam-<tema>.svg (buyuk), kucuk-<tema>.svg (64 px alti, kalin cizgi), simge-<tema>.svg (telefon simgesi)
+# Uygulamanin yeni logosu (YALNIZ Admin gorur): eski logonun sekli, duz ve mat. Sekil degisirse: pip install shapely; python3 araclar/logo_ciz.py
+# -> logo/adacayi.svg (buyuk) ve logo/adacayi-k.svg (dusuk cozunurluklu ekranda menu, sekme simgesi: kalin cizgi, az ayrinti).
+# Sonra sirayla tema_adacayi.py, yeni_temalar.py (obur temalarin renkleri), giris.py. Telefon simgesi taslagi: python3 araclar/logo_ciz.py simge
 import sys, math, os
 from shapely.geometry import Polygon, box, LineString, MultiPolygon, Point
 from shapely.affinity import rotate, scale, translate
@@ -76,20 +76,11 @@ def kucuk(c, rk=('s', 's2'), bk=('g', 'g2'), e=15, w=34, ol=.95):
     sq = kes(sq, b(X, g)); sq = MultiPolygon([q for q in sq.geoms if q.area > 1500])
     ek(sq, c['s']); ek(H(DI), c['k'])
     orta(o, c, yy, ol, 2, 48, 9, g, rk=rk, bk=bk, uc=e + w + g, **kw); kyildiz(o, c, -210, 92, dolu=1); return o
-def renk(p, un, hls, rgb, mix):  # p = (ad, koyu vurgu, zemin, bej, acik): logonun tonlari temanin kendi renginden
-    h, l, s = hls(rgb(p[2]))
-    return dict(v=p[1], k=p[3], a=p[4], s=un(h, .775, min(.26, s + .08) if s > .03 else s), s2=un(h, .635, s), g=mix(p[3], p[1], .19), g2=mix(p[3], p[1], .31), l=p[1])
 KUTU = (-440, -440, 880, 880)
 def simge(c, zemin, oran, yuv, tur=kucuk):  # uygulama simgesi: duz zemin + logo
     k = 424.3 / oran
     return svg(['<rect x="%g" y="%g" width="%g" height="%g" rx="%g" fill="%s"/>' % (-k, -k, 2*k, 2*k, yuv * 2 * k, zemin)] + tur(c), (-k, -k, 2*k, 2*k))
 if __name__ == '__main__':
-    BU = os.path.dirname(os.path.abspath(__file__)); kok = BU + '/../yeni_temalar.py'; kd = open(kok, encoding='utf-8').read()
-    ns = {}; exec(kd[:kd.index("oku = lambda")], ns)                      # yalniz renk cevirici, dosya yazmaz
-    CK = sys.argv[1] if len(sys.argv) > 1 else BU + '/logo'; os.makedirs(CK, exist_ok=True)
-    yz = lambda f, x: open(CK + '/' + f, 'w').write(x)
-    T = {'adacayi': (ADA, '#969588')}
-    for k, q in ns['PAL'].items(): T[k] = (renk(q, ns['un'], ns['hls'], ns['rgb'], ns['mix']), q[2])
-    for k, (c, z) in T.items():
-        for ad, fn in (('tam', tam), ('kucuk', kucuk)): yz('%s-%s.svg' % (ad, k), svg(fn(c), KUTU))
-        yz('simge-%s.svg' % k, simge(c, z, .86, 0))
+    yz = lambda f, x: open(os.path.dirname(os.path.abspath(__file__)) + '/../logo/' + f, 'w').write(x)
+    if sys.argv[1:] == ['simge']: yz('../araclar/tema_bekleyen/logo_simge.svg', simge(ADA, '#969588', .86, 0))
+    else: yz('adacayi.svg', svg(tam(ADA), KUTU)); yz('adacayi-k.svg', svg(kucuk(ADA), KUTU))

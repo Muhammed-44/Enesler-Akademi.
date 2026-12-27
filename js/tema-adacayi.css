@@ -399,6 +399,9 @@ html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .navlabel.navlab
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand{background:none!important;border-bottom:1px solid #7d7b6e!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand>.lgc{background:#530506!important;border:0!important;border-radius:3px!important;box-shadow:none!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand>.lgc:after{display:none!important}
+html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc{background:url(../logo/adacayi.svg?v=53af2123) center/100% 100% no-repeat!important}
+html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc>img.logo{visibility:hidden!important}
+@media(max-resolution:1.49dppx){html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc{background-image:url(../logo/adacayi-k.svg?v=a38f72c9)!important}}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand b{font:400 21px/1.02 var(--bf)!important;letter-spacing:.04em!important;color:#530506!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand :is(small,span,p,i){color:#2a0a09!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar#sidebar#sidebar :is(#streak,.btn.light){background:#e5c4a9!important;border:0!important;border-radius:3px!important;box-shadow:none!important;color:#530506!important}

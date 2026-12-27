@@ -399,6 +399,9 @@ html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .navlabel.navlab
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand{background:none!important;border-bottom:1px solid #738879!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand>.lgc{background:#1e3a2c!important;border:0!important;border-radius:3px!important;box-shadow:none!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand>.lgc:after{display:none!important}
+html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc{background:url(../logo/koyuyesil.svg?v=373e00eb) center/100% 100% no-repeat!important}
+html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc>img.logo{visibility:hidden!important}
+@media(max-resolution:1.49dppx){html.tema-adc[data-tema=beyaz][data-tema].yon body #sidebar#sidebar .brand>.lgc{background-image:url(../logo/koyuyesil-k.svg?v=df4ab8d4)!important}}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand b{font:400 21px/1.02 var(--bf)!important;letter-spacing:.04em!important;color:#1e3a2c!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar .brand :is(small,span,p,i){color:#12211a!important}
 html.tema-adc[data-tema=beyaz][data-tema] body #sidebar#sidebar#sidebar#sidebar :is(#streak,.btn.light){background:#dccfb5!important;border:0!important;border-radius:3px!important;box-shadow:none!important;color:#1e3a2c!important}

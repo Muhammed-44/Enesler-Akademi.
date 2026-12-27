@@ -112,3 +112,12 @@ html.yac body .login.login .login-box.login-box{position:relative;z-index:2}}
 @media(orientation:landscape){html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up]{width:min(600px,100%)!important}}
 html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp:not([hidden]){display:grid!important;grid-template-columns:1fr 1fr;column-gap:16px}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp>*{grid-column:1/-1}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp>#eaSt:not([hidden]){display:contents!important}
 html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp>.field:not(:nth-of-type(3)),html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaSt>.field{grid-column:auto!important}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp .field{margin-bottom:10px!important;align-self:start!important;align-content:start!important}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaSt>.field{align-self:end!important}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp>.sub{margin-bottom:10px!important}}
+html.yac[data-ac=adacayi] .y-lg{background:url(../logo/adacayi.svg?v=53af2123) center/100% 100% no-repeat}
+html.yac[data-ac=lacivert] .y-lg{background:url(../logo/lacivert.svg?v=92e5e454) center/100% 100% no-repeat}
+html.yac[data-ac=koyuyesil] .y-lg{background:url(../logo/koyuyesil.svg?v=373e00eb) center/100% 100% no-repeat}
+html.yac[data-ac=haki] .y-lg{background:url(../logo/haki.svg?v=1e3b3c86) center/100% 100% no-repeat}
+html.yac[data-ac=gulkurusu] .y-lg{background:url(../logo/gulkurusu.svg?v=45560c97) center/100% 100% no-repeat}
+html.yac[data-ac=kahverengi] .y-lg{background:url(../logo/kahverengi.svg?v=0729bc5f) center/100% 100% no-repeat}
+html.yac[data-ac=kiremit] .y-lg{background:url(../logo/kiremit.svg?v=0bed4efc) center/100% 100% no-repeat}
+html.yac[data-ac=antrasit] .y-lg{background:url(../logo/antrasit.svg?v=61f856a8) center/100% 100% no-repeat}
+html.yac[data-ac=adacayi] .y-lg img,html.yac[data-ac=lacivert] .y-lg img,html.yac[data-ac=koyuyesil] .y-lg img,html.yac[data-ac=haki] .y-lg img,html.yac[data-ac=gulkurusu] .y-lg img,html.yac[data-ac=kahverengi] .y-lg img,html.yac[data-ac=kiremit] .y-lg img,html.yac[data-ac=antrasit] .y-lg img{visibility:hidden}

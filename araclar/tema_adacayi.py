@@ -131,6 +131,7 @@ for med, k in o:  # ardisik ayni medya kurallari tek blokta
     r.append(k)
 if son: r.append('}')
 B = '/* araclar/tema_adacayi.py uretir, elle degistirme */\n' + '\n'.join(r) + '\n' + el + '\n'
+B = (lambda t: re.sub(r'\.\./(logo/[\w-]+\.svg)(\?v=\w+)?', lambda m: '../%s?v=%s' % (m[1], hashlib.md5(open(m[1], 'rb').read()).hexdigest()[:8]), t))(B)  # logo surum damgasi
 for x in r + el.split('\n'):
     if x.count('(') != x.count(')'): raise SystemExit('BOZUK KURAL: ' + x[:200])
 if B.count('{') != B.count('}'): raise SystemExit('BOZUK KUME')

@@ -86,6 +86,10 @@
 @@ body #sidebar#sidebar .brand{background:none!important;border-bottom:1px solid #7d7b6e!important}
 @@ body #sidebar#sidebar .brand>.lgc{background:#530506!important;border:0!important;border-radius:3px!important;box-shadow:none!important}
 @@ body #sidebar#sidebar .brand>.lgc:after{display:none!important}
+/* yeni logo YALNIZ Admin'de (html.yon): kutusuz, rengi temadan; baskasinin telefonu bu dosyayi hic istemez */
+@@.yon body #sidebar#sidebar .brand>.lgc{background:url(../logo/adacayi.svg) center/100% 100% no-repeat!important}
+@@.yon body #sidebar#sidebar .brand>.lgc>img.logo{visibility:hidden!important}
+@media(max-resolution:1.49dppx){@@.yon body #sidebar#sidebar .brand>.lgc{background-image:url(../logo/adacayi-k.svg)!important}}
 @@ body #sidebar#sidebar .brand b{font:400 21px/1.02 var(--bf)!important;letter-spacing:.04em!important;color:#530506!important}
 @@ body #sidebar#sidebar .brand :is(small,span,p,i){color:#2a0a09!important}
 @@ body #sidebar#sidebar#sidebar#sidebar :is(#streak,.btn.light){background:#e5c4a9!important;border:0!important;border-radius:3px!important;box-shadow:none!important;color:#530506!important}
