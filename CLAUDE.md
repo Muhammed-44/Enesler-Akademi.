@@ -476,3 +476,10 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Telefonda üç heceli Elif Ba kutuları iki sütun.
 - Adaçayı bandı (`--d1`, `--d2`) üst çubuktaki QR/tema düğmelerinin altına girmeyecek biçimde hesaplanır; değiştirirsen 360/412/600/768/1366 genişliklerine bak.
 - "Mobil Uygulama" sayfası Admin'e 1.0.7 (`admin-yeni-logo`) dosyasını verir, çünkü 1.0.6 onun üstüne kurulmaz. "Tema" denince bu da kalkar.
+
+## Tanıtım kartları ve Bilge'nin tanıtımı (27 Aralık 2026)
+- **Tanıtım kartları:** `js/tanitim.js` (ES5; yazı, kod ve stil birlikte). `index.html` içindeki `eaIntroJs` yalnız yükleyicidir; dosya kartlar ilk açılınca iner. `eaIntro()` ilk giriş (sonda "Başlayalım"), `eaIntro(1)` ayarlardan yeniden oynatma (sonda "Bitir"). 8 kart; öğretmende 7. kart farklı. Adaçayı ve Admin temalarının görünümü `araclar/tema_adacayi.css` sonundadır. Dosya değişirse `index.html` içindeki `js/tanitim.js?v=` damgasını (md5'in ilk 8 hanesi) yenile.
+- **Bilge'nin tanıtımı:** `eaTour`; adımlar `k` anahtarıyla ses dosyasına bağlıdır (`tour/<ses>/<k>.mp3`, bkz. `tour/README.md`). Metin değişirse `araclar/tur_ses.py` ile iki sesi de yeniden üret ve `TV` değerini yenile. Bitince başlatıldığı sayfaya döner.
+- İkisi de Profil ve Ayarlar > Tercihler > Tanıtımlar kartından (`#trCard`) yeniden oynatılır. Uygulamaya bölüm eklenince ya da kalkınca kartları, turu, Bilge'nin hazır cevaplarını (`KB`) ve `SYS` içindeki "UYGULAMA" bölümünü birlikte güncelle.
+- `.btn:hover{background:var(--c24)}` kuralı kaldırıldı: açık temalarda fareyle üstüne gelinen düğmenin yazısı kayboluyordu. Geri ekleme.
+- Kılavuzda "kaldırıldı", "artık", "yoktur" gibi geçmişi anlatan cümle yazma; yalnız bugünkü hâli anlat. Tablo başlığı ilk satırıyla aynı sayfada kalır (`tr:first-child{break-after:avoid}`).

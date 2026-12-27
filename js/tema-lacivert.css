@@ -561,3 +561,40 @@ html.tema-adc[data-tema=beyaz][data-tema] body:not(#_a):not(#_b):not(#_c):not(#_
 html.tema-adc[data-tema=beyaz][data-tema] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f):not(#_g):not(#_h):not(#_i):not(#_j):not(#_k):not(#_l) .main .page>div .page-head h1{font:400 34px/1.08 var(--bf)!important;letter-spacing:.02em!important;text-transform:uppercase!important;color:#172a43!important}
 html.tema-adc[data-tema=beyaz][data-tema] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f):not(#_g):not(#_h):not(#_i):not(#_j):not(#_k):not(#_l) .main #page-tabu .page-head h1::after{display:none!important}
 html.tema-adc[data-tema=beyaz][data-tema] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f):not(#_g):not(#_h):not(#_i):not(#_j):not(#_k):not(#_l) .main #page-tabu #tbRoot .tbsel .ai-chip.on.on{background:#172a43!important;color:#ede3d1!important;border-color:#172a43!important}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro{--z:#85929c;--y:#0e1825;--y2:#0e1825;--k:#e5d4b7;--kb:#788792;--d:#172a43;--db:#172a43;--v:#182d47;--ku:3px;--kd:3px;--bl:#ede3d1;--bb:#cdcebd;background:#85929c}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro::before{content:"";position:absolute;top:0;right:8vw;width:31vw;height:var(--bh,40vh);pointer-events:none;transform:skewX(-14deg);transform-origin:50% 0;background:linear-gradient(90deg,#182b45,#172a43 50%,#132337)}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro>*{position:relative}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-ad{font:400 clamp(15px,5vw,21px)/1.1 var(--bf);letter-spacing:.04em;color:#172a43}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-gec{height:34px;padding:0 14px;border-radius:3px;background:#ede3d1;color:#172a43}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-cz i{height:4px;border-radius:0;background:#6b7983;opacity:1}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-cz i.d{background:#e5d4b7}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-yz h2{font:400 clamp(46px,13.5vw,64px)/1.02 var(--dv);text-transform:uppercase;letter-spacing:0;color:#182d47;margin-bottom:10px}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-hg b{font:400 clamp(30px,8.6vw,38px)/1.05 var(--bf);letter-spacing:.02em;color:#172a43}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-k,html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-m{box-shadow:none}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro :is(.ei-an,.ei-ce p+p){border-top-color:#182d47}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-lg{background:#172a43;border:0;border-radius:3px;box-shadow:none}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-vs>img{content:url(../verse/logo-lacivert.svg);filter:none}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-vs span{border-radius:3px}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-c0{background:#1a2f4b}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-c1{background:#2c4a66}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-c2{background:#274265}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-c3{background:#3f5a2a}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-m,html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-ben{border-radius:3px}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-m svg{stroke:#2c4a66}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-sr li{border-radius:0;border-color:#99a4ad}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-sr li.v{color:#ede3d1;border-color:#172a43}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-al .ei-ger{background:#99a4ad;border-color:#6b7983;color:#0e1825}
+html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-al .ei-ile{color:#ede3d1}
+@media(min-width:600px) and (max-width:899px) and (min-height:661px){html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-yz h2{font-size:84px}html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-hg b{font-size:54px}}
+@media(min-width:900px),(orientation:landscape) and (max-height:560px){html.tema-adc[data-tema=beyaz][data-tema] #eaIntro::before{right:46vw;width:25vw;transform:skewX(-22deg)}}
+@media(min-width:900px) and (min-height:561px){html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-ad{font-size:26px}html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-yz h2{font-size:clamp(76px,7.4vw,136px);line-height:.98}html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-hg b{font-size:clamp(46px,4.2vw,80px)}}
+@media(orientation:landscape) and (max-height:560px){html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-yz h2{font-size:40px;margin-bottom:6px}html.tema-adc[data-tema=beyaz][data-tema] #eaIntro .ei-hg b{font-size:27px}}
+html.tema-adc[data-tema=beyaz][data-tema] #eaTourO :is(.tr-hole,.tr-b,.tr-snd,.btn){border-radius:3px!important}
+html.tema-adc[data-tema=beyaz][data-tema] #eaTourO .tr-hole{box-shadow:0 0 0 9999px #101315b8,0 0 0 3px #e5d4b7!important}
+html.tema-adc[data-tema=beyaz][data-tema] #eaTourO .tr-b{border:0;box-shadow:0 14px 30px -12px #000!important}
+html.tema-adc[data-tema=beyaz][data-tema] #eaTourO .tr-tt{font:400 25px/1.1 var(--bf);letter-spacing:.02em;color:#182d47}
+html.tema-adc[data-tema=beyaz][data-tema] #eaTourO .tr-tt b{font-weight:400}
+html.tema-adc[data-tema=beyaz][data-tema] #eaTourO .tr-n{border-radius:0;background:#6b7983}
+html.tema-adc[data-tema=beyaz][data-tema] #eaTourO .tr-n i{border-radius:0;background:#182d47}
+@media(min-width:1600px){html.tema-adc[data-tema=beyaz][data-tema] #eaTourO .tr-tt{font-size:36px}}
+html.tema-adc[data-tema=beyaz][data-tema] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f):not(#_g):not(#_h):not(#_i):not(#_j):not(#_k):not(#_l) #trCard .tr-vl{border-radius:3px!important}

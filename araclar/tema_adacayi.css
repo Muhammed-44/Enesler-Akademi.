@@ -272,3 +272,42 @@
 /* Tabu: baslik altindaki renkli cizgi yok, secili dugmeler bordo */
 @@ ## .main #page-tabu .page-head h1::after{display:none!important}
 @@ ## .main #page-tabu #tbRoot .tbsel .ai-chip.on.on{background:#530506!important;color:#f0dccb!important;border-color:#530506!important}
+/* tanitim kartlari (js/tanitim.js): duz zemin, bej ornek kart, arkasinda biten bordo verev bant (--bh: kartin ortasi), dev dar baslik */
+@@ #eaIntro{--z:#969588;--y:#2a0a09;--y2:#2a0a09;--k:#e5c4a9;--kb:#8a897d;--d:#530506;--db:#530506;--v:#6a0b0d;--ku:3px;--kd:3px;--bl:#f0dccb;--bb:#cdcebd;background:#969588}
+@@ #eaIntro::before{content:"";position:absolute;top:0;right:8vw;width:31vw;height:var(--bh,40vh);pointer-events:none;transform:skewX(-14deg);transform-origin:50% 0;background:linear-gradient(90deg,#5f080a,#530506 50%,#440304)}
+@@ #eaIntro>*{position:relative}
+@@ #eaIntro .ei-ad{font:400 clamp(15px,5vw,21px)/1.1 var(--bf);letter-spacing:.04em;color:#530506}
+@@ #eaIntro .ei-gec{height:34px;padding:0 14px;border-radius:3px;background:#f0dccb;color:#530506}
+@@ #eaIntro .ei-cz i{height:4px;border-radius:0;background:#7d7b6e;opacity:1}
+@@ #eaIntro .ei-cz i.d{background:#e5c4a9}
+@@ #eaIntro .ei-yz h2{font:400 clamp(46px,13.5vw,64px)/1.02 var(--dv);text-transform:uppercase;letter-spacing:0;color:#6a0b0d;margin-bottom:10px}
+@@ #eaIntro .ei-hg b{font:400 clamp(30px,8.6vw,38px)/1.05 var(--bf);letter-spacing:.02em;color:#530506}
+@@ #eaIntro .ei-k,@@ #eaIntro .ei-m{box-shadow:none}
+@@ #eaIntro :is(.ei-an,.ei-ce p+p){border-top-color:#6a0b0d}
+@@ #eaIntro .ei-lg{background:#530506;border:0;border-radius:3px;box-shadow:none}
+@@ #eaIntro .ei-vs>img{content:url(../verse/logo-adacayi.svg);filter:none}
+@@ #eaIntro .ei-vs span{border-radius:3px}
+@@ #eaIntro .ei-c0{background:#7a1216}
+@@ #eaIntro .ei-c1{background:#2c4a66}
+@@ #eaIntro .ei-c2{background:#7d4f0f}
+@@ #eaIntro .ei-c3{background:#3f5a2a}
+@@ #eaIntro .ei-m,@@ #eaIntro .ei-ben{border-radius:3px}
+@@ #eaIntro .ei-m svg{stroke:#2c4a66}
+@@ #eaIntro .ei-sr li{border-radius:0;border-color:#a8a79b}
+@@ #eaIntro .ei-sr li.v{color:#f0dccb;border-color:#530506}
+@@ #eaIntro .ei-al .ei-ger{background:#a8a79b;border-color:#7d7b6e;color:#2a0a09}
+@@ #eaIntro .ei-al .ei-ile{color:#f0dccb}
+@media(min-width:600px) and (max-width:899px) and (min-height:661px){@@ #eaIntro .ei-yz h2{font-size:84px}@@ #eaIntro .ei-hg b{font-size:54px}}
+@media(min-width:900px),(orientation:landscape) and (max-height:560px){@@ #eaIntro::before{right:46vw;width:25vw;transform:skewX(-22deg)}}
+@media(min-width:900px) and (min-height:561px){@@ #eaIntro .ei-ad{font-size:26px}@@ #eaIntro .ei-yz h2{font-size:clamp(76px,7.4vw,136px);line-height:.98}@@ #eaIntro .ei-hg b{font-size:clamp(46px,4.2vw,80px)}}
+@media(orientation:landscape) and (max-height:560px){@@ #eaIntro .ei-yz h2{font-size:40px;margin-bottom:6px}@@ #eaIntro .ei-hg b{font-size:27px}}
+/* Bilge'nin site tanitimi: koseli balon ve cerceve */
+@@ #eaTourO :is(.tr-hole,.tr-b,.tr-snd,.btn){border-radius:3px!important}
+@@ #eaTourO .tr-hole{box-shadow:0 0 0 9999px #1a1a14b8,0 0 0 3px #e5c4a9!important}
+@@ #eaTourO .tr-b{border:0;box-shadow:0 14px 30px -12px #000!important}
+@@ #eaTourO .tr-tt{font:400 25px/1.1 var(--bf);letter-spacing:.02em;color:#6a0b0d}
+@@ #eaTourO .tr-tt b{font-weight:400}
+@@ #eaTourO .tr-n{border-radius:0;background:#7d7b6e}
+@@ #eaTourO .tr-n i{border-radius:0;background:#6a0b0d}
+@media(min-width:1600px){@@ #eaTourO .tr-tt{font-size:36px}}
+@@ ## #trCard .tr-vl{border-radius:3px!important}
