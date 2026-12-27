@@ -1,6 +1,7 @@
 # Avatar cerceveleri: index.html icindeki <style id="eaCerceve"> blogunu uretir. Cerceve resmi ya da olculer degisince calistir.
 # Cerceve (::after) hep sabit durur; profil resmi ya da harf (::before) cercevenin icinde 3B doner (--bx/--by betikten, frsal CSS'ten).
 import re, hashlib
+from PIL import Image
 # ad: (parilti rengi, dis bosluk ust/sag/alt/sol, cerceve en/boy/sol/ust %) -- yuvarlak cerceveler
 Y = {'stu': ('#a55bff', (.1499, .2824, .2346, .4256), (170.8, 138.44, -42.56, -14.99)), 'tea': ('#b36bff', (.2590, .7252, .3483, .7252), (244.2, 160.7, -72.5, -25.9)),
  'ilim': ('#e8b45a', (.2839, .5822, .4133, .5822), (216.1, 169.7, -58.2, -28.4)), 'sakura': ('#ff77c0', (.2652, .4845, .3176, .4845), (196.7, 158.3, -48.2, -26.5)),
@@ -11,7 +12,7 @@ Y = {'stu': ('#a55bff', (.1499, .2824, .2346, .4256), (170.8, 138.44, -42.56, -1
 # kare cerceveler (yalniz Admin gorur): (parilti rengi, resmin sol/ust/boy orani -- cercevenin ic bosluguna oturur)
 K = {'stu': ('#b06bff', .04, .06, .90), 'tea': ('#b36bff', .07, .07, .86), 'ilim': ('#e8b45a', .02, .02, .92), 'sakura': ('#ff77c0', .05, .06, .88), 'simya': ('#6dff5a', .01, .01, .96),
  'kasif': ('#5ab8ff', .05, .06, .88), 'gok': ('#59a8ff', .08, .06, .84), 'kaptan': ('#46c8ff', .06, .09, .88), 'defne': ('#ffc84a', .03, .05, .94), 'alev': ('#ff7a3a', .07, .05, .86),
- 'ejder': ('#7fd4ff', .07, .10, .88), 'tac': ('#ffd35a', .06, .08, .88)}
+ 'ejder': ('#7fd4ff', .07, .10, .88), 'tac': ('#ffd35a', .03, .05, .94)}
 im = lambda f: 'url(%s?v=%s)' % (f, hashlib.md5(open(f, 'rb').read()).hexdigest()[:8])
 yz = lambda x: ('%.2f' % x).rstrip('0').rstrip('.') + '%'
 bosluk = lambda m: 'margin:' + ' '.join('calc(var(--d)*%s)' % ('%.4f' % x).rstrip('0') for x in (m if m[1] != m[3] else m[:3])) + '!important'
@@ -36,10 +37,12 @@ for k, (g, m, (w, h, l, t)) in Y.items():
 C += '.fr.fr-yildiz{--g:#8fdcff;border-radius:10%%!important;margin:calc(var(--d)*.24)!important}.fr-yildiz::after{--im:%s;width:142.2%%;height:142.2%%;left:-21.1%%;top:-21.1%%}\n' % im('cerceve/yildiz.webp')
 C += '#avatar.fr{--d:26px;font-size:12px}.fri .fr.fr{--d:46px;margin-left:auto!important;margin-right:auto!important}@media(max-width:560px){#frCard .frg{grid-template-columns:repeat(2,minmax(0,1fr))}.fri .fr.fr{--d:40px}}\n'
 # yalniz Admin
+C += 'html.yon #avatar.fr.fr-tac{top:2px}'                                        # tacin ucu ekranin ust kenarina degmesin
 s4 = lambda e='': ','.join('html.yon .fr.fr.fr-%s%s' % (k, e) for k in K)
 C += s4() + '{border-radius:10%!important;margin:calc(var(--d)*.24)!important}' + s4('::after') + '{width:146%;height:146%;left:-23%;top:-23%}' + s4('::before') + '{border-radius:4%}\n'
 for k, (g, x, y, b) in K.items():
-    C += 'html.yon .fr.fr.fr-%s{--g:%s}html.yon .fr.fr.fr-%s::after{--im:%s}html.yon .fr.fr.fr-%s.ph::before{left:%s;top:%s;width:%s;height:%s}\n' % (k, g, k, im('cerceve/kare/%s.webp' % k), k, yz(x * 100), yz(y * 100), yz(b * 100), yz(b * 100))
+    w, h = Image.open('cerceve/kare/%s.webp' % k).size; f = 146 * (h / w - 1)                       # kareden uzun resmin fazlasi yukari tasar (tac)
+    C += 'html.yon .fr.fr.fr-%s{--g:%s}html.yon .fr.fr.fr-%s::after{--im:%s%s}html.yon .fr.fr.fr-%s.ph::before{left:%s;top:%s;width:%s;height:%s}\n' % (k, g, k, im('cerceve/kare/%s.webp' % k), ';height:%s;top:%s' % (yz(146 + f), yz(-23 - f)) if f > .01 else '', k, yz(x * 100), yz(y * 100), yz(b * 100), yz(b * 100))
 s = open('index.html', encoding='utf-8').read(); B = '<style id="eaCerceve">/* araclar/cerceve.py uretir, elle degistirme */\n' + C + '</style>\n'
 if '<style id="eaCerceve">' in s: s, n = re.subn(r'<style id="eaCerceve">.*?</style>\n', lambda m: B, s, flags=re.S); assert n == 1
 else: assert s.count('</head>') == 1; s = s.replace('</head>', B + '</head>')
