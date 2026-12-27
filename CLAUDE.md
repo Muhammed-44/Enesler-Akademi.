@@ -437,3 +437,8 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - VERSE durum sınıfları (seçili, açık…) başka öğenin sınıf adıyla aynı OLMAMALI: seçili eşleştirme satırı `ak` adını karakter resmiyle paylaşınca bütün ekranı kaplamış, soru hiçbir temada oynanamamıştı (şimdi `gsec`). Soru ekranı değişince `cs/dy/es/si/ac` türlerinin hepsini telefonda cevaplayarak dene.
 - VERSE Arapça: `verse/d/arapca.json`de seviye başına yalnız 3–6 farklı türde satır var, görülünce oyun tamamen çoktan seçmeli kalıyordu; `arP` (js/verse.js) seçilen diyalogların kelimelerinden her seferinde yeni `dy`/`es` kurar (15 soruda 2–3).
 - Canlı oyunu denerken: `text=doğru` şıktaki "Doğru"yu da bulur, sonuç ekranını `.st .up` / `.ozt` ile bekle; hedefli güçlerde (`#hu`) onay düğmesine basılmazsa pencere açık kalır.
+
+## BEKLEYEN İŞ: kullanıcı "Tema" deyince (2026-12-27)
+- Kullanıcı "Tema" yazmadan BAŞLAMA. Yazınca: (1) Adaçayı DIŞINDAKİ eski temaları kaldır, (2) yeni temaları işle (Adaçayı tasarımının birebir aynısı, renkler `araclar/tema_bekleyen/paletler.js`), (3) yeni avatar çerçevelerini işle.
+- Çerçevelerde baz, kullanıcının attığı resmin KENDİSİ (`araclar/tema_bekleyen/cerceveler_kaynak.jpg`). Kareleştirme/germe YAPMA ("Sana attığım hali daha iyi"); benim sıfırdan çizdiklerimi de kullanma. Zemini silinmiş, şekli değişmemiş hâlleri `araclar/tema_bekleyen/cerceve/*.webp` (adlar `cerceve/` ile aynı). Taş Yıldız (`buz`) aynen kalır.
+- 8 paletin hangilerinin ekleneceğini kullanıcı henüz seçmedi. Lacivert dışındakilerde başlık/zemin karşıtlığını artır. Kaldırılan temayı kullanan cihazlar Adaçayı'na geçmeli; Verse, kütüphane ve kılavuz da güncellenmeli.
