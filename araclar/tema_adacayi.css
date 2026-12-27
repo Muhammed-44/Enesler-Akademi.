@@ -165,7 +165,7 @@
 @@ ## #page-asistan .ai-box>.msg.me{background:#e5c4a9!important;color:#2a0a09!important;border:0!important;box-shadow:none!important}
 @@ ## #page-asistan.gem-tools .ai-bar>.ai-tools{background:#a8a79b!important;border:1px solid #7d7b6e!important;border-radius:3px!important;box-shadow:none!important}
 @@ ## #page-asistan .chrow{border-radius:0!important;box-shadow:none!important}
-@@ ## #eaTs .ea-t{border-radius:3px!important;box-shadow:none!important}
+@@ ## :is(#eaTs .ea-t,#eaYs,#eaYs .btn,#eaNH .nh-b,#eaNH .btn){border-radius:3px!important;box-shadow:none!important}
 @@ ## #bgSet#bgSet,@@ ## #bgSet#bgSet .bgs,@@ ## #bgSet#bgSet .bgs-h{background:#969588!important;color:#2a0a09!important;box-shadow:none!important}
 @@ ## #bgSet#bgSet .bgs{border-radius:0!important}
 @@ ## #bgSet#bgSet :is(.bgs-s,.vc,.vt,.lesson,.btn,.seg,.seg button,input,.usebox,.bgs-x){border-radius:3px!important;box-shadow:none!important}
