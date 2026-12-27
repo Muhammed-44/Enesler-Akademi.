@@ -4883,7 +4883,7 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();let iv,ia;f.onload=()=>{f.style.opacity='';pending===iv&&pa===ia?send():send(pending,pa)};
-  fetch('ak.html?v=fb1a7d1a').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
+  fetch('ak.html?v=03a88967').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
  }
  window.akGo=function(v,a){
   pending=v||'lib';pa=a;
@@ -9075,7 +9075,7 @@ var k=plat();d.innerHTML='<div class="nh-b" role="dialog" aria-modal="true"><div
 d.classList.add('on')};
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261227164114';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261227170117';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}

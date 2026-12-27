@@ -464,3 +464,4 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Çerçeve kimlikleri görünen adla aynıdır: stu, tea, ilim, sakura, simya, kasif, gok, yildiz, kaptan, defne, alev, ejder, tac. Eski kimlikler (`ates`, `buz`, `bronz`…) yalnız `EA_FRE` çevirisinde durur: telefonda/sunucuda eski adla kayıtlı seçimler kaybolmasın diye; silme. Sunucu kuralı `^[a-z]{1,12}$`.
 - Puan: `EA_PUAN()`; profil menüsündeki `#pmPts` ve Profil sayfası bunu okur. Üst çubuktaki gizli puan düğmesi, hiç eklenmeyen puan kartı, simge stili seçici, konfeti, eski onay penceresi ve `innerHTML` kancaları silindi.
 - "Hakkında ve gizlilik" yazıları gerçeğe göre düzeltildi (veriler sunucuda saklanır). Hesap açarken KVKK onayı SORULMUYOR: eski pencere eski giriş ekranına bağlıydı; yeni giriş tasarımında onay satırı önerildi.
+- Çeviri sayfasında çeviri kutusu (`#to`) yazma kutusuyla aynı davranır: uzun kelime satıra bölünür, satır başları korunur, yalnız aşağı kayar (`trProCss`).
