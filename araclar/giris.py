@@ -34,6 +34,10 @@ css = '/* araclar/giris.py uretir, elle degistirme. Yalniz Admin cihazinda yukle
 open('js/acilis.css', 'w', encoding='utf-8').write(css)
 j = open('js/acilis.js', encoding='utf-8').read()
 j, n = re.subn(r'/\*LG\*/.*?/\*LG-\*/', lambda m: '/*LG*/' + json.dumps({k: dm('logo/%s-k.svg' % k) for k in LG}, separators=(',', ':')) + '/*LG-*/', j); assert n == 1, n
+# ana ekran simgesi (logo/simge-*.png: araclar/simge.js) ve Admin'in uygulama tanimi: damgalar
+m = open('logo/uygulama.webmanifest', encoding='utf-8').read(); m, n = re.subn(r'(simge-\d+\.png)(\?v=\w+)?', lambda x: x[1] + '?v=' + dm('logo/' + x[1]), m); assert n == 2, n
+open('logo/uygulama.webmanifest', 'w', encoding='utf-8').write(m)
+j, n = re.subn(r'(logo/(?:uygulama\.webmanifest|simge-180\.png))\?v=\w*', lambda x: x[1] + '?v=' + dm(x[1]), j); assert n == 2, n
 open('js/acilis.js', 'w', encoding='utf-8').write(j)
 s = open('index.html', encoding='utf-8').read()
 s, n = re.subn(r'/\*AC\*/.*?/\*AC-\*/', lambda m: '/*AC*/' + json.dumps({k: r['z'] for k, r in R.items()}, separators=(',', ':')) + '/*AC-*/', s); assert n == 1, n

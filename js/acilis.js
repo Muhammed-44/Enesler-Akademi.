@@ -9,6 +9,8 @@ var sp=$('fxSplash');
 (function(){var L=/*LG*/{"adacayi":"a38f72c9","lacivert":"5b0d4c5a","koyuyesil":"df4ab8d4","haki":"ee5a2f69","gulkurusu":"b364cc68","kahverengi":"a8f0081e","kiremit":"42fd8891","antrasit":"fde2b64e"}/*LG-*/,l=D.querySelector('link[rel=icon]'),e=l&&l.getAttribute('href'),A=window.EA_ACR;if(!l||!A||/^Apple/.test(navigator.vendor))return;
 function s(){var t=D.documentElement.getAttribute('data-ac'),h=L[t]?'logo/'+t+'-k.svg?v='+L[t]:e;if(l.getAttribute('href')!==h){l.type=L[t]?'image/svg+xml':'image/png';l.href=h}}
 window.EA_ACR=function(t){A(t);s()};s()})();
+/* "Ana ekrana ekle" ve "Yukle" ile eklenen simge de yeni logo */
+[['manifest','logo/uygulama.webmanifest?v=663f15b7'],['apple-touch-icon','logo/simge-180.png?v=2f0d57d5']].forEach(function(x){var l=D.querySelector('link[rel='+x[0]+']');if(l)l.href=x[1]});
 if(sp)iki(sp,IC+'<div class="y-bs">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</div><div class="y-yk"><i></i><span>Yükleniyor</span><span>Arapça · Kur’an · İngilizce</span></div>');
 /* giris formu hazir olunca index.html cagirir (authUI) */
 window.EA_GIRIS=function(c){
