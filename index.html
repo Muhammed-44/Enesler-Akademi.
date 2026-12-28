@@ -6961,13 +6961,17 @@ setup();
  var SWR=null;
  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(function(r){SWR=r}).catch(function(){});
  function swReady(){return 'serviceWorker' in navigator?Promise.race([navigator.serviceWorker.ready,new Promise(function(res){setTimeout(function(){res(SWR)},3000)})]):Promise.resolve(null)}
- window.eaNotify=function(title,opt){opt=opt||{};if(window.eaCanli){var cn=eaCanli(title,opt.body,opt.tag);title=cn.t;opt=Object.assign({},opt,{body:cn.b})}if(!('Notification' in window)||Notification.permission!='granted')return;
+ /* ea_bild=0: kullanici bildirimleri bu cihazda kapatti; izin acik kalsa da kayit yapilmaz, bildirim gosterilmez */
+ function bKp(){return LS('ea_bild')==='0'}
+ function bKapat(){LS('ea_bild','0');return swReady().then(function(r){return r&&r.pushManager?r.pushManager.getSubscription():null}).then(function(s){if(!s)return;var u=s.endpoint;return s.unsubscribe().catch(function(){}).then(function(){return EA_SB.rpc('drop_push',{p_endpoint:u}).then(function(){},function(){})})}).catch(function(){}).then(function(){T('Bildirimler bu cihazda kapatıldı.')})}
+ function bAc(){LS('ea_bild',null);return subscribe(false).then(function(){T('Bildirimler açıldı.')},function(){T('Bağlantı kurulamadı. Bildirimler internet gelince açılacak.')})}
+ window.eaNotify=function(title,opt){opt=opt||{};if(bKp())return;if(window.eaCanli){var cn=eaCanli(title,opt.body,opt.tag);title=cn.t;opt=Object.assign({},opt,{body:cn.b})}if(!('Notification' in window)||Notification.permission!='granted')return;
   swReady().then(function(r){if(r&&r.showNotification)return r.showNotification(title,Object.assign({icon:'icon-192.png',badge:'icon-192.png',vibrate:[140,70,140],renotify:!!opt.tag},opt));try{new Notification(title,opt)}catch(e){}}).catch(function(){})};
  function b64u(s){var p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/')),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a}
- function subscribe(test){if(!window.EA_SB||!window.EA_ME)return Promise.resolve(false);
+ function subscribe(test){if(bKp()||!window.EA_SB||!window.EA_ME)return Promise.resolve(false);
   return swReady().then(function(r){if(!r||!r.pushManager)throw new Error('nopush');return r.pushManager.getSubscription().then(function(s){var want=b64u(VAPID),mk=function(){return r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:want}).then(function(n){try{localStorage.setItem('ea_vapid_sub',VAPID)}catch(e){}return n})};if(!s)return mk();var k=s.options&&s.options.applicationServerKey,same;if(k){k=new Uint8Array(k);same=k.length==want.length&&k.every(function(v,i){return v===want[i]})}else{try{same=localStorage.getItem('ea_vapid_sub')===VAPID}catch(e){same=false}}if(same)return s;var old=s.endpoint;return s.unsubscribe().catch(function(){}).then(function(){try{Promise.resolve(EA_SB.rpc('drop_push',{p_endpoint:old})).catch(function(){})}catch(e){}return mk()})})})
    .then(function(s){var j=s.toJSON();return EA_SB.rpc('save_push',{p_endpoint:j.endpoint,p_p256dh:j.keys.p256dh,p_auth:j.keys.auth}).then(function(r){if(r.error)throw r.error;if(test)return EA_SB.functions.invoke('push',{body:{action:'test'}}).then(function(x){return !x.error});return true})})}
- window.eaEnableNotif=function(oto){if(!('Notification' in window)){if(!oto){if(/iPhone|iPad|iPod/i.test(navigator.userAgent))window.eaNotifHelp();else T('Bu tarayıcı bildirimleri desteklemiyor.')}return Promise.resolve(false)}
+ window.eaEnableNotif=function(oto){if(oto&&bKp())return Promise.resolve(false);LS('ea_bild',null);if(!('Notification' in window)){if(!oto){if(/iPhone|iPad|iPod/i.test(navigator.userAgent))window.eaNotifHelp();else T('Bu tarayıcı bildirimleri desteklemiyor.')}return Promise.resolve(false)}
   /* Android 13+: izin penceresini uygulama dosyasi (APK) acar. Acamayan surumde istek hic cevaplanmaz; o zaman yol telefonun ayarlarindan gosterilir */
   if(!oto&&Notification.permission=='default'){var gor=0,f=function(){gor=1};window.addEventListener('blur',f);document.addEventListener('visibilitychange',f);
    setTimeout(function(){window.removeEventListener('blur',f);document.removeEventListener('visibilitychange',f);if(!gor&&Notification.permission=='default')window.eaNotifHelp(1)},2200)}
@@ -6980,11 +6984,12 @@ setup();
  function flush(kind){try{if(!window.EA_SB)return;Promise.resolve(EA_SB.functions.invoke('push',{body:{}})).then(function(x){var d=x&&x.data;if(kind=='poke'&&d&&d.nosub&&d.nosub.length)T('@'+d.nosub.join(', @')+' telefonunda bildirimleri açmamış; dürtmeni uygulamayı açınca görecek.')}).catch(function(){})}catch(e){}}
  function notifCard(){var pg=$('page-profil')||$('page-dashboard');if(!pg)return;var c=$('v3Nt');
   if(!c){c=document.createElement('div');c.className='card';c.id='v3Nt';c.style.margin='0 0 16px';var h=pg.querySelector('.page-head');(h?h.after(c):pg.prepend(c))}
-  var sup='Notification' in window,p=sup?Notification.permission:'none';
+  var sup='Notification' in window,p=sup?Notification.permission:'none',kp=bKp();
   c.innerHTML='<h3>Cihaz bildirimleri</h3><p class="muted" style="font-size:13px">Dürtme, yeni ödev ve arkadaşlık isteklerinde uygulama kapalıyken de telefonuna bildirim gelir.</p>'+
-   '<p style="font-size:13.5px;margin:8px 0">Durum: <b>'+(p=='granted'?'Açık':p=='denied'?'Engellendi (cihaz ayarlarından aç)':!sup?'Desteklenmiyor':'Kapalı')+'</b></p>'+
-   '<div class="v3-row">'+(p!='granted'?'<button class="btn small" type="button" id="v3NtOn">Bildirimleri etkinleştir</button>':'<button class="btn light small" type="button" id="v3NtTest">Test bildirimi gönder</button>')+'</div>';
+   (p=='granted'?'<label class="ea-pk-mu"><input type="checkbox" id="v3NtSw"'+(kp?'':' checked')+'><span class="ea-pk-sw"></span><span>Bildirimler '+(kp?'kapalı':'açık')+'<small>'+(kp?'Bu cihaza bildirim gelmez.':'Yalnız bu cihaz için.')+'</small></span></label>':'<p style="font-size:13.5px;margin:8px 0">Durum: <b>'+(p=='denied'?'Engellendi (cihaz ayarlarından aç)':!sup?'Desteklenmiyor':'Kapalı')+'</b></p>')+
+   '<div class="v3-row" style="margin-top:12px">'+(kp&&p=='granted'?'':p!='granted'?'<button class="btn small" type="button" id="v3NtOn">Bildirimleri etkinleştir</button>':'<button class="btn light small" type="button" id="v3NtTest">Test bildirimi gönder</button>')+'</div>';
   var on=$('v3NtOn');if(on)on.onclick=function(){window.eaEnableNotif()};
+  var sw=$('v3NtSw');if(sw)sw.onchange=function(){sw.disabled=true;(sw.checked?bAc():bKapat()).then(function(){notifCard();var y=$('v3NtSw');if(y)y.focus({preventScroll:true})})};
   var ts=$('v3NtTest');if(ts)ts.onclick=function(){ts.disabled=true;subscribe(true).then(function(ok){ts.disabled=false;T(ok?'Test bildirimi gönderildi.':'Sunucu bildirimi gönderilemedi; uygulama içi bildirim çalışıyor.')},function(){ts.disabled=false;window.eaNotify('Enesler Dil Akademisi',{body:'Bildirimler bu cihazda çalışıyor.',tag:'test'});T('Sunucu bildirimi henüz kurulmamış; yerel test bildirimi gösterildi.')})}}
 
  /* ================= Giriş sonrası ================= */
@@ -8998,7 +9003,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261228123602';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261228123817';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
