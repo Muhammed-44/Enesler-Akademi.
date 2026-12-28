@@ -221,7 +221,6 @@ html.tema-adc[data-tema=beyaz] body #qrRoot .qr-bar #qrPlayAll svg{color:#f4f1e8
 html.tema-adc[data-tema=beyaz] .qr-besm b{background:linear-gradient(180deg,var(--sv),var(--sv))}
 html.tema-adc[data-tema=beyaz] .oy-ds button[aria-pressed=true]{background:#e8e0cf;box-shadow:0 1px 4px #101e1722}
 html.tema-adc[data-tema=beyaz] #eaVs{background:#e8e0cfb8;border-color:#63705e;color:#14251c}
-html.tema-adc[data-tema=beyaz] #eaVs img{filter:invert(1) hue-rotate(180deg) brightness(.72)}
 html.tema-adc[data-tema=beyaz] body #eaVs .oy-vb button{border-color:#213f3066;color:#14251c}
 html.tema-adc[data-tema=beyaz] body #eaVs .oy-vb button:first-child{background:#213f30;color:#f4f1e8}
 .tema-adc.tema-acik .v3-edt{background:#e0d5bf;border-color:#63705e}
@@ -313,7 +312,7 @@ html.tema-adc[data-tema=beyaz]::before{background:radial-gradient(circle at 100%
 html.tema-adc[data-tema=beyaz]{background:var(--lg)!important}
 html.tema-adc[data-tema=beyaz] body:not(#_a):not(#_b):not(#_c):not(#_d):not(#_e):not(#_f) .main .page:not(#page-sohbet) :is(.card,.mz-card,.oy-k,.ds-it,.v3-fr,.qr-card,.qr-kart,.ebx-side,.ebx-pn,.ebx-rc,#psHero,#v3AdSt>div):not(.hero):not(#eaVs){background:linear-gradient(118deg,#e8e0cfd9 0,#e8e0cf80 33%,color-mix(in srgb,var(--ls) 4%,transparent) 33.4%,color-mix(in srgb,var(--ls) 1%,transparent) 58%,#e8e0cfb3 58.4%,#e8e0cf8c 74%,color-mix(in srgb,var(--ls) 3%,transparent) 74.4%,#e8e0cf26 100%)!important;border:1px solid color-mix(in srgb,var(--ls) 20%,transparent)!important;box-shadow:inset 0 0 0 2px #f4f1e8,inset 0 20px 16px -14px #f4f1e8,0 1px 2px color-mix(in srgb,var(--ls) 18%,transparent),0 16px 30px -14px color-mix(in srgb,var(--ls) 42%,transparent)!important}
 html.tema-adc[data-tema=beyaz] body #sidebar#sidebar#sidebar#sidebar.sidebar{background:radial-gradient(120% 26% at 100% 0,color-mix(in srgb,var(--l1) 44%,transparent),transparent 74%),radial-gradient(120% 26% at 0 100%,color-mix(in srgb,var(--l2) 44%,transparent),transparent 74%),var(--lp)!important}
-html.tema-adc[data-tema=beyaz] body .main .topbar.topbar.topbar.topbar{background:linear-gradient(180deg,#e8e0cf,#e8e0cfd9)!important}
+html.tema-adc[data-tema=beyaz] body .main .topbar.topbar.topbar.topbar{background:#e8e0cf!important}
 html.tema-adc[data-tema=beyaz] body #sidebar#sidebar#sidebar#sidebar .nav>a[data-ton]:not(.active){background:var(--lw)!important;box-shadow:none!important}
 html.tema-adc[data-tema=beyaz] body #sidebar#sidebar#sidebar#sidebar .nav>a[data-ton][data-ton="1"]:not(.active){background:color-mix(in srgb,var(--ls) 5%,var(--lw))!important}
 html.tema-adc[data-tema=beyaz][data-tema]{--g1:#8f927e;--g2:#214131;--g3:#1f3b2d;--g4:#193125}
