@@ -11,8 +11,6 @@ function s(){var t=D.documentElement.getAttribute('data-ac'),h=L[t]?'logo/'+t+'-
 window.EA_ACR=function(t){A(t);s()};s()})();
 /* "Ana ekrana ekle" ve "Yukle" ile eklenen simge de yeni logo */
 [['manifest','logo/uygulama.webmanifest?v=663f15b7'],['apple-touch-icon','logo/simge-180.png?v=2f0d57d5']].forEach(function(x){var l=D.querySelector('link[rel='+x[0]+']');if(l)l.href=x[1]});
-/* "APK indir" Admin'de yeni simgeli uygulamayi indirir (admin-apk dali); paylasilan baglanti herkesin surumu olarak kalir */
-D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$="/latest/download/EneslerAkademi.apk"]');if(a&&D.documentElement.classList.contains('yon'))a.href=a.href.replace('latest/download/EneslerAkademi.apk','download/admin-yeni-logo/EneslerAkademi-yeni.apk')},true);
 if(sp)iki(sp,IC+'<div class="y-bs">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</div><div class="y-yk"><i></i><span>Yükleniyor</span><span>Arapça · Kur’an · İngilizce</span></div>');
 /* giris formu hazir olunca index.html cagirir (authUI) */
 window.EA_GIRIS=function(c){
