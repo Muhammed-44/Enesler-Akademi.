@@ -8195,17 +8195,18 @@ function mailCard(){var pg=$('page-yonetim');if(!pg||!window.EA_SUPER||$('spMail
   snc('');if(sj.length<2||bd.length<2)return T('Konu ve mesajı yaz.');
   if(sc=='users'&&!g.__ids){var NM=$('spMu').value.split(/[,\s]+/).map(function(x){return x.replace(/^@/,'').toLowerCase()}).filter(Boolean);if(!NM.length)return T('Kullanıcı adı yaz.');
    Promise.resolve(window.EA_SB.rpc('admin_find_users',{names:NM})).then(function(r){var F=(r&&!r.error&&r.data)?r.data:U;var miss=[],X=[];NM.forEach(function(n){var u=F.filter(function(x){return (x.username||'').toLowerCase()==n})[0];if(u)X.push(u.id);else miss.push(n)});
-    if(miss.length)return T('Bulunamadı: @'+miss.join(', @'));g.__ids=X;g.onclick();}).catch(function(){T('Kullanıcılar aranamadı.')});return}
-  if(sc=='users'){ids=g.__ids;g.__ids=null}
+    if(miss.length)return T('Bulunamadı: @'+miss.join(', @'));/* gidecek adres onayda ve sonucta gorunsun: hesapta kayitli adres beklenenden baska olabiliyor */
+    return Promise.all(X.length>5?[]:X.map(function(id,n){return Promise.resolve(window.EA_SB.rpc('admin_users_page',{q:NM[n],flt:'',lim:50,off:0})).then(function(r){var u=((r&&!r.error&&r.data)||[]).concat(U).filter(function(x){return x.id==id&&x.email})[0];return u?u.email:''},function(){return ''})})).then(function(A){g.__ids=X;g.__ad=A.filter(Boolean).join(', ');g.onclick()})}).catch(function(){T('Kullanıcılar aranamadı.')});return}
+  var adr='';if(sc=='users'){ids=g.__ids;g.__ids=null;adr=g.__ad||'';g.__ad=''}
   var lbl={all:'herkese',students:'bütün öğrencilere',teachers:'bütün öğretmenlere',admins:'bütün yöneticilere',users:ids.length+' kullanıcıya'}[sc];
-  if(!confirm('E-posta '+lbl+' gönderilsin mi?'))return;g.disabled=true;
+  if(!confirm('E-posta '+lbl+' gönderilsin mi?'+(adr?'\n\nGideceği adres: '+adr:'')))return;g.disabled=true;
   var left=15,ub=document.createElement('div');ub.className='sp-undo';ub.innerHTML='<span>E-posta <b>'+left+'</b> saniye sonra gönderilecek.</span><button type="button" class="btn small">Geri al</button>';document.body.appendChild(ub);
   var cancel=false,iv=setInterval(function(){left--;var x=ub.querySelector('b');if(x)x.textContent=left;if(left<=0){clearInterval(iv);ub.remove();if(!cancel)go()}},1000);
   ub.querySelector('button').onclick=function(){cancel=true;clearInterval(iv);ub.remove();g.disabled=false;g.textContent='Gönder';T('Gönderim iptal edildi, e-posta gitmedi.')};
   g.textContent='Bekliyor…';
   function go(){g.textContent='Gönderiliyor…';
   window.EA_FRESH().then(function(t){return sb().functions.invoke('mail',{body:{scope:sc,uids:ids,subject:sj,body:bd},headers:t?{Authorization:'Bearer '+t}:{}})}).then(function(r){g.disabled=false;g.textContent='Gönder';var d=r&&r.data;
-   if(d&&d.ok){var ok=d.sent+' kişiye gönderildi.'+(d.failed?' '+d.failed+' adrese ulaşmadı.':'');T(ok);snc(ok);$('spMj').value='';$('spMb').value='';logLoad();return}
+   if(d&&d.ok){var ok='Gmail '+d.sent+' postayı teslim aldı.'+(d.failed?' '+d.failed+' adrese ulaşmadı.':'');T(ok);snc(ok+(adr?' Adres: '+adr+'.':'')+' Birkaç dakika içinde görünmezse alıcı Spam klasörüne baksın. Teslim edilemeyen postalar, gönderen Gmail hesabının gelen kutusuna geri döner.');$('spMj').value='';$('spMb').value='';logLoad();return}
    var p=r&&r.error&&r.error.context&&r.error.context.json?r.error.context.json():Promise.resolve(d||{});Promise.resolve(p).then(function(j){j=j||{};snc(mhata(j,r));T('E-posta gönderilemedi, nedeni kartta yazıyor.')}).catch(function(){snc(mhata({},r))})},function(e){g.disabled=false;g.textContent='Gönder';snc(mhata({},{error:e}))})}}}
 document.addEventListener('click',function(e){var b=e.target.closest('#page-yonetim [data-ml]');if(!b||!window.EA_SUPER)return;e.preventDefault();mailCard();$('spMs').value='users';$('spMuW').hidden=false;$('spMu').value=b.dataset.ml;snc('');if(window.EA_ADMTAB)EA_ADMTAB('m');$('spMail').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){$('spMj').focus()},400)},true);
 var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='yonetim'){logCard();logLoad();mailCard()}return x};
@@ -9035,7 +9036,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261229171754';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261229200105';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
