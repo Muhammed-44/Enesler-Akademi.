@@ -8172,15 +8172,27 @@ function logLoad(more){var w=$('admLogL');if(!w||!sb())return;if(!LG.srv){if(!mo
   if(r&&r.error){if(/admin_log_page|Could not find|PGRST202|schema cache/i.test(r.error.message||''))return logOld();w.innerHTML='<p class="muted">Yüklenemedi.</p>';return}
   var d=(r&&r.data)||[];LG.L=more?LG.L.concat(d):d;LG.tot=d.length?Number(d[0].total):(more?LG.tot:0);logDraw()}).catch(function(){LG.busy=false})}
 var MERR={not_super:'Bu işlem için yetkin yok.',no_smtp:'Gönderici e-posta ayarlanmamış (SMTP_USER ve SMTP_PASS).',sender_private:'Gönderici olarak kişisel adres kullanılamaz; ayrı bir Gmail hesabı ayarla.',too_fast:'Az önce e-posta gönderdin, 1 dakika bekle.',no_recipients:'Alıcı bulunamadı.',too_many:'Bir seferde en fazla 450 kişiye gönderilebilir.',smtp_auth:'Gmail girişi reddedildi; uygulama şifresini kontrol et.',empty:'Konu ve mesajı yaz.',no_users:'Kullanıcı adı yaz.'};
+var KR=' Supabase > Edge Functions > Secrets sayfasında SMTP_USER (gönderen Gmail adresi) ve SMTP_PASS (o hesabın 16 harfli uygulama şifresi) yazılı olmalı.';
+/* sonuc kartta kalir: kisa mesaj kaybolunca neden gitmedigi bilinmiyordu */
+function snc(m){var e=$('spMr');if(e){e.textContent=m;e.hidden=!m}}
+function mhata(j,r){var u=j.user||'?',m=String(r&&r.error&&(r.error.message||r.error)||''),d=String(j.detail||'');
+ if(j.error=='no_smtp')return 'Gönderen adres ayarlanmamış.'+KR;
+ if(j.error=='smtp_user_bad')return 'SMTP_USER bir Gmail adresi değil. Okunan: '+u+'.'+KR;
+ if(j.error=='smtp_pass_len')return 'SMTP_PASS 16 harf olmalı, okunan '+j.len+' karakter. Adres: '+u+'.'+KR;
+ if(j.error=='smtp_auth')return 'Gmail girişi reddetti. Gönderen adres: '+u+'. Bu hesapta iki adımlı doğrulama açık olmalı; myaccount.google.com/apppasswords sayfasından yeni bir uygulama şifresi alıp SMTP_PASS olarak kaydet.';
+ if(MERR[j.error])return MERR[j.error];
+ if(/cevap yok|Failed to send|fetch|network/i.test(m))return 'Sunucudan cevap gelmedi. İnternetini denetle. E-posta gitmiş olabilir; tekrar göndermeden önce İşlem kaydına bak.';
+ if(/404|not found/i.test(m))return 'Sunucuda mail işlevi kurulu değil.';
+ return 'Gönderilemedi.'+(d||j.error||m?' Neden: '+(d||j.error||m):'')}
 function mailCard(){var pg=$('page-yonetim');if(!pg||!window.EA_SUPER||$('spMail'))return;var c=document.createElement('div');c.className='card';c.id='spMail';c.style.marginTop='16px';
  c.innerHTML='<h2 style="margin:0 0 4px;font-size:18px">E-posta gönder</h2><p class="muted" style="margin:0 0 12px">E-postalar <b>Enesler Dil Akademisi</b> adıyla gider; alıcılar birbirinin adresini görmez. Kişisel e-posta adresin görünmez.</p>'+
  '<div class="field"><label for="spMs">Kime</label><select id="spMs"><option value="all">Herkes</option><option value="students">Öğrenciler</option><option value="teachers">Öğretmenler</option><option value="admins">Yöneticiler</option><option value="users">Seçtiğim kullanıcılar</option></select></div>'+
  '<div class="field" id="spMuW" hidden><label for="spMu">Kullanıcı adları (virgülle ayır)</label><input id="spMu" placeholder="ali, TahaK"></div>'+
- '<div class="field"><label for="spMj">Konu</label><input id="spMj" maxlength="120"></div><div class="field"><label for="spMb">Mesaj</label><textarea id="spMb" rows="6" maxlength="5000"></textarea></div><button class="btn" id="spMg" type="button">Gönder</button>';
+ '<div class="field"><label for="spMj">Konu</label><input id="spMj" maxlength="120"></div><div class="field"><label for="spMb">Mesaj</label><textarea id="spMb" rows="6" maxlength="5000"></textarea></div><button class="btn" id="spMg" type="button">Gönder</button><p id="spMr" role="status" hidden style="margin:12px 0 0;font-size:14px;line-height:1.5"></p>';
  var lg=$('admLog');if(lg&&lg.parentNode===pg)pg.insertBefore(c,lg);else pg.appendChild(c);
  $('spMs').onchange=function(){$('spMuW').hidden=this.value!='users'};
  $('spMg').onclick=function(){var g=this,sc=$('spMs').value,sj=$('spMj').value.trim(),bd=$('spMb').value.trim(),ids=[],U=window.EA_ADM_U||[];
-  if(sj.length<2||bd.length<2)return T('Konu ve mesajı yaz.');
+  snc('');if(sj.length<2||bd.length<2)return T('Konu ve mesajı yaz.');
   if(sc=='users'&&!g.__ids){var NM=$('spMu').value.split(/[,\s]+/).map(function(x){return x.replace(/^@/,'').toLowerCase()}).filter(Boolean);if(!NM.length)return T('Kullanıcı adı yaz.');
    Promise.resolve(window.EA_SB.rpc('admin_find_users',{names:NM})).then(function(r){var F=(r&&!r.error&&r.data)?r.data:U;var miss=[],X=[];NM.forEach(function(n){var u=F.filter(function(x){return (x.username||'').toLowerCase()==n})[0];if(u)X.push(u.id);else miss.push(n)});
     if(miss.length)return T('Bulunamadı: @'+miss.join(', @'));g.__ids=X;g.onclick();}).catch(function(){T('Kullanıcılar aranamadı.')});return}
@@ -8193,9 +8205,9 @@ function mailCard(){var pg=$('page-yonetim');if(!pg||!window.EA_SUPER||$('spMail
   g.textContent='Bekliyor…';
   function go(){g.textContent='Gönderiliyor…';
   window.EA_FRESH().then(function(t){return sb().functions.invoke('mail',{body:{scope:sc,uids:ids,subject:sj,body:bd},headers:t?{Authorization:'Bearer '+t}:{}})}).then(function(r){g.disabled=false;g.textContent='Gönder';var d=r&&r.data;
-   if(d&&d.ok){T(d.sent+' kişiye gönderildi');$('spMj').value='';$('spMb').value='';logLoad();return}
-   var p=r&&r.error&&r.error.context&&r.error.context.json?r.error.context.json():Promise.resolve(d||{});Promise.resolve(p).then(function(j){j=j||{};if(j.error=='smtp_user_bad')return T('SMTP_USER bir Gmail adresi değil. Okunan: '+(j.user||'?'));if(j.error=='smtp_pass_len')return T('SMTP_PASS 16 harf olmalı, okunan '+j.len+' karakter. Adres: '+(j.user||'?'));if(j.error=='smtp_auth')return T('Gmail girişi reddedildi. Kullanılan adres: '+(j.user||'?')+'. Uygulama şifresinin bu hesaba ait olduğunu kontrol et.');T(MERR[j.error]||(r&&r.error&&/404|Failed to send|not found/i.test(String(r.error.message||r.error))?'Önce mail fonksiyonu kurulmalı.':'Gönderilemedi.'))}).catch(function(){T('Gönderilemedi.')})},function(){g.disabled=false;g.textContent='Gönder';T('Gönderilemedi.')})}}}
-document.addEventListener('click',function(e){var b=e.target.closest('#page-yonetim [data-ml]');if(!b||!window.EA_SUPER)return;e.preventDefault();mailCard();$('spMs').value='users';$('spMuW').hidden=false;$('spMu').value=b.dataset.ml;$('spMail').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){$('spMj').focus()},400)},true);
+   if(d&&d.ok){var ok=d.sent+' kişiye gönderildi.'+(d.failed?' '+d.failed+' adrese ulaşmadı.':'');T(ok);snc(ok);$('spMj').value='';$('spMb').value='';logLoad();return}
+   var p=r&&r.error&&r.error.context&&r.error.context.json?r.error.context.json():Promise.resolve(d||{});Promise.resolve(p).then(function(j){j=j||{};snc(mhata(j,r));T('E-posta gönderilemedi, nedeni kartta yazıyor.')}).catch(function(){snc(mhata({},r))})},function(e){g.disabled=false;g.textContent='Gönder';snc(mhata({},{error:e}))})}}}
+document.addEventListener('click',function(e){var b=e.target.closest('#page-yonetim [data-ml]');if(!b||!window.EA_SUPER)return;e.preventDefault();mailCard();$('spMs').value='users';$('spMuW').hidden=false;$('spMu').value=b.dataset.ml;snc('');if(window.EA_ADMTAB)EA_ADMTAB('m');$('spMail').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){$('spMj').focus()},400)},true);
 var sp0=window.showPage;if(typeof sp0=='function')window.showPage=function(id){var x=sp0.apply(this,arguments);if(id=='yonetim'){logCard();logLoad();mailCard()}return x};
 var NM='ENESLER DİL AKADEMİSİ';function prof(me){try{var r=JSON.parse(localStorage.getItem('enesler_users')||'{}');if(me&&r[me]&&(r[me].n!==NM||r[me].cls!=='Admin')){r[me].n=NM;r[me].cls='Admin';localStorage.setItem('enesler_users',JSON.stringify(r))}}catch(e){}
  try{if(typeof data!='undefined'&&data.profile&&data.profile.name!==NM){data.profile.name=NM;data.profile.class='Admin';if(typeof save=='function')save()}}catch(e){}
@@ -8581,6 +8593,7 @@ var CH='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="curr
 var cur=null;try{cur=sessionStorage.getItem('ea_adm_tab')}catch(e){}
 function kind(c){if(c.querySelector('#v3U'))return 'u';if(c.id=='spMail')return 'm';if(c.id=='fbAdm'||c.classList.contains('fb-adm'))return 'f';if(c.id=='admLog')return 'l';if(c.id=='mdAdm')return 's';return 'o'}
 var NM={u:'Kullanıcılar',m:'E-posta',f:'Geri bildirim',l:'İşlem kaydı',s:'Sohbet',o:'Diğer'},ORD=['u','s','f','m','l','o'];IC.s=IC.f;
+window.EA_ADMTAB=function(k){cur=k;try{sessionStorage.setItem('ea_adm_tab',k)}catch(e){}build();apply()};
 function build(){var pg=document.getElementById('page-yonetim');if(!pg)return;var cards=[].slice.call(pg.children).filter(function(c){return c.classList.contains('card')});if(!cards.length)return;
 var have={};cards.forEach(function(c){var k=kind(c);c.dataset.admk=k;have[k]=1});
 var tb=document.getElementById('admTabs');if(!tb){tb=document.createElement('div');tb.id='admTabs';tb.setAttribute('role','tablist');var st=document.getElementById('v3AdSt');pg.insertBefore(tb,st?st.nextSibling:cards[0]);tb.addEventListener('click',function(e){var b=e.target.closest('button[data-k]');if(!b)return;cur=b.dataset.k;try{sessionStorage.setItem('ea_adm_tab',cur)}catch(x){}apply();try{var y=tb.getBoundingClientRect().top+scrollY-70;if(scrollY>y)scrollTo({top:y,behavior:'smooth'})}catch(x){}})}
@@ -9022,7 +9035,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261229133833';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20261229171450';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
