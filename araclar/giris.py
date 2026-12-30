@@ -14,6 +14,7 @@ tema('zumrut', '#04130b', '#0a2115', '#0f7038', '#127a40', '#0a4f28', '#1fae5b',
 tema('turkuaz', '#031618', '#08272a', '#0b756d', '#0c7f76', '#085751', '#17b3a4', '#62e6d9', '#effffd', '#0c3336', '#d9eeec', '#17403f', '#ff9d94', '#7be8b0', '#97b9b7')
 tema('gunbatimi', '#170903', '#28120a', '#ab4009', '#be4a0e', '#7f2c06', '#ee7a30', '#ffb27a', '#fff6ee', '#35190d', '#f3e2d6', '#4a2614', '#ff9d94', '#7be8b0', '#c0a08d')
 tema('seker', '#10061b', '#1d0d2f', '#7426bd', '#8b34db', '#4f1885', '#a45cf0', '#d0a8ff', '#faf4ff', '#28133f', '#eadff5', '#38214f', '#ff9d94', '#7be8b0', '#ae9cc0')
+tema('pembe', '#1a040e', '#2c0a1b', '#b3125f', '#c91a6d', '#7d0a41', '#f0438f', '#ffb0d2', '#fff2f7', '#3b1026', '#f5dfe9', '#4f1a33', '#ffb09c', '#7be8b0', '#c79cb0')
 for k, p in P['PAL'].items():
     R[k] = {a: P['cev'](c, p) for a, c in R['adacayi'].items()}
     R[k].update(e='#6f0a0c', o='#143a1c')
