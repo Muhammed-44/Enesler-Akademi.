@@ -47,7 +47,7 @@ function soyle(t,src){susm();var id=sid;return new Promise(function(ok,no){
 if(W.speechSynthesis)W.speechSynthesis.getVoices();
 /* tema, ust cubuk */
 /* renkler uygulamanin secili temasindan gelir */
-var PLT='lacivert,koyuyesil,haki,gulkurusu,kahverengi,kiremit,antrasit'.split(','),TMA={varsayilan:'d',beyaz:'l',akademi:'l',adacayi:'l',zumrut:'d',turkuaz:'d',gunbatimi:'d',seker:'d'};
+var PLT='lacivert,koyuyesil,haki,gulkurusu,kahverengi,kiremit,antrasit'.split(','),TMA={varsayilan:'d',beyaz:'l',akademi:'l',adacayi:'l',zumrut:'d',turkuaz:'d',gunbatimi:'d',seker:'d',pembe:'d'};
 function tema(){var t=ls('enesler_theme'),h=D.documentElement.dataset;var pl=PLT.indexOf(t)>-1;if(pl){h.pal=t;t='adacayi';if(!D.getElementById('vPal')){var l=D.createElement('link');l.id='vPal';l.rel='stylesheet';l.href='js/verse-pal.css?v=02e72513';D.head.appendChild(l)}}else delete h.pal;if(!TMA[t])t='varsayilan';h.tm=t;h.t=TMA[t]}
 tema();if(W.parent!==W)D.documentElement.classList.add('ic');
 W.addEventListener('storage',function(e){if(e.key==='enesler_theme')tema()});
