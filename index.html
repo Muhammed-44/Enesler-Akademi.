@@ -4797,7 +4797,7 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  function inApp(){try{return sessionStorage.getItem('enesler_in_app')==='1'}catch(e){return false}}
  function info(t){var e=document.getElementById('apkInfo');if(e)e.textContent=t}
  if(inApp()){var w=document.getElementById('apkInApp');if(w)w.hidden=false}
- /* Admin'in telefonunda 1.0.7 kurulu: eski surum onun ustune kurulmaz, ona yenisi verilir ("Tema" denince kalkar) */
+ /* Admin'in telefonunda 1.0.8 kurulu: eski surum onun ustune kurulmaz, ona yenisi verilir ("Tema" denince kalkar) */
  var YENI='https://github.com/Muhammed-44/Enesler-Akademi./releases/download/admin-yeni-logo/EneslerAkademi-yeni.apk';
  function yon(){return ENT.adm()}
  (function(b){if(b)b.addEventListener('click',function(){b.href=yon()?YENI:APK})})(document.getElementById('apkDl'));
@@ -4805,7 +4805,7 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  setTimeout(function(){fetch('https://api.github.com/repos/Muhammed-44/Enesler-Akademi./releases/latest').then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(r){
   var a=(r.assets||[]).filter(function(x){return x.name==='EneslerAkademi.apk'})[0];
   var d=new Date(r.published_at).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
-  if(yon()){info('Sürüm 1.0.7 · yeni logolu, yalnız Admin hesabında');return}
+  if(yon()){info('Sürüm 1.0.8 · yeni logolu, yalnız Admin hesabında');return}
   info('Sürüm '+String(r.tag_name).replace(/^v/,'')+' · '+d+(a?' · '+(a.size/1048576).toFixed(1).replace('.',',')+' MB':'')+' · Android 5.0 ve üzeri');
  }).catch(function(){info('Android 5.0 ve üzeri telefonlarda çalışır.')})},15000);
  window.EA_KOPYA=copyText;function copyText(t,okMsg){
@@ -9056,7 +9056,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20270101104219';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20270101105111';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
