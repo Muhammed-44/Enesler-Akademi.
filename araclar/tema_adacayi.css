@@ -219,7 +219,11 @@
 @@ ## #sidebar#sidebar #streak#streak.yan .sr-f{padding:5px 7px;background:#530506;filter:none}
 @@ ## #sidebar#sidebar #streak#streak.yan .sr-f{width:32px;content:url(../seri-alev-bej.webp)}
 /* kutlama karti: ust yari bordo afis, alt yari bej */
-@@ #eaSeriK{--c1:#e5c4a9;--c2:#e5c4a9;--kn:#e5c4a9;--tx:#2a0a09;--t2:#530506;--sy:#f0dccb;--al:#530506;--ab:#530506;--ay:#f0dccb;--pr:#1c0504a6}
+@@ ## #eaDuy .dy,@@ ## #eaDuy .dy-x{border-radius:3px}
+@@ ## #eaDuy .dy{border:0;background:#e5c4a9;box-shadow:none}
+@@ ## #eaDuy h2{font:400 32px/1 var(--bf);letter-spacing:.03em;text-transform:uppercase;color:#530506}
+@@ ## #eaDuy .dy-l li{border-color:#53050640}
+@@ :is(#eaSeriK,#eaDuy){--c1:#e5c4a9;--c2:#e5c4a9;--kn:#e5c4a9;--tx:#2a0a09;--t2:#530506;--sy:#f0dccb;--al:#530506;--ab:#530506;--ay:#f0dccb;--pr:#1c0504a6}
 @@ ## #eaSeriK .kt{padding:22px 22px 24px;border:0;border-radius:3px;box-shadow:none;background:#e5c4a9}
 @@ ## #eaSeriK :is(.hz,.kvl){display:none}
 @@ ## #eaSeriK .kt::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:322px;background:#530506;clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
