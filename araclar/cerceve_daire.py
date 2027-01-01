@@ -1,11 +1,11 @@
-# Ogrenci (stu), Alev Halkasi (alev), Kaptan Dumeni (kaptan) yuvarlak cerceveleri (2027-01-01).
-# Kullanici onarilmis eski resimlerde "hala sorun var" dedi; kullanicinin EKSIKSIZ kare cizimi (1024 px) gercek daireye bukulur:
-# her acida karenin ic kenari R'ye, dis kenari D'ye tasinir; kristal, dumen ve capalar kesilip profil resmini kapatmayacak yere konur.
-# Girdi: S/buyut/asil/{stu,elektrik,karanlik}.png ; cikti: S/cv/u_<ad>.png -> 264/340 kucultulup araclar/cerceve_ana/ -> cerceve_kucult.py cerceve stu alev kaptan
+# 12 yuvarlak profil cercevesi (2027-01-02): kullanicinin EKSIKSIZ kare cizimleri (1024 px) gercek daireye bukulur.
+# Her acida karenin ic kenari R'ye, dis kenari D'ye tasinir; delige tasan susler disa itilir, ince kirintilar silinir, bosluklara koyu taban konur.
+# Girdi: S/buyut/asil/*.png ; cikti: S/cv/u_<ad>.png -> 1476x1024 kucultulup araclar/cerceve_ana/<ad>.webp -> cerceve_kucult.py -> cerceve.py Y tablosu
+# Kullanim: python3 araclar/cerceve_daire.py S ad ad ...
 import sys,json,numpy as np
 from PIL import Image,ImageDraw
 from scipy import ndimage as N
-S=sys.argv[1];CW,CH,R=1900,1320,340.
+S=sys.argv.pop(1);CW,CH,R=1900,1320,340.
 T0=np.linspace(-np.pi,np.pi,1440,endpoint=False)
 def ss(a,b,x):
     t=np.clip((x-a)/(b-a),0,1);return t*t*(3-2*t)
@@ -43,9 +43,9 @@ def ust(alt,u,g=.6):
     h=N.gaussian_filter(np.roll(u[...,3],(8,5),(0,1))/255,8)[...,None]*g;alt=alt.copy();alt[...,:3]*=1-h*1.0;return alt*(1-u[...,3:]/255)+u
 def sil(a,pol):
     o=a.copy();o[...,3]*=1-maske(pol,1.2);return o
-def tasi(a,cx,cy,ic,dis,D):
+def tasi(a,cx,cy,ic,dis,D,tas=1.35):
     y,x=np.mgrid[0:CH,0:CW].astype(np.float32);u=x-CW/2;v=y-CH/2;r=np.hypot(u,v)+1e-3;k=(np.arctan2(v,u)+np.pi)/(2*np.pi)*1440
-    f=lambda q:N.map_coordinates(q,[k.ravel()],order=1,mode='grid-wrap').reshape(r.shape);ri=f(ic);ro=f(dis);w=(r-R)/(D-R);q=ri+(ro-ri)*w;q=np.where(w>1,ro+(r-D)*ro/D,q);q=np.where(r<R,ri*r/R,q);pm=a.copy();pm[...,:3]*=pm[...,3:]/255
+    f=lambda q:N.map_coordinates(q,[k.ravel()],order=1,mode='grid-wrap').reshape(r.shape);ri=f(ic);ro=f(dis);w=(r-R)/(D-R);q=ri+(ro-ri)*w;q=np.where(w>1,ro+(r-D)*ro/D*tas,q);q=np.where(r<R,ri*r/R,q);pm=a.copy();pm[...,:3]*=pm[...,3:]/255
     return np.dstack([N.map_coordinates(pm[...,c],[cy+q*v/r,cx+q*u/r],order=1,cval=0) for c in range(4)])
 def isikla(h):
     gy,gx=np.gradient(h);n=1/np.sqrt(gx*gx+gy*gy+1);L=np.array([-.52,-.62,.59]);d=(-gx*L[0]-gy*L[1]+L[2])*n;V=L+[0,0,1];V/=np.linalg.norm(V);return np.clip(d,0,1.5),np.clip((-gx*V[0]-gy*V[1]+V[2])*n,0,1)**26
@@ -70,12 +70,45 @@ def bitir(p,can=1.14,gam=.88,hale=.42,parla=.42):
     gp=np.dstack([N.gaussian_filter(par[...,i],26) for i in range(3)]);gt=gp.max(2);ga=np.clip(gt/255*1.5,0,hale)*(r>R*.975);gc=gp/np.maximum(gt,1e-3)[...,None]*255;gc=gc*.8+51*(gc.max(2)>0)[...,None]
     T=A+(1-A)*ga;o=(c.clip(0,255)*A[...,None]+gc*((1-A)*ga)[...,None])/np.maximum(T,1e-3)[...,None];return np.dstack([o.clip(0,255),T*255]).astype(np.uint8)
 def oku(s):return np.array(Image.open(S+'/buyut/asil/%s.png'%s).convert('RGBA')).astype(np.float32)
+def kapat(m,r):
+    p=np.pad(m,r+2);d=N.distance_transform_edt(~p)<=r;e=N.distance_transform_edt(d)>r;return (e|p)[r+2:-r-2,r+2:-r-2]
+def olcu(a,rk=62,itme=55):                            # delik merkezi, ic sinir (cikintilari disa iter), karenin dort kenari
+    al=a[...,3]>128;et,n=N.label(~al);h=kapat(et==et[512,512],rk);yy,xx=np.where(h);cx,cy=(xx.min()+xx.max())/2,(yy.min()+yy.max())/2
+    q=al[:,170:850];ust_=np.median(q.argmax(0));alt=np.median(1023-q[::-1].argmax(0));q=al[170:850];sol=np.median(q.argmax(1));sag=np.median(1023-q[:,::-1].argmax(1))
+    rr=np.arange(60,700,1.);X=cx+rr[None]*np.cos(T0)[:,None];Y=cy+rr[None]*np.sin(T0)[:,None];f=lambda m:rr[(N.map_coordinates(m.astype(np.float32),[Y,X],order=1,cval=1)>.5).argmax(1)]
+    ic=N.gaussian_filter1d(f(~h),12,mode='wrap');dr=np.clip(ic-f(al),0,itme);dr=N.gaussian_filter1d(N.maximum_filter1d(dr,40,mode='wrap'),30,mode='wrap')
+    c,s=np.cos(T0),np.sin(T0);bx=np.where(c>0,sag-cx,cx-sol);by=np.where(s>0,alt-cy,cy-ust_);p=26;dis=((np.abs(c)/bx)**p+(np.abs(s)/by)**p)**(-1/p);return cx,cy,ic,dr,dis
+RNK=dict(tea=(74,64,100),ilim=(128,82,40),sakura=(128,28,56),simya=(112,76,34),kasif=(140,96,40),gok=(160,114,38),defne=(140,90,32),ejder=(58,86,128),tac=(160,106,32),stu=(62,52,98),alev=(104,34,16),kaptan=(92,62,38))
+KAY=dict(tea='tea',ilim='bronz',sakura='gumus',simya='altin',kasif='zumrut',gok='gece',defne='ates',ejder='elmas',tac='efsane')
+def govde(k,o,D,tur='metal',r1=1.05,dis=True):        # cizimin altina ic ve dis temiz halka: daire hicbir yerde kopmaz
+    z=halka('metal',R*.98,D*.992,[v*.46 for v in RNK[k]])                                                        # bosluk kalmasin diye koyu taban
+    if dis:z=ust(z,halka('metal',D-R*.05,D,RNK[k]),.3)
+    return ust(ust(z,halka(tur,R*.975,R*r1,(150,104,60) if tur=='halat' else RNK[k]),.3),o,.5)
+def temiz(o,D,izin,tam=False,kal=9):                  # dairenin disina tasan ince kirintilar gider; izin: tasmasina izin verilen aci araliklari
+    y,x=np.mgrid[0:CH,0:CW].astype(np.float32);u=x-CW/2;v=y-CH/2;r=np.hypot(u,v);th=np.degrees(np.arctan2(v,u));A=o[...,3]>110
+    k=(r<=D+2)
+    for p,q in izin:k|=(th>p)&(th<q)
+    if not tam:E=N.distance_transform_edt(A)>kal;k|=N.distance_transform_edt(~E)<=kal+1
+    return o*N.gaussian_filter(k.astype(np.float32),1.2)[...,None]
+TAS=dict(tea=1.0,tac=1.0,ejder=1.1,defne=1.1);IZN=dict(ilim=[(-100,-80),(80,100)],sakura=[(80,100)],simya=[(-130,-60)],kasif=[(-100,-80),(80,100)],gok=[(-103,-77),(77,103)])
+def genel(k,D=1.37):
+    a=oku(KAY[k]);cx,cy,ic,dr,dis=olcu(a);ic=(ic-dr)*.985;P=[]
+    if k=='gok':                                      # gezegenler bukulunce yumurta gibi uzuyor: kesilip tam yuvarlak geri konur
+        b=(a[...,2]>95)&(a[...,2]>a[...,0]+45)&(a[...,3]>200);b=N.binary_opening(b,iterations=4);et,n=N.label(N.binary_closing(b,iterations=6));ar=N.sum(b,et,range(1,n+1))
+        for i in np.argsort(ar)[::-1][:3]:
+            yy,xx=np.where(et==i+1);X,Y=(xx.min()+xx.max())/2,(yy.min()+yy.max())/2;q=min(np.ptp(xx),np.ptp(yy))/2+5;print('gezegen',round(X),round(Y),round(q));p=[(X,Y,q)];g=kes(a,p);a=doldur(a,[(X,Y,q+4)],'d' if abs(X-cx)>abs(Y-cy) else 'y',3)
+            t=np.arctan2(Y-cy,X-cx);j=int((t+np.pi)/(2*np.pi)*1440)%1440;P.append((g,(X,Y),t,q))
+    o=tasi(a,cx,cy,ic,dis,R*D,TAS.get(k,1.35))
+    if k in IZN:o=temiz(o,R*D,IZN[k],k=='gok')
+    o=govde(k,o,R*D)
+    for g,tt,t,q in P:z=62/q;o=ust(o,koy(g,tt,(np.cos(t)*R*1.20,np.sin(t)*R*1.20),z))
+    return o
 def stu():
     a=oku('stu');UK=[[(511,8),(540,60),(568,128),(540,185),(512,240),(484,185),(454,128),(482,60)]];AK=[[(510,780),(545,838),(574,886),(546,945),(512,1014),(479,945),(450,886),(478,838)]]
     SO=[[(128,372),(143,410),(166,460),(190,494),(218,517),(190,541),(165,582),(145,622),(128,652),(112,622),(92,582),(62,541),(34,517),(62,499),(90,468),(112,418)]];SA=[[(894,372),(910,410),(932,460),(955,490),(988,517),(955,541),(925,578),(907,617),(892,652),(878,622),(860,582),(835,547),(806,517),(835,499),(860,468),(880,418)]]
     P=[kes(a,q) for q in(UK,AK,SO,SA)];t,i0,d0=sinir(a,510,520)
     for q,y in((UK,'y'),(AK,'y'),(SO,'d'),(SA,'d')):a=doldur(a,q,y)
-    o=tasi(a,510,520,i0*.975,kare(440,9),R*1.36);o=ust(halka('metal',R*.975,R*1.045,(62,52,98)),o,.5)
+    o=govde('stu',tasi(a,510,520,i0*.975,olcu(oku('stu'))[4],R*1.36),R*1.36)
     z=1.02
     for p,tut,hd in((P[0],(511,124),(0,-R*1.265)),(P[1],(512,896),(0,R*1.27)),(P[2],(126,517),(-R*1.235,-4)),(P[3],(897,517),(R*1.235,-4))):o=ust(o,koy(p,tut,hd,z))
     return o
@@ -83,7 +116,7 @@ def alev():
     a=oku('elektrik');a=sil(a,[[(40,625),(70,625),(72,695),(40,695)]])
     k=N.binary_dilation(maske([[(140,112),(285,112),(285,160),(175,205),(140,205)]],.1)>.5);bos=k&(a[...,3]<200);a[bos]=(30,25,30,255);a[...,:3]=np.where(N.binary_dilation(bos,iterations=4)[...,None],N.gaussian_filter(a[...,:3],(3,3,0)),a[...,:3])
     t,i0,d0=sinir(a,510,500);w=lambda m,g:np.exp(-((np.degrees(T0)-m)/g)**2);ic=i0*.97-w(-90,26)*16-w(90,24)*12
-    o=tasi(a,510,500,ic,kare(440,9),R*1.36);return ust(halka('metal',R*.975,R*1.05,(104,34,16)),o,.5)
+    return govde('alev',tasi(a,510,500,ic,olcu(oku('elektrik'))[4],R*1.36),R*1.36)
 CAPA=[(239,671,34),[(156,692),(176,682),(292,741),(285,762),(262,758),(158,707)],[(220,700),(249,706),(188,872),(144,868)],[(95,722),(117,776),(109,802),(126,832),(150,850),(182,860),(222,850),(258,828),(258,806),(319,793),(305,850),(291,885),(272,867),(244,892),(205,905),(172,912),(152,934),(140,905),(118,880),(98,850),(84,812),(70,808)]]
 CAPS=[(776,672,36),[(735,742),(746,760),(862,709),(853,688)],[(786,735),(832,722),(886,880),(862,925),(826,880)],[(708,792),(720,888),(742,884),(780,908),(880,928),(908,872),(952,802),(927,692),(888,798),(908,804),(888,842),(860,862),(820,868),(772,858),(768,832)]]
 DUMEN=[(513,158,99)]+[(513+np.cos(t)*q,158+np.sin(t)*q,16) for t in np.radians(np.arange(0,360,45)-90) for q in (100,112,124,132)]
@@ -110,8 +143,8 @@ def kaptan():
     k=N.binary_dilation((maske(DUMEN+CAPA+CAPS[:3],.1)>.3)|((maske(CAPS[3:],.1)>.3)&(np.arange(1024)[None]<868)),iterations=9)
     k|=maske([[(205,830),(350,830),(352,850),(402,908),(205,908)],[(674,830),(832,830),(832,900),(700,908),(622,908),(672,850)],(404,264,24),(624,264,24),(513,300,22)],.1)>.3;k|=maske([[(365,142),(412,142),(412,178),(365,178)],[(612,142),(664,142),(664,178),(612,178)],[(205,790),(262,800),(262,868),(205,868)],[(770,790),(812,790),(812,872),(770,872)]],.1)>.3
     sm=N.gaussian_filter(k.astype(np.float32),1.6)[...,None];A=a[...,3:]/255*(1-sm);o=a[...,:3]*A+W[...,:3]*(W[...,3:]/255)*(1-A);T=A+W[...,3:]/255*(1-A);a=np.dstack([np.where(T>.004,o/np.maximum(T,.004),0),T*255])
-    o=tasi(a,512,523,kare(300,9),kare(428,9),R*1.37);o=ust(halka('halat',R*.975,R*1.085,(150,104,60)),o,.5)
-    for w in(0,1):o=ust(o,koy(PC,(200,772),((-1 if not w else 1)*R*1.05,R*.90),.95,28 if not w else -28,w==1))
+    o=govde('kaptan',tasi(a,512,523,kare(300,14),kare(424,26),R*1.37),R*1.37,'halat',1.085)
+    for w in(0,1):o=ust(o,koy(PC,(190,790),((-1 if not w else 1)*R*.925,R*.79),.66,-57 if not w else 57,w==1))
     return ust(o,koy(PD,(513,158),(0,-R*1.30),.80))
 if __name__=='__main__':
-    for k in sys.argv[2:] or ('stu','alev','kaptan'):Image.fromarray(bitir(globals()[k]()),'RGBA').save(S+'/cv/u_%s.png'%k);print(k)
+    for k in sys.argv[1:]:Image.fromarray(bitir(globals()[k]() if k in('stu','alev','kaptan') else genel(k)),'RGBA').save(S+'/cv/u_%s.png'%k)
