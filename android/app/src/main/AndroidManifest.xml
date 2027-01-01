@@ -55,6 +55,9 @@
             android:name="com.google.androidbrowserhelper.trusted.WebViewFallbackActivity"
             android:configChanges="orientation|screenSize" />
 
+        <!-- Android 13+: sitenin istediği bildirim iznini telefonun kendi penceresiyle sorar. -->
+        <activity android:name="com.google.androidbrowserhelper.trusted.NotificationPermissionRequestActivity" />
+
         <!-- Başkasının profil fotoğrafı: ekran görüntüsü siyah çıkar (FLAG_SECURE). Siteden intent:// ile açılır. -->
         <activity
             android:name=".FotoActivity"
