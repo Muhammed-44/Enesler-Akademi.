@@ -21,7 +21,7 @@ function say(n){var a=[];if(n>=100){if(n>=200)a.push(BIR[Math.floor(n/100)]);a.p
 function digerS(n){return n<20?[n+1,n>10?n-1:n+2,n+10]:[Math.floor(n/100)*100+(n%10||1)*10+Math.floor(n%100/10),n+10>999?n-10:n+10,n+1]}
 function kel(e){return function(w){return w+e}}
 var DORT=['ı','i','u','ü'];
-function ekS(q,w,dog,yan){return[q,dog,kar(yan)]}
+
 var TR={
 A0:[['cog',1,function(){var w=sc(TI)[0],e=iki(w)==='e'?'ler':'lar',k=e==='ler'?'lar':'ler';return['“'+w+'” kelimesinin çoğulu hangisidir?',w+e,[w+k,w+(e==='ler'?'lır':'lır'),w+'lur']]}],
  ['say',1,function(){var n=r(11,99);return['“'+n+'” sayısı nasıl okunur?',say(n),digerS(n).concat(n+2>99?98:n+2).map(say)]}],

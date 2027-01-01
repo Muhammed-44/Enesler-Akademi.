@@ -25,7 +25,7 @@ function oge(l,b){return sev(l).n.filter(function(x){return x[0]===b})[0][1]}
 function kt(l,b){var t=b==='r'?'hmb':'dl';return IX.k.filter(function(x){return x[1]===l&&t.indexOf(x[2])>-1})}
 function kc(l,b){return b==='r'||b==='l'?kt(l,b).filter(function(x){return P.d[x[0]]!=null}).length:oge(l,b).filter(function(_,i){return P.d[l+b+i]!=null}).length}
 function yz(l){var t=0,d=0;sev(l).n.forEach(function(x){t+=x[1].length;d+=kc(l,x[0])});['r','l'].forEach(function(b){t+=kt(l,b).length;d+=kc(l,b)});if(P.d[l+'t']!=null)d++;return Math.round(d/(t+1)*100)}
-function tG(){return IX.s.reduce(function(a,x){return a+x.n.filter(function(y){return y[0]==='g'})[0][1].length},0)}
+
 function cub(n){return '<div class="en-cb" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+n+'"><i style="width:'+n+'%"></i></div>'}
 /* ---- ses: cihazin Ingilizce sesi (once Ingiliz) ---- */
 var SY=window.speechSynthesis||null,SN=0,OK=null;
