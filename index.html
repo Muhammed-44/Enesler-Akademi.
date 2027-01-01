@@ -967,12 +967,11 @@ html[data-tema=beyaz] .fri.lk small,.tema-acik .fri.lk small{background:#e9efec;
 <style id="eaChatJoinCss">.v3-join{text-align:center;max-width:420px;margin:28px auto;padding:26px 20px;border-radius:20px;background:var(--panel,rgba(255,255,255,.06));border:1px solid rgba(127,127,127,.25);box-shadow:0 10px 30px rgba(0,0,0,.18)}.v3-joini{width:72px;height:72px;margin:0 auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(127,127,127,.14);color:var(--ea-a1,#c0392b)}.v3-join h3{margin:0 0 8px}.v3-join p{margin:0 0 16px;line-height:1.5}.v3-join .btn{min-width:180px}.v3-nocls-pg .v3-top,.v3-nocls-pg #v3Mode,.v3-nocls-pg #v3G,.v3-nocls-pg #v3Pin{display:none!important}
 html.ea-chat-list .v3-cm.v3-nocls>p.muted{margin:0 4px 0 46px;min-height:22px}</style>
 <style id="eaFeedbackCss">
-.fb-kinds{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
-.fb-k{border:1px solid var(--line,#ffffff33);background:none;color:inherit;border-radius:9px;padding:7px 13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
-.fb-k.on{background:var(--ea-a1,#b91c1c);border-color:var(--ea-a1,#b91c1c);color:#fff}
 .fb-stars{display:flex;align-items:center;gap:2px;margin-bottom:10px}
-.fb-s{background:none;border:0;font-size:24px;line-height:1;color:#94a3b880;cursor:pointer;padding:2px}.fb-s.on{color:#f5b301}
-.fb-card textarea{width:100%;box-sizing:border-box;border-radius:14px;padding:12px 14px;font:inherit;font-size:15px;resize:vertical;min-height:96px}
+.fb-s{background:none;border:0;font-size:24px;line-height:1;color:var(--ink);opacity:.38;cursor:pointer;padding:2px}.fb-s.on{color:#f5b301;opacity:1}
+#fbCardD{margin-bottom:14px}
+.fb-card textarea{width:100%;box-sizing:border-box;border-radius:14px;padding:12px 14px;font:inherit;font-size:16px;line-height:1.45;resize:vertical;min-height:122px}
+html[data-tema] body:not(#_a) .main .page .fb-card textarea::placeholder{color:var(--ink)!important;-webkit-text-fill-color:var(--ink);opacity:.8!important}
 .fb-foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
 .fb-ah{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .fb-new,.fb-badge{font-style:normal;background:#e11d48;color:#fff;border-radius:9px;font-size:11px;font-weight:800;padding:2px 7px;margin-left:6px;vertical-align:middle}
@@ -2773,7 +2772,7 @@ html body #page-dashboard>:is(#dtCardA,#dtCard,#kdCard,#eaPkCardD){height:auto!i
 html body #page-dashboard>#dtCardA .dt-act,html body #page-dashboard>#dtCard .dt-act{margin-top:auto}
 html body #page-dashboard>#kdCard .kd-sl{flex:1}
 html body #page-dashboard>#eaPkCardD>*:last-child,html body #page-dashboard>#kdCard>*:last-child{margin-top:auto}
-html body #page-dashboard>.page-head,html body #page-dashboard>#dvCard{grid-column:1/-1}
+html body #page-dashboard>.page-head,html body #page-dashboard>#fbCardD,html body #page-dashboard>#dvCard{grid-column:1/-1}
 html body #page-dashboard>*{margin:0!important;min-width:0}}
 
 
@@ -4692,6 +4691,7 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  </section>
  <section class="page active" id="page-dashboard">
   <div class="page-head"><div><h1>Hoş geldin<span id="welcomeName" hidden>Öğrenci</span></h1></div><button class="btn light" onclick="showPage('portfolio')">Portfolyoma git</button></div>
+  <div class="card fb-card" id="fbCardD"></div>
   <div class="card dt-card" id="dtCard" style="margin-top:15px"></div>
  
 </section>
@@ -6694,7 +6694,7 @@ setup();
    '<div class="ea-pk-rc" style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap"></div>'+
    '<p class="muted" style="font-size:12.5px;margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px"><span>Senin kullanıcı adın: <b>@'+esc(ME.username)+'</b></span><button type="button" class="btn light small ea-pk-cp">Kopyala</button> <button type="button" class="btn light small ea-pk-nt" hidden>Bildirimlere izin ver</button></p>'+
    '<label class="ea-pk-mu"><input type="checkbox" class="ea-pk-mc"><span class="ea-pk-sw"></span><span>Dürtmeleri sessize al<small>Açıkken dürtmeler sessiz gelir, telefona bildirim düşmez.</small></span></label>';
-  var h=pg.querySelector('.page-head');h?h.insertAdjacentElement('afterend',c):pg.prepend(c);
+  var h=pg.querySelector('#fbCardD')||pg.querySelector('.page-head');h?h.insertAdjacentElement('afterend',c):pg.prepend(c);
   var inp=c.querySelector('.ea-pk-in'),go=c.querySelector('.ea-pk-go'),rc=c.querySelector('.ea-pk-rc');rc.innerHTML=recHTML();
   var mc=c.querySelector('.ea-pk-mc');mc.checked=localStorage.getItem('ea_mute_pokes')=='1';mc.onchange=function(){setMute(mc.checked)};
   go.onclick=function(){sendPoke(inp.value,go,inp)};
@@ -8099,27 +8099,28 @@ try{if(sessionStorage.getItem('ea_go_sohbet')){sessionStorage.removeItem('ea_go_
 function $(i){return document.getElementById(i)}
 function E(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function T(m){try{if(window.toast)return toast(m)}catch(e){}var d=document.createElement('div');d.className='fb-toast';d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},3500)}
-var KINDS=[['good','Beğendiğim'],['bad','Beğenmediğim'],['idea','Önerim'],['bug','Hata bildirimi']],KN={};KINDS.forEach(function(k){KN[k[0]]=k[1]});
+var KN={good:'Beğendiğim',bad:'Beğenmediğim',bug:'Hata bildirimi'};
 function need(r){var m=r&&r.error?((r.error.code||'')+' '+(r.error.message||'')):'';return /PGRST202|Could not find the function/i.test(m)}
 function dev(){var u=navigator.userAgent||'';var o=/Android/i.test(u)?'Android':/iPhone|iPad/i.test(u)?'iOS':/Windows/i.test(u)?'Windows':/Mac/i.test(u)?'Mac':'Diğer';return o+(matchMedia('(display-mode: standalone)').matches||document.referrer.indexOf('android-app://')==0?' · uygulama':' · tarayıcı')}
 /* ---------- Profil kartı ---------- */
-function card(){var pg=$('page-profil');if(!pg||$('fbCard')||!window.EA_ME||!window.EA_SB)return;
- var c=document.createElement('div');c.className='card fb-card';c.id='fbCard';c.style.marginBottom='16px';
- c.innerHTML='<h3 style="margin:0">Geri bildirim gönder</h3><p class="muted" style="margin:6px 0 12px;font-size:13px">Uygulamanın iyi ve kötü yanlarını, önerilerini ya da bulduğun hataları yaz. Mesajın doğrudan yöneticilere gider.</p>'+
-  '<div class="fb-kinds" role="radiogroup">'+KINDS.map(function(k,i){return '<button type="button" class="fb-k'+(i==0?' on':'')+'" data-k="'+k[0]+'" role="radio" aria-checked="'+(i==0)+'">'+k[1]+'</button>'}).join('')+'</div>'+
+function card(){if(!window.EA_ME||!window.EA_SB)return;var pg=$('page-profil'),d=$('fbCardD');
+ if(d&&!d.firstChild)kur(d);
+ if(pg&&!$('fbCard')){var c=document.createElement('div');c.className='card fb-card';c.id='fbCard';c.style.marginBottom='16px';kur(c);pg.appendChild(c)}}
+/* ilk geri bildirim 50 puan: isaret (fb50) puanla ayni kayitta durur, cihazlar arasinda birlikte tasinir; baska cihazin kaydi alinmadan yazilmaz */
+function odul(){if(!window.EA_ESIT){setTimeout(odul,3000);return}if(data.fb50)return;data.fb50=1;data.points=(data.points||0)+50;save()}
+function kur(c){
+ c.innerHTML='<h3 style="margin:0">Geri bildirim gönder</h3><p class="muted" style="margin:6px 0 12px;font-size:13px">Mesajın doğrudan yöneticilere gider.</p>'+
   '<div class="fb-stars" aria-label="Puan ver (isteğe bağlı)"><span class="muted" style="font-size:13px;margin-right:6px">Puanın:</span>'+[1,2,3,4,5].map(function(n){return '<button type="button" class="fb-s" data-s="'+n+'" aria-label="'+n+' yıldız">★</button>'}).join('')+'</div>'+
-  '<textarea id="fbText" maxlength="1000" rows="4" placeholder="Ne düşünüyorsun? Örneğin: Oyunlar çok güzel ama sohbet biraz yavaş açılıyor…"></textarea>'+
-  '<div class="fb-foot"><small id="fbCnt" class="muted">0 / 1000</small><button type="button" class="btn" id="fbSend">Gönder</button></div>';
- pg.appendChild(c);
- var kind='good',rate=null;
- c.querySelector('.fb-kinds').onclick=function(e){var b=e.target.closest('.fb-k');if(!b)return;kind=b.dataset.k;c.querySelectorAll('.fb-k').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-checked',on)})};
+  '<textarea maxlength="1000" rows="4" aria-label="Geri bildirimin" placeholder="Lütfen gördüğünüz hataları, eksikleri ve önerilerinizi bildiriniz. İlk geri bildiriminiz için 50 puan verilecektir."></textarea>'+
+  '<div class="fb-foot"><small class="muted">0 / 1000</small><button type="button" class="btn">Gönder</button></div>';
+ var rate=null,ta=c.querySelector('textarea'),cnt=c.querySelector('.fb-foot small');
  function paint(){c.querySelectorAll('.fb-s').forEach(function(x){x.classList.toggle('on',rate&&+x.dataset.s<=rate)})}
  c.querySelector('.fb-stars').onclick=function(e){var b=e.target.closest('.fb-s');if(!b)return;var n=+b.dataset.s;rate=rate===n?null:n;paint()};
- var ta=$('fbText');ta.oninput=function(){$('fbCnt').textContent=ta.value.length+' / 1000'};
- $('fbSend').onclick=function(){var t=ta.value.trim();if(t.length<3){T('Lütfen birkaç kelime yaz.');ta.focus();return}var b=this;b.disabled=true;b.textContent='Gönderiliyor…';
-  Promise.resolve(EA_SB.rpc('send_feedback',{kind:kind,body:t,rating:rate,device:dev()})).then(function(r){b.disabled=false;b.textContent='Gönder';
+ ta.oninput=function(){cnt.textContent=ta.value.length+' / 1000'};
+ c.querySelector('.fb-foot .btn').onclick=function(){var t=ta.value.trim();if(t.length<3){T('Lütfen birkaç kelime yaz.');ta.focus();return}var b=this;b.disabled=true;b.textContent='Gönderiliyor…';
+  Promise.resolve(EA_SB.rpc('send_feedback',{kind:'idea',body:t,rating:rate,device:dev()})).then(function(r){b.disabled=false;b.textContent='Gönder';
    if(r&&r.error){var m=r.error.message||'';T(need(r)?'Geri bildirim için yöneticinin v14.sql kurulumunu yapması gerekiyor.':/TOO_FAST/.test(m)?'Biraz bekle: 30 saniyede bir geri bildirim gönderebilirsin.':/LIMIT/.test(m)?'Bugünlük geri bildirim sınırına ulaştın (10). Yarın tekrar deneyebilirsin.':'Gönderilemedi, tekrar dene.');return}
-   ta.value='';ta.oninput();rate=null;paint();T('Teşekkürler! Geri bildirimin yöneticilere iletildi.')},function(){b.disabled=false;b.textContent='Gönder';T('Bağlantı hatası, tekrar dene.')})}}
+   var ilk=!data.fb50;ta.value='';ta.oninput();rate=null;paint();odul();T(ilk?'Teşekkürler! Geri bildirimin iletildi, 50 puan kazandın.':'Teşekkürler! Geri bildirimin yöneticilere iletildi.')},function(){b.disabled=false;b.textContent='Gönder';T('Bağlantı hatası, tekrar dene.')})}}
 /* ---------- Yönetim paneli ---------- */
 var FB=[],flt='all',busy=0;
 function ilet(n,a){function no(){try{toast('Kaydedilemedi. İnternetini kontrol edip yeniden dene.')}catch(e){}}Promise.resolve(EA_SB.rpc(n,a)).then(function(r){if(r&&r.error)no()},no)}
@@ -8127,7 +8128,7 @@ function badge(){var a=document.querySelector('.nav a[data-page=yonetim]');if(!a
 function adm(){var pg=$('page-yonetim');if(!pg||$('fbAdm'))return!!pg;
  var c=document.createElement('div');c.className='card fb-adm';c.id='fbAdm';c.style.marginTop='16px';
  c.innerHTML='<div class="fb-ah"><h3 style="margin:0">Geri bildirimler <em id="fbAdmN" class="fb-new" hidden></em></h3><button type="button" class="btn light small" id="fbAll">Tümünü okundu yap</button></div>'+
-  '<div class="fb-filt"><button type="button" data-f="all" class="on">Tümü</button><button type="button" data-f="unread">Okunmamış</button>'+KINDS.map(function(k){return '<button type="button" data-f="'+k[0]+'">'+k[1]+'</button>'}).join('')+'</div>'+
+  '<div class="fb-filt"><button type="button" data-f="all" class="on">Tümü</button><button type="button" data-f="unread">Okunmamış</button></div>'+
   '<div id="fbList"><p class="muted">Yükleniyor…</p></div>';
  pg.appendChild(c);
  c.querySelector('.fb-filt').onclick=function(e){var b=e.target.closest('[data-f]');if(!b)return;flt=b.dataset.f;c.querySelectorAll('.fb-filt button').forEach(function(x){x.classList.toggle('on',x===b)});draw()};
@@ -8137,9 +8138,9 @@ function adm(){var pg=$('page-yonetim');if(!pg||$('fbAdm'))return!!pg;
   else if(b.dataset.a=='del'){if(!confirm('Bu geri bildirim silinsin mi?'))return;FB=FB.filter(function(f){return f.id!==id});draw();ilet('admin_feedback_delete',{fid:id})}};
  return true}
 function draw(){var L=$('fbList');if(!L)return;badge();
- var A=FB.filter(function(x){return flt=='all'||(flt=='unread'?!x.is_read:x.kind==flt)});
+ var A=FB.filter(function(x){return flt=='all'||!x.is_read});
  if(!A.length){L.innerHTML='<p class="muted" style="margin:8px 0 0">'+(FB.length?'Bu filtrede geri bildirim yok.':'Henüz geri bildirim gelmedi.')+'</p>';return}
- L.innerHTML=A.map(function(x){var d=new Date(x.created_at);return '<div class="fb-it fb-'+x.kind+(x.is_read?'':' unread')+'"><div class="fb-ih"><span class="fb-tag">'+E(KN[x.kind]||x.kind)+'</span>'+(x.rating?'<span class="fb-rt">'+'★'.repeat(x.rating)+'<i>'+'★'.repeat(5-x.rating)+'</i></span>':'')+'<span class="fb-who">@'+E(x.username||'silinmiş')+' · '+E(x.name||'')+'</span></div>'+
+ L.innerHTML=A.map(function(x){var d=new Date(x.created_at);return '<div class="fb-it fb-'+x.kind+(x.is_read?'':' unread')+'"><div class="fb-ih">'+(KN[x.kind]?'<span class="fb-tag">'+KN[x.kind]+'</span>':'')+(x.rating?'<span class="fb-rt">'+'★'.repeat(x.rating)+'<i>'+'★'.repeat(5-x.rating)+'</i></span>':'')+'<span class="fb-who">@'+E(x.username||'silinmiş')+' · '+E(x.name||'')+'</span></div>'+
   '<p class="fb-b">'+E(x.body)+'</p><div class="fb-if"><small class="muted">'+d.toLocaleDateString('tr-TR')+' '+d.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'})+(x.device?' · '+E(x.device):'')+'</small><span><button type="button" class="btn light small" data-a="read" data-id="'+x.id+'">'+(x.is_read?'Okunmadı yap':'Okundu')+'</button> <button type="button" class="btn light small" data-a="del" data-id="'+x.id+'">Sil</button></span></div></div>'}).join('')}
 function load(){if(busy||!window.EA_SB)return;busy=1;Promise.resolve(EA_SB.rpc('admin_feedback_list')).then(function(r){busy=0;var L=$('fbList');
   if(r&&r.error){if(L)L.innerHTML='<p class="muted">'+(need(r)?'Geri bildirimleri görmek için v14.sql kurulumunu yap.':/fetch|network|abort/i.test(r.error.message||'')?EA_BKL('geri bildirimler'):'Yüklenemedi: '+E(r.error.message||''))+'</p>';return}
@@ -9091,7 +9092,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20261231102219';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20270101103304';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
