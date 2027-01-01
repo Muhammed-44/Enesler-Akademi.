@@ -1,4 +1,4 @@
-# Yuvarlak profil cercevelerinin onarimi (2027-01-01). Kullanici yeni cizim ISTEMEDI: eski cizimler aynen durur, silinmis koyu govdeler
+# Yuvarlak profil cercevelerinin onarimi (2027-01-01). stu, alev ve kaptan artik cerceve_uc.py ile uretilir; bu dosyadaki halleri KULLANILMAZ. Kullanici yeni cizim ISTEMEDI: eski cizimler aynen durur, silinmis koyu govdeler
 # tamamlanir, elips halka tam daireye cevrilir (susler ezilmez), ustune golge ve hafif isik eklenir.
 # Girdi (S klasoru): buyut/up_g/y_<ad>.png = git da7b981 icindeki ilk resimler, siyah zeminde 40 px payla 4 kat buyutulmus (Real-ESRGAN x4plus),
 # buyut/asil/*.png = kullanicinin kare cerceve resmi (kule, capa, dumen parcalari), cv/halka.json = her resmin ic elipsi.

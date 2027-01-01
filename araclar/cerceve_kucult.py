@@ -2,7 +2,7 @@
 import os, sys, numpy as np
 from PIL import Image, ImageFilter
 CIK = sys.argv[1] if len(sys.argv) > 1 else 'cerceve'; RA, RO, ORAN = 264, 132, .985            # ana ve cikti delik yaricapi, deligin avatara orani
-for k in 'stu tea ilim sakura simya kasif gok kaptan defne alev ejder tac'.split():
+for k in sys.argv[2:] or 'stu tea ilim sakura simya kasif gok kaptan defne alev ejder tac'.split():
     a = Image.open('araclar/cerceve_ana/%s.webp' % k).convert('RGBA'); n = np.array(a).astype(np.float32); al = n[..., 3:] / 255
     b = a.getchannel('A').point(lambda v: 255 if v > 10 else 0).getbbox(); x0, y0, x1, y1 = b[0] - 3, b[1] - 3, b[2] + 3, b[3] + 3; z = RO / RA
     n[..., :3] *= al; q = np.dstack([np.array(Image.fromarray(n[..., i]).crop((x0, y0, x1, y1)).resize((round((x1 - x0) * z), round((y1 - y0) * z)), Image.LANCZOS)) for i in range(4)])
