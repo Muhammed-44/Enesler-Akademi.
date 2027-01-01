@@ -475,7 +475,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - `fonts/naskh-ar.woff2`: `araclar/yazi_sedde.py` şedde+esre bitişiklerini kaldırdı, esre harfin altında çıkar. Yazı tipi adresleri `?v=` damgalı (index, ak, verse, sw): dosya değişirse damgayı hepsinde yenile.
 - Telefonda üç heceli Elif Ba kutuları iki sütun.
 - Adaçayı bandı (`--d1`, `--d2`) üst çubuktaki QR/tema düğmelerinin altına girmeyecek biçimde hesaplanır; değiştirirsen 360/412/600/768/1366 genişliklerine bak.
-- "Mobil Uygulama" sayfası Admin'e 1.0.8 (`admin-yeni-logo`) dosyasını verir; herkesinki 1.0.7 (ikisi de 2027-01-01'de bildirim izni satırıyla yayınlandı, aynı imza). "Tema" denince bu da kalkar.
+- "Mobil Uygulama" sayfası Admin'e 1.0.9 (`admin-yeni-logo`) dosyasını verir; herkesinki 1.0.8 (ikisinde de bildirim izni satırı ve beyaz sayfa yerine logolu açılış, `drawable-*/acilis.webp`, aynı imza). Yeni sürümde Admin numarası herkesinkinden büyük olsun; `index.html`'deki 'Sürüm 1.0.9' yazısını da değiştir. "Tema" denince bu da kalkar.
 
 ## Tanıtım kartları ve Bilge'nin tanıtımı (27 Aralık 2026)
 - **Tanıtım kartları:** `js/tanitim.js` (ES5; yazı, kod ve stil birlikte). `index.html` içindeki `eaIntroJs` yalnız yükleyicidir; dosya kartlar ilk açılınca iner. `eaIntro()` ilk giriş (sonda "Başlayalım"), `eaIntro(1)` ayarlardan yeniden oynatma (sonda "Bitir"). 8 kart; öğretmende 7. kart farklı. Adaçayı ve Admin temalarının görünümü `araclar/tema_adacayi.css` sonundadır. Dosya değişirse `index.html` içindeki `js/tanitim.js?v=` damgasını (md5'in ilk 8 hanesi) yenile.
