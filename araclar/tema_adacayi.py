@@ -1,8 +1,9 @@
 # "Adacayi" temasi: Acik Tema'nin butun renk kurallarini adacayi grisi / sicak bej / bordo ailesine cevirir,
-# sonuna araclar/tema_adacayi.css'i ekler ve js/tema-adacayi.css dosyasina yazar. Dosya yalniz bu tema secilince iner.
+# sonuna araclar/tema_adacayi.css'i ekler ve araclar/taban/tema.css dosyasina yazar. Adacayi temasi uygulamadan kalkti; bu dosya
+# yalniz duz Admin temalarinin (Lacivert, Haki...) kalibidir, ardindan yeni_temalar.py calistirilir.
 # Acik Tema kurallari ya da araclar/tema_adacayi.css degisince calistir: python3 araclar/tema_adacayi.py
 import re, colorsys, hashlib, sys
-P, C = 'index.html', 'js/tema-adacayi.css'
+P, C = 'index.html', 'araclar/taban/tema.css'
 AYNI = '--ayni' in sys.argv  # sinama: renkleri degistirmeden yalniz on ekle yazar (siralama bozulmus mu diye)
 s = open(P, encoding='utf-8').read()
 
@@ -131,13 +132,10 @@ for med, k in o:  # ardisik ayni medya kurallari tek blokta
     r.append(k)
 if son: r.append('}')
 B = '/* araclar/tema_adacayi.py uretir, elle degistirme */\n' + '\n'.join(r) + '\n' + el + '\n'
-B = (lambda t: re.sub(r'\.\./(logo/[\w-]+\.svg)(\?v=\w+)?', lambda m: '../%s?v=%s' % (m[1], hashlib.md5(open(m[1], 'rb').read()).hexdigest()[:8]), t))(B)  # logo surum damgasi
 for x in r + el.split('\n'):
     if x.count('(') != x.count(')'): raise SystemExit('BOZUK KURAL: ' + x[:200])
 if B.count('{') != B.count('}'): raise SystemExit('BOZUK KUME')
 if AYNI: open(sys.argv[-1], 'w', encoding='utf-8').write(B); print(len(o), 'kural (ayni)'); raise SystemExit
 open(C, 'w', encoding='utf-8').write(B)
-h = hashlib.md5(B.encode()).hexdigest()[:8]
-s2 = re.sub(r"js/tema-adacayi\.css\?v=\w+", 'js/tema-adacayi.css?v=' + h, s)
-if s2 != s: open(P, 'w', encoding='utf-8').write(s2)
+h = ''
 print(len(o), 'kural', len(B) // 1024, 'KB', h, 'atlanan', atla[:5])

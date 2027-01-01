@@ -6,7 +6,7 @@ var IC='<span class="y-lg"><img src="logo_cam.webp?v=79d9316c" alt=""></span><sp
 function iki(e,ic){['','y-ters'].forEach(function(t){var d=D.createElement('div');d.className='y-kat '+t;if(t)d.setAttribute('aria-hidden','true');d.innerHTML=ic;e.appendChild(d)})}
 var sp=$('fxSplash');
 /* sekme simgesi de temanin logosu; Safari SVG simge gostermez, orada eskisi kalir */
-(function(){var L=/*LG*/{"adacayi":"a38f72c9","lacivert":"5b0d4c5a","koyuyesil":"df4ab8d4","haki":"ee5a2f69","gulkurusu":"b364cc68","kahverengi":"a8f0081e","kiremit":"42fd8891","antrasit":"fde2b64e"}/*LG-*/,l=D.querySelector('link[rel=icon]'),e=l&&l.getAttribute('href'),A=window.EA_ACR;if(!l||!A||/^Apple/.test(navigator.vendor))return;
+(function(){var L=/*LG*/{"lacivert":"5b0d4c5a","koyuyesil":"df4ab8d4","haki":"ee5a2f69","gulkurusu":"b364cc68","kahverengi":"a8f0081e","kiremit":"42fd8891","antrasit":"fde2b64e"}/*LG-*/,l=D.querySelector('link[rel=icon]'),e=l&&l.getAttribute('href'),A=window.EA_ACR;if(!l||!A||/^Apple/.test(navigator.vendor))return;
 function s(){var t=D.documentElement.getAttribute('data-ac'),h=L[t]?'logo/'+t+'-k.svg?v='+L[t]:e;if(l.getAttribute('href')!==h){l.type=L[t]?'image/svg+xml':'image/png';l.href=h}}
 window.EA_ACR=function(t){A(t);s()};s()})();
 /* "Ana ekrana ekle" ve "Yukle" ile eklenen simge de yeni logo */

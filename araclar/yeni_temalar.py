@@ -48,12 +48,12 @@ def logo(t, p):  # logo/adacayi*.svg -> temanin tonlari (soluk ve golge tonlari 
         (p[1], p[3], p[4], un(h, .775, min(.26, s + .08) if s > .03 else s), un(h, .635, s), mix(p[3], p[1], .19), mix(p[3], p[1], .31))))
     return re.sub('#([0-9a-f]{6})', lambda m: A[m[1]], t)
 damga = lambda t: re.sub(r'\.\./(logo/[\w-]+\.svg)(\?v=\w+)?', lambda m: '../%s?v=%s' % (m[1], hashlib.md5(open(m[1], 'rb').read()).hexdigest()[:8]), t)
-tc, lg, v = oku('js/tema-adacayi.css'), oku('verse/logo-adacayi.svg'), oku('verse.html')
+tc, lg, v = oku('araclar/taban/tema.css'), oku('araclar/taban/verse-logo.svg'), oku('verse.html')
 kur = re.findall(r'(?:^|(?<=[}>;\n]))((?:[^{}<>\n]*data-tm=adacayi[^{}]*)\{[^{}]*\})', v)
 S, O = {}, ['/* araclar/yeni_temalar.py uretir, elle degistirme */']
 for k, p in PAL.items():
     yaz('verse/logo-%s.svg' % k, boya(lg, p))
-    for x in ('', '-k'): yaz('logo/%s%s.svg' % (k, x), logo(oku('logo/adacayi%s.svg' % x), p))
+    for x in ('', '-k'): yaz('logo/%s%s.svg' % (k, x), logo(oku('araclar/taban/logo%s.svg' % x), p))
     h, l, s = hls(rgb(p[1])); t = damga(boya(tc, p).replace('logo-adacayi.svg', 'logo-%s.svg' % k).replace('logo/adacayi', 'logo/' + k))
     t = t.replace('hue-rotate(-38deg) saturate(2.1)', 'hue-rotate(%ddeg) saturate(%.1f)' % (h - 40, .3 + s * 2))
     S[k] = yaz('js/tema-%s.css' % k, t)

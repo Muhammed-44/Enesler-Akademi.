@@ -81,6 +81,6 @@ def simge(c, zemin, oran, yuv, tur=kucuk):  # uygulama simgesi: duz zemin + logo
     k = 424.3 / oran
     return svg(['<rect x="%g" y="%g" width="%g" height="%g" rx="%g" fill="%s"/>' % (-k, -k, 2*k, 2*k, yuv * 2 * k, zemin)] + tur(c), (-k, -k, 2*k, 2*k))
 if __name__ == '__main__':
-    yz = lambda f, x: open(os.path.dirname(os.path.abspath(__file__)) + '/../logo/' + f, 'w').write(x)
-    if sys.argv[1:] == ['simge']: yz('../araclar/tema_bekleyen/logo_simge.svg', simge(ADA, '#969588', .86, 0))
-    else: yz('adacayi.svg', svg(tam(ADA), KUTU)); yz('adacayi-k.svg', svg(kucuk(ADA), KUTU))
+    yz = lambda f, x: open(os.path.dirname(os.path.abspath(__file__)) + '/' + f, 'w').write(x)
+    if sys.argv[1:] == ['simge']: yz('tema_bekleyen/logo_simge.svg', simge(ADA, '#969588', .86, 0))
+    else: yz('taban/logo.svg', svg(tam(ADA), KUTU)); yz('taban/logo-k.svg', svg(kucuk(ADA), KUTU))

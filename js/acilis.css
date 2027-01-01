@@ -1,5 +1,4 @@
 /* araclar/giris.py uretir, elle degistirme. Yalniz Admin cihazinda yuklenir. */
-html.yac{--y-z:#969588;--y-k:#a8a79b;--y-v:#530506;--y-v1:#5f080a;--y-v2:#440304;--y-t:#6a0b0d;--y-n:#6a0b0d;--y-b:#f0dccb;--y-g:#f0dccb;--y-y:#2a0a09;--y-c:#7d7b6e;--y-e:#730a0c;--y-o:#173d1f;--y-p:#75574b}
 html.yac[data-ac=varsayilan]{--y-z:#060505;--y-k:#151212;--y-v:#a81118;--y-v1:#c41a22;--y-v2:#7a0a10;--y-t:#e02a32;--y-n:#ff8f8f;--y-b:#fff4ee;--y-g:#201b1b;--y-y:#e9e2da;--y-c:#3a2f2f;--y-e:#ff9d94;--y-o:#6fe39a;--y-p:#a49a92}
 html.yac[data-ac=beyaz]{--y-z:#f4f7f6;--y-k:#ffffff;--y-v:#236f4c;--y-v1:#2a7d57;--y-v2:#1a5539;--y-t:#1f6244;--y-n:#1f6244;--y-b:#ffffff;--y-g:#eef3f1;--y-y:#1d2320;--y-c:#cfd8d4;--y-e:#a3161a;--y-o:#17613a;--y-p:#5d6964}
 html.yac[data-ac=akademi]{--y-z:#fbf7ee;--y-k:#fffcf5;--y-v:#264887;--y-v1:#2b5096;--y-v2:#1c3666;--y-t:#1c3666;--y-n:#264887;--y-b:#fffcf5;--y-g:#f3ecdd;--y-y:#1b1e24;--y-c:#ddd3bf;--y-e:#a3161a;--y-o:#1d5f36;--y-p:#6a6455}
@@ -8,7 +7,7 @@ html.yac[data-ac=turkuaz]{--y-z:#031618;--y-k:#08272a;--y-v:#0b756d;--y-v1:#0c7f
 html.yac[data-ac=gunbatimi]{--y-z:#170903;--y-k:#28120a;--y-v:#ab4009;--y-v1:#be4a0e;--y-v2:#7f2c06;--y-t:#ee7a30;--y-n:#ffb27a;--y-b:#fff6ee;--y-g:#35190d;--y-y:#f3e2d6;--y-c:#4a2614;--y-e:#ff9d94;--y-o:#7be8b0;--y-p:#c0a08d}
 html.yac[data-ac=seker]{--y-z:#10061b;--y-k:#1d0d2f;--y-v:#7426bd;--y-v1:#8b34db;--y-v2:#4f1885;--y-t:#a45cf0;--y-n:#d0a8ff;--y-b:#faf4ff;--y-g:#28133f;--y-y:#eadff5;--y-c:#38214f;--y-e:#ff9d94;--y-o:#7be8b0;--y-p:#ae9cc0}
 html.yac[data-ac=pembe]{--y-z:#1a040e;--y-k:#2c0a1b;--y-v:#b3125f;--y-v1:#c91a6d;--y-v2:#7d0a41;--y-t:#f0438f;--y-n:#ffb0d2;--y-b:#fff2f7;--y-g:#3b1026;--y-y:#f5dfe9;--y-c:#4f1a33;--y-e:#ffb09c;--y-o:#7be8b0;--y-p:#c79cb0}
-html.yac[data-ac=lacivert]{--y-z:#85929c;--y-k:#99a4ad;--y-v:#172a43;--y-v1:#182b45;--y-v2:#132337;--y-t:#182d47;--y-n:#182d47;--y-b:#ede3d1;--y-g:#ede3d1;--y-y:#0e1825;--y-c:#6b7983;--y-e:#6f0a0c;--y-o:#143a1c;--y-p:#5c636a}
+html.yac{--y-z:#85929c;--y-k:#99a4ad;--y-v:#172a43;--y-v1:#182b45;--y-v2:#132337;--y-t:#182d47;--y-n:#182d47;--y-b:#ede3d1;--y-g:#ede3d1;--y-y:#0e1825;--y-c:#6b7983;--y-e:#6f0a0c;--y-o:#143a1c;--y-p:#5c636a}
 html.yac[data-ac=koyuyesil]{--y-z:#8ea093;--y-k:#a2b1a6;--y-v:#1e3a2c;--y-v1:#1f3c2d;--y-v2:#193024;--y-t:#203e2f;--y-n:#203e2f;--y-b:#e8e0cf;--y-g:#e8e0cf;--y-y:#12211a;--y-c:#738879;--y-e:#6f0a0c;--y-o:#143a1c;--y-p:#576654}
 html.yac[data-ac=haki]{--y-z:#aead9b;--y-k:#bfbeaf;--y-v:#3e4532;--y-v1:#404733;--y-v2:#363c2b;--y-t:#414834;--y-n:#414834;--y-b:#ede6d5;--y-g:#ede6d5;--y-y:#1a1d16;--y-c:#97967f;--y-e:#6f0a0c;--y-o:#143a1c;--y-p:#666754}
 html.yac[data-ac=gulkurusu]{--y-z:#b09a9d;--y-k:#c0afb1;--y-v:#472d3c;--y-v1:#492e3e;--y-v2:#3e2734;--y-t:#4b2f3f;--y-n:#4b2f3f;--y-b:#eddfdb;--y-g:#eddfdb;--y-y:#1f141a;--y-c:#9a7d81;--y-e:#6f0a0c;--y-o:#143a1c;--y-p:#745d66}
@@ -113,7 +112,6 @@ html.yac body .login.login .login-box.login-box{position:relative;z-index:2}}
 @media(orientation:landscape){html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up]{width:min(600px,100%)!important}}
 html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp:not([hidden]){display:grid!important;grid-template-columns:1fr 1fr;column-gap:16px}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp>*{grid-column:1/-1}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp>#eaSt:not([hidden]){display:contents!important}
 html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp>.field:not(:nth-of-type(3)),html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaSt>.field{grid-column:auto!important}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp .field{margin-bottom:10px!important;align-self:start!important;align-content:start!important}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaSt>.field{align-self:end!important}html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth[data-g=up] #eaUp>.sub{margin-bottom:10px!important}}
-html.yac[data-ac=adacayi] .y-lg{background:url(../logo/adacayi.svg?v=53af2123) center/100% 100% no-repeat}
 html.yac[data-ac=lacivert] .y-lg{background:url(../logo/lacivert.svg?v=92e5e454) center/100% 100% no-repeat}
 html.yac[data-ac=koyuyesil] .y-lg{background:url(../logo/koyuyesil.svg?v=373e00eb) center/100% 100% no-repeat}
 html.yac[data-ac=haki] .y-lg{background:url(../logo/haki.svg?v=1e3b3c86) center/100% 100% no-repeat}
@@ -121,4 +119,4 @@ html.yac[data-ac=gulkurusu] .y-lg{background:url(../logo/gulkurusu.svg?v=45560c9
 html.yac[data-ac=kahverengi] .y-lg{background:url(../logo/kahverengi.svg?v=0729bc5f) center/100% 100% no-repeat}
 html.yac[data-ac=kiremit] .y-lg{background:url(../logo/kiremit.svg?v=0bed4efc) center/100% 100% no-repeat}
 html.yac[data-ac=antrasit] .y-lg{background:url(../logo/antrasit.svg?v=61f856a8) center/100% 100% no-repeat}
-html.yac[data-ac=adacayi] .y-lg img,html.yac[data-ac=lacivert] .y-lg img,html.yac[data-ac=koyuyesil] .y-lg img,html.yac[data-ac=haki] .y-lg img,html.yac[data-ac=gulkurusu] .y-lg img,html.yac[data-ac=kahverengi] .y-lg img,html.yac[data-ac=kiremit] .y-lg img,html.yac[data-ac=antrasit] .y-lg img{visibility:hidden}
+html.yac[data-ac=lacivert] .y-lg img,html.yac[data-ac=koyuyesil] .y-lg img,html.yac[data-ac=haki] .y-lg img,html.yac[data-ac=gulkurusu] .y-lg img,html.yac[data-ac=kahverengi] .y-lg img,html.yac[data-ac=kiremit] .y-lg img,html.yac[data-ac=antrasit] .y-lg img{visibility:hidden}

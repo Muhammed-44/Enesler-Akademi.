@@ -29,9 +29,10 @@ t = open('araclar/giris.css', encoding='utf-8').read(); t = re.sub(r'/\*.*?\*/',
 t = t.replace('%%', 'html.yac body .login.login #eaAuth#eaAuth#eaAuth#eaAuth#eaAuth').replace('@@', 'html.yac')
 dg = lambda r: ';'.join('--y-%s:%s' % x for x in r.items())
 dm = lambda f: hashlib.md5(open(f, 'rb').read()).hexdigest()[:8]
-LG = ['adacayi'] + list(P['PAL'])  # yeni logo (logo/<tema>.svg) kutusuz; eski temalarda eski logo ve kutusu kalir
+del R['adacayi']  # yalniz renk kalibi; tema uygulamadan kalkti
+LG = list(P['PAL'])  # yeni logo (logo/<tema>.svg) kutusuz; eski temalarda eski logo ve kutusu kalir
 yl = ''.join('html.yac[data-ac=%s] .y-lg{background:url(../logo/%s.svg?v=%s) center/100%% 100%% no-repeat}\n' % (k, k, dm('logo/%s.svg' % k)) for k in LG) + ','.join('html.yac[data-ac=%s] .y-lg img' % k for k in LG) + '{visibility:hidden}\n'
-css = '/* araclar/giris.py uretir, elle degistirme. Yalniz Admin cihazinda yuklenir. */\n' + ''.join('html.yac%s{%s}\n' % ('' if k == 'adacayi' else '[data-ac=%s]' % k, dg(r)) for k, r in R.items()) + '\n'.join(x for x in t.split('\n') if x.strip()) + '\n' + yl
+css = '/* araclar/giris.py uretir, elle degistirme. Yalniz Admin cihazinda yuklenir. */\n' + ''.join('html.yac%s{%s}\n' % ('' if k == 'lacivert' else '[data-ac=%s]' % k, dg(r)) for k, r in R.items()) + '\n'.join(x for x in t.split('\n') if x.strip()) + '\n' + yl
 open('js/acilis.css', 'w', encoding='utf-8').write(css)
 j = open('js/acilis.js', encoding='utf-8').read()
 j, n = re.subn(r'/\*LG\*/.*?/\*LG-\*/', lambda m: '/*LG*/' + json.dumps({k: dm('logo/%s-k.svg' % k) for k in LG}, separators=(',', ':')) + '/*LG-*/', j); assert n == 1, n
