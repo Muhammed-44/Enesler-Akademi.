@@ -45,7 +45,7 @@ def sil(a,pol):
     o=a.copy();o[...,3]*=1-maske(pol,1.2);return o
 def tasi(a,cx,cy,ic,dis,D,tas=1.35):
     y,x=np.mgrid[0:CH,0:CW].astype(np.float32);u=x-CW/2;v=y-CH/2;r=np.hypot(u,v)+1e-3;k=(np.arctan2(v,u)+np.pi)/(2*np.pi)*1440
-    f=lambda q:N.map_coordinates(q,[k.ravel()],order=1,mode='grid-wrap').reshape(r.shape);ri=f(ic);ro=f(dis);w=(r-R)/(D-R);q=ri+(ro-ri)*w;q=np.where(w>1,ro+(r-D)*ro/D*tas,q);q=np.where(r<R,ri*r/R,q);pm=a.copy();pm[...,:3]*=pm[...,3:]/255
+    f=lambda q:N.map_coordinates(q,[k.ravel()],order=1,mode='grid-wrap').reshape(r.shape);ri=f(ic);ro=f(dis);D=D if np.isscalar(D) else f(D);w=(r-R)/(D-R);q=ri+(ro-ri)*w;q=np.where(w>1,ro+(r-D)*ro/D*tas,q);q=np.where(r<R,ri*r/R,q);pm=a.copy();pm[...,:3]*=pm[...,3:]/255
     return np.dstack([N.map_coordinates(pm[...,c],[cy+q*v/r,cx+q*u/r],order=1,cval=0) for c in range(4)])
 def isikla(h):
     gy,gx=np.gradient(h);n=1/np.sqrt(gx*gx+gy*gy+1);L=np.array([-.52,-.62,.59]);d=(-gx*L[0]-gy*L[1]+L[2])*n;V=L+[0,0,1];V/=np.linalg.norm(V);return np.clip(d,0,1.5),np.clip((-gx*V[0]-gy*V[1]+V[2])*n,0,1)**26
@@ -80,10 +80,12 @@ def olcu(a,rk=62,itme=55):                            # delik merkezi, ic sinir 
     c,s=np.cos(T0),np.sin(T0);bx=np.where(c>0,sag-cx,cx-sol);by=np.where(s>0,alt-cy,cy-ust_);p=26;dis=((np.abs(c)/bx)**p+(np.abs(s)/by)**p)**(-1/p);return cx,cy,ic,dr,dis
 RNK=dict(tea=(74,64,100),ilim=(128,82,40),sakura=(128,28,56),simya=(112,76,34),kasif=(140,96,40),gok=(160,114,38),defne=(140,90,32),ejder=(58,86,128),tac=(160,106,32),stu=(62,52,98),alev=(104,34,16),kaptan=(92,62,38))
 KAY=dict(tea='tea',ilim='bronz',sakura='gumus',simya='altin',kasif='zumrut',gok='gece',defne='ates',ejder='elmas',tac='efsane')
+SIS=dict(tac=[(-158,27,.46),(-22,27,.46)],ejder=[(160,26,.34),(20,26,.34)],defne=[(-172,34,.20),(-8,34,.20)],stu=[(-150,20,.20),(-30,20,.20)],alev=[(-176,13,.14),(-4,13,.14)])
+def sis(k,D):return D+R*sum(a*np.exp(-(((np.degrees(T0)-c+180)%360-180)/w)**2) for c,w,a in SIS.get(k,[(0,1,0)]))
 def govde(k,o,D,tur='metal',r1=1.05,dis=True):        # cizimin altina ic ve dis temiz halka: daire hicbir yerde kopmaz
     z=halka('metal',R*.98,D*.992,[v*.46 for v in RNK[k]])                                                        # bosluk kalmasin diye koyu taban
     if dis:z=ust(z,halka('metal',D-R*.05,D,RNK[k]),.3)
-    return ust(ust(z,halka(tur,R*.975,R*r1,(150,104,60) if tur=='halat' else RNK[k]),.3),o,.5)
+    return ust(ust(z,o,.5),halka(tur,R*.975,R*(1.07 if tur=='halat' else 1.045),(150,104,60) if tur=='halat' else [min(255,v*1.25) for v in RNK[k]]),.45)
 def temiz(o,D,izin,tam=False,kal=9):                  # dairenin disina tasan ince kirintilar gider; izin: tasmasina izin verilen aci araliklari
     y,x=np.mgrid[0:CH,0:CW].astype(np.float32);u=x-CW/2;v=y-CH/2;r=np.hypot(u,v);th=np.degrees(np.arctan2(v,u));A=o[...,3]>110
     k=(r<=D+2)
@@ -92,23 +94,23 @@ def temiz(o,D,izin,tam=False,kal=9):                  # dairenin disina tasan in
     return o*N.gaussian_filter(k.astype(np.float32),1.2)[...,None]
 TAS=dict(tea=1.0,tac=1.0,ejder=1.1,defne=1.1);IZN=dict(ilim=[(-100,-80),(80,100)],sakura=[(80,100)],simya=[(-130,-60)],kasif=[(-100,-80),(80,100)],gok=[(-103,-77),(77,103)])
 def genel(k,D=1.37):
-    a=oku(KAY[k]);cx,cy,ic,dr,dis=olcu(a);ic=(ic-dr)*.985;P=[]
+    a=oku(KAY[k]);cx,cy,ic,dr,dis=olcu(a);ic=(ic-dr)*.965;P=[]
     if k=='gok':                                      # gezegenler bukulunce yumurta gibi uzuyor: kesilip tam yuvarlak geri konur
         b=(a[...,2]>95)&(a[...,2]>a[...,0]+45)&(a[...,3]>200);b=N.binary_opening(b,iterations=4);et,n=N.label(N.binary_closing(b,iterations=6));ar=N.sum(b,et,range(1,n+1))
         for i in np.argsort(ar)[::-1][:3]:
             yy,xx=np.where(et==i+1);X,Y=(xx.min()+xx.max())/2,(yy.min()+yy.max())/2;q=min(np.ptp(xx),np.ptp(yy))/2+5;print('gezegen',round(X),round(Y),round(q));p=[(X,Y,q)];g=kes(a,p);a=doldur(a,[(X,Y,q+4)],'d' if abs(X-cx)>abs(Y-cy) else 'y',3)
             t=np.arctan2(Y-cy,X-cx);j=int((t+np.pi)/(2*np.pi)*1440)%1440;P.append((g,(X,Y),t,q))
-    o=tasi(a,cx,cy,ic,dis,R*D,TAS.get(k,1.35))
+    o=tasi(a,cx,cy,ic,dis,sis(k,R*D),TAS.get(k,1.35))
     if k in IZN:o=temiz(o,R*D,IZN[k],k=='gok')
     o=govde(k,o,R*D)
-    for g,tt,t,q in P:z=62/q;o=ust(o,koy(g,tt,(np.cos(t)*R*1.20,np.sin(t)*R*1.20),z))
+    for (g,tt,t,q),b in zip(P,(88,74,58)):o=ust(o,koy(g,tt,(np.cos(t)*(R*1.055+b),np.sin(t)*(R*1.055+b)),b/q))
     return o
 def stu():
     a=oku('stu');UK=[[(511,8),(540,60),(568,128),(540,185),(512,240),(484,185),(454,128),(482,60)]];AK=[[(510,780),(545,838),(574,886),(546,945),(512,1014),(479,945),(450,886),(478,838)]]
     SO=[[(128,372),(143,410),(166,460),(190,494),(218,517),(190,541),(165,582),(145,622),(128,652),(112,622),(92,582),(62,541),(34,517),(62,499),(90,468),(112,418)]];SA=[[(894,372),(910,410),(932,460),(955,490),(988,517),(955,541),(925,578),(907,617),(892,652),(878,622),(860,582),(835,547),(806,517),(835,499),(860,468),(880,418)]]
     P=[kes(a,q) for q in(UK,AK,SO,SA)];t,i0,d0=sinir(a,510,520)
     for q,y in((UK,'y'),(AK,'y'),(SO,'d'),(SA,'d')):a=doldur(a,q,y)
-    o=govde('stu',tasi(a,510,520,i0*.975,olcu(oku('stu'))[4],R*1.36),R*1.36)
+    o=govde('stu',tasi(a,510,520,i0*.955,olcu(oku('stu'))[4],sis('stu',R*1.36)),R*1.36)
     z=1.02
     for p,tut,hd in((P[0],(511,124),(0,-R*1.265)),(P[1],(512,896),(0,R*1.27)),(P[2],(126,517),(-R*1.235,-4)),(P[3],(897,517),(R*1.235,-4))):o=ust(o,koy(p,tut,hd,z))
     return o
@@ -116,7 +118,7 @@ def alev():
     a=oku('elektrik');a=sil(a,[[(40,625),(70,625),(72,695),(40,695)]])
     k=N.binary_dilation(maske([[(140,112),(285,112),(285,160),(175,205),(140,205)]],.1)>.5);bos=k&(a[...,3]<200);a[bos]=(30,25,30,255);a[...,:3]=np.where(N.binary_dilation(bos,iterations=4)[...,None],N.gaussian_filter(a[...,:3],(3,3,0)),a[...,:3])
     t,i0,d0=sinir(a,510,500);w=lambda m,g:np.exp(-((np.degrees(T0)-m)/g)**2);ic=i0*.97-w(-90,26)*16-w(90,24)*12
-    return govde('alev',tasi(a,510,500,ic,olcu(oku('elektrik'))[4],R*1.36),R*1.36)
+    return govde('alev',tasi(a,510,500,ic*.985,olcu(oku('elektrik'))[4],sis('alev',R*1.36)),R*1.36)
 CAPA=[(239,671,34),[(156,692),(176,682),(292,741),(285,762),(262,758),(158,707)],[(220,700),(249,706),(188,872),(144,868)],[(95,722),(117,776),(109,802),(126,832),(150,850),(182,860),(222,850),(258,828),(258,806),(319,793),(305,850),(291,885),(272,867),(244,892),(205,905),(172,912),(152,934),(140,905),(118,880),(98,850),(84,812),(70,808)]]
 CAPS=[(776,672,36),[(735,742),(746,760),(862,709),(853,688)],[(786,735),(832,722),(886,880),(862,925),(826,880)],[(708,792),(720,888),(742,884),(780,908),(880,928),(908,872),(952,802),(927,692),(888,798),(908,804),(888,842),(860,862),(820,868),(772,858),(768,832)]]
 DUMEN=[(513,158,99)]+[(513+np.cos(t)*q,158+np.sin(t)*q,16) for t in np.radians(np.arange(0,360,45)-90) for q in (100,112,124,132)]
