@@ -46,7 +46,7 @@ jobs:
       - name: APK'yı derle
         working-directory: android
         env:
-          VERSION_CODE: 8
+          VERSION_CODE: 9
         run: gradle assembleRelease --no-daemon --stacktrace
 
       - name: Ön sürüm olarak yayınla
