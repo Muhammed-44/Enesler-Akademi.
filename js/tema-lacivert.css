@@ -25,8 +25,6 @@ html.tema-adc[data-tema=beyaz] .fb-good .fb-tag{color:#4d6b25}
 html.tema-adc[data-tema=beyaz] .fb-bad .fb-tag{color:#be123c}
 html.tema-adc[data-tema=beyaz] .fb-idea .fb-tag{color:#2d363d}
 html.tema-adc[data-tema=beyaz] .fb-bug .fb-tag{color:#1f3450}
-html.tema-adc.tema-acik #eaKeyCard .eak-ok{color:#4d6b25}
-html.tema-adc.tema-acik #eaKeyCard .eak-bad{color:#b91c1c}
 html.tema-adc.tema-acik body #page-sohbet .v3-mh>b{color:hsl(var(--nh,40) 70% 34%)!important}
 html.tema-adc[data-tema=beyaz] #bvO{--vz:#122135;--vm:#172a43;--vh:-72deg;--vg:#1a2f4a5c}
 html.tema-adc[data-tema=beyaz] #bvO{--vt:#172a43,#14253b,#1a2f4a,#e5d4b7;--vl:#918f88;--vc:#172a43}
