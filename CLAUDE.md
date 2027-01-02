@@ -458,9 +458,11 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 - Kaynak `araclar/giris.css` (`@@`=html.yac, `%%`=giriş kartı) ve renk tablosu `araclar/giris.py`; değiştirince `python3 araclar/giris.py` (karşıtlığı da denetler, zemin tablosunu `/*AC*/` ve damgaları yazar). `js/acilis.css` elle değişmez. Hesap formunda aydınlatma metni kutusu işaretlenmeden ilerlenmez.
 - "Tema" denince herkese açılırken: `eaYac` kapısı kaldırılır, eski `#fxSplash`/`.login-art` stilleri silinir, kılavuza yazılır.
 
-## Admin hesabı: sınırsız puan ve takip (2027-01-02)
-- `EA_SNZ()` = puanı sınırsız hesap (yapımcı ya da Admin); kendi puanı her yerde ∞, sunucuya yine gerçek puan yazılır. `EA_ADH(u)` = başkasının ekranında Admin hesabı (`cls` Admin + kullanıcı adı eneslerakademi). Liderlikte en üstte, rozeti "Admin".
-- `supabase/v51.sql` (2027-01-02'de canlı sunucuya kuruldu): herkes Admin'i kendiliğinden takip eder (eski hesaplar tek seferde, yeni hesaplar `ea_follow_admin` tetiğiyle), üye bu takibi bırakamaz, Admin takipçi çıkarabilir. Ekranda Admin satırında "Takibi bırak" yok; Düello ve Dürt yalnız Admin de takip ediyorsa görünür. Takipçi listesi ilk 60 kişiyi gösterir.
+## Admin ve yönetici hesapları: sınırsız puan ve takip (2027-01-02)
+- `EA_SNZ()` = bu cihazdaki hesabın puanı sınırsız mı (Admin, yapımcı, yönetici); kendi puanı her yerde ∞, sunucuya yine gerçek puan yazılır. `EA_SUB()` = bu cihazdaki hesap Admin mi. `EA_RZT(u)` = hesabın rozeti (Admin, Yapımcı, Yönetici ya da boş); rozeti olan herkesin ekranında ∞ görünür ve liderlikte üsttedir. Yönetici bilgisi (`EA_YNT`) takip listesinden gelir, çünkü yöneticileri herkes takip eder; ayrı istek yoktur.
+- `supabase/v51.sql` + `v52.sql` (2027-01-02'de canlı sunucuya kuruldu, kullanıcı onayıyla bağlı Supabase üzerinden): herkes Admin'i ve yöneticileri kendiliğinden takip eder. Yeni üye `ea_follow_admin` tetiğiyle, yeni atanan yönetici `super_set_admin` içindeki `ea_follow_all` ile eklenir. Üye bu takibi bırakamaz; Admin kendi listesinden bırakabilir, Admin ve yönetici takipçisini çıkarabilir. Yöneticiliği alınan kişi takipte kalır ama bırakılabilir.
+- Ekranda bu hesapların satırında "Takibi bırak" yok (Admin'de var); Düello ve Dürt yalnız karşılıklı takipte görünür. Takipçi listesi ilk 60 kişiyi gösterir. v15, v42 ya da v45 yeniden çalıştırılırsa v51 ve v52 de çalıştırılmalı.
+- Bugün üç yönetici hesabı da yapımcıdır (`admin_roles` boş).
 
 ## Profil çerçeveleri (2026-12-27)
 - **Çerçeve hiç kıpırdamaz, profil resmi içeride 3D döner** (kullanıcı isteği). Öge = sabit koyu oyuk; `::before` = fotoğraf (`background-image:inherit`) ya da harf (`data-h`), `::after` = çerçeve resmi. Stil `<style id="eaCerceve">` tek yerden ÜRETİLİR: `python3 araclar/cerceve.py` (yuvarlaklar `Y`, Admin'in kareleri `K`; resim yüzü kapatmasın diye her çerçevenin fotoğraf yeri/boyu ayrı). Resim dosyası değişince de bunu çalıştır, `?v=` damgasını o yazar.
