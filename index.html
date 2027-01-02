@@ -51,7 +51,7 @@ function var_(g,v){var k=kay().k;return !!v&&(v.charAt(0)=='d'?!!k.deepgram:!!k.
 function ses(g,v){if(v!=null)bir('s',g,v=='oto'?'':v);v=kay().s[g];return var_(g,v)?v:'oto'}
 function opt(g,ilk,yal,sec){var v=sec?ses(g):'',r=kay().k;return [['oto',ilk||'Otomatik']].concat(SC[g].filter(function(x){return var_(g,x[0])}),yal?[]:[['+',r.deepgram||r.eleven?'API Keyler…':'API Key ekle…']]).map(function(x){return '<option value="'+x[0]+'"'+(sec&&x[0]==v?' selected':'')+'>'+x[1]+'</option>'}).join('')}
 function doldur(d){[].forEach.call(d.querySelectorAll('select[data-ses]'),function(t){var g=t.dataset.ses,h=opt(g,t.dataset.oto,t.dataset.yal);if(t.__h!==h){t.__h=h;t.innerHTML=h}t.value=ses(g)})}
-function yukle(){return window.eaAnahtar?Promise.resolve(eaAnahtar):YK||(YK=new Promise(function(ok,no){var t=document.createElement('script');t.src='js/anahtar.js?v=8b6fef94';t.onload=function(){window.eaAnahtar?ok(eaAnahtar):no(new Error('anahtar'))};t.onerror=function(){YK=null;no(new Error('Sayfanın bir parçası inmedi. İnternetini kontrol edip yeniden dene.'))};document.head.appendChild(t)}))}
+function yukle(){return window.eaAnahtar?Promise.resolve(eaAnahtar):YK||(YK=new Promise(function(ok,no){var t=document.createElement('script');t.src='js/anahtar.js?v=9a1372f6';t.onload=function(){window.eaAnahtar?ok(eaAnahtar):no(new Error('anahtar'))};t.onerror=function(){YK=null;no(new Error('Sayfanın bir parçası inmedi. İnternetini kontrol edip yeniden dene.'))};document.head.appendChild(t)}))}
 addEventListener('storage',function(e){if(e.key==AD||e.key=='enesler_current_user'){R=null;duyur()}});
 return {al:function(h){return kay().k[h]||''},
  koy:function(h,v){var r=kay();if(v)r.k[h]=v;else{delete r.k[h];delete r.m[h];if(r.y==h)delete r.y}yaz()},
@@ -4184,7 +4184,7 @@ html body #apKart .ap-h{display:flex;align-items:center;gap:10px;width:100%;min-
 #apKart .ap-k p.ap-s{margin:10px 0 0;font-size:14px;font-weight:600}#apKart .ap-k p.ap-s:empty{display:none}#apKart .ap-s.iyi:before{content:"✓ "}#apKart .ap-s.kotu{padding-left:10px;border-left:3px solid currentColor}
 #apKart .ap-i{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}#apKart .ap-i label{display:grid;gap:6px;font-size:13.5px;font-weight:650}#apKart .ap-i select{width:100%}
 #apKart .ap-w{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-bottom:16px}#apKart .ap-w label{display:grid;gap:2px}#apKart .ap-w small{color:var(--muted);font-size:13px}#apKart .ap-w>div{display:flex;gap:8px}#apKart .ap-w select{flex:1 1 0;width:0}#apKart .ap-w>input{width:100%}#apKart .ap-n{margin:12px 0 0}
-#apKart .ap-u ul{margin:0 0 12px;padding-left:20px;font-size:14px;line-height:1.6}#apKart .ap-u li+li{margin-top:5px}
+#apKart .ap-re h4{margin:14px 0 0;font-size:14px}#apKart .ap-re a{overflow-wrap:anywhere}#apKart .ap-re ul{margin:0;padding-left:20px}#apKart .ap-r{scroll-margin-top:90px}#apKart .ap-b .ap-rb{margin:0 0 12px}#apKart .ap-u ul{margin:0 0 12px;padding-left:20px;font-size:14px;line-height:1.6}#apKart .ap-u li+li{margin-top:5px}
 #voxSec{min-width:0;flex:1;height:44px;padding:0 12px;font-size:16px}#bgSet .vox-v{display:flex!important;gap:8px}#voxPanel>.muted,.bgs-yz .muted{margin:10px 0 0;font-size:13px;line-height:1.5}.bgs-yz .btn{margin-top:12px}
 html body .ak-b{margin-top:10px}
 </style>
@@ -7887,7 +7887,7 @@ try{if(sessionStorage.getItem('ea_go_sohbet')){sessionStorage.removeItem('ea_go_
 /* Yenilikler penceresi: her yayinda en uste [tarih, baslik, aciklama] eklenir; herkes okumadiklarini bir kez gorur.
    Yalniz carpi (ya da geri/Esc) kapatir, disina dokunmak kapatmaz. Admin'e ozel isler BURAYA YAZILMAZ. */
 var Y=[
-['2027-01-02 9','API Keyler bölümü','Profil ve Ayarlar sayfasına API Keyler sekmesi eklendi. Gemini, ChatGPT ya da Claude anahtarını girersen Bilge her soruna cevap verir; Deepgram ya da ElevenLabs anahtarını girersen doğal sesleri seçebilirsin. Anahtar girmezsen Bilge temel soruları cevaplar, sesler otomatik çalar. Daha önce anahtar girdiysen bu bölümden bir kez yeniden gir.'],
+['2027-01-02 10','API Keyler bölümü ve rehberi','Profil ve Ayarlar sayfasına API Keyler sekmesi eklendi. Gemini, ChatGPT ya da Claude anahtarını girersen Bilge her soruna cevap verir; Deepgram ya da ElevenLabs anahtarını girersen doğal sesleri seçebilirsin. Anahtar girmezsen Bilge temel soruları cevaplar, sesler otomatik çalar. Anahtar alma, kredi yükleme ve ses kimliği rehberi ile kurallar da aynı yerdedir. Daha önce anahtar girdiysen bir kez yeniden gir.'],
 ['2027-01-02 8','Arapça diyaloglar doğal sesle','Diyalogları gerçekten Arapça konuşan doğal sesler okuyor. Her konuşanın kendi sesi var; bir kelimeye dokunup Dinle düğmesine basınca onu da duyarsın. Bunlar yapay zekâ sesleridir.'],
 ['2027-01-02 3','Admin ve yöneticiler herkesin takip listesinde','Bütün üyeler uygulamanın Admin ve yönetici hesaplarını kendiliğinden takip ediyor. Takip listeni Arkadaşlar sayfasında görebilirsin.'],
 ['2027-01-02 2','Liderlik tablosu daha okunaklı','Küçük telefonlarda adlar bölünmüyor, puanlar bütün temalarda rahat okunuyor.'],
@@ -8862,7 +8862,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20270102154212';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20270102155013';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
