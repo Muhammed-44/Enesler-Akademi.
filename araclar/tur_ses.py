@@ -1,5 +1,5 @@
-# Bilge'nin site tanitimindaki sesleri uretir (Piper tr_TR-fahrettin-medium ve tr_TR-fettah-medium, CC0).
-# Kullanim: python3 -I araclar/tur_ses.py <seslerin klasoru>   (icinde fahrettin/ ve fettah/ modelleri; piper-tts ve ffmpeg gerekir)
+# Bilge'nin site tanitiminin yedek kayitlarini uretir (Piper tr_TR-fahrettin-medium, CC0). Tanitimi normalde cihazin Turkce sesi okur.
+# Kullanim: python3 -I araclar/tur_ses.py <seslerin klasoru>   (icinde fahrettin/ modeli; piper-tts ve ffmpeg gerekir)
 # Yazi index.html'deki eaTour adimlariyla ayni anlamdadir; kisaltmalar okundugu gibi yazilir. Anahtar = adimin k alani = dosya adi.
 # Bittiginde yazdigi surumu eaTour'daki TV degiskenine yaz.
 import sys, os, subprocess, hashlib, concurrent.futures as cf
@@ -21,7 +21,7 @@ METIN = {
  'ust': "Üst çubuk. Kare kod düğmesiyle başka bir cihazda hesabını açarsın. Yanındaki düğme temayı değiştirir. Profil resmin ayarlarını açar.",
  'bitti': "Hazırsın! İyi çalışmalar. Bu tanıtımı ve tanıtım kartlarını Profil ve Ayarlar'da, Tercihler sekmesinden yeniden açabilirsin.",
 }
-HIZ = {'fahrettin': 1.0, 'fettah': 1.0}  # sure carpani: buyudukce yavas okur
+HIZ = {'fahrettin': 1.0}  # sure carpani: buyudukce yavas okur
 def uret(ses, dizin):
     from piper import PiperVoice, SynthesisConfig
     v = PiperVoice.load(os.path.join(dizin, ses, 'tr_TR-%s-medium.onnx' % ses)); hz = v.config.sample_rate

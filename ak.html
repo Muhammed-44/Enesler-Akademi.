@@ -1809,11 +1809,12 @@ let trYz=0,trYn=0;async function trRun(){clearTimeout(trYz);trMl();const q=($('#
 const trYine=()=>{if($('#to')&&/alınamadı/.test($('#to').textContent)&&$('#ti').value.trim())trRun()};addEventListener('online',()=>{trYn=0;trYine()});
 addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lt]');if(!b)return;const t=document.querySelector('#l'+b.dataset.lt+' .tt');if(!t)return;b.textContent=t.classList.toggle('on')?'Gizle':'Çevir'});
 let trAu=null,trSid=0;
-const ELC={},VID={trf:'EXAVITQu4vr4xnSDxMaL',trm:'pNInz6obpgDQGcFmaJgB',arf:'21m00Tcm4TlvDq8ikWAM',arm:'ErXwobaYiN019PkySvjV'};
+const ELC={},VID={enf:'EXAVITQu4vr4xnSDxMaL',enm:'pNInz6obpgDQGcFmaJgB',arf:'21m00Tcm4TlvDq8ikWAM',arm:'ErXwobaYiN019PkySvjV'};
 function sayNet(t,lang,male,devFb,noEl){stopA();try{trAu&&trAu.pause()}catch(e){}if(ss)try{ss.cancel()}catch(e){}const id=++trSid,parts=[];
  let ek='';try{ek=localStorage.getItem('enesler_eleven')||localStorage.getItem('enesler_el_key')||''}catch(e){}
- if(ek&&!noEl){toast('Ses hazırlanıyor…');
-  (async()=>{try{const vid=VID[(lang=='ar'?'ar':'tr')+(male?'m':'f')],ck=vid+'|'+t;let u=ELC[ck];if(!u){const r=await fetch('https://api.elevenlabs.io/v1/text-to-speech/'+vid+'?output_format=mp3_44100_128',{method:'POST',headers:{'xi-api-key':ek,'Content-Type':'application/json'},body:JSON.stringify({text:t.slice(0,2500),model_id:'eleven_multilingual_v2'})});if(!r.ok){let d=null;try{d=await r.json()}catch(x){}throw (d&&d.detail&&d.detail.status)||r.status}u=ELC[ck]=URL.createObjectURL(await r.blob())}
+ let trv='';try{trv=(localStorage.getItem(male?'enesler_el_vm':'enesler_el_vf')||'').trim()}catch(e){}
+ if(ek&&!noEl&&(lang!='tr'||trv)){toast('Ses hazırlanıyor…');
+  (async()=>{try{const vid=lang=='tr'?trv:VID[(lang=='ar'?'ar':'en')+(male?'m':'f')],ck=vid+'|'+t;let u=ELC[ck];if(!u){const r=await fetch('https://api.elevenlabs.io/v1/text-to-speech/'+vid+'?output_format=mp3_44100_128',{method:'POST',headers:{'xi-api-key':ek,'Content-Type':'application/json'},body:JSON.stringify({text:t.slice(0,2500),model_id:'eleven_multilingual_v2'})});if(!r.ok){let d=null;try{d=await r.json()}catch(x){}throw (d&&d.detail&&d.detail.status)||r.status}u=ELC[ck]=URL.createObjectURL(await r.blob())}
    if(id!=trSid)return;const a=new Audio(u);trAu=a;a.playbackRate=S.rTr||1;await a.play()}catch(e){toast('ElevenLabs çalışmadı ('+(e=='quota_exceeded'||e==402||e==429?'ElevenLabs kredin bitti':e=='missing_permissions'?'anahtarda Metin Okuma izni kapalı':e=='detected_unusual_activity'?'ElevenLabs ücretsiz hesabı kısıtladı':e=='invalid_api_key'||e==401?'anahtar geçersiz':'bağlantı sorunu')+'), Google sesi kullanılıyor.');sayNet(t,lang,male,devFb,1)}})();return}
  t=t.replace(/[\u064B-\u0652\u0670]/g,'');
  t.replace(/([.!?؟\n])\s+/g,'$1\u0001').split('\u0001').forEach(x=>{x=x.trim();while(x.length>180){let k=x.lastIndexOf(' ',180);if(k<50)k=180;parts.push(x.slice(0,k));x=x.slice(k).trim()}if(x)parts.push(x)});
