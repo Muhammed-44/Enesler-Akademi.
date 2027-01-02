@@ -168,7 +168,7 @@
 @@ ## :is(#eaTs .ea-t,#eaYs,#eaYs .btn,#eaNH .nh-b,#eaNH .btn){border-radius:3px!important;box-shadow:none!important}
 @@ ## #bgSet#bgSet,@@ ## #bgSet#bgSet .bgs,@@ ## #bgSet#bgSet .bgs-h{background:#969588!important;color:#2a0a09!important;box-shadow:none!important}
 @@ ## #bgSet#bgSet .bgs{border-radius:0!important}
-@@ ## #bgSet#bgSet :is(.bgs-s,.vc,.vt,.lesson,.btn,.seg,.seg button,input,.usebox,.bgs-x){border-radius:3px!important;box-shadow:none!important}
+@@ ## #bgSet#bgSet :is(.bgs-s,.vc,.vd,.vt,.lesson,.btn,.seg,.seg button,input,.usebox,.bgs-x){border-radius:3px!important;box-shadow:none!important}
 @@ ## #bgSet#bgSet .bgs-s{background:#a8a79b!important;border:1px solid #8a897d!important}
 @@ ## #bgSet#bgSet .seg button.on{background:#530506!important;color:#f0dccb!important}
 @@ ## #bgSet#bgSet :is(h4,small,p,.muted,span){opacity:1!important}

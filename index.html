@@ -1082,6 +1082,11 @@ button:active,.btn:active,[role=button]:active{filter:brightness(.92)}
 #page-asistan #bgSet .vox .vc.on:after{border-color:var(--ea-a1,#c81414);background:radial-gradient(circle,var(--ea-a1,#c81414) 0 5px,transparent 6px)}
 #page-asistan #bgSet .vox .vt{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;width:100%;height:44px;padding:0 14px!important;border-radius:999px!important;background:color-mix(in srgb,currentColor 8%,transparent)!important;color:inherit!important;border:0!important;box-shadow:none!important;font-weight:700;flex-direction:row!important}
 #page-asistan #bgSet .vox .vt svg{width:18px;height:18px}
+#page-asistan #bgSet .vox-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#page-asistan #bgSet .vox-g>span{grid-column:1/-1;margin-top:8px;font-size:13px;font-weight:700;color:color-mix(in srgb,currentColor 78%,transparent)}
+#page-asistan #bgSet .vox .vd{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;min-width:0;padding:8px 6px!important;border-radius:14px!important;background:color-mix(in srgb,currentColor 5%,transparent)!important;border:1.5px solid transparent!important;box-shadow:none!important;color:inherit!important;cursor:pointer}
+#page-asistan #bgSet .vox .vd b{font-size:14.5px}#page-asistan #bgSet .vox .vd small{font-size:12px}
+#page-asistan #bgSet .vox .vd.on{border-color:var(--ea-a1,#c81414)!important;background:color-mix(in srgb,var(--ea-a1,#c81414) 10%,transparent)!important}
 #page-asistan #bgSet .vox-r{display:block!important;margin-top:16px!important}
 #page-asistan #bgSet .vox-r>span{display:block;font-size:13px;font-weight:700;margin-bottom:8px;color:color-mix(in srgb,currentColor 78%,transparent)}
 #page-asistan #bgSet .vox-r .seg{display:grid!important;grid-template-columns:repeat(6,1fr);gap:4px;padding:4px!important;border-radius:14px!important;background:color-mix(in srgb,currentColor 6%,transparent)!important;border:0!important;overflow:visible!important}
@@ -4686,7 +4691,7 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();let iv,ia;f.onload=()=>{f.style.opacity='';pending===iv&&pa===ia?send():send(pending,pa)};
-  fetch('ak.html?v=26188423').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
+  fetch('ak.html?v=92c26a4a').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
  }
  window.akGo=function(v,a){
   pending=v||'lib';pa=a;
@@ -4913,11 +4918,24 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  function trimSent(s,n){if(s.length<=n)return s;var c=s.slice(0,n),i=Math.max(c.lastIndexOf('. '),c.lastIndexOf('! '),c.lastIndexOf('? '),c.lastIndexOf('\n'));return i>n*.5?c.slice(0,i+1):c}
  function autoSpk(t){if(!window.__bgWait)LAST=String(t);if(vMode)speakReply(t)}
  function speakReply(t){LAST=String(t);if(EA)EA.pause();var K=localStorage.getItem('enesler_el_key')||localStorage.getItem('enesler_eleven');
-  if(vOut&&K&&elVoiceId()){if('speechSynthesis' in window)speechSynthesis.cancel();return eleven(trimSent(String(t).replace(/<[^>]+>/g,'').replace(/[*_#`]/g,''),1200),K).catch(function(e){window.__elLastErr=(e&&e.message)||'bilinmeyen hata';var el=document.getElementById('elSt');if(el)el.textContent='Son hata: '+window.__elLastErr;var n=Date.now();if(!window.__elT||n-window.__elT>20000){window.__elT=n;toast((e&&e.el&&e.message)||'ElevenLabs sesi çalınamadı; cihaz sesi kullanılıyor.')}deviceSpeak(t)})}
+  if(vOut&&K&&elVoiceId()&&!dogal()){if('speechSynthesis' in window)speechSynthesis.cancel();return eleven(trimSent(String(t).replace(/<[^>]+>/g,'').replace(/[*_#`]/g,''),1200),K).catch(function(e){window.__elLastErr=(e&&e.message)||'bilinmeyen hata';var el=document.getElementById('elSt');if(el)el.textContent='Son hata: '+window.__elLastErr;var n=Date.now();if(!window.__elT||n-window.__elT>20000){window.__elT=n;toast((e&&e.el&&e.message)||'ElevenLabs sesi çalınamadı; cihaz sesi kullanılıyor.')}deviceSpeak(t)})}
   deviceSpeak(t)}
+ /* Doğal sesler (js/ses.js, sunucuda Qr “ses”). Seçim enesler_as_dogal'dadır; boşsa Leyla/Emre eskisi gibi cihazın sesidir */
+ window.EA_SESLER=[['zeynep','Zeynep',1],['ecem','Ecem',1],['gizem','Gizem',1],['dilek','Dilek',1],['emre','Emre',0],['mehmet','Mehmet',0]];
+ function dogal(){var d='';try{d=localStorage.getItem('enesler_as_dogal')||''}catch(e){}return EA_SESLER.some(function(x){return x[0]==d})?d:''}
+ /* eaSes(): seçili ses (f Leyla, m Emre, d:ad doğal ses). eaSes(v): seçer; cihaz sesine dönülürse aynı cinsiyet okusun diye f/m de yazılır */
+ window.eaSes=function(v){if(v==null){var d=dogal();return d?'d:'+d:localStorage.getItem('enesler_as_voice')=='m'?'m':'f'}
+  var k=EA_SESLER.filter(function(x){return 'd:'+x[0]==v})[0],c=k?(k[2]?'f':'m'):v,a=$('asVo');try{if(k)localStorage.setItem('enesler_as_dogal',k[0]);else localStorage.removeItem('enesler_as_dogal');localStorage.setItem('enesler_as_voice',c)}catch(e){}
+  if(a){a.value=c;a.dispatchEvent(new Event('change'))}};
+ window.eaSesOpt=function(grup,yaz,oto){return '<optgroup label="'+(grup||'Doğal sesler (internetten)')+'">'+(oto?'<option value="d:oto">'+oto+'</option>':'')+EA_SESLER.map(function(x){return '<option value="d:'+x[0]+'">'+(yaz?yaz(x):x[1]+' · doğal')+'</option>'}).join('')+'</optgroup>'};
+ var SESY=null;window.sesYukle=function(){return window.bilgeSes?Promise.resolve(window.bilgeSes):SESY||(SESY=new Promise(function(ok,no){var s=document.createElement('script');s.src='js/ses.js?v=a29ad1c1';s.onload=function(){window.bilgeSes?ok(window.bilgeSes):no(new Error('ses'))};s.onerror=function(){SESY=null;no(new Error('ses'))};document.head.appendChild(s)}))};
+ /* parçalar sırayla iner ve çalar; gelmeyen parçayı yedek (eski ses) okur, Arapça parçayı ar */
+ function dogalOku(t,D,tok,rate,basla,yedek,ar){return sesYukle().then(function(Z){var L=Z.bol(t,'tr'),p=Promise.resolve();
+   function on(c){if(c&&!isAr(c)&&tok==STOK)Z.al(c,D+'-tr').catch(function(){})}
+   L.forEach(function(c,i){p=p.then(function(){if(tok!=STOK)return;if(isAr(c)){on(L[i+1]);return ar(c)}var u=Z.al(c,D+'-tr');if(!Z.ak)on(L[i+1]);
+    return u.then(function(a){if(tok!=STOK)return;on(L[i+1]);return urlP(a,tok,rate,basla)}).catch(function(){if(tok==STOK)return yedek(c)})})});
+   return p},function(){if(tok==STOK)return yedek(t)})}
  function voicesReady(){return new Promise(function(res){var v=speechSynthesis.getVoices();if(v.length)return res(v);var d=0,f=function(){if(d)return;d=1;res(speechSynthesis.getVoices())};speechSynthesis.onvoiceschanged=f;setTimeout(f,900)})}
- /* Leyla ve Emre'nin internetteki sesi (js/ses.js); hizmet kapalıysa cihazın sesi okur. Sunucu kurulunca SES_ACIK=1 yapılacak */
- var SES_ACIK=0,SESY=null;function sesYukle(){return !SES_ACIK?Promise.resolve(null):window.bilgeSes?Promise.resolve(window.bilgeSes):navigator.onLine===false?Promise.resolve(null):SESY||(SESY=new Promise(function(ok){var s=document.createElement('script');s.src='js/ses.js?v=9e61d6f8';s.onload=function(){ok(window.bilgeSes||null)};s.onerror=function(){SESY=null;ok(null)};document.head.appendChild(s)}))}
  function robot(v){return /espeak|speechd/i.test((v.name||'')+' '+(v.voiceURI||''))}
  function pickVoice(vs,lang){var p=lang.slice(0,2),er=localStorage.getItem('enesler_as_voice')=='m',m=vs.filter(function(v){return v.lang.replace('_','-').toLowerCase().indexOf(p)==0});
   function rk(v){var n=v.name||'';if(robot(v))return 30;if(p=='tr'&&(er?/emel|yelda|filiz|seda|female|kadın/i:/ahmet|tolga|cem\b|\bmale|erkek/i).test(n))return 10+kal(v);return kal(v)}
@@ -4929,14 +4947,14 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  window.stopSpeech=stopSpeech;
  /* Tanıtım: metni sohbetteki Türkçe sesle okur. Hiçbir ses başlamazsa reddeder; tanıtım o zaman kendi kaydını çalar. */
  window.bilgeSus=function(){STOK++;if(AUD){try{AUD.pause()}catch(e){}}try{speechSynthesis.cancel()}catch(e){}};
- window.bilgeOku=function(t,basla){window.bilgeSus();if(EA)EA.pause();var tok=STOK,hs='speechSynthesis' in window;
+ window.bilgeOku=function(t,basla){window.bilgeSus();if(EA)EA.pause();var tok=STOK,D=dogal();return D?dogalOku(t,D,tok,1,basla,function(c){return trOku(c,basla,tok)},function(){}):trOku(t,basla,tok)};
+ function trOku(t,basla,tok){var hs='speechSynthesis' in window;
   function cihaz(v){return new Promise(function(res,rej){if(tok!=STOK)return res();var d=0,u=new SpeechSynthesisUtterance(t),w=setTimeout(function(){if(tok==STOK)try{speechSynthesis.cancel()}catch(e){}son(1)},3200);
    function son(h){if(d)return;d=1;clearTimeout(w);h&&tok==STOK?rej(new Error('ses')):res()}
    u.lang='tr-TR';u.voice=v;u.rate=1;u.onstart=function(){clearTimeout(w);if(d)return;w=setTimeout(son,4000+t.length*130);if(tok==STOK)basla()};u.onend=function(){son()};u.onerror=function(){son(1)};speechSynthesis.speak(u)})}
   function internet(){if(tok!=STOK)return;if(navigator.onLine===false||!window.__ttsP)throw new Error('ses');
    return Promise.race([window.__ttsP(t,'tr'),new Promise(function(r,rej){setTimeout(function(){rej(new Error('zaman aşımı'))},5000)})]).then(function(u){return urlP(u,tok,1,basla)})}
-  return Promise.all([hs?voicesReady():[],sesYukle()]).then(function(x){var v=hs?pickVoice(x[0],'tr-TR'):null,SES=x[1];
-   return (SES&&SES.uygun(v)?SES.al(t).then(function(u){return urlP(u,tok,1,basla)}):Promise.reject()).catch(function(){if(tok!=STOK)return;return v&&!robot(v)?new Promise(function(r){setTimeout(r,140)}).then(function(){return cihaz(v)}).catch(internet):internet()})})};
+  return (hs?voicesReady():Promise.resolve([])).then(function(vs){var v=hs?pickVoice(vs,'tr-TR'):null;return v&&!robot(v)?new Promise(function(r){setTimeout(r,140)}).then(function(){return cihaz(v)}).catch(internet):internet()})}
 
  var STOK=0,AUD=null,ARWARN=false,SPKING=false,ARMODE=false;
  function hasL(s){return /[\p{L}\p{N}]/u.test(s)}
@@ -4952,19 +4970,17 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
   function speakAr(text,tok,vs,rate){var v=(vs&&vs.length&&'speechSynthesis' in window)?pickVoice(vs,'ar-SA'):null;
   if(v)return utterP(text,'ar-SA',v,tok,rate);
   return arOnline(text,tok,rate).catch(function(){if(!ARWARN){ARWARN=true;toast('Arapça ses bulunamadı. Telefonun metin okuma ayarlarından Arapça sesi indir ya da internete bağlan.')}})}
- /* cümlelere böler; 14:30, 3,5, “3. sınıf” ve “Hz. Ömer” bölünmez */
- function cumle(s){var o=[];(s.match(/[\s\S]+?(?:[.!?;:]+(?=\s+[^a-zçğıöşü\s]|\s*$)|$)/g)||[s]).forEach(function(x){var l=o[o.length-1];if(l&&/(^|\s)(Hz|Dr|Prof|Doç|Sn|[IVX]+|\d+)\.$/.test(l))o[o.length-1]=l+x;else o.push(x)});return o}
  function deviceSpeak(t){if(!vOut)return afterSpeak();
   var tok=++STOK,hs='speechSynthesis' in window;try{if(hs)speechSynthesis.cancel()}catch(e){}clearInterval(KA);if(AUD){try{AUD.pause()}catch(e){}}
   var raw=trimSent(speakClean(t),1600),segs=(raw.match(/[\u0600-\u06FF][\u0600-\u06FF\u064B-\u065F\u0670 ،؟]*|[^\u0600-\u06FF]+/g)||[]).filter(function(p){return p.trim()}),ch=[];
-  segs.forEach(function(s){if(isAr(s))return ch.push(s);cumle(s).forEach(function(x){while(x.length>170){var c=x.lastIndexOf(' ',170);if(c<40)c=170;ch.push(x.slice(0,c));x=x.slice(c)}ch.push(x)})});
+  segs.forEach(function(s){if(isAr(s))return ch.push(s);(s.match(/[^.!?;:]+[.!?;:]*\s*/g)||[s]).forEach(function(x){while(x.length>170){var c=x.lastIndexOf(' ',170);if(c<40)c=170;ch.push(x.slice(0,c));x=x.slice(c)}ch.push(x)})});
   ch=ch.filter(hasL);var mg=[];ch.forEach(function(c){var l=mg[mg.length-1];if(l&&!isAr(l)&&!isAr(c)&&(l+' '+c).length<=230)mg[mg.length-1]=l+' '+c;else mg.push(c)});ch=mg;if(!ch.length)return afterSpeak();
   
   SPKING=true;
-  Promise.all([hs?voicesReady():[],sesYukle()]).then(function(x){var vs=x[0],SES=x[1],tv=hs?pickVoice(vs,'tr-TR'):null,p=new Promise(function(r){setTimeout(r,140)});
-   
-   ch.forEach(function(c,i){p=p.then(function(){if(tok!=STOK)return;if(isAr(c))return speakAr(c,tok,vs);
-    return (SES&&SES.uygun(tv)?SES.al(c).then(function(u){if(tok!=STOK)return;var n=ch[i+1];if(n&&!isAr(n))SES.al(n).catch(function(){});return urlP(u,tok)}):Promise.reject()).catch(function(){if(tok==STOK)return hs&&tv&&!robot(tv)?utterP(c,'tr-TR',tv,tok):trOnline(c,tok,0,tv)})})});
+  (hs?voicesReady():Promise.resolve([])).then(function(vs){var tv=hs?pickVoice(vs,'tr-TR'):null,D=dogal(),p=new Promise(function(r){setTimeout(r,140)});
+   function tr(c){return (hs&&tv&&!robot(tv))?utterP(c,'tr-TR',tv,tok):trOnline(c,tok,0,tv)}
+   if(D)return dogalOku(raw,D,tok,0,null,tr,function(c){return speakAr(c,tok,vs)});
+   ch.forEach(function(c){p=p.then(function(){if(tok!=STOK)return;return isAr(c)?speakAr(c,tok,vs):tr(c)})});
    return p}).catch(function(){}).then(function(){if(tok==STOK){clearInterval(KA);SPKING=false;afterSpeak()}})}
  function arCmd(q){var f=String(q).toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ö/g,'o').replace(/ç/g,'c').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();if(f.split(' ').length>6)return null;
   if(/^(sen |bana |simdi |lutfen )*arapca( olarak)? (konus|cevap ver|anlat|yaz|soyle|devam et)/.test(f)){ARMODE=true;return 'حَسَنًا، سَأَتَكَلَّمُ بِالْعَرَبِيَّةِ الْآنَ. كَيْفَ حَالُكَ؟\nTürkçesi: Tamam, şimdi Arapça konuşacağım. Nasılsın? (Türkçeye dönmek için “Türkçe konuş” de.)'}
@@ -5749,12 +5765,12 @@ look();
  var vo=g('asVo'),rt=g('asRt');
  if(vo&&rt&&!g('voxPanel')){var lab=vo.closest('label');
   var p=document.createElement('div');p.className='vox';p.id='voxPanel';
-  p.innerHTML='<div class="vox-t">'+ICON('mic')+'Bilge’nin sesi</div><div class="vox-v"><button type="button" class="vc" data-v="f"><i>L</i><span><b>Leyla</b><small>Kadın sesi</small></span></button><button type="button" class="vc" data-v="m"><i>E</i><span><b>Emre</b><small>Erkek sesi</small></span></button><button type="button" class="vt" id="voxTest">'+ICON('vol')+'Dene</button></div><p class="muted" style="margin:8px 2px 0;font-size:12.5px;line-height:1.45">Cihazında tek Türkçe ses varsa ikisi aynı duyulur.</p><div class="vox-r"><span>Hız</span><div class="seg">'+['0.5','0.7','0.85','1','1.2','1.5'].map(function(r){return '<button type="button" data-r="'+r+'">'+r.replace('.',',')+'×</button>'}).join('')+'</div></div>';
+  p.innerHTML='<div class="vox-t">'+ICON('mic')+'Bilge’nin sesi</div><div class="vox-v"><button type="button" class="vc" data-v="f"><i>L</i><span><b>Leyla</b><small>Kadın sesi</small></span></button><button type="button" class="vc" data-v="m"><i>E</i><span><b>Emre</b><small>Erkek sesi</small></span></button><div class="vox-g" role="group" aria-label="Doğal sesler"><span>Doğal sesler</span>'+EA_SESLER.map(function(x){return '<button type="button" class="vd" data-v="d:'+x[0]+'"><b>'+x[1]+'</b><small>'+(x[2]?'Kadın':'Erkek')+'</small></button>'}).join('')+'</div><button type="button" class="vt" id="voxTest">'+ICON('vol')+'Dene</button></div><p class="muted" style="margin:8px 2px 0;font-size:12.5px;line-height:1.45">Üstteki Leyla ve Emre cihazının sesidir; cihazda tek Türkçe ses varsa ikisi aynı duyulur. Doğal sesler internetten gelir.</p><div class="vox-r"><span>Hız</span><div class="seg">'+['0.5','0.7','0.85','1','1.2','1.5'].map(function(r){return '<button type="button" data-r="'+r+'">'+r.replace('.',',')+'×</button>'}).join('')+'</div></div>';
   if(lab){lab.style.display='none';lab.parentNode.insertBefore(p,lab)}else vo.parentNode.insertBefore(p,vo);
-  function sync(){var v=localStorage.getItem('enesler_as_voice')||'f',r=localStorage.getItem('enesler_rate_as')||'1',tv=g('trVoice');if(tv)tv.value=v;p.querySelectorAll('[data-v]').forEach(function(b){b.classList.toggle('on',b.dataset.v==v)});p.querySelectorAll('[data-r]').forEach(function(b){b.classList.toggle('on',b.dataset.r==r)})}
+  function sync(){var v=eaSes(),r=localStorage.getItem('enesler_rate_as')||'1',tv=g('trVoice');if(tv)tv.value=v;p.querySelectorAll('[data-v]').forEach(function(b){b.classList.toggle('on',b.dataset.v==v);b.setAttribute('aria-pressed',b.dataset.v==v)});p.querySelectorAll('[data-r]').forEach(function(b){b.classList.toggle('on',b.dataset.r==r)})}
   vo.addEventListener('change',sync);
   p.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
-   if(b.dataset.v){localStorage.setItem('enesler_as_voice',b.dataset.v);vo.value=b.dataset.v;sync()}
+   if(b.dataset.v)eaSes(b.dataset.v);
    else if(b.dataset.r){localStorage.setItem('enesler_rate_as',b.dataset.r);rt.value=b.dataset.r;sync()}
    else if(b.id=='voxTest'&&window.bilgeSay)window.bilgeSay('Merhaba, ben Bilge! Birlikte çalışmaya hazır mısın?')});
   sync()}
@@ -7868,9 +7884,9 @@ function check(){if(checked||!ready())return;var k=key();if(!k)return;var done=n
   if(c&&Date.now()-c<7*864e5){setTimeout(function(){if(ready())start();else checked=false},1800)}else{try{localStorage.setItem(k,'1')}catch(e){}}},function(){checked=false})}
 setInterval(check,1500);
 function inject(){var pg=$('page-profil');if(!pg||$('trCard')||!window.EA_ME)return;var c=document.createElement('div');c.className='card';c.id='trCard';c.style.marginBottom='16px';
- c.innerHTML='<h3 style="margin:0">Tanıtımlar</h3><p class="muted" style="margin:6px 0 10px;font-size:13px">İlk girişte gördüğün tanıtımları yeniden oynat. Bilge cihazının Türkçe sesiyle konuşur; tek Türkçe ses varsa Leyla ve Emre aynı duyulur.</p><div class="tr-row"><button type="button" class="btn light small tr-iz" id="trAgain">Bilge’nin tanıtımını oynat</button><button type="button" class="btn light small tr-iz" id="trCards">Tanıtım kartlarını oynat</button><label class="tr-vl">Bilge’nin sesi <select id="trVoice"><option value="f">Leyla</option><option value="m">Emre</option></select></label><button type="button" class="btn light small" id="trTry">Dinle</button></div>';
- var a=$('v3Fs');if(!a||a.parentNode!==pg)a=pg.querySelector('.page-head');a?a.after(c):pg.prepend(c);$('trAgain').onclick=start;$('trCards').onclick=function(){eaIntro(1)};var v=$('trVoice');v.onfocus=v.onpointerdown=oku;oku();function oku(){var a=null;try{a=localStorage.getItem('enesler_as_voice')}catch(e){}v.value=a=='m'?'m':'f'}
- v.onchange=function(){try{localStorage.setItem('enesler_as_voice',v.value)}catch(e){}var a=$('asVo');if(a){a.value=v.value;a.dispatchEvent(new Event('change'))}};$('trTry').onclick=function(){if(LV||AU&&!AU.paused&&!AU.ended)hush();else read(0)}}
+ c.innerHTML='<h3 style="margin:0">Tanıtımlar</h3><p class="muted" style="margin:6px 0 10px;font-size:13px">İlk girişte gördüğün tanıtımları yeniden oynat. Leyla ve Emre cihazının sesidir; cihazda tek Türkçe ses varsa ikisi aynı duyulur. Doğal sesler internetten gelir.</p><div class="tr-row"><button type="button" class="btn light small tr-iz" id="trAgain">Bilge’nin tanıtımını oynat</button><button type="button" class="btn light small tr-iz" id="trCards">Tanıtım kartlarını oynat</button><label class="tr-vl">Bilge’nin sesi <select id="trVoice"><option value="f">Leyla</option><option value="m">Emre</option>'+eaSesOpt()+'</select></label><button type="button" class="btn light small" id="trTry">Dinle</button></div>';
+ var a=$('v3Fs');if(!a||a.parentNode!==pg)a=pg.querySelector('.page-head');a?a.after(c):pg.prepend(c);$('trAgain').onclick=start;$('trCards').onclick=function(){eaIntro(1)};var v=$('trVoice');v.onfocus=v.onpointerdown=oku;oku();function oku(){v.value=eaSes()}
+ v.onchange=function(){eaSes(v.value)};$('trTry').onclick=function(){if(LV||AU&&!AU.paused&&!AU.ended)hush();else read(0)}}
 setInterval(inject,1000);
 })();
 </script>
@@ -9589,7 +9605,7 @@ var n=0,iv=setInterval(function(){if(!window.EA_ME){if(++n>240)clearInterval(iv)
 })();</script>
 
 <script id="eaIngilizceKur">/* Ingilizce Dil Akademisi: Herkese acik (HERKES=1); 0 yapilirsa yalniz ogretmen ve yoneticiler gorur. js/ingilizce.js ve ingilizce/*.json gerektiginde iner */
-(function(){var HERKES=1,INV='bcab34d0',D=0,n=0,K='ingilizce';
+(function(){var HERKES=1,INV='9572dff7',D=0,n=0,K='ingilizce';
 function kur(){var m=document.querySelector('#sidebar .nav a[data-page="mushaf"]'),tp=document.getElementById('page-tecvid');if(!m||!tp||document.getElementById('page-'+K))return;
 var nv=document.createElement('nav'),lb=document.createElement('div'),s=document.createElement('section'),a=document.createElement('a');
 lb.className='navlabel';lb.textContent='İngilizce Dil Akademisi';nv.className='nav';m.closest('nav').after(lb,nv);

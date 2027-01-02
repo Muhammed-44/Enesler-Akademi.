@@ -1529,7 +1529,18 @@ const shuf=a=>[...a].sort(()=>Math.random()-.5),toast=m=>{const e=$('#ts');e.tex
 // ---- SES: önce cihazın Arapça sesi (SpeechSynthesis), yoksa çevrim içi ses (internet gerekir) ----
 const ss=window.speechSynthesis,au=new Audio();let run=0,mode='',cur=null,W=null;
 const av=()=>ss?ss.getVoices().filter(v=>/^ar/i.test(v.lang)):[];
-function fill(){const e=$('#vo');if(!e)return;e.innerHTML='<option value=auto>Ses: otomatik</option>'+av().map(v=>`<option>${v.name}</option>`).join('')+'<option value=net>Çevrim içi ses</option>'+ELOPT;e.value=S.voice;if(e.value!==S.voice)e.value='auto';const h=$('#hint');if(h)h.textContent=av().length?'':'Cihazında Arapça ses bulunamadı; çevrim içi ses kullanılıyor (internet gerekir).'}
+/* ---- Doğal sesler (ana sayfada EA_SESLER, js/ses.js). Arapça konuşan doğal ses yok: diyalogda satırın Türkçe anlamını, çeviride Arapça dışındaki dilleri okur ---- */
+const DGO=(a,b,c)=>{try{return parent.eaSesOpt(a,b,c)}catch(e){return ''}},dgT=()=>/^d:/.test(S.voice||''),dgA=new Audio(),
+ /* iPhone: ses, dokunma anında bir kez açılan oynatıcıda sonradan da çalabilir */
+ dgAc=a=>{if(a.__ac)return;a.__ac=1;a.src='data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACAgICA'+'gICA'.repeat(132);a.play().catch(()=>{a.__ac=0})},
+ DGK={m:['emre','mehmet'],f:['zeynep','gizem','ecem','dilek'],cm:['emre'],cf:['ecem'],em:['mehmet'],ef:['dilek']};
+function dgAd(i){const u=S.voice.slice(2);if(u!='oto')return u+'-tr';const w=cur.L[i][0],k=vgKind(w),s=DGK[k],a=[...new Set(cur.L.map(l=>l[0]))].filter(x=>vgKind(x)==k);return s[a.indexOf(w)%s.length]+'-tr'}
+async function sayTl(i,all){const id=run,t=cur.L[i][2],n=all?cur.L[i+1]:0;dgAc(au);mode='n';window.__SY=1;let r=1;
+ try{const z=await parent.sesYukle(),son=()=>n&&z.al(n[2],dgAd(i+1)).catch(()=>{}),p=z.al(t,dgAd(i));if(!z.ak)son();const u=await p;if(id!=run)return 0;son();
+  await new Promise((ok,no)=>{au.onended=ok;au.onerror=no;au.src=u;au.playbackRate=S.rate||1;au.play().catch(no)})}
+ catch(e){if(id!=run)return 0;try{await parent.bilgeOku(t,()=>{})}catch(x){r=0}}
+ if(id==run)window.__SY=0;return r}
+function fill(){const e=$('#vo');if(!e)return;e.innerHTML='<option value=auto>Ses: otomatik</option>'+av().map(v=>`<option>${v.name}</option>`).join('')+'<option value=net>Çevrim içi ses</option>'+ELOPT+DGO('Türkçe anlamını okuyan doğal sesler',x=>'Türkçe · '+x[1]+(x[2]?' (kadın)':' (erkek)'),'Türkçe · konuşana göre');e.value=S.voice;if(e.value!==S.voice)e.value='auto';const h=$('#hint');if(h)h.textContent=av().length?'':'Cihazında Arapça ses bulunamadı; çevrim içi ses kullanılıyor (internet gerekir).'}
 if(ss)ss.onvoiceschanged=fill;
 /* ---- Konuşmacıya göre ses: erkek / kadın / çocuk / yaşlı ---- */
 const VG_F=new Set('زينب اليف اليف ايغول ياسمين ليسان ايسين ديلنور اينور غونيش غونيل نغار ايغيريم بيرميت مارال جيرين الينا ايلينا ماريا سميرة فريدة غولناز باتيغول غولبهار سيلين غولنارا الفيا سفيتلانا دينارا ايشة عائشة ليلى مريم هدى سلمى رنا هالة سارة نور ريم الام سعاد منى هند دانة نادين نادية سعاد البائعة الموظفة السيدة هناء ندى نبيلة لمى منال سامية السائحة دينا سلوى هبة رباب سهى الكاتبة شهد الفنانة ريما مها العميلة الدكتورة الباحثة بنت المعلمة أمل دعاء علا دانا رولا القاضية المهندسة الجدة الحاجة العجوزة الخالة العمة الاخت الأخت الطالبة الممرضة الطبيبة'.split(' ').map(x=>x.replace(/[أإآ]/g,'ا')));
@@ -1570,8 +1581,8 @@ const F={m:.92,f:1.1,cm:1.28,cf:1.32,em:.82,ef:.9};
 const go=()=>{let d=0;const bad=()=>{if(d)return;d=1;if(++n<U.length)return go();toast('Ses çalınamadı: internet bağlantısını kontrol et.');r(0)};au.onended=()=>{d=1;r(1)};au.onerror=bad;au.src=U[n]+encodeURIComponent(t);
 try{au.preservesPitch=!P;au.webkitPreservesPitch=!P}catch(e){}au.playbackRate=(S.rate||1)*(P?F[k]:1);au.play().catch(bad)};go()}})}
 function hl(i){document.querySelectorAll('.ln').forEach(e=>e.classList.remove('pl'));const e=document.getElementById('l'+i);if(e){e.classList.add('pl');e.scrollIntoView({block:'center',behavior:'smooth'})}}
-function stopA(){run++;ss&&ss.cancel();au.pause();hl(-1)}
-async function play(from,all){stopA();const id=run;for(let i=from;i<cur.L.length;i++){if(id!=run)return;hl(i);const ok=await say(cur.L[i][1],cur.L[i][0]);if(!ok||!all)break}if(id==run)hl(-1)}
+function stopA(){run++;ss&&ss.cancel();au.pause();if(window.__SY){window.__SY=0;try{parent.bilgeSus()}catch(e){}}hl(-1)}
+async function play(from,all){stopA();const id=run;for(let i=from;i<cur.L.length;i++){if(id!=run)return;hl(i);const ok=await (dgT()?sayTl(i,all):say(cur.L[i][1],cur.L[i][0]));if(!ok||!all)break}if(id==run)hl(-1)}
 // ---- Sayfalar ----
 const F={lv:'',q:'',c:''},V={lib,rd,wb,qz,dl:dlv};
 new MutationObserver(()=>document.body.toggleAttribute('data-sh',$('#sh').classList.contains('on'))).observe($('#sh'),{attributes:true,attributeFilter:['class']});
@@ -1684,7 +1695,7 @@ if(c('[data-qw]')){let k=0;Q.r.forEach(r=>{if((r.k=='ar'||r.k=='tr')&&G[r.s]&&!S
 if(c('[data-qs]')){QC.rt=0;return qs()}
 if(x=c('[data-sa]'))return stopA(),say(x.dataset.sa);
 if(x=c('[data-qa]')){const q=Q.q[Q.i],ch=q.o[+x.dataset.qa],ok=ch==q.c;Q.r.push({a:q.a,c:q.c,ch,ok,k:q.k,s:q.s,ca:q.ca,q});M.querySelectorAll('.q').forEach(b=>{b.disabled=1;if(b.textContent==q.c)b.classList.add('good')});if(!ok)x.classList.add('bad');return setTimeout(()=>{if(!Q||Q.q[Q.i]!==q)return;++Q.i<Q.q.length?qn():qe()},ok?800:1700)}};
-document.onchange=e=>{const t=e.target;if(t.id=='rt'){S.rate=+t.value;au.playbackRate=S.rate;sv()}if(t.id=='rc'){S.rTr=+t.value;if(trAu)trAu.playbackRate=S.rTr;sv()}if(t.id=='vo'&&t.value=='elkey'){t.value=S.voice||'auto';elAsk(1);return}if(t.id=='vo'){S.voice=t.value;sv();if(/^el/.test(t.value)&&!elK())elAsk()}if(t.id=='hd')$('#wl').className=t.checked?'hide':''};
+document.onchange=e=>{const t=e.target;if(t.id=='rt'){S.rate=+t.value;au.playbackRate=S.rate;sv()}if(t.id=='rc'){S.rTr=+t.value;if(trAu)trAu.playbackRate=S.rTr;sv()}if(t.id=='vo'&&t.value=='elkey'){t.value=S.voice||'auto';elAsk(1);return}if(t.id=='vo'){S.voice=t.value;sv();if(dgT())toast('Bu ses satırların Türkçe anlamını okur.');if(/^el/.test(t.value)&&!elK())elAsk()}if(t.id=='hd')$('#wl').className=t.checked?'hide':''};
 document.oninput=e=>{if(e.target.id=='q'){F.q=e.target.value;ls()}};
 H.dataset.t=S.theme;
 $('#hlg').innerHTML=lg(42);document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
@@ -1692,7 +1703,7 @@ addEventListener('message',e=>{if(e.source!==parent)return;const d=e.data;if(d&&
 if(parent!==window){enter('ea_u_'+__EU__.k,__EU__.n);H.dataset.t='sakin'}else showAuth();
 
 window.__PA=0;let __idle=0;function __paSet(v){window.__PA=v?1:0;__idle=0;const b=document.getElementById('pa');if(b&&!document.getElementById('ka')){b.innerHTML=ic(v?'stop':'play')+(v?' Durdur':' Dinle');b.setAttribute('aria-pressed',v?'true':'false')}}
-setInterval(()=>{if(!window.__PA)return;let on=false;try{on=(ss&&(ss.speaking||ss.pending))||(au&&!au.paused&&!au.ended)}catch(e){}if(on)__idle=0;else if(++__idle>4)__paSet(0)},500);
+setInterval(()=>{if(!window.__PA)return;let on=false;try{on=window.__SY||(ss&&(ss.speaking||ss.pending))||(au&&!au.paused&&!au.ended)}catch(e){}if(on)__idle=0;else if(++__idle>4)__paSet(0)},500);
 const __T={st:[],total:0,t:0,line:-1,at:0};
 function __fmt(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 function __tlInit(){if(!cur)return;const r=+(S.rate||1)||1;let acc=0;__T.st=cur.L.map(l=>{const s=acc,w=(l[1]||'').split(/\s+/).filter(Boolean).length;acc+=Math.max(1.6,w*0.62)/r+0.5;return s});__T.total=acc;__T.t=0;__T.line=-1;const k=document.getElementById('sk');if(k){k.max=Math.ceil(acc);k.value=0}__tlShow()}
@@ -1784,7 +1795,7 @@ function trv(){M.innerHTML=`<div class=trx>
 <div class=sh id=dl1>Arapça</div><textarea id=ti rows=4 maxlength=3000 placeholder="Yaz ya da konuş…"></textarea>
 <div class=bar><button data-tr=ls1>${ic('vol')} Dinle</button><button data-tr=cp1>Kopyala</button><button data-tr=dir id=dirb>Yön: Arapça → Türkçe</button><button data-tr=sw>Yer değiştir</button><button data-tr=ph>Fotoğraf</button><button data-tr=cl>Temizle</button><input type=file id=phf accept="image/*" hidden></div>
 <div class=sh id=dl2>Türkçe</div><div class=cd style="cursor:default;min-height:90px;display:block;animation:none" id=to></div>
-<div class=bar><button data-tr=ls2>${ic('vol')} Dinle</button><button data-tr=cp2>Kopyala</button><button id=aub>Otomatik ses: Kapalı</button><button data-tv id=hkt>${S.trv===0?'Harekeleri aç':'Harekeleri kapat'}</button></div><div class=bar><select id=rc aria-label="Ses hızı">${[.5,.7,.85,1,1.2,1.5].map(v=>`<option value=${v} ${(S.rTr||1)==v?'selected':''}>Hız ${v}x</option>`).join('')}</select><select data-vs=vTr id=vstr><option value=f>Ses: Leyla</option><option value=m>Ses: Emre</option></select><select data-vs=vAr id=vsar><option value=a>Arapça ses: Otomatik</option><option value=f>Arapça ses: Leyla</option><option value=m>Arapça ses: Emre</option></select></div><details class=trk><summary>Ses ve çeviri anahtarları</summary><p class=mu style="margin:6px 0">Ortak bilgisayarda ya da akıllı tahtada anahtar girme.</p><div class=bar><input id=elk type=password placeholder="ElevenLabs API anahtarı (profesyonel ses için)" style="flex:1;min-width:220px"></div><div class=bar><input id=gmk type=password autocomplete=off placeholder="Gemini API anahtarı (harekeleme, fotoğraftan yazı)" style="flex:1;min-width:220px"></div></details><small class=mu id=tst></small></div>`;trSet()}
+<div class=bar><button data-tr=ls2>${ic('vol')} Dinle</button><button data-tr=cp2>Kopyala</button><button id=aub>Otomatik ses: Kapalı</button><button data-tv id=hkt>${S.trv===0?'Harekeleri aç':'Harekeleri kapat'}</button></div><div class=bar><select id=rc aria-label="Ses hızı">${[.5,.7,.85,1,1.2,1.5].map(v=>`<option value=${v} ${(S.rTr||1)==v?'selected':''}>Hız ${v}x</option>`).join('')}</select><select data-vs=vTr id=vstr><option value=f>Ses: Leyla</option><option value=m>Ses: Emre</option>${DGO('',x=>'Ses: '+x[1]+' · doğal')}</select><select data-vs=vAr id=vsar><option value=a>Arapça ses: Otomatik</option><option value=f>Arapça ses: Leyla</option><option value=m>Arapça ses: Emre</option></select></div><details class=trk><summary>Ses ve çeviri anahtarları</summary><p class=mu style="margin:6px 0">Ortak bilgisayarda ya da akıllı tahtada anahtar girme.</p><div class=bar><input id=elk type=password placeholder="ElevenLabs API anahtarı (profesyonel ses için)" style="flex:1;min-width:220px"></div><div class=bar><input id=gmk type=password autocomplete=off placeholder="Gemini API anahtarı (harekeleme, fotoğraftan yazı)" style="flex:1;min-width:220px"></div></details><small class=mu id=tst></small></div>`;trSet()}
 function trSet(){trAr=trE=='ar';const g=(i)=>document.getElementById(i);if(!g('ti'))return;g('dl1').textContent=DL[trE][0];g('dl2').textContent=DL[trT][0];g('ti').dir=trS=='auto'&&!g('ti').value?'auto':sag(trE)?'rtl':'ltr';g('ti').classList.toggle('ar',trE=='ar'&&!!g('ti').value);g('to').dir=sag(trT)?'rtl':'ltr';g('to').classList.toggle('ar',trT=='ar');g('to').lang=trT;const ek=g('elk');if(ek)try{ek.value=localStorage.getItem('enesler_eleven')||''}catch(e){}const gk=g('gmk');if(gk)try{gk.value=localStorage.getItem('enesler_gemini')||''}catch(e){}const vt=g('vstr'),va=g('vsar');if(vt)vt.value=S.vTr||'f';if(va)va.value=S.vAr||'a';const b=g('dirb');if(b)b.textContent='Yön: '+DL[trE][0]+' → '+DL[trT][0];const h=g('hkt');if(h)h.style.display=trE=='ar'||trT=='ar'?'':'none'}
 /* Google sozlugu: kisa yazida butun anlamlar 1. 2. 3. diye; ana ceviriye dokunmaz, basligi acar/kapar */
 const TRP={noun:'isim',verb:'fiil',adjective:'sıfat',adverb:'zarf',pronoun:'zamir',preposition:'edat',conjunction:'bağlaç',interjection:'ünlem',phrase:'söz öbeği',abbreviation:'kısaltma',particle:'ilgeç',prefix:'ön ek',suffix:'son ek',article:'tanımlık'};
@@ -1810,7 +1821,13 @@ const trYine=()=>{if($('#to')&&/alınamadı/.test($('#to').textContent)&&$('#ti'
 addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lt]');if(!b)return;const t=document.querySelector('#l'+b.dataset.lt+' .tt');if(!t)return;b.textContent=t.classList.toggle('on')?'Gizle':'Çevir'});
 let trAu=null,trSid=0;
 const ELC={},VID={enf:'EXAVITQu4vr4xnSDxMaL',enm:'pNInz6obpgDQGcFmaJgB',arf:'21m00Tcm4TlvDq8ikWAM',arm:'ErXwobaYiN019PkySvjV'};
-function sayNet(t,lang,male,devFb,noEl){stopA();try{trAu&&trAu.pause()}catch(e){}if(ss)try{ss.cancel()}catch(e){}const id=++trSid,parts=[];
+/* seçilen doğal ses (S.vTr = d:ad); başka dilde aynı cinsiyetten o dilin sesi. Gelmezse kalanını eski ses okur */
+async function sayDg(t,lang,ad,id,eski){let k=0,L=[t];dgAc(dgA);try{const z=await parent.sesYukle(),v=z.id(ad,lang);if(!v)throw 0;L=z.bol(t,lang);
+ for(;k<L.length;k++){const p=z.al(L[k],v),son=()=>L[k+1]&&z.al(L[k+1],v).catch(()=>{});if(!z.ak)son();const u=await p;if(id!=trSid)return;son();
+  await new Promise((ok,no)=>{dgA.onended=ok;dgA.onerror=no;trAu=dgA;dgA.src=u;dgA.playbackRate=S.rTr||1;dgA.play().catch(no)});if(id!=trSid)return}}
+ catch(e){if(id==trSid)eski(L.slice(k).join(' '))}}
+function sayNet(t,lang,male,devFb,noEl,noDg){stopA();try{trAu&&trAu.pause()}catch(e){}if(ss)try{ss.cancel()}catch(e){}const id=++trSid,parts=[];
+ if(!noDg&&lang!='ar'&&/^d:/.test(S.vTr||''))return void sayDg(t,lang,S.vTr.slice(2),id,k=>sayNet(k,lang,male,devFb,noEl,1));
  let ek='';try{ek=localStorage.getItem('enesler_eleven')||localStorage.getItem('enesler_el_key')||''}catch(e){}
  let trv='';try{trv=(localStorage.getItem(male?'enesler_el_vm':'enesler_el_vf')||'').trim()}catch(e){}
  if(ek&&!noEl&&(lang!='tr'||trv)){toast('Ses hazırlanıyor…');
@@ -1822,12 +1839,12 @@ function sayNet(t,lang,male,devFb,noEl){stopA();try{trAu&&trAu.pause()}catch(e){
  const next=()=>{if(id!=trSid||n>=parts.length)return;const first=n==0,a=new Audio('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl='+gk(lang)+'&q='+encodeURIComponent(parts[n++]));trAu=a;a.playbackRate=S.rTr||1;a.onended=next;a.onerror=()=>{if(first)dev()};const p=a.play();if(p&&p.catch)p.catch(()=>{if(first)dev()})};
  next()}
 addEventListener('click',e=>{if(e.target&&e.target.id=='aub'){S.aut=S.aut===1?0:1;sv();e.target.textContent='Otomatik ses: '+(S.aut===1?'Açık':'Kapalı')}});
-const sayTr=t=>sayNet(t,'tr',S.vTr==='m',1);
+const erkTr=()=>/^(m|d:(emre|mehmet))$/.test(S.vTr||''),sayTr=t=>sayNet(t,'tr',erkTr(),1);
 const sayAr=t=>{if(S.vAr==='f'||S.vAr==='m')sayNet(t,'ar',S.vAr==='m',0);else{stopA();say(t)}};
 addEventListener('change',e=>{if(e.target.id=='gmk'){try{const v=e.target.value.trim();v?localStorage.setItem('enesler_gemini',v):localStorage.removeItem('enesler_gemini')}catch(x){}toast(e.target.value.trim()?'Gemini anahtarı kaydedildi':'Gemini anahtarı silindi');return}
 if(e.target.id=='elk'){try{localStorage.setItem('enesler_eleven',e.target.value.trim())}catch(x){}toast(e.target.value.trim()?'Anahtar kaydedildi':'Anahtar silindi');return}const x=e.target.closest&&e.target.closest('[data-vs]');if(!x)return;S[x.dataset.vs]=x.value;sv()});
 const cpy=t=>{if(!t||t=='Çevriliyor…')return;const f=()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();toast('Kopyalandı')};navigator.clipboard?navigator.clipboard.writeText(t).then(()=>toast('Kopyalandı'),f):f()};
-const sayD=(t,l)=>l=='ar'?sayAr(t):sayNet(t,l,S.vTr==='m',1);
+const sayD=(t,l)=>l=='ar'?sayAr(t):sayNet(t,l,erkTr(),1);
 V.tr=trv;
 addEventListener('input',e=>{if(e.target.id=='ti'){clearTimeout(tmr);tmr=setTimeout(trRun,600)}});
 addEventListener('click',e=>{const x=e.target.closest('[data-tr]');if(!x)return;const a=x.dataset.tr,i=$('#ti').value.trim(),o=$('#to').textContent.trim();

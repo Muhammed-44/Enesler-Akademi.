@@ -17,6 +17,9 @@ function rnd(n = 32) {
   return btoa(String.fromCharCode(...a)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
+// Dogal sesler (js/ses.js ve index.html EA_SESLER ile ayni adlar)
+const SESLER = "zeynep-tr ecem-tr gizem-tr dilek-tr emre-tr mehmet-tr florence-en sean-en hannah-en cole-en zhen-zh haoran-zh divya-hi arjun-hi carmen-es jaime-es camille-fr arnaud-fr sumaiya-bn sabbir-bn claudia-pt leandro-pt natalia-ru andrei-ru ambreen-ur usman-ur".split(" ");
+
 const GCID = "574441513025-halh6is7rvktjifgnd4b69iic5gebdd0.apps.googleusercontent.com";
 
 Deno.serve(async (req) => {
@@ -42,18 +45,21 @@ Deno.serve(async (req) => {
     if (act === "ses") {
       const key = (Deno.env.get("DEEPGRAM_API_KEY") || "").trim();
       if (!key) return json({ error: "off" }, 503);
-      const text = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 600);
-      if (!text) return json({ error: "empty" }, 400);
+      const text = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 600), v = String(b.v || "");
+      if (!text || !SESLER.includes(v)) return json({ error: "bad" }, 400);
       const { data: su } = await admin.auth.getUser((req.headers.get("authorization") || "").replace(/^Bearer\s+/i, ""));
       if (!su?.user) return json({ error: "unauthorized" }, 401);
       const { data: izin } = await admin.rpc("ses_al", { uid: su.user.id, k: text.length });
       if (izin !== true) return json({ error: "limit" }, 429);
-      const r = await fetch("https://api.deepgram.com/v2/speak?encoding=mp3&bit_rate=48000&mip_opt_out=true&model=flux-" + (b.v === "m" ? "emre" : "zeynep") + "-tr", {
+      const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 8000);
+      const r = await fetch("https://api.deepgram.com/v2/speak?encoding=mp3&bit_rate=48000&mip_opt_out=true&model=flux-" + v, {
         method: "POST",
         headers: { Authorization: "Token " + key, "Content-Type": "application/json" },
         body: JSON.stringify({ text }),
-        signal: AbortSignal.timeout(12000),
-      });
+        signal: ac.signal,
+      }).catch(() => null);
+      clearTimeout(tm);
+      if (!r) return json({ error: "ses" }, 502);
       if (!r.ok || !r.body) return json({ error: "ses", status: r.status }, r.status === 401 || r.status === 402 ? 503 : 502);
       return new Response(r.body, { headers: { ...cors, "Content-Type": "application/octet-stream" } });
     }

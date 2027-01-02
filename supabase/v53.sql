@@ -13,7 +13,7 @@ begin
 delete from public.ses_kota where gun < g - 7;
 if not coalesce(public.ea_any_admin_id(uid), false) then
 select coalesce(sum(n), 0), coalesce(sum(n) filter (where user_id = uid), 0) into t, a from public.ses_kota where gun = g;
-if a + k > 4000 or t + k > 40000 then
+if a + k > 5000 or t + k > 50000 then
 return false;
 end if;
 end if;

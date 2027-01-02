@@ -1,8 +1,8 @@
-/* Bilge'nin internetteki sesi (Leyla / Emre). index.html ilk konuşmada yükler.
-   al(yazı): çalınacak ses adresi. Hizmet kapalıysa, günlük sınır dolduysa ya da gecikirse reddeder; o zaman cihazın sesi okur.
-   oku(yazı): sayı, saat, kısaltma ve işaretleri söylendiği gibi yazar; hizmet bunları kendisi çevirmiyor. */
+/* Doğal sesler: Bilge, Çeviri, diyaloglar ve İngilizce metinler. Yalnız bu seslerden biri seçilince yüklenir; Leyla, Emre ve öteki eski sesler buraya uğramaz.
+   al(yazı, ses): çalınacak ses adresi. Hizmet kapalıysa, günlük sınır dolduysa ya da gecikirse reddeder; çağıran yer eski sesle okur.
+   oku(yazı): sayı, saat, kısaltma ve işaretleri söylendiği gibi yazar; hizmet Türkçede bunları kendisi çevirmiyor. */
 (function(){
-var W=window,H='A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû',N='(?!['+H+'])',dur=0,BEL={},SIR=[];
+var W=window,H='A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû',N='(?!['+H+'])',dur=0,DST=0,SON=0,BEL={},SIR=[];
 var B=' bir iki üç dört beş altı yedi sekiz dokuz'.split(' '),O=' on yirmi otuz kırk elli altmış yetmiş seksen doksan'.split(' '),G=['','bin','milyon','milyar','trilyon'],
  AY=' Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split(' '),
  SR={'sıfır':'sıfırıncı',bir:'birinci',iki:'ikinci','üç':'üçüncü','dört':'dördüncü','beş':'beşinci','altı':'altıncı',yedi:'yedinci',sekiz:'sekizinci',dokuz:'dokuzuncu',on:'onuncu',yirmi:'yirminci',otuz:'otuzuncu','kırk':'kırkıncı',elli:'ellinci','altmış':'altmışıncı','yetmiş':'yetmişinci',seksen:'sekseninci',doksan:'doksanıncı','yüz':'yüzüncü',bin:'bininci',milyon:'milyonuncu',milyar:'milyarıncı',trilyon:'trilyonuncu'},
@@ -44,15 +44,38 @@ function oku(t){
 function adsiz(t){var a='';try{a=typeof CURNAME!='undefined'&&CURNAME&&CURNAME!='Öğrenci'?String(CURNAME):''}catch(e){}
  [a].concat(a.split(/\s+/)).forEach(function(x){if(x.length>1)t=t.replace(R('(^|[^'+H+'])'+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?=\\s*(?:[,.!?;:]|$))'),'$1')});
  return t.replace(/\s+([,.!?;:])/g,'$1').replace(/(^|[.!?]\s*)[,;:]\s*/g,'$1')}
-function erkek(){try{return localStorage.getItem('enesler_as_voice')=='m'}catch(e){return false}}
-W.bilgeSes={oku:oku,
- /* cihazda seçilen kişiye uyan doğal ses varsa (Edge: Emel, Ahmet) internete gerek yok */
- uygun:function(v){var n=v?(v.name||'')+' '+(v.voiceURI||''):'';return !(Date.now()<dur||navigator.onLine===false||!W.EA_SB||/natural|neural/i.test(n)&&(erkek()?/ahmet/i:/emel/i).test(n))},
- al:function(t){var v=erkek()?'m':'f',y=oku(adsiz(String(t))),k=v+y;if(!y)return Promise.reject(new Error('boş'));if(BEL[k])return BEL[k];
-  var w,p=Promise.race([W.EA_SB.functions.invoke('Qr',{body:{action:'ses',v:v,text:y}}),new Promise(function(r,j){w=setTimeout(function(){j(new Error('zaman aşımı'))},6500)})]).then(function(r){clearTimeout(w);
-   if(r.error||!r.data||!(r.data.size>400)){var e=new Error('ses');e.st=r.error&&r.error.context&&r.error.context.status||0;throw e}
-   return URL.createObjectURL(new Blob([r.data],{type:'audio/mpeg'}))});
-  BEL[k]=p;SIR.push(k);if(SIR.length>24){var o=SIR.shift(),q=BEL[o];delete BEL[o];if(q)q.then(function(u){URL.revokeObjectURL(u)},function(){})}
-  p.catch(function(e){clearTimeout(w);delete BEL[k];dur=Date.now()+(/^(400|404|503)$/.test(e.st)?864e5:e.st==429?36e5:12e4)});
+/* Çeviri'deki öteki dillerin kadın ve erkek sesi. Arapça konuşan ses yok. Yeni ses eklenirse Qr işlevindeki SESLER listesine de yazılmalı */
+var DV={en:['hannah','cole'],zh:['zhen','haoran'],hi:['divya','arjun'],es:['carmen','jaime'],fr:['camille','arnaud'],bn:['sumaiya','sabbir'],pt:['claudia','leandro'],ru:['natalia','andrei'],ur:['ambreen','usman']};
+/* Chrome ailesi sesi inerken çalar. Öbür tarayıcılar parçanın tamamını bekler; onlara ilk parçalar kısa verilir */
+var AK=!!(/Chrom(e|ium)\/\d/.test(navigator.userAgent)&&W.MediaSource&&MediaSource.isTypeSupported('audio/mpeg')&&W.ReadableStream);
+function hata(st){var e=new Error('ses');e.st=st;return e}
+function adres(P){return URL.createObjectURL(new Blob(P,{type:'audio/mpeg'}))}
+function uyar(st){var n=Date.now();if(n-SON<6e4||!W.toast)return;SON=n;W.toast(st==-1?'İnternet yok. Eski sesle okunuyor.':st==429?'Bugünlük doğal ses hakkı doldu. Eski sesle okunuyor.':'Doğal sese şu an ulaşılamıyor. Eski sesle okunuyor.')}
+function iste(v,y){return W.EA_SB.auth.getSession().then(function(r){var s=r&&r.data&&r.data.session;if(!s)throw hata(401);
+ return fetch(W.EA_SB.supabaseUrl+'/functions/v1/Qr',{method:'POST',headers:{apikey:W.EA_SB.supabaseKey,Authorization:'Bearer '+s.access_token,'Content-Type':'application/json'},body:JSON.stringify({action:'ses',v:v,text:y})})}).then(function(r){if(!r.ok)throw hata(r.status);return r})}
+/* yazıyı cümlelerden, en çok 230 harflik parçalara böler. Türkçede Arapça kısımlar ayrı parça olur; 14:30, “3. sınıf”, “Hz. Ömer” bölünmez */
+function bol(t,dil){var o=[],c='',tr=dil=='tr';
+ function en(){var k=o.length;return AK||k>1?230:k?140:70}
+ function at(){if(/[\p{L}\p{N}]/u.test(c))o.push(c.trim());c=''}
+ function cum(s){if(!tr)return s.match(/[\s\S]+?(?:[.!?;:]+(?=\s|$)|[。！？।]|\n|$)/g)||[];
+  var r=[];(s.match(/[\s\S]+?(?:[.!?;:]+(?=\s+[^a-zçğıöşü\s]|\s*$)|$)/g)||[s]).forEach(function(x){var l=r[r.length-1];if(l&&/(^|\s)(Hz|Dr|Prof|Doç|Sn|[IVX]+|\d+)\.$/.test(l))r[r.length-1]=l+x;else r.push(x)});return r}
+ (tr?String(t).match(/[\u0600-\u06FF][\u0600-\u06FF\u064B-\u065F\u0670 ،؟]*|[^\u0600-\u06FF]+/g)||[]:[String(t)]).forEach(function(s){if(tr&&/[\u0600-\u06FF]/.test(s)){at();return o.push(s.trim())}
+  cum(s).forEach(function(x){for(;;){var n=en();if((c+x).length<=n){c+=x;return}if(c.trim()){at();continue}
+   var y=x.slice(0,n),i=Math.max(y.lastIndexOf(', '),y.lastIndexOf('; '),y.lastIndexOf('，'))+1;if(i<n*.35)i=y.lastIndexOf(' ');if(i<1)i=n;c='';o.push(x.slice(0,i).trim());x=x.slice(i)}})});
+ at();return o}
+W.bilgeSes={oku:oku,ak:AK,bol:bol,
+ /* ad: seçilen Türkçe ses; başka dilde aynı cinsiyetten o dilin sesi */
+ id:function(ad,dil){return dil=='tr'?ad+'-tr':DV[dil]?DV[dil][/^(emre|mehmet)$/.test(ad)?1:0]+'-'+dil:''},
+ al:function(t,v){var y=(/-tr$/.test(v)?oku(adsiz(String(t))):String(t).replace(/\s+/g,' ').trim()).slice(0,600),k=v+y,e=BEL[k];if(!y||!v)return Promise.reject(hata(0));if(e)return e.a?e.t:e.p;
+  if(navigator.onLine===false||Date.now()<dur||!W.EA_SB){uyar(navigator.onLine===false?-1:DST);return Promise.reject(hata(-1))}
+  e=BEL[k]={a:0};e.t=new Promise(function(ok,no){e.ok=ok;e.no=no});e.t.catch(function(){});
+  e.p=new Promise(function(ok,no){var P=[],i=0,son=0,ms,sb,rd,w=setTimeout(function(){no(hata(0))},AK?6500:4000+y.length*70);
+   function ver(){if(sb&&!sb.updating&&ms.readyState=='open')try{if(i<P.length)sb.appendBuffer(P[i++]);else if(son)ms.endOfStream()}catch(x){}}
+   function bitir(tam){if(son)return;son=1;clearTimeout(w);ver();try{rd.cancel()}catch(x){}if(!P.length)return no(hata(0));if(!tam){if(BEL[k]==e)delete BEL[k];return e.no(hata(0))}var u=adres(P);e.a=0;e.p=Promise.resolve(u);e.ok(u)}
+   function cek(){rd.read().then(function(x){if(son)return;if(x.done)return bitir(1);clearTimeout(w);w=setTimeout(bitir,7000);P.push(x.value);if(P.length==1)ok(URL.createObjectURL(ms));ver();cek()},function(){bitir()})}
+   iste(v,y).then(function(r){if(!AK||!r.body)return r.arrayBuffer().then(function(b){clearTimeout(w);if(b.byteLength<400)throw hata(0);ok(adres([b]))});
+    ms=new MediaSource();ms.addEventListener('sourceopen',function(){e.a=1;i=0;sb=ms.addSourceBuffer('audio/mpeg');sb.addEventListener('updateend',ver);ver()});rd=r.body.getReader();cek()}).catch(function(x){clearTimeout(w);no(x)})});
+  var p=e.p;SIR.push(k);if(SIR.length>24){var o=SIR.shift(),q=BEL[o];delete BEL[o];if(q&&q!=e)q.p.then(function(u){URL.revokeObjectURL(u)},function(){})}
+  p.catch(function(x){if(BEL[k]==e)delete BEL[k];e.no(x);DST=x.st;dur=Date.now()+(/^(400|404|503)$/.test(x.st)?36e5:x.st==429?36e5:6e4);uyar(x.st)});
   return p}};
 })();
