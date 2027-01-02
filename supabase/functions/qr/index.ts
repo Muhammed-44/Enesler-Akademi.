@@ -39,6 +39,25 @@ Deno.serve(async (req) => {
       return json({ id: data.id, secret, expires_at: data.expires_at });
     }
 
+    if (act === "ses") {
+      const key = (Deno.env.get("DEEPGRAM_API_KEY") || "").trim();
+      if (!key) return json({ error: "off" }, 503);
+      const text = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 600);
+      if (!text) return json({ error: "empty" }, 400);
+      const { data: su } = await admin.auth.getUser((req.headers.get("authorization") || "").replace(/^Bearer\s+/i, ""));
+      if (!su?.user) return json({ error: "unauthorized" }, 401);
+      const { data: izin } = await admin.rpc("ses_al", { uid: su.user.id, k: text.length });
+      if (izin !== true) return json({ error: "limit" }, 429);
+      const r = await fetch("https://api.deepgram.com/v2/speak?encoding=mp3&bit_rate=48000&mip_opt_out=true&model=flux-" + (b.v === "m" ? "emre" : "zeynep") + "-tr", {
+        method: "POST",
+        headers: { Authorization: "Token " + key, "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+        signal: AbortSignal.timeout(12000),
+      });
+      if (!r.ok || !r.body) return json({ error: "ses", status: r.status }, r.status === 401 || r.status === 402 ? 503 : 502);
+      return new Response(r.body, { headers: { ...cors, "Content-Type": "application/octet-stream" } });
+    }
+
     if (act === "tts") {
       const text = String(b.text || "").replace(/\s+/g, " ").trim().slice(0, 190);
       const tl = b.tl === "ar" ? "ar" : "tr";
