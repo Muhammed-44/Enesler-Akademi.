@@ -460,7 +460,7 @@ Kullanıcı (2026-12-22): "Arapça Akademisi gibi olacak": çeviri, okuma kütü
 
 ## Admin hesabı: sınırsız puan ve takip (2027-01-02)
 - `EA_SNZ()` = puanı sınırsız hesap (yapımcı ya da Admin); kendi puanı her yerde ∞, sunucuya yine gerçek puan yazılır. `EA_ADH(u)` = başkasının ekranında Admin hesabı (`cls` Admin + kullanıcı adı eneslerakademi). Liderlikte en üstte, rozeti "Admin".
-- `supabase/v51.sql`: herkes Admin'i kendiliğinden takip eder (eski hesaplar tek seferde, yeni hesaplar `ea_follow_admin` tetiğiyle), üye bu takibi bırakamaz, Admin takipçi çıkarabilir. Ekranda Admin satırında "Takibi bırak" yok; Düello ve Dürt yalnız Admin de takip ediyorsa görünür. Takipçi listesi ilk 60 kişiyi gösterir.
+- `supabase/v51.sql` (2027-01-02'de canlı sunucuya kuruldu): herkes Admin'i kendiliğinden takip eder (eski hesaplar tek seferde, yeni hesaplar `ea_follow_admin` tetiğiyle), üye bu takibi bırakamaz, Admin takipçi çıkarabilir. Ekranda Admin satırında "Takibi bırak" yok; Düello ve Dürt yalnız Admin de takip ediyorsa görünür. Takipçi listesi ilk 60 kişiyi gösterir.
 
 ## Profil çerçeveleri (2026-12-27)
 - **Çerçeve hiç kıpırdamaz, profil resmi içeride 3D döner** (kullanıcı isteği). Öge = sabit koyu oyuk; `::before` = fotoğraf (`background-image:inherit`) ya da harf (`data-h`), `::after` = çerçeve resmi. Stil `<style id="eaCerceve">` tek yerden ÜRETİLİR: `python3 araclar/cerceve.py` (yuvarlaklar `Y`, Admin'in kareleri `K`; resim yüzü kapatmasın diye her çerçevenin fotoğraf yeri/boyu ayrı). Resim dosyası değişince de bunu çalıştır, `?v=` damgasını o yazar.

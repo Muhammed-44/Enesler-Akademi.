@@ -7865,6 +7865,8 @@ try{if(sessionStorage.getItem('ea_go_sohbet')){sessionStorage.removeItem('ea_go_
 /* Yenilikler penceresi: her yayinda en uste [tarih, baslik, aciklama] eklenir; herkes okumadiklarini bir kez gorur.
    Yalniz carpi (ya da geri/Esc) kapatir, disina dokunmak kapatmaz. Admin'e ozel isler BURAYA YAZILMAZ. */
 var Y=[
+['2027-01-02 2','Liderlik tablosu daha okunaklı','Küçük telefonlarda adlar bölünmüyor, puanlar bütün temalarda rahat okunuyor.'],
+['2027-01-02 1','ENESLER AKADEMİ herkesin takip listesinde','Bütün üyeler uygulamanın Admin hesabını kendiliğinden takip ediyor. Takip listeni Arkadaşlar sayfasında görebilirsin.'],
 ['2027-01-01 6','Profil çerçeveleri yenilendi','Yuvarlak çerçevelerin içi tam yuvarlak oldu, kopuk yerleri tamamlandı, renkleri canlandı. Çerçeveni Profil ve Ayarlar sayfasındaki Görünüm bölümünden seçebilirsin.'],
 ['2027-01-01 4','Adaçayı teması kalktı','Bu temayı kullanıyorsan uygulama Sade temayla açılır. Üstteki palet düğmesinden başka tema seçebilirsin.'],
 ['2027-01-01 3','Android uygulamasının yeni sürümü','1.0.8 çıktı. Açılışta beyaz sayfa yerine logo görünür ve bildirimleri açmak kolaylaştı. Telefonuna Mobil Uygulama sayfasından kurabilirsin.'],
@@ -8832,7 +8834,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20270102072757';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20270102082646';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
