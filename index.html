@@ -4691,7 +4691,7 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();let iv,ia;f.onload=()=>{f.style.opacity='';pending===iv&&pa===ia?send():send(pending,pa)};
-  fetch('ak.html?v=5f43df65').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
+  fetch('ak.html?v=ea102d65').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
  }
  window.akGo=function(v,a){
   pending=v||'lib';pa=a;
@@ -4932,7 +4932,7 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
   var k=EA_SESLER.filter(function(x){return 'd:'+x[0]==v})[0],c=k?(k[2]?'f':'m'):v,a=$('asVo');try{localStorage.setItem('enesler_as_dogal',k?k[0]:'');localStorage.setItem('enesler_as_voice',c)}catch(e){}
   if(a){a.value=c;a.dispatchEvent(new Event('change'))}};
  /* Arapça satır ve kelimelerin hazır kayıtları (ses/ar). Dosya adı metnin kendisinden çıkar; kuralı araclar/arapca_ses ile aynıdır */
-window.EA_AR=0;/* 1: kayitlar ses/ar klasorunde hazir. 0: her yer eski seslerle okur */
+window.EA_AR=1;/* 1: kayitlar ses/ar klasorunde hazir. 0: her yer eski seslerle okur */
 window.eaArKay=function(t){if(!EA_AR)return '';t=String(t||'').replace(/\u0640/g,'').replace(/[^\u0621-\u063a\u0641-\u0652\u0670\u0671\u067eA-Za-z0-9]/g,' ').replace(/[\u064b-\u0652]{2,}/g,function(m){return m.split('').sort(function(a,b){return a=='\u0651'?-1:b=='\u0651'?1:a<b?-1:1}).join('')}).replace(/ +/g,' ').trim();for(var h=2166136261,i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619)>>>0;h=h.toString(36);return 'ses/ar/'+h.slice(-1)+'/'+h+'.mp3'};
 /* oyunlar ve günün kelimesi: önce kayıt, yoksa yed() (cihazın sesi). Arapça için başka ses seçilmişse yed() okur */
 window.eaArSoz=function(t,yed){var v='auto';try{v=localStorage.getItem('ea_qa_voice')||v}catch(e){}if(!EA_AR||v!='auto'||!window.__eaAudGet)return yed();
@@ -7918,7 +7918,7 @@ try{if(sessionStorage.getItem('ea_go_sohbet')){sessionStorage.removeItem('ea_go_
 /* Yenilikler penceresi: her yayinda en uste [tarih, baslik, aciklama] eklenir; herkes okumadiklarini bir kez gorur.
    Yalniz carpi (ya da geri/Esc) kapatir, disina dokunmak kapatmaz. Admin'e ozel isler BURAYA YAZILMAZ. */
 var Y=[
-['2027-01-02 7','Doğal sesler Arapça da okuyor','Diyaloglarda ve Çeviri\'de Arapçayı Emre ve Zeynep gibi doğal seslere de okutabilirsin; Ses kutusundan seçilir. Deneme aşamasındadır, bazı kelimeleri yanlış söyler. Telaffuz öğrenirken otomatik sesi kullan.'],
+['2027-01-02 8','Arapça diyaloglar doğal sesle','Diyalogları gerçekten Arapça konuşan doğal sesler okuyor. Her konuşanın kendi sesi var; bir kelimeye dokunup Dinle düğmesine basınca onu da duyarsın. Bunlar yapay zekâ sesleridir. Eski sesler Ses kutusunda duruyor.'],
 ['2027-01-02 6','Yeni doğal sesler','Bilge, tanıtım ve Çeviri artık Emre adlı doğal sesle konuşuyor. Zeynep ve Ecem gibi öbür doğal sesleri ya da eski sesleri ses ayarlarından seçebilirsin.'],
 ['2027-01-02 3','Admin ve yöneticiler herkesin takip listesinde','Bütün üyeler uygulamanın Admin ve yönetici hesaplarını kendiliğinden takip ediyor. Takip listeni Arkadaşlar sayfasında görebilirsin.'],
 ['2027-01-02 2','Liderlik tablosu daha okunaklı','Küçük telefonlarda adlar bölünmüyor, puanlar bütün temalarda rahat okunuyor.'],
@@ -8888,7 +8888,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20270102125620';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20270102131837';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
