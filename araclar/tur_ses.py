@@ -1,4 +1,4 @@
-# Bilge'nin site tanitiminin yedek kayitlarini uretir (Piper tr_TR-fahrettin-medium, CC0). Tanitimi normalde cihazin Turkce sesi okur.
+# Bilge'nin site tanitiminin yedek kayitlarini uretir (Piper tr_TR-fahrettin-medium, CC0). Tanitimi normalde secili ses okur (dogal Emre'nin kayitlari: tur_emre.py).
 # Kullanim: python3 -I araclar/tur_ses.py <seslerin klasoru>   (icinde fahrettin/ modeli; piper-tts ve ffmpeg gerekir)
 # Yazi index.html'deki eaTour adimlariyla ayni anlamdadir; kisaltmalar okundugu gibi yazilir. Anahtar = adimin k alani = dosya adi.
 # Bittiginde yazdigi surumu eaTour'daki TV degiskenine yaz.

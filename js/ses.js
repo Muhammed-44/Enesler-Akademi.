@@ -1,8 +1,8 @@
-/* Doğal sesler: Bilge, Çeviri, diyaloglar ve İngilizce metinler. Yalnız bu seslerden biri seçilince yüklenir; Leyla, Emre ve öteki eski sesler buraya uğramaz.
+/* Doğal sesler: Bilge, Çeviri, diyaloglar ve İngilizce metinler. Sesi ilk kez okurken yüklenir; Leyla, cihazın Emre'si ve öteki eski sesler buraya uğramaz.
    al(yazı, ses): çalınacak ses adresi. Hizmet kapalıysa, günlük sınır dolduysa ya da gecikirse reddeder; çağıran yer eski sesle okur.
    oku(yazı): sayı, saat, kısaltma ve işaretleri söylendiği gibi yazar; hizmet Türkçede bunları kendisi çevirmiyor. */
 (function(){
-var W=window,H='A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû',N='(?!['+H+'])',dur=0,DST=0,SON=0,BEL={},SIR=[];
+var W=window,H='A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû',N='(?!['+H+'])',dur=0,DST=0,SON={},BEL={},SIR=[];
 var B=' bir iki üç dört beş altı yedi sekiz dokuz'.split(' '),O=' on yirmi otuz kırk elli altmış yetmiş seksen doksan'.split(' '),G=['','bin','milyon','milyar','trilyon'],
  AY=' Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split(' '),
  SR={'sıfır':'sıfırıncı',bir:'birinci',iki:'ikinci','üç':'üçüncü','dört':'dördüncü','beş':'beşinci','altı':'altıncı',yedi:'yedinci',sekiz:'sekizinci',dokuz:'dokuzuncu',on:'onuncu',yirmi:'yirminci',otuz:'otuzuncu','kırk':'kırkıncı',elli:'ellinci','altmış':'altmışıncı','yetmiş':'yetmişinci',seksen:'sekseninci',doksan:'doksanıncı','yüz':'yüzüncü',bin:'bininci',milyon:'milyonuncu',milyar:'milyarıncı',trilyon:'trilyonuncu'},
@@ -50,7 +50,8 @@ var DV={en:['hannah','cole'],zh:['zhen','haoran'],hi:['divya','arjun'],es:['carm
 var AK=!!(/Chrom(e|ium)\/\d/.test(navigator.userAgent)&&W.MediaSource&&MediaSource.isTypeSupported('audio/mpeg')&&W.ReadableStream);
 function hata(st){var e=new Error('ses');e.st=st;return e}
 function adres(P){return URL.createObjectURL(new Blob(P,{type:'audio/mpeg'}))}
-function uyar(st){var n=Date.now();if(n-SON<6e4||!W.toast)return;SON=n;W.toast(st==-1?'İnternet yok. Eski sesle okunuyor.':st==429?'Bugünlük doğal ses hakkı doldu. Eski sesle okunuyor.':'Doğal sese şu an ulaşılamıyor. Eski sesle okunuyor.')}
+/* ilk ses doğal olduğu için bu yazıyı seçim yapmamış olanlar da görür: her neden için 10 dakikada bir */
+function uyar(st){var n=Date.now(),k=st==-1||st==429?st:0;if(n-(SON[k]||0)<6e5||!W.toast)return;SON[k]=n;W.toast(st==-1?'İnternet yok. Eski sesle okunuyor.':st==429?'Bugünlük doğal ses hakkı doldu. Eski sesle okunuyor.':'Doğal sese şu an ulaşılamıyor. Eski sesle okunuyor.')}
 function iste(v,y){return W.EA_SB.auth.getSession().then(function(r){var s=r&&r.data&&r.data.session;if(!s)throw hata(401);
  return fetch(W.EA_SB.supabaseUrl+'/functions/v1/Qr',{method:'POST',headers:{apikey:W.EA_SB.supabaseKey,Authorization:'Bearer '+s.access_token,'Content-Type':'application/json'},body:JSON.stringify({action:'ses',v:v,text:y})})}).then(function(r){if(!r.ok)throw hata(r.status);return r})}
 /* yazıyı cümlelerden, en çok 230 harflik parçalara böler. Türkçede Arapça kısımlar ayrı parça olur; 14:30, “3. sınıf”, “Hz. Ömer” bölünmez */
@@ -63,7 +64,10 @@ function bol(t,dil){var o=[],c='',tr=dil=='tr';
   cum(s).forEach(function(x){for(;;){var n=en();if((c+x).length<=n){c+=x;return}if(c.trim()){at();continue}
    var y=x.slice(0,n),i=Math.max(y.lastIndexOf(', '),y.lastIndexOf('; '),y.lastIndexOf('，'))+1;if(i<n*.35)i=y.lastIndexOf(' ');if(i<1)i=n;c='';o.push(x.slice(0,i).trim());x=x.slice(i)}})});
  at();return o}
-W.bilgeSes={oku:oku,ak:AK,bol:bol,
+/* Arapça yazıyı Türkçe sese hazırlar: durakta son hareke söylenmez; sükûn ve uzatmadan önceki hareke sesi şaşırttığı için kalkar */
+function hrk(t){var M='[\\u064B-\\u0652\\u0670]',S='(?=[،.؟!؛:\\s»]*$)';
+ return (String(t).match(/[^،.؟!؛:]+[،.؟!؛:]*\s*/g)||[String(t)]).map(function(p){return p.replace(R('[\\u064C-\\u0650]+'+S),'').replace(R('ة'+M+'*'+S),'ة')}).join('').replace(/\u0652/g,'').replace(R('\\u064E(?=ا)|\\u064F(?=و(?!'+M+'))|\\u0650(?=ي(?!'+M+'))'),'')}
+W.bilgeSes={oku:oku,ak:AK,bol:bol,hrk:hrk,
  /* ad: seçilen Türkçe ses; başka dilde aynı cinsiyetten o dilin sesi */
  id:function(ad,dil){return dil=='tr'?ad+'-tr':DV[dil]?DV[dil][/^(emre|mehmet)$/.test(ad)?1:0]+'-'+dil:''},
  al:function(t,v){var y=(/-tr$/.test(v)?oku(adsiz(String(t))):String(t).replace(/\s+/g,' ').trim()).slice(0,600),k=v+y,e=BEL[k];if(!y||!v)return Promise.reject(hata(0));if(e)return e.a?e.t:e.p;
