@@ -4691,7 +4691,7 @@ return {TH:TH,PAL:PAL,apply:apply,tr:tr,cur:function(){return cur},kok:function(
  function load(){
   if(loaded)return;loaded=true;
   const f=fr();let iv,ia;f.onload=()=>{f.style.opacity='';pending===iv&&pa===ia?send():send(pending,pa)};
-  fetch('ak.html?v=0792171d').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
+  fetch('ak.html?v=665e845a').then(r=>r.text()).then(t=>{iv=pending;ia=pa;f.style.opacity=0;f.srcdoc=t.split('__EU__').join(JSON.stringify({k:CUR,n:CURNAME,v:iv,a:ia,th:window.__akth,tm:document.documentElement.dataset.tema}).replace(/</g,'\\u003c'))});
  }
  window.akGo=function(v,a){
   pending=v||'lib';pa=a;
@@ -7911,6 +7911,7 @@ try{if(sessionStorage.getItem('ea_go_sohbet')){sessionStorage.removeItem('ea_go_
 /* Yenilikler penceresi: her yayinda en uste [tarih, baslik, aciklama] eklenir; herkes okumadiklarini bir kez gorur.
    Yalniz carpi (ya da geri/Esc) kapatir, disina dokunmak kapatmaz. Admin'e ozel isler BURAYA YAZILMAZ. */
 var Y=[
+['2027-01-02 7','Doğal sesler Arapça da okuyor','Diyaloglarda ve Çeviri\'de Arapçayı Emre ve Zeynep gibi doğal seslere de okutabilirsin; Ses kutusundan seçilir. Deneme aşamasındadır, bazı kelimeleri yanlış söyler. Telaffuz öğrenirken otomatik sesi kullan.'],
 ['2027-01-02 6','Yeni doğal sesler','Bilge, tanıtım ve Çeviri artık Emre adlı doğal sesle konuşuyor. Zeynep ve Ecem gibi öbür doğal sesleri ya da eski sesleri ses ayarlarından seçebilirsin.'],
 ['2027-01-02 3','Admin ve yöneticiler herkesin takip listesinde','Bütün üyeler uygulamanın Admin ve yönetici hesaplarını kendiliğinden takip ediyor. Takip listeni Arkadaşlar sayfasında görebilirsin.'],
 ['2027-01-02 2','Liderlik tablosu daha okunaklı','Küçük telefonlarda adlar bölünmüyor, puanlar bütün temalarda rahat okunuyor.'],
@@ -8880,7 +8881,7 @@ g('stPress').onclick=function(){new Image().src='seri-alev-canli.webp?1';if(ST&&
 window.addEventListener('online',function(){dn=0;load()});show();
 load();setInterval(function(){show();load()},10*60*1000);document.addEventListener('visibilitychange',function(){if(!document.hidden){show();load()}});
 })();</script>
-<script id="eaAutoUpd">window.EA_BUILD='20270102115813';(function(){
+<script id="eaAutoUpd">window.EA_BUILD='20270102123031';(function(){
 var busy=false,lastChk=0;
 try{var u=new URL(location.href);if(u.searchParams.has('eav')){u.searchParams.delete('eav');history.replaceState(history.state,'',u.pathname+(u.search||'')+u.hash)}}catch(e){}
 function oauth(){return /access_token=|error_description=/.test(location.hash)||/[?&](code|error_description)=/.test(location.search)}
